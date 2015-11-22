@@ -181,11 +181,53 @@
 
 ![fntpic/u8g2_font_amstrad_cpc_8n_short.png](fntpic/u8g2_font_amstrad_cpc_8n_short.png) u8g2_font_amstrad_cpc_8n  [Fontstruct](fntgrpfontstruct)
 
+![fntpic/u8g2_font_amstrad_cpc_8u_short.png](fntpic/u8g2_font_amstrad_cpc_8u_short.png) u8g2_font_amstrad_cpc_8u  [Fontstruct](fntgrpfontstruct)
+
 ![fntpic/u8g2_font_cu12_mf_short.png](fntpic/u8g2_font_cu12_mf_short.png) u8g2_font_cu12_mf  [cu12](fntgrpcu12)
 
 ![fntpic/u8g2_font_cu12_mr_short.png](fntpic/u8g2_font_cu12_mr_short.png) u8g2_font_cu12_mr  [cu12](fntgrpcu12)
 
 ![fntpic/u8g2_font_cu12_mn_short.png](fntpic/u8g2_font_cu12_mn_short.png) u8g2_font_cu12_mn  [cu12](fntgrpcu12)
+
+![fntpic/u8g2_font_artossans8_8r_short.png](fntpic/u8g2_font_artossans8_8r_short.png) u8g2_font_artossans8_8r  [Open Game Art](fntgrpopengameart)
+
+![fntpic/u8g2_font_artossans8_8n_short.png](fntpic/u8g2_font_artossans8_8n_short.png) u8g2_font_artossans8_8n  [Open Game Art](fntgrpopengameart)
+
+![fntpic/u8g2_font_artossans8_8u_short.png](fntpic/u8g2_font_artossans8_8u_short.png) u8g2_font_artossans8_8u  [Open Game Art](fntgrpopengameart)
+
+![fntpic/u8g2_font_artosserif8_8r_short.png](fntpic/u8g2_font_artosserif8_8r_short.png) u8g2_font_artosserif8_8r  [Open Game Art](fntgrpopengameart)
+
+![fntpic/u8g2_font_artosserif8_8n_short.png](fntpic/u8g2_font_artosserif8_8n_short.png) u8g2_font_artosserif8_8n  [Open Game Art](fntgrpopengameart)
+
+![fntpic/u8g2_font_artosserif8_8u_short.png](fntpic/u8g2_font_artosserif8_8u_short.png) u8g2_font_artosserif8_8u  [Open Game Art](fntgrpopengameart)
+
+![fntpic/u8g2_font_chroma48medium8_8r_short.png](fntpic/u8g2_font_chroma48medium8_8r_short.png) u8g2_font_chroma48medium8_8r  [Open Game Art](fntgrpopengameart)
+
+![fntpic/u8g2_font_chroma48medium8_8n_short.png](fntpic/u8g2_font_chroma48medium8_8n_short.png) u8g2_font_chroma48medium8_8n  [Open Game Art](fntgrpopengameart)
+
+![fntpic/u8g2_font_chroma48medium8_8u_short.png](fntpic/u8g2_font_chroma48medium8_8u_short.png) u8g2_font_chroma48medium8_8u  [Open Game Art](fntgrpopengameart)
+
+![fntpic/u8g2_font_saikyosansbold8_8n_short.png](fntpic/u8g2_font_saikyosansbold8_8n_short.png) u8g2_font_saikyosansbold8_8n  [Open Game Art](fntgrpopengameart)
+
+![fntpic/u8g2_font_saikyosansbold8_8u_short.png](fntpic/u8g2_font_saikyosansbold8_8u_short.png) u8g2_font_saikyosansbold8_8u  [Open Game Art](fntgrpopengameart)
+
+![fntpic/u8g2_font_torussansbold8_8r_short.png](fntpic/u8g2_font_torussansbold8_8r_short.png) u8g2_font_torussansbold8_8r  [Open Game Art](fntgrpopengameart)
+
+![fntpic/u8g2_font_torussansbold8_8n_short.png](fntpic/u8g2_font_torussansbold8_8n_short.png) u8g2_font_torussansbold8_8n  [Open Game Art](fntgrpopengameart)
+
+![fntpic/u8g2_font_torussansbold8_8u_short.png](fntpic/u8g2_font_torussansbold8_8u_short.png) u8g2_font_torussansbold8_8u  [Open Game Art](fntgrpopengameart)
+
+![fntpic/u8g2_font_victoriabold8_8r_short.png](fntpic/u8g2_font_victoriabold8_8r_short.png) u8g2_font_victoriabold8_8r  [Open Game Art](fntgrpopengameart)
+
+![fntpic/u8g2_font_victoriabold8_8n_short.png](fntpic/u8g2_font_victoriabold8_8n_short.png) u8g2_font_victoriabold8_8n  [Open Game Art](fntgrpopengameart)
+
+![fntpic/u8g2_font_victoriabold8_8u_short.png](fntpic/u8g2_font_victoriabold8_8u_short.png) u8g2_font_victoriabold8_8u  [Open Game Art](fntgrpopengameart)
+
+![fntpic/u8g2_font_victoriamedium8_8r_short.png](fntpic/u8g2_font_victoriamedium8_8r_short.png) u8g2_font_victoriamedium8_8r  [Open Game Art](fntgrpopengameart)
+
+![fntpic/u8g2_font_victoriamedium8_8n_short.png](fntpic/u8g2_font_victoriamedium8_8n_short.png) u8g2_font_victoriamedium8_8n  [Open Game Art](fntgrpopengameart)
+
+![fntpic/u8g2_font_victoriamedium8_8u_short.png](fntpic/u8g2_font_victoriamedium8_8u_short.png) u8g2_font_victoriamedium8_8u  [Open Game Art](fntgrpopengameart)
 
 ![fntpic/u8g2_font_courB08_mf_short.png](fntpic/u8g2_font_courB08_mf_short.png) u8g2_font_courB08_mf  [Adobe X11](fntgrpadobex11)
 

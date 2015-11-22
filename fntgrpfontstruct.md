@@ -126,7 +126,9 @@ under a Creative Commons Attribution Share Alike license
 ![fntpic/u8g2_font_amstrad_cpc_8f.png](fntpic/u8g2_font_amstrad_cpc_8f.png)
 ![fntpic/u8g2_font_amstrad_cpc_8r.png](fntpic/u8g2_font_amstrad_cpc_8r.png)
 ![fntpic/u8g2_font_amstrad_cpc_8n.png](fntpic/u8g2_font_amstrad_cpc_8n.png)
+![fntpic/u8g2_font_amstrad_cpc_8u.png](fntpic/u8g2_font_amstrad_cpc_8u.png)
 
 ![fntpic/u8x8_font_amstrad_cpc_f.png](fntpic/u8x8_font_amstrad_cpc_f.png)
 ![fntpic/u8x8_font_amstrad_cpc_r.png](fntpic/u8x8_font_amstrad_cpc_r.png)
 ![fntpic/u8x8_font_amstrad_cpc_n.png](fntpic/u8x8_font_amstrad_cpc_n.png)
+![fntpic/u8x8_font_amstrad_cpc_u.png](fntpic/u8x8_font_amstrad_cpc_u.png)

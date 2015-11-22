@@ -337,6 +337,8 @@
 
 ![fntpic/u8g2_font_amstrad_cpc_8n_short.png](fntpic/u8g2_font_amstrad_cpc_8n_short.png) u8g2_font_amstrad_cpc_8n  [Fontstruct](fntgrpfontstruct)
 
+![fntpic/u8g2_font_amstrad_cpc_8u_short.png](fntpic/u8g2_font_amstrad_cpc_8u_short.png) u8g2_font_amstrad_cpc_8u  [Fontstruct](fntgrpfontstruct)
+
 ![fntpic/u8g2_font_cu12_tf_short.png](fntpic/u8g2_font_cu12_tf_short.png) u8g2_font_cu12_tf  [cu12](fntgrpcu12)
 
 ![fntpic/u8g2_font_cu12_tr_short.png](fntpic/u8g2_font_cu12_tr_short.png) u8g2_font_cu12_tr  [cu12](fntgrpcu12)
@@ -364,6 +366,46 @@
 ![fntpic/u8g2_font_unifont_t_cyrillic_short.png](fntpic/u8g2_font_unifont_t_cyrillic_short.png) u8g2_font_unifont_t_cyrillic  [Unifont](fntgrpunifont)
 
 ![fntpic/u8g2_font_unifont_t_symbols_short.png](fntpic/u8g2_font_unifont_t_symbols_short.png) u8g2_font_unifont_t_symbols  [Unifont](fntgrpunifont)
+
+![fntpic/u8g2_font_artossans8_8r_short.png](fntpic/u8g2_font_artossans8_8r_short.png) u8g2_font_artossans8_8r  [Open Game Art](fntgrpopengameart)
+
+![fntpic/u8g2_font_artossans8_8n_short.png](fntpic/u8g2_font_artossans8_8n_short.png) u8g2_font_artossans8_8n  [Open Game Art](fntgrpopengameart)
+
+![fntpic/u8g2_font_artossans8_8u_short.png](fntpic/u8g2_font_artossans8_8u_short.png) u8g2_font_artossans8_8u  [Open Game Art](fntgrpopengameart)
+
+![fntpic/u8g2_font_artosserif8_8r_short.png](fntpic/u8g2_font_artosserif8_8r_short.png) u8g2_font_artosserif8_8r  [Open Game Art](fntgrpopengameart)
+
+![fntpic/u8g2_font_artosserif8_8n_short.png](fntpic/u8g2_font_artosserif8_8n_short.png) u8g2_font_artosserif8_8n  [Open Game Art](fntgrpopengameart)
+
+![fntpic/u8g2_font_artosserif8_8u_short.png](fntpic/u8g2_font_artosserif8_8u_short.png) u8g2_font_artosserif8_8u  [Open Game Art](fntgrpopengameart)
+
+![fntpic/u8g2_font_chroma48medium8_8r_short.png](fntpic/u8g2_font_chroma48medium8_8r_short.png) u8g2_font_chroma48medium8_8r  [Open Game Art](fntgrpopengameart)
+
+![fntpic/u8g2_font_chroma48medium8_8n_short.png](fntpic/u8g2_font_chroma48medium8_8n_short.png) u8g2_font_chroma48medium8_8n  [Open Game Art](fntgrpopengameart)
+
+![fntpic/u8g2_font_chroma48medium8_8u_short.png](fntpic/u8g2_font_chroma48medium8_8u_short.png) u8g2_font_chroma48medium8_8u  [Open Game Art](fntgrpopengameart)
+
+![fntpic/u8g2_font_saikyosansbold8_8n_short.png](fntpic/u8g2_font_saikyosansbold8_8n_short.png) u8g2_font_saikyosansbold8_8n  [Open Game Art](fntgrpopengameart)
+
+![fntpic/u8g2_font_saikyosansbold8_8u_short.png](fntpic/u8g2_font_saikyosansbold8_8u_short.png) u8g2_font_saikyosansbold8_8u  [Open Game Art](fntgrpopengameart)
+
+![fntpic/u8g2_font_torussansbold8_8r_short.png](fntpic/u8g2_font_torussansbold8_8r_short.png) u8g2_font_torussansbold8_8r  [Open Game Art](fntgrpopengameart)
+
+![fntpic/u8g2_font_torussansbold8_8n_short.png](fntpic/u8g2_font_torussansbold8_8n_short.png) u8g2_font_torussansbold8_8n  [Open Game Art](fntgrpopengameart)
+
+![fntpic/u8g2_font_torussansbold8_8u_short.png](fntpic/u8g2_font_torussansbold8_8u_short.png) u8g2_font_torussansbold8_8u  [Open Game Art](fntgrpopengameart)
+
+![fntpic/u8g2_font_victoriabold8_8r_short.png](fntpic/u8g2_font_victoriabold8_8r_short.png) u8g2_font_victoriabold8_8r  [Open Game Art](fntgrpopengameart)
+
+![fntpic/u8g2_font_victoriabold8_8n_short.png](fntpic/u8g2_font_victoriabold8_8n_short.png) u8g2_font_victoriabold8_8n  [Open Game Art](fntgrpopengameart)
+
+![fntpic/u8g2_font_victoriabold8_8u_short.png](fntpic/u8g2_font_victoriabold8_8u_short.png) u8g2_font_victoriabold8_8u  [Open Game Art](fntgrpopengameart)
+
+![fntpic/u8g2_font_victoriamedium8_8r_short.png](fntpic/u8g2_font_victoriamedium8_8r_short.png) u8g2_font_victoriamedium8_8r  [Open Game Art](fntgrpopengameart)
+
+![fntpic/u8g2_font_victoriamedium8_8n_short.png](fntpic/u8g2_font_victoriamedium8_8n_short.png) u8g2_font_victoriamedium8_8n  [Open Game Art](fntgrpopengameart)
+
+![fntpic/u8g2_font_victoriamedium8_8u_short.png](fntpic/u8g2_font_victoriamedium8_8u_short.png) u8g2_font_victoriamedium8_8u  [Open Game Art](fntgrpopengameart)
 
 ![fntpic/u8g2_font_courB08_tf_short.png](fntpic/u8g2_font_courB08_tf_short.png) u8g2_font_courB08_tf  [Adobe X11](fntgrpadobex11)
 
