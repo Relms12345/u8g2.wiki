@@ -1,3 +1,23 @@
+# U8g2 Font names
+
+<prefix> '_' <name> '_' <purpose> <char set>
+
+| <purpose> | Description |
+|---------------------|---------------------|-----------------|
+| `t` | Transparent font, Do not use a background color. |
+| `h` | All glyphs have common height. |
+| `m` | All glyphs have common height and width (monospace). |
+| `8` | All glyphs fit into a 8x8 pixel box. |
+
+| <char set> | Description |
+|---------------------|-----------------|
+| `f` | The font includes up to 256 glyphs. |
+| `r` | Only glyphs on the range of the ASCII codes 32 to 127 are included in the font. |
+| `u` | Only glyphs on the range of the ASCII codes 32 to 95 (uppercase chars) are included in the font. |
+| `n` | Only numbers and extra glyphs for writing date and time strings are included in the font. |
+|  ... | Other custom character list.
+
+
 # All U8g2 Fonts, Capital A Height
 
 
@@ -10,6 +30,12 @@
 ![fntpic/u8g2_font_u8glib_4_hf_short.png](fntpic/u8g2_font_u8glib_4_hf_short.png) u8g2_font_u8glib_4_hf  [U8glib](fntgrpu8g)
 
 ![fntpic/u8g2_font_u8glib_4_hr_short.png](fntpic/u8g2_font_u8glib_4_hr_short.png) u8g2_font_u8glib_4_hr  [U8glib](fntgrpu8g)
+
+![fntpic/u8g2_font_p01type_tf_short.png](fntpic/u8g2_font_p01type_tf_short.png) u8g2_font_p01type_tf  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8g2_font_p01type_tr_short.png](fntpic/u8g2_font_p01type_tr_short.png) u8g2_font_p01type_tr  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8g2_font_p01type_tn_short.png](fntpic/u8g2_font_p01type_tn_short.png) u8g2_font_p01type_tn  [Fontstruct](fntgrpfontstruct)
 
 
 ## 5 Pixel Height
@@ -36,6 +62,32 @@
 
 ![fntpic/u8g2_font_4x6_mn_short.png](fntpic/u8g2_font_4x6_mn_short.png) u8g2_font_4x6_mn  [X11](fntgrpx11)
 
+![fntpic/u8g2_font_baby_tf_short.png](fntpic/u8g2_font_baby_tf_short.png) u8g2_font_baby_tf  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8g2_font_baby_tr_short.png](fntpic/u8g2_font_baby_tr_short.png) u8g2_font_baby_tr  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8g2_font_baby_tn_short.png](fntpic/u8g2_font_baby_tn_short.png) u8g2_font_baby_tn  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8g2_font_blipfest_07_tr_short.png](fntpic/u8g2_font_blipfest_07_tr_short.png) u8g2_font_blipfest_07_tr  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8g2_font_blipfest_07_tn_short.png](fntpic/u8g2_font_blipfest_07_tn_short.png) u8g2_font_blipfest_07_tn  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8g2_font_chikita_tf_short.png](fntpic/u8g2_font_chikita_tf_short.png) u8g2_font_chikita_tf  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8g2_font_chikita_tr_short.png](fntpic/u8g2_font_chikita_tr_short.png) u8g2_font_chikita_tr  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8g2_font_chikita_tn_short.png](fntpic/u8g2_font_chikita_tn_short.png) u8g2_font_chikita_tn  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8g2_font_pixelle_micro_tr_short.png](fntpic/u8g2_font_pixelle_micro_tr_short.png) u8g2_font_pixelle_micro_tr  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8g2_font_pixelle_micro_tn_short.png](fntpic/u8g2_font_pixelle_micro_tn_short.png) u8g2_font_pixelle_micro_tn  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8g2_font_trixel_square_tf_short.png](fntpic/u8g2_font_trixel_square_tf_short.png) u8g2_font_trixel_square_tf  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8g2_font_trixel_square_tr_short.png](fntpic/u8g2_font_trixel_square_tr_short.png) u8g2_font_trixel_square_tr  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8g2_font_trixel_square_tn_short.png](fntpic/u8g2_font_trixel_square_tn_short.png) u8g2_font_trixel_square_tn  [Fontstruct](fntgrpfontstruct)
+
 
 ## 6 Pixel Height
 
@@ -59,6 +111,12 @@
 
 ![fntpic/u8g2_font_5x8_mr_short.png](fntpic/u8g2_font_5x8_mr_short.png) u8g2_font_5x8_mr  [X11](fntgrpx11)
 
+![fntpic/u8g2_font_profont10_tf_short.png](fntpic/u8g2_font_profont10_tf_short.png) u8g2_font_profont10_tf  [Profont](fntgrpprofont)
+
+![fntpic/u8g2_font_profont10_tr_short.png](fntpic/u8g2_font_profont10_tr_short.png) u8g2_font_profont10_tr  [Profont](fntgrpprofont)
+
+![fntpic/u8g2_font_profont10_tn_short.png](fntpic/u8g2_font_profont10_tn_short.png) u8g2_font_profont10_tn  [Profont](fntgrpprofont)
+
 ![fntpic/u8g2_font_profont10_mf_short.png](fntpic/u8g2_font_profont10_mf_short.png) u8g2_font_profont10_mf  [Profont](fntgrpprofont)
 
 ![fntpic/u8g2_font_profont10_mr_short.png](fntpic/u8g2_font_profont10_mr_short.png) u8g2_font_profont10_mr  [Profont](fntgrpprofont)
@@ -77,23 +135,19 @@
 
 ![fntpic/u8g2_font_courB08_tn_short.png](fntpic/u8g2_font_courB08_tn_short.png) u8g2_font_courB08_tn  [Adobe X11](fntgrpadobex11)
 
-![fntpic/u8g2_font_courB08_mf_short.png](fntpic/u8g2_font_courB08_mf_short.png) u8g2_font_courB08_mf  [Adobe X11](fntgrpadobex11)
-
-![fntpic/u8g2_font_courB08_mr_short.png](fntpic/u8g2_font_courB08_mr_short.png) u8g2_font_courB08_mr  [Adobe X11](fntgrpadobex11)
-
-![fntpic/u8g2_font_courB08_mn_short.png](fntpic/u8g2_font_courB08_mn_short.png) u8g2_font_courB08_mn  [Adobe X11](fntgrpadobex11)
-
 ![fntpic/u8g2_font_courR08_tf_short.png](fntpic/u8g2_font_courR08_tf_short.png) u8g2_font_courR08_tf  [Adobe X11](fntgrpadobex11)
 
 ![fntpic/u8g2_font_courR08_tr_short.png](fntpic/u8g2_font_courR08_tr_short.png) u8g2_font_courR08_tr  [Adobe X11](fntgrpadobex11)
 
 ![fntpic/u8g2_font_courR08_tn_short.png](fntpic/u8g2_font_courR08_tn_short.png) u8g2_font_courR08_tn  [Adobe X11](fntgrpadobex11)
 
-![fntpic/u8g2_font_courR08_mf_short.png](fntpic/u8g2_font_courR08_mf_short.png) u8g2_font_courR08_mf  [Adobe X11](fntgrpadobex11)
+![fntpic/u8g2_font_pcsenior_8f_short.png](fntpic/u8g2_font_pcsenior_8f_short.png) u8g2_font_pcsenior_8f  [Codeman38](fntgrpcodeman38)
 
-![fntpic/u8g2_font_courR08_mr_short.png](fntpic/u8g2_font_courR08_mr_short.png) u8g2_font_courR08_mr  [Adobe X11](fntgrpadobex11)
+![fntpic/u8g2_font_pcsenior_8r_short.png](fntpic/u8g2_font_pcsenior_8r_short.png) u8g2_font_pcsenior_8r  [Codeman38](fntgrpcodeman38)
 
-![fntpic/u8g2_font_courR08_mn_short.png](fntpic/u8g2_font_courR08_mn_short.png) u8g2_font_courR08_mn  [Adobe X11](fntgrpadobex11)
+![fntpic/u8g2_font_pcsenior_8n_short.png](fntpic/u8g2_font_pcsenior_8n_short.png) u8g2_font_pcsenior_8n  [Codeman38](fntgrpcodeman38)
+
+![fntpic/u8g2_font_pcsenior_8u_short.png](fntpic/u8g2_font_pcsenior_8u_short.png) u8g2_font_pcsenior_8u  [Codeman38](fntgrpcodeman38)
 
 
 ## 7 Pixel Height
@@ -121,6 +175,12 @@
 ![fntpic/u8g2_font_6x12_mr_short.png](fntpic/u8g2_font_6x12_mr_short.png) u8g2_font_6x12_mr  [X11](fntgrpx11)
 
 ![fntpic/u8g2_font_6x12_t_symbols_short.png](fntpic/u8g2_font_6x12_t_symbols_short.png) u8g2_font_6x12_t_symbols  [X11](fntgrpx11)
+
+![fntpic/u8g2_font_profont11_tf_short.png](fntpic/u8g2_font_profont11_tf_short.png) u8g2_font_profont11_tf  [Profont](fntgrpprofont)
+
+![fntpic/u8g2_font_profont11_tr_short.png](fntpic/u8g2_font_profont11_tr_short.png) u8g2_font_profont11_tr  [Profont](fntgrpprofont)
+
+![fntpic/u8g2_font_profont11_tn_short.png](fntpic/u8g2_font_profont11_tn_short.png) u8g2_font_profont11_tn  [Profont](fntgrpprofont)
 
 ![fntpic/u8g2_font_profont11_mf_short.png](fntpic/u8g2_font_profont11_mf_short.png) u8g2_font_profont11_mf  [Profont](fntgrpprofont)
 
@@ -162,6 +222,24 @@
 
 ![fntpic/u8g2_font_victoriamedium8_8u_short.png](fntpic/u8g2_font_victoriamedium8_8u_short.png) u8g2_font_victoriamedium8_8u  [Open Game Art](fntgrpopengameart)
 
+![fntpic/u8g2_font_timB08_tf_short.png](fntpic/u8g2_font_timB08_tf_short.png) u8g2_font_timB08_tf  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_timB08_tr_short.png](fntpic/u8g2_font_timB08_tr_short.png) u8g2_font_timB08_tr  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_timB08_tn_short.png](fntpic/u8g2_font_timB08_tn_short.png) u8g2_font_timB08_tn  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_timR08_tf_short.png](fntpic/u8g2_font_timR08_tf_short.png) u8g2_font_timR08_tf  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_timR08_tr_short.png](fntpic/u8g2_font_timR08_tr_short.png) u8g2_font_timR08_tr  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_timR08_tn_short.png](fntpic/u8g2_font_timR08_tn_short.png) u8g2_font_timR08_tn  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_lucasfont_alternate_tf_short.png](fntpic/u8g2_font_lucasfont_alternate_tf_short.png) u8g2_font_lucasfont_alternate_tf  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8g2_font_lucasfont_alternate_tr_short.png](fntpic/u8g2_font_lucasfont_alternate_tr_short.png) u8g2_font_lucasfont_alternate_tr  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8g2_font_lucasfont_alternate_tn_short.png](fntpic/u8g2_font_lucasfont_alternate_tn_short.png) u8g2_font_lucasfont_alternate_tn  [Fontstruct](fntgrpfontstruct)
+
 
 ## 8 Pixel Height
 
@@ -174,6 +252,12 @@
 ![fntpic/u8g2_font_6x10_tn_short.png](fntpic/u8g2_font_6x10_tn_short.png) u8g2_font_6x10_tn  [X11](fntgrpx11)
 
 ![fntpic/u8g2_font_6x10_mn_short.png](fntpic/u8g2_font_6x10_mn_short.png) u8g2_font_6x10_mn  [X11](fntgrpx11)
+
+![fntpic/u8g2_font_profont12_tf_short.png](fntpic/u8g2_font_profont12_tf_short.png) u8g2_font_profont12_tf  [Profont](fntgrpprofont)
+
+![fntpic/u8g2_font_profont12_tr_short.png](fntpic/u8g2_font_profont12_tr_short.png) u8g2_font_profont12_tr  [Profont](fntgrpprofont)
+
+![fntpic/u8g2_font_profont12_tn_short.png](fntpic/u8g2_font_profont12_tn_short.png) u8g2_font_profont12_tn  [Profont](fntgrpprofont)
 
 ![fntpic/u8g2_font_profont12_mf_short.png](fntpic/u8g2_font_profont12_mf_short.png) u8g2_font_profont12_mf  [Profont](fntgrpprofont)
 
@@ -195,23 +279,37 @@
 
 ![fntpic/u8g2_font_helvB08_tn_short.png](fntpic/u8g2_font_helvB08_tn_short.png) u8g2_font_helvB08_tn  [Adobe X11](fntgrpadobex11)
 
-![fntpic/u8g2_font_helvB08_hf_short.png](fntpic/u8g2_font_helvB08_hf_short.png) u8g2_font_helvB08_hf  [Adobe X11](fntgrpadobex11)
-
-![fntpic/u8g2_font_helvB08_hr_short.png](fntpic/u8g2_font_helvB08_hr_short.png) u8g2_font_helvB08_hr  [Adobe X11](fntgrpadobex11)
-
-![fntpic/u8g2_font_helvB08_hn_short.png](fntpic/u8g2_font_helvB08_hn_short.png) u8g2_font_helvB08_hn  [Adobe X11](fntgrpadobex11)
-
 ![fntpic/u8g2_font_helvR08_tf_short.png](fntpic/u8g2_font_helvR08_tf_short.png) u8g2_font_helvR08_tf  [Adobe X11](fntgrpadobex11)
 
 ![fntpic/u8g2_font_helvR08_tr_short.png](fntpic/u8g2_font_helvR08_tr_short.png) u8g2_font_helvR08_tr  [Adobe X11](fntgrpadobex11)
 
 ![fntpic/u8g2_font_helvR08_tn_short.png](fntpic/u8g2_font_helvR08_tn_short.png) u8g2_font_helvR08_tn  [Adobe X11](fntgrpadobex11)
 
-![fntpic/u8g2_font_helvR08_hf_short.png](fntpic/u8g2_font_helvR08_hf_short.png) u8g2_font_helvR08_hf  [Adobe X11](fntgrpadobex11)
+![fntpic/u8g2_font_ncenB08_tf_short.png](fntpic/u8g2_font_ncenB08_tf_short.png) u8g2_font_ncenB08_tf  [Adobe X11](fntgrpadobex11)
 
-![fntpic/u8g2_font_helvR08_hr_short.png](fntpic/u8g2_font_helvR08_hr_short.png) u8g2_font_helvR08_hr  [Adobe X11](fntgrpadobex11)
+![fntpic/u8g2_font_ncenB08_tr_short.png](fntpic/u8g2_font_ncenB08_tr_short.png) u8g2_font_ncenB08_tr  [Adobe X11](fntgrpadobex11)
 
-![fntpic/u8g2_font_helvR08_hn_short.png](fntpic/u8g2_font_helvR08_hn_short.png) u8g2_font_helvR08_hn  [Adobe X11](fntgrpadobex11)
+![fntpic/u8g2_font_ncenB08_tn_short.png](fntpic/u8g2_font_ncenB08_tn_short.png) u8g2_font_ncenB08_tn  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_ncenR08_tf_short.png](fntpic/u8g2_font_ncenR08_tf_short.png) u8g2_font_ncenR08_tf  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_ncenR08_tr_short.png](fntpic/u8g2_font_ncenR08_tr_short.png) u8g2_font_ncenR08_tr  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_ncenR08_tn_short.png](fntpic/u8g2_font_ncenR08_tn_short.png) u8g2_font_ncenR08_tn  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_robot_de_niro_tf_short.png](fntpic/u8g2_font_robot_de_niro_tf_short.png) u8g2_font_robot_de_niro_tf  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8g2_font_robot_de_niro_tr_short.png](fntpic/u8g2_font_robot_de_niro_tr_short.png) u8g2_font_robot_de_niro_tr  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8g2_font_robot_de_niro_tn_short.png](fntpic/u8g2_font_robot_de_niro_tn_short.png) u8g2_font_robot_de_niro_tn  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8g2_font_pressstart2p_8f_short.png](fntpic/u8g2_font_pressstart2p_8f_short.png) u8g2_font_pressstart2p_8f  [Codeman38](fntgrpcodeman38)
+
+![fntpic/u8g2_font_pressstart2p_8r_short.png](fntpic/u8g2_font_pressstart2p_8r_short.png) u8g2_font_pressstart2p_8r  [Codeman38](fntgrpcodeman38)
+
+![fntpic/u8g2_font_pressstart2p_8n_short.png](fntpic/u8g2_font_pressstart2p_8n_short.png) u8g2_font_pressstart2p_8n  [Codeman38](fntgrpcodeman38)
+
+![fntpic/u8g2_font_pressstart2p_8u_short.png](fntpic/u8g2_font_pressstart2p_8u_short.png) u8g2_font_pressstart2p_8u  [Codeman38](fntgrpcodeman38)
 
 
 ## 9 Pixel Height
@@ -284,6 +382,12 @@
 
 ![fntpic/u8g2_font_8x13O_mr_short.png](fntpic/u8g2_font_8x13O_mr_short.png) u8g2_font_8x13O_mr  [X11](fntgrpx11)
 
+![fntpic/u8g2_font_profont15_tf_short.png](fntpic/u8g2_font_profont15_tf_short.png) u8g2_font_profont15_tf  [Profont](fntgrpprofont)
+
+![fntpic/u8g2_font_profont15_tr_short.png](fntpic/u8g2_font_profont15_tr_short.png) u8g2_font_profont15_tr  [Profont](fntgrpprofont)
+
+![fntpic/u8g2_font_profont15_tn_short.png](fntpic/u8g2_font_profont15_tn_short.png) u8g2_font_profont15_tn  [Profont](fntgrpprofont)
+
 ![fntpic/u8g2_font_profont15_mf_short.png](fntpic/u8g2_font_profont15_mf_short.png) u8g2_font_profont15_mf  [Profont](fntgrpprofont)
 
 ![fntpic/u8g2_font_profont15_mr_short.png](fntpic/u8g2_font_profont15_mr_short.png) u8g2_font_profont15_mr  [Profont](fntgrpprofont)
@@ -296,23 +400,11 @@
 
 ![fntpic/u8g2_font_courB10_tn_short.png](fntpic/u8g2_font_courB10_tn_short.png) u8g2_font_courB10_tn  [Adobe X11](fntgrpadobex11)
 
-![fntpic/u8g2_font_courB10_mf_short.png](fntpic/u8g2_font_courB10_mf_short.png) u8g2_font_courB10_mf  [Adobe X11](fntgrpadobex11)
-
-![fntpic/u8g2_font_courB10_mr_short.png](fntpic/u8g2_font_courB10_mr_short.png) u8g2_font_courB10_mr  [Adobe X11](fntgrpadobex11)
-
-![fntpic/u8g2_font_courB10_mn_short.png](fntpic/u8g2_font_courB10_mn_short.png) u8g2_font_courB10_mn  [Adobe X11](fntgrpadobex11)
-
 ![fntpic/u8g2_font_courR10_tf_short.png](fntpic/u8g2_font_courR10_tf_short.png) u8g2_font_courR10_tf  [Adobe X11](fntgrpadobex11)
 
 ![fntpic/u8g2_font_courR10_tr_short.png](fntpic/u8g2_font_courR10_tr_short.png) u8g2_font_courR10_tr  [Adobe X11](fntgrpadobex11)
 
 ![fntpic/u8g2_font_courR10_tn_short.png](fntpic/u8g2_font_courR10_tn_short.png) u8g2_font_courR10_tn  [Adobe X11](fntgrpadobex11)
-
-![fntpic/u8g2_font_courR10_mf_short.png](fntpic/u8g2_font_courR10_mf_short.png) u8g2_font_courR10_mf  [Adobe X11](fntgrpadobex11)
-
-![fntpic/u8g2_font_courR10_mr_short.png](fntpic/u8g2_font_courR10_mr_short.png) u8g2_font_courR10_mr  [Adobe X11](fntgrpadobex11)
-
-![fntpic/u8g2_font_courR10_mn_short.png](fntpic/u8g2_font_courR10_mn_short.png) u8g2_font_courR10_mn  [Adobe X11](fntgrpadobex11)
 
 
 ## 10 Pixel Height
@@ -393,23 +485,23 @@
 
 ![fntpic/u8g2_font_courB12_tn_short.png](fntpic/u8g2_font_courB12_tn_short.png) u8g2_font_courB12_tn  [Adobe X11](fntgrpadobex11)
 
-![fntpic/u8g2_font_courB12_mf_short.png](fntpic/u8g2_font_courB12_mf_short.png) u8g2_font_courB12_mf  [Adobe X11](fntgrpadobex11)
-
-![fntpic/u8g2_font_courB12_mr_short.png](fntpic/u8g2_font_courB12_mr_short.png) u8g2_font_courB12_mr  [Adobe X11](fntgrpadobex11)
-
-![fntpic/u8g2_font_courB12_mn_short.png](fntpic/u8g2_font_courB12_mn_short.png) u8g2_font_courB12_mn  [Adobe X11](fntgrpadobex11)
-
 ![fntpic/u8g2_font_courR12_tf_short.png](fntpic/u8g2_font_courR12_tf_short.png) u8g2_font_courR12_tf  [Adobe X11](fntgrpadobex11)
 
 ![fntpic/u8g2_font_courR12_tr_short.png](fntpic/u8g2_font_courR12_tr_short.png) u8g2_font_courR12_tr  [Adobe X11](fntgrpadobex11)
 
 ![fntpic/u8g2_font_courR12_tn_short.png](fntpic/u8g2_font_courR12_tn_short.png) u8g2_font_courR12_tn  [Adobe X11](fntgrpadobex11)
 
-![fntpic/u8g2_font_courR12_mf_short.png](fntpic/u8g2_font_courR12_mf_short.png) u8g2_font_courR12_mf  [Adobe X11](fntgrpadobex11)
+![fntpic/u8g2_font_timB10_tf_short.png](fntpic/u8g2_font_timB10_tf_short.png) u8g2_font_timB10_tf  [Adobe X11](fntgrpadobex11)
 
-![fntpic/u8g2_font_courR12_mr_short.png](fntpic/u8g2_font_courR12_mr_short.png) u8g2_font_courR12_mr  [Adobe X11](fntgrpadobex11)
+![fntpic/u8g2_font_timB10_tr_short.png](fntpic/u8g2_font_timB10_tr_short.png) u8g2_font_timB10_tr  [Adobe X11](fntgrpadobex11)
 
-![fntpic/u8g2_font_courR12_mn_short.png](fntpic/u8g2_font_courR12_mn_short.png) u8g2_font_courR12_mn  [Adobe X11](fntgrpadobex11)
+![fntpic/u8g2_font_timB10_tn_short.png](fntpic/u8g2_font_timB10_tn_short.png) u8g2_font_timB10_tn  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_timR10_tf_short.png](fntpic/u8g2_font_timR10_tf_short.png) u8g2_font_timR10_tf  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_timR10_tr_short.png](fntpic/u8g2_font_timR10_tr_short.png) u8g2_font_timR10_tr  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_timR10_tn_short.png](fntpic/u8g2_font_timR10_tn_short.png) u8g2_font_timR10_tn  [Adobe X11](fntgrpadobex11)
 
 
 ## 11 Pixel Height
@@ -450,6 +542,12 @@
 
 ![fntpic/u8g2_font_8x13O_mn_short.png](fntpic/u8g2_font_8x13O_mn_short.png) u8g2_font_8x13O_mn  [X11](fntgrpx11)
 
+![fntpic/u8g2_font_profont17_tf_short.png](fntpic/u8g2_font_profont17_tf_short.png) u8g2_font_profont17_tf  [Profont](fntgrpprofont)
+
+![fntpic/u8g2_font_profont17_tr_short.png](fntpic/u8g2_font_profont17_tr_short.png) u8g2_font_profont17_tr  [Profont](fntgrpprofont)
+
+![fntpic/u8g2_font_profont17_tn_short.png](fntpic/u8g2_font_profont17_tn_short.png) u8g2_font_profont17_tn  [Profont](fntgrpprofont)
+
 ![fntpic/u8g2_font_profont17_mf_short.png](fntpic/u8g2_font_profont17_mf_short.png) u8g2_font_profont17_mf  [Profont](fntgrpprofont)
 
 ![fntpic/u8g2_font_profont17_mr_short.png](fntpic/u8g2_font_profont17_mr_short.png) u8g2_font_profont17_mr  [Profont](fntgrpprofont)
@@ -482,23 +580,11 @@
 
 ![fntpic/u8g2_font_courB14_tn_short.png](fntpic/u8g2_font_courB14_tn_short.png) u8g2_font_courB14_tn  [Adobe X11](fntgrpadobex11)
 
-![fntpic/u8g2_font_courB14_mf_short.png](fntpic/u8g2_font_courB14_mf_short.png) u8g2_font_courB14_mf  [Adobe X11](fntgrpadobex11)
-
-![fntpic/u8g2_font_courB14_mr_short.png](fntpic/u8g2_font_courB14_mr_short.png) u8g2_font_courB14_mr  [Adobe X11](fntgrpadobex11)
-
-![fntpic/u8g2_font_courB14_mn_short.png](fntpic/u8g2_font_courB14_mn_short.png) u8g2_font_courB14_mn  [Adobe X11](fntgrpadobex11)
-
 ![fntpic/u8g2_font_courR14_tf_short.png](fntpic/u8g2_font_courR14_tf_short.png) u8g2_font_courR14_tf  [Adobe X11](fntgrpadobex11)
 
 ![fntpic/u8g2_font_courR14_tr_short.png](fntpic/u8g2_font_courR14_tr_short.png) u8g2_font_courR14_tr  [Adobe X11](fntgrpadobex11)
 
 ![fntpic/u8g2_font_courR14_tn_short.png](fntpic/u8g2_font_courR14_tn_short.png) u8g2_font_courR14_tn  [Adobe X11](fntgrpadobex11)
-
-![fntpic/u8g2_font_courR14_mf_short.png](fntpic/u8g2_font_courR14_mf_short.png) u8g2_font_courR14_mf  [Adobe X11](fntgrpadobex11)
-
-![fntpic/u8g2_font_courR14_mr_short.png](fntpic/u8g2_font_courR14_mr_short.png) u8g2_font_courR14_mr  [Adobe X11](fntgrpadobex11)
-
-![fntpic/u8g2_font_courR14_mn_short.png](fntpic/u8g2_font_courR14_mn_short.png) u8g2_font_courR14_mn  [Adobe X11](fntgrpadobex11)
 
 ![fntpic/u8g2_font_helvB10_tf_short.png](fntpic/u8g2_font_helvB10_tf_short.png) u8g2_font_helvB10_tf  [Adobe X11](fntgrpadobex11)
 
@@ -506,23 +592,47 @@
 
 ![fntpic/u8g2_font_helvB10_tn_short.png](fntpic/u8g2_font_helvB10_tn_short.png) u8g2_font_helvB10_tn  [Adobe X11](fntgrpadobex11)
 
-![fntpic/u8g2_font_helvB10_hf_short.png](fntpic/u8g2_font_helvB10_hf_short.png) u8g2_font_helvB10_hf  [Adobe X11](fntgrpadobex11)
-
-![fntpic/u8g2_font_helvB10_hr_short.png](fntpic/u8g2_font_helvB10_hr_short.png) u8g2_font_helvB10_hr  [Adobe X11](fntgrpadobex11)
-
-![fntpic/u8g2_font_helvB10_hn_short.png](fntpic/u8g2_font_helvB10_hn_short.png) u8g2_font_helvB10_hn  [Adobe X11](fntgrpadobex11)
-
 ![fntpic/u8g2_font_helvR10_tf_short.png](fntpic/u8g2_font_helvR10_tf_short.png) u8g2_font_helvR10_tf  [Adobe X11](fntgrpadobex11)
 
 ![fntpic/u8g2_font_helvR10_tr_short.png](fntpic/u8g2_font_helvR10_tr_short.png) u8g2_font_helvR10_tr  [Adobe X11](fntgrpadobex11)
 
 ![fntpic/u8g2_font_helvR10_tn_short.png](fntpic/u8g2_font_helvR10_tn_short.png) u8g2_font_helvR10_tn  [Adobe X11](fntgrpadobex11)
 
-![fntpic/u8g2_font_helvR10_hf_short.png](fntpic/u8g2_font_helvR10_hf_short.png) u8g2_font_helvR10_hf  [Adobe X11](fntgrpadobex11)
+![fntpic/u8g2_font_ncenB10_tf_short.png](fntpic/u8g2_font_ncenB10_tf_short.png) u8g2_font_ncenB10_tf  [Adobe X11](fntgrpadobex11)
 
-![fntpic/u8g2_font_helvR10_hr_short.png](fntpic/u8g2_font_helvR10_hr_short.png) u8g2_font_helvR10_hr  [Adobe X11](fntgrpadobex11)
+![fntpic/u8g2_font_ncenB10_tr_short.png](fntpic/u8g2_font_ncenB10_tr_short.png) u8g2_font_ncenB10_tr  [Adobe X11](fntgrpadobex11)
 
-![fntpic/u8g2_font_helvR10_hn_short.png](fntpic/u8g2_font_helvR10_hn_short.png) u8g2_font_helvR10_hn  [Adobe X11](fntgrpadobex11)
+![fntpic/u8g2_font_ncenB10_tn_short.png](fntpic/u8g2_font_ncenB10_tn_short.png) u8g2_font_ncenB10_tn  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_ncenR10_tf_short.png](fntpic/u8g2_font_ncenR10_tf_short.png) u8g2_font_ncenR10_tf  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_ncenR10_tr_short.png](fntpic/u8g2_font_ncenR10_tr_short.png) u8g2_font_ncenR10_tr  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_ncenR10_tn_short.png](fntpic/u8g2_font_ncenR10_tn_short.png) u8g2_font_ncenR10_tn  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_timB12_tf_short.png](fntpic/u8g2_font_timB12_tf_short.png) u8g2_font_timB12_tf  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_timB12_tr_short.png](fntpic/u8g2_font_timB12_tr_short.png) u8g2_font_timB12_tr  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_timB12_tn_short.png](fntpic/u8g2_font_timB12_tn_short.png) u8g2_font_timB12_tn  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_timR12_tf_short.png](fntpic/u8g2_font_timR12_tf_short.png) u8g2_font_timR12_tf  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_timR12_tr_short.png](fntpic/u8g2_font_timR12_tr_short.png) u8g2_font_timR12_tr  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_timR12_tn_short.png](fntpic/u8g2_font_timR12_tn_short.png) u8g2_font_timR12_tn  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_fub11_tf_short.png](fntpic/u8g2_font_fub11_tf_short.png) u8g2_font_fub11_tf  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fub11_tr_short.png](fntpic/u8g2_font_fub11_tr_short.png) u8g2_font_fub11_tr  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fub11_tn_short.png](fntpic/u8g2_font_fub11_tn_short.png) u8g2_font_fub11_tn  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fur11_tf_short.png](fntpic/u8g2_font_fur11_tf_short.png) u8g2_font_fur11_tf  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fur11_tr_short.png](fntpic/u8g2_font_fur11_tr_short.png) u8g2_font_fur11_tr  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fur11_tn_short.png](fntpic/u8g2_font_fur11_tn_short.png) u8g2_font_fur11_tn  [Free Universal](fntgrpfreeuniversal)
 
 
 ## 12 Pixel Height
@@ -549,23 +659,23 @@
 
 ![fntpic/u8g2_font_helvB12_tn_short.png](fntpic/u8g2_font_helvB12_tn_short.png) u8g2_font_helvB12_tn  [Adobe X11](fntgrpadobex11)
 
-![fntpic/u8g2_font_helvB12_hf_short.png](fntpic/u8g2_font_helvB12_hf_short.png) u8g2_font_helvB12_hf  [Adobe X11](fntgrpadobex11)
-
-![fntpic/u8g2_font_helvB12_hr_short.png](fntpic/u8g2_font_helvB12_hr_short.png) u8g2_font_helvB12_hr  [Adobe X11](fntgrpadobex11)
-
-![fntpic/u8g2_font_helvB12_hn_short.png](fntpic/u8g2_font_helvB12_hn_short.png) u8g2_font_helvB12_hn  [Adobe X11](fntgrpadobex11)
-
 ![fntpic/u8g2_font_helvR12_tf_short.png](fntpic/u8g2_font_helvR12_tf_short.png) u8g2_font_helvR12_tf  [Adobe X11](fntgrpadobex11)
 
 ![fntpic/u8g2_font_helvR12_tr_short.png](fntpic/u8g2_font_helvR12_tr_short.png) u8g2_font_helvR12_tr  [Adobe X11](fntgrpadobex11)
 
 ![fntpic/u8g2_font_helvR12_tn_short.png](fntpic/u8g2_font_helvR12_tn_short.png) u8g2_font_helvR12_tn  [Adobe X11](fntgrpadobex11)
 
-![fntpic/u8g2_font_helvR12_hf_short.png](fntpic/u8g2_font_helvR12_hf_short.png) u8g2_font_helvR12_hf  [Adobe X11](fntgrpadobex11)
+![fntpic/u8g2_font_ncenB12_tf_short.png](fntpic/u8g2_font_ncenB12_tf_short.png) u8g2_font_ncenB12_tf  [Adobe X11](fntgrpadobex11)
 
-![fntpic/u8g2_font_helvR12_hr_short.png](fntpic/u8g2_font_helvR12_hr_short.png) u8g2_font_helvR12_hr  [Adobe X11](fntgrpadobex11)
+![fntpic/u8g2_font_ncenB12_tr_short.png](fntpic/u8g2_font_ncenB12_tr_short.png) u8g2_font_ncenB12_tr  [Adobe X11](fntgrpadobex11)
 
-![fntpic/u8g2_font_helvR12_hn_short.png](fntpic/u8g2_font_helvR12_hn_short.png) u8g2_font_helvR12_hn  [Adobe X11](fntgrpadobex11)
+![fntpic/u8g2_font_ncenB12_tn_short.png](fntpic/u8g2_font_ncenB12_tn_short.png) u8g2_font_ncenB12_tn  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_ncenR12_tf_short.png](fntpic/u8g2_font_ncenR12_tf_short.png) u8g2_font_ncenR12_tf  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_ncenR12_tr_short.png](fntpic/u8g2_font_ncenR12_tr_short.png) u8g2_font_ncenR12_tr  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_ncenR12_tn_short.png](fntpic/u8g2_font_ncenR12_tn_short.png) u8g2_font_ncenR12_tn  [Adobe X11](fntgrpadobex11)
 
 
 ## 13 Pixel Height
@@ -578,6 +688,18 @@
 
 ![fntpic/u8g2_font_10x20_mr_short.png](fntpic/u8g2_font_10x20_mr_short.png) u8g2_font_10x20_mr  [X11](fntgrpx11)
 
+![fntpic/u8g2_font_timB14_tf_short.png](fntpic/u8g2_font_timB14_tf_short.png) u8g2_font_timB14_tf  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_timB14_tr_short.png](fntpic/u8g2_font_timB14_tr_short.png) u8g2_font_timB14_tr  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_timB14_tn_short.png](fntpic/u8g2_font_timB14_tn_short.png) u8g2_font_timB14_tn  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_timR14_tf_short.png](fntpic/u8g2_font_timR14_tf_short.png) u8g2_font_timR14_tf  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_timR14_tr_short.png](fntpic/u8g2_font_timR14_tr_short.png) u8g2_font_timR14_tr  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_timR14_tn_short.png](fntpic/u8g2_font_timR14_tn_short.png) u8g2_font_timR14_tn  [Adobe X11](fntgrpadobex11)
+
 
 ## 14 Pixel Height
 
@@ -588,6 +710,12 @@
 ![fntpic/u8g2_font_9x18B_tn_short.png](fntpic/u8g2_font_9x18B_tn_short.png) u8g2_font_9x18B_tn  [X11](fntgrpx11)
 
 ![fntpic/u8g2_font_9x18B_mn_short.png](fntpic/u8g2_font_9x18B_mn_short.png) u8g2_font_9x18B_mn  [X11](fntgrpx11)
+
+![fntpic/u8g2_font_profont22_tf_short.png](fntpic/u8g2_font_profont22_tf_short.png) u8g2_font_profont22_tf  [Profont](fntgrpprofont)
+
+![fntpic/u8g2_font_profont22_tr_short.png](fntpic/u8g2_font_profont22_tr_short.png) u8g2_font_profont22_tr  [Profont](fntgrpprofont)
+
+![fntpic/u8g2_font_profont22_tn_short.png](fntpic/u8g2_font_profont22_tn_short.png) u8g2_font_profont22_tn  [Profont](fntgrpprofont)
 
 ![fntpic/u8g2_font_profont22_mf_short.png](fntpic/u8g2_font_profont22_mf_short.png) u8g2_font_profont22_mf  [Profont](fntgrpprofont)
 
@@ -601,23 +729,11 @@
 
 ![fntpic/u8g2_font_courR18_tn_short.png](fntpic/u8g2_font_courR18_tn_short.png) u8g2_font_courR18_tn  [Adobe X11](fntgrpadobex11)
 
-![fntpic/u8g2_font_courR18_mf_short.png](fntpic/u8g2_font_courR18_mf_short.png) u8g2_font_courR18_mf  [Adobe X11](fntgrpadobex11)
-
-![fntpic/u8g2_font_courR18_mr_short.png](fntpic/u8g2_font_courR18_mr_short.png) u8g2_font_courR18_mr  [Adobe X11](fntgrpadobex11)
-
-![fntpic/u8g2_font_courR18_mn_short.png](fntpic/u8g2_font_courR18_mn_short.png) u8g2_font_courR18_mn  [Adobe X11](fntgrpadobex11)
-
 ![fntpic/u8g2_font_helvB14_tf_short.png](fntpic/u8g2_font_helvB14_tf_short.png) u8g2_font_helvB14_tf  [Adobe X11](fntgrpadobex11)
 
 ![fntpic/u8g2_font_helvB14_tr_short.png](fntpic/u8g2_font_helvB14_tr_short.png) u8g2_font_helvB14_tr  [Adobe X11](fntgrpadobex11)
 
 ![fntpic/u8g2_font_helvB14_tn_short.png](fntpic/u8g2_font_helvB14_tn_short.png) u8g2_font_helvB14_tn  [Adobe X11](fntgrpadobex11)
-
-![fntpic/u8g2_font_helvB14_hf_short.png](fntpic/u8g2_font_helvB14_hf_short.png) u8g2_font_helvB14_hf  [Adobe X11](fntgrpadobex11)
-
-![fntpic/u8g2_font_helvB14_hr_short.png](fntpic/u8g2_font_helvB14_hr_short.png) u8g2_font_helvB14_hr  [Adobe X11](fntgrpadobex11)
-
-![fntpic/u8g2_font_helvB14_hn_short.png](fntpic/u8g2_font_helvB14_hn_short.png) u8g2_font_helvB14_hn  [Adobe X11](fntgrpadobex11)
 
 ![fntpic/u8g2_font_helvR14_tf_short.png](fntpic/u8g2_font_helvR14_tf_short.png) u8g2_font_helvR14_tf  [Adobe X11](fntgrpadobex11)
 
@@ -625,11 +741,29 @@
 
 ![fntpic/u8g2_font_helvR14_tn_short.png](fntpic/u8g2_font_helvR14_tn_short.png) u8g2_font_helvR14_tn  [Adobe X11](fntgrpadobex11)
 
-![fntpic/u8g2_font_helvR14_hf_short.png](fntpic/u8g2_font_helvR14_hf_short.png) u8g2_font_helvR14_hf  [Adobe X11](fntgrpadobex11)
+![fntpic/u8g2_font_ncenB14_tf_short.png](fntpic/u8g2_font_ncenB14_tf_short.png) u8g2_font_ncenB14_tf  [Adobe X11](fntgrpadobex11)
 
-![fntpic/u8g2_font_helvR14_hr_short.png](fntpic/u8g2_font_helvR14_hr_short.png) u8g2_font_helvR14_hr  [Adobe X11](fntgrpadobex11)
+![fntpic/u8g2_font_ncenB14_tr_short.png](fntpic/u8g2_font_ncenB14_tr_short.png) u8g2_font_ncenB14_tr  [Adobe X11](fntgrpadobex11)
 
-![fntpic/u8g2_font_helvR14_hn_short.png](fntpic/u8g2_font_helvR14_hn_short.png) u8g2_font_helvR14_hn  [Adobe X11](fntgrpadobex11)
+![fntpic/u8g2_font_ncenB14_tn_short.png](fntpic/u8g2_font_ncenB14_tn_short.png) u8g2_font_ncenB14_tn  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_ncenR14_tf_short.png](fntpic/u8g2_font_ncenR14_tf_short.png) u8g2_font_ncenR14_tf  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_ncenR14_tr_short.png](fntpic/u8g2_font_ncenR14_tr_short.png) u8g2_font_ncenR14_tr  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_ncenR14_tn_short.png](fntpic/u8g2_font_ncenR14_tn_short.png) u8g2_font_ncenR14_tn  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_fub14_tf_short.png](fntpic/u8g2_font_fub14_tf_short.png) u8g2_font_fub14_tf  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fub14_tr_short.png](fntpic/u8g2_font_fub14_tr_short.png) u8g2_font_fub14_tr  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fub14_tn_short.png](fntpic/u8g2_font_fub14_tn_short.png) u8g2_font_fub14_tn  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fur14_tf_short.png](fntpic/u8g2_font_fur14_tf_short.png) u8g2_font_fur14_tf  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fur14_tr_short.png](fntpic/u8g2_font_fur14_tr_short.png) u8g2_font_fur14_tr  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fur14_tn_short.png](fntpic/u8g2_font_fur14_tn_short.png) u8g2_font_fur14_tn  [Free Universal](fntgrpfreeuniversal)
 
 
 ## 15 Pixel Height
@@ -640,12 +774,6 @@
 
 ![fntpic/u8g2_font_courB18_tn_short.png](fntpic/u8g2_font_courB18_tn_short.png) u8g2_font_courB18_tn  [Adobe X11](fntgrpadobex11)
 
-![fntpic/u8g2_font_courB18_mf_short.png](fntpic/u8g2_font_courB18_mf_short.png) u8g2_font_courB18_mf  [Adobe X11](fntgrpadobex11)
-
-![fntpic/u8g2_font_courB18_mr_short.png](fntpic/u8g2_font_courB18_mr_short.png) u8g2_font_courB18_mr  [Adobe X11](fntgrpadobex11)
-
-![fntpic/u8g2_font_courB18_mn_short.png](fntpic/u8g2_font_courB18_mn_short.png) u8g2_font_courB18_mn  [Adobe X11](fntgrpadobex11)
-
 
 ## 16 Pixel Height
 
@@ -653,8 +781,92 @@
 
 ![fntpic/u8g2_font_10x20_mn_short.png](fntpic/u8g2_font_10x20_mn_short.png) u8g2_font_10x20_mn  [X11](fntgrpx11)
 
+![fntpic/u8g2_font_inr16_mf_short.png](fntpic/u8g2_font_inr16_mf_short.png) u8g2_font_inr16_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr16_mr_short.png](fntpic/u8g2_font_inr16_mr_short.png) u8g2_font_inr16_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr16_mn_short.png](fntpic/u8g2_font_inr16_mn_short.png) u8g2_font_inr16_mn  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb16_mf_short.png](fntpic/u8g2_font_inb16_mf_short.png) u8g2_font_inb16_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb16_mr_short.png](fntpic/u8g2_font_inb16_mr_short.png) u8g2_font_inb16_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb16_mn_short.png](fntpic/u8g2_font_inb16_mn_short.png) u8g2_font_inb16_mn  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_logisoso16_tf_short.png](fntpic/u8g2_font_logisoso16_tf_short.png) u8g2_font_logisoso16_tf  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso16_tr_short.png](fntpic/u8g2_font_logisoso16_tr_short.png) u8g2_font_logisoso16_tr  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso16_tn_short.png](fntpic/u8g2_font_logisoso16_tn_short.png) u8g2_font_logisoso16_tn  [Logisoso](fntgrplogisoso)
+
+
+## 17 Pixel Height
+
+![fntpic/u8g2_font_timB18_tf_short.png](fntpic/u8g2_font_timB18_tf_short.png) u8g2_font_timB18_tf  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_timB18_tr_short.png](fntpic/u8g2_font_timB18_tr_short.png) u8g2_font_timB18_tr  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_timB18_tn_short.png](fntpic/u8g2_font_timB18_tn_short.png) u8g2_font_timB18_tn  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_timR18_tf_short.png](fntpic/u8g2_font_timR18_tf_short.png) u8g2_font_timR18_tf  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_timR18_tr_short.png](fntpic/u8g2_font_timR18_tr_short.png) u8g2_font_timR18_tr  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_timR18_tn_short.png](fntpic/u8g2_font_timR18_tn_short.png) u8g2_font_timR18_tn  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_fub17_tf_short.png](fntpic/u8g2_font_fub17_tf_short.png) u8g2_font_fub17_tf  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fub17_tr_short.png](fntpic/u8g2_font_fub17_tr_short.png) u8g2_font_fub17_tr  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fub17_tn_short.png](fntpic/u8g2_font_fub17_tn_short.png) u8g2_font_fub17_tn  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fur17_tf_short.png](fntpic/u8g2_font_fur17_tf_short.png) u8g2_font_fur17_tf  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fur17_tr_short.png](fntpic/u8g2_font_fur17_tr_short.png) u8g2_font_fur17_tr  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fur17_tn_short.png](fntpic/u8g2_font_fur17_tn_short.png) u8g2_font_fur17_tn  [Free Universal](fntgrpfreeuniversal)
+
+
+## 18 Pixel Height
+
+![fntpic/u8g2_font_ncenB18_tf_short.png](fntpic/u8g2_font_ncenB18_tf_short.png) u8g2_font_ncenB18_tf  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_ncenB18_tr_short.png](fntpic/u8g2_font_ncenB18_tr_short.png) u8g2_font_ncenB18_tr  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_ncenB18_tn_short.png](fntpic/u8g2_font_ncenB18_tn_short.png) u8g2_font_ncenB18_tn  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_ncenR18_tf_short.png](fntpic/u8g2_font_ncenR18_tf_short.png) u8g2_font_ncenR18_tf  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_ncenR18_tr_short.png](fntpic/u8g2_font_ncenR18_tr_short.png) u8g2_font_ncenR18_tr  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_ncenR18_tn_short.png](fntpic/u8g2_font_ncenR18_tn_short.png) u8g2_font_ncenR18_tn  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_osb18_tf_short.png](fntpic/u8g2_font_osb18_tf_short.png) u8g2_font_osb18_tf  [Old Standard](fntgrpoldstandard)
+
+![fntpic/u8g2_font_osb18_tr_short.png](fntpic/u8g2_font_osb18_tr_short.png) u8g2_font_osb18_tr  [Old Standard](fntgrpoldstandard)
+
+![fntpic/u8g2_font_osb18_tn_short.png](fntpic/u8g2_font_osb18_tn_short.png) u8g2_font_osb18_tn  [Old Standard](fntgrpoldstandard)
+
+![fntpic/u8g2_font_osr18_tf_short.png](fntpic/u8g2_font_osr18_tf_short.png) u8g2_font_osr18_tf  [Old Standard](fntgrpoldstandard)
+
+![fntpic/u8g2_font_osr18_tr_short.png](fntpic/u8g2_font_osr18_tr_short.png) u8g2_font_osr18_tr  [Old Standard](fntgrpoldstandard)
+
+![fntpic/u8g2_font_osr18_tn_short.png](fntpic/u8g2_font_osr18_tn_short.png) u8g2_font_osr18_tn  [Old Standard](fntgrpoldstandard)
+
+![fntpic/u8g2_font_logisoso18_tf_short.png](fntpic/u8g2_font_logisoso18_tf_short.png) u8g2_font_logisoso18_tf  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso18_tr_short.png](fntpic/u8g2_font_logisoso18_tr_short.png) u8g2_font_logisoso18_tr  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso18_tn_short.png](fntpic/u8g2_font_logisoso18_tn_short.png) u8g2_font_logisoso18_tn  [Logisoso](fntgrplogisoso)
+
 
 ## 19 Pixel Height
+
+![fntpic/u8g2_font_profont29_tf_short.png](fntpic/u8g2_font_profont29_tf_short.png) u8g2_font_profont29_tf  [Profont](fntgrpprofont)
+
+![fntpic/u8g2_font_profont29_tr_short.png](fntpic/u8g2_font_profont29_tr_short.png) u8g2_font_profont29_tr  [Profont](fntgrpprofont)
+
+![fntpic/u8g2_font_profont29_tn_short.png](fntpic/u8g2_font_profont29_tn_short.png) u8g2_font_profont29_tn  [Profont](fntgrpprofont)
 
 ![fntpic/u8g2_font_profont29_mf_short.png](fntpic/u8g2_font_profont29_mf_short.png) u8g2_font_profont29_mf  [Profont](fntgrpprofont)
 
@@ -668,23 +880,11 @@
 
 ![fntpic/u8g2_font_courR24_tn_short.png](fntpic/u8g2_font_courR24_tn_short.png) u8g2_font_courR24_tn  [Adobe X11](fntgrpadobex11)
 
-![fntpic/u8g2_font_courR24_mf_short.png](fntpic/u8g2_font_courR24_mf_short.png) u8g2_font_courR24_mf  [Adobe X11](fntgrpadobex11)
-
-![fntpic/u8g2_font_courR24_mr_short.png](fntpic/u8g2_font_courR24_mr_short.png) u8g2_font_courR24_mr  [Adobe X11](fntgrpadobex11)
-
-![fntpic/u8g2_font_courR24_mn_short.png](fntpic/u8g2_font_courR24_mn_short.png) u8g2_font_courR24_mn  [Adobe X11](fntgrpadobex11)
-
 ![fntpic/u8g2_font_helvB18_tf_short.png](fntpic/u8g2_font_helvB18_tf_short.png) u8g2_font_helvB18_tf  [Adobe X11](fntgrpadobex11)
 
 ![fntpic/u8g2_font_helvB18_tr_short.png](fntpic/u8g2_font_helvB18_tr_short.png) u8g2_font_helvB18_tr  [Adobe X11](fntgrpadobex11)
 
 ![fntpic/u8g2_font_helvB18_tn_short.png](fntpic/u8g2_font_helvB18_tn_short.png) u8g2_font_helvB18_tn  [Adobe X11](fntgrpadobex11)
-
-![fntpic/u8g2_font_helvB18_hf_short.png](fntpic/u8g2_font_helvB18_hf_short.png) u8g2_font_helvB18_hf  [Adobe X11](fntgrpadobex11)
-
-![fntpic/u8g2_font_helvB18_hr_short.png](fntpic/u8g2_font_helvB18_hr_short.png) u8g2_font_helvB18_hr  [Adobe X11](fntgrpadobex11)
-
-![fntpic/u8g2_font_helvB18_hn_short.png](fntpic/u8g2_font_helvB18_hn_short.png) u8g2_font_helvB18_hn  [Adobe X11](fntgrpadobex11)
 
 ![fntpic/u8g2_font_helvR18_tf_short.png](fntpic/u8g2_font_helvR18_tf_short.png) u8g2_font_helvR18_tf  [Adobe X11](fntgrpadobex11)
 
@@ -692,11 +892,17 @@
 
 ![fntpic/u8g2_font_helvR18_tn_short.png](fntpic/u8g2_font_helvR18_tn_short.png) u8g2_font_helvR18_tn  [Adobe X11](fntgrpadobex11)
 
-![fntpic/u8g2_font_helvR18_hf_short.png](fntpic/u8g2_font_helvR18_hf_short.png) u8g2_font_helvR18_hf  [Adobe X11](fntgrpadobex11)
+![fntpic/u8g2_font_inr19_mf_short.png](fntpic/u8g2_font_inr19_mf_short.png) u8g2_font_inr19_mf  [Inconsolata](fntgrpinconsolata)
 
-![fntpic/u8g2_font_helvR18_hr_short.png](fntpic/u8g2_font_helvR18_hr_short.png) u8g2_font_helvR18_hr  [Adobe X11](fntgrpadobex11)
+![fntpic/u8g2_font_inr19_mr_short.png](fntpic/u8g2_font_inr19_mr_short.png) u8g2_font_inr19_mr  [Inconsolata](fntgrpinconsolata)
 
-![fntpic/u8g2_font_helvR18_hn_short.png](fntpic/u8g2_font_helvR18_hn_short.png) u8g2_font_helvR18_hn  [Adobe X11](fntgrpadobex11)
+![fntpic/u8g2_font_inr19_mn_short.png](fntpic/u8g2_font_inr19_mn_short.png) u8g2_font_inr19_mn  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb19_mf_short.png](fntpic/u8g2_font_inb19_mf_short.png) u8g2_font_inb19_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb19_mr_short.png](fntpic/u8g2_font_inb19_mr_short.png) u8g2_font_inb19_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb19_mn_short.png](fntpic/u8g2_font_inb19_mn_short.png) u8g2_font_inb19_mn  [Inconsolata](fntgrpinconsolata)
 
 
 ## 20 Pixel Height
@@ -707,11 +913,101 @@
 
 ![fntpic/u8g2_font_courB24_tn_short.png](fntpic/u8g2_font_courB24_tn_short.png) u8g2_font_courB24_tn  [Adobe X11](fntgrpadobex11)
 
-![fntpic/u8g2_font_courB24_mf_short.png](fntpic/u8g2_font_courB24_mf_short.png) u8g2_font_courB24_mf  [Adobe X11](fntgrpadobex11)
+![fntpic/u8g2_font_fub20_tf_short.png](fntpic/u8g2_font_fub20_tf_short.png) u8g2_font_fub20_tf  [Free Universal](fntgrpfreeuniversal)
 
-![fntpic/u8g2_font_courB24_mr_short.png](fntpic/u8g2_font_courB24_mr_short.png) u8g2_font_courB24_mr  [Adobe X11](fntgrpadobex11)
+![fntpic/u8g2_font_fub20_tr_short.png](fntpic/u8g2_font_fub20_tr_short.png) u8g2_font_fub20_tr  [Free Universal](fntgrpfreeuniversal)
 
-![fntpic/u8g2_font_courB24_mn_short.png](fntpic/u8g2_font_courB24_mn_short.png) u8g2_font_courB24_mn  [Adobe X11](fntgrpadobex11)
+![fntpic/u8g2_font_fub20_tn_short.png](fntpic/u8g2_font_fub20_tn_short.png) u8g2_font_fub20_tn  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fur20_tf_short.png](fntpic/u8g2_font_fur20_tf_short.png) u8g2_font_fur20_tf  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fur20_tr_short.png](fntpic/u8g2_font_fur20_tr_short.png) u8g2_font_fur20_tr  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fur20_tn_short.png](fntpic/u8g2_font_fur20_tn_short.png) u8g2_font_fur20_tn  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_osb21_tf_short.png](fntpic/u8g2_font_osb21_tf_short.png) u8g2_font_osb21_tf  [Old Standard](fntgrpoldstandard)
+
+![fntpic/u8g2_font_osb21_tr_short.png](fntpic/u8g2_font_osb21_tr_short.png) u8g2_font_osb21_tr  [Old Standard](fntgrpoldstandard)
+
+![fntpic/u8g2_font_osb21_tn_short.png](fntpic/u8g2_font_osb21_tn_short.png) u8g2_font_osb21_tn  [Old Standard](fntgrpoldstandard)
+
+
+## 21 Pixel Height
+
+![fntpic/u8g2_font_osr21_tf_short.png](fntpic/u8g2_font_osr21_tf_short.png) u8g2_font_osr21_tf  [Old Standard](fntgrpoldstandard)
+
+![fntpic/u8g2_font_osr21_tr_short.png](fntpic/u8g2_font_osr21_tr_short.png) u8g2_font_osr21_tr  [Old Standard](fntgrpoldstandard)
+
+![fntpic/u8g2_font_osr21_tn_short.png](fntpic/u8g2_font_osr21_tn_short.png) u8g2_font_osr21_tn  [Old Standard](fntgrpoldstandard)
+
+![fntpic/u8g2_font_inr21_mf_short.png](fntpic/u8g2_font_inr21_mf_short.png) u8g2_font_inr21_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr21_mr_short.png](fntpic/u8g2_font_inr21_mr_short.png) u8g2_font_inr21_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr21_mn_short.png](fntpic/u8g2_font_inr21_mn_short.png) u8g2_font_inr21_mn  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb21_mf_short.png](fntpic/u8g2_font_inb21_mf_short.png) u8g2_font_inb21_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb21_mr_short.png](fntpic/u8g2_font_inb21_mr_short.png) u8g2_font_inb21_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb21_mn_short.png](fntpic/u8g2_font_inb21_mn_short.png) u8g2_font_inb21_mn  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_logisoso20_tf_short.png](fntpic/u8g2_font_logisoso20_tf_short.png) u8g2_font_logisoso20_tf  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso20_tr_short.png](fntpic/u8g2_font_logisoso20_tr_short.png) u8g2_font_logisoso20_tr  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso20_tn_short.png](fntpic/u8g2_font_logisoso20_tn_short.png) u8g2_font_logisoso20_tn  [Logisoso](fntgrplogisoso)
+
+
+## 22 Pixel Height
+
+![fntpic/u8g2_font_logisoso22_tf_short.png](fntpic/u8g2_font_logisoso22_tf_short.png) u8g2_font_logisoso22_tf  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso22_tr_short.png](fntpic/u8g2_font_logisoso22_tr_short.png) u8g2_font_logisoso22_tr  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso22_tn_short.png](fntpic/u8g2_font_logisoso22_tn_short.png) u8g2_font_logisoso22_tn  [Logisoso](fntgrplogisoso)
+
+
+## 23 Pixel Height
+
+![fntpic/u8g2_font_timB24_tf_short.png](fntpic/u8g2_font_timB24_tf_short.png) u8g2_font_timB24_tf  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_timB24_tr_short.png](fntpic/u8g2_font_timB24_tr_short.png) u8g2_font_timB24_tr  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_timB24_tn_short.png](fntpic/u8g2_font_timB24_tn_short.png) u8g2_font_timB24_tn  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_timR24_tf_short.png](fntpic/u8g2_font_timR24_tf_short.png) u8g2_font_timR24_tf  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_timR24_tr_short.png](fntpic/u8g2_font_timR24_tr_short.png) u8g2_font_timR24_tr  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_timR24_tn_short.png](fntpic/u8g2_font_timR24_tn_short.png) u8g2_font_timR24_tn  [Adobe X11](fntgrpadobex11)
+
+
+## 24 Pixel Height
+
+![fntpic/u8g2_font_osb26_tf_short.png](fntpic/u8g2_font_osb26_tf_short.png) u8g2_font_osb26_tf  [Old Standard](fntgrpoldstandard)
+
+![fntpic/u8g2_font_osb26_tr_short.png](fntpic/u8g2_font_osb26_tr_short.png) u8g2_font_osb26_tr  [Old Standard](fntgrpoldstandard)
+
+![fntpic/u8g2_font_osb26_tn_short.png](fntpic/u8g2_font_osb26_tn_short.png) u8g2_font_osb26_tn  [Old Standard](fntgrpoldstandard)
+
+![fntpic/u8g2_font_inr24_mf_short.png](fntpic/u8g2_font_inr24_mf_short.png) u8g2_font_inr24_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr24_mr_short.png](fntpic/u8g2_font_inr24_mr_short.png) u8g2_font_inr24_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr24_mn_short.png](fntpic/u8g2_font_inr24_mn_short.png) u8g2_font_inr24_mn  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb24_mf_short.png](fntpic/u8g2_font_inb24_mf_short.png) u8g2_font_inb24_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb24_mr_short.png](fntpic/u8g2_font_inb24_mr_short.png) u8g2_font_inb24_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb24_mn_short.png](fntpic/u8g2_font_inb24_mn_short.png) u8g2_font_inb24_mn  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_logisoso24_tf_short.png](fntpic/u8g2_font_logisoso24_tf_short.png) u8g2_font_logisoso24_tf  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso24_tr_short.png](fntpic/u8g2_font_logisoso24_tr_short.png) u8g2_font_logisoso24_tr  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso24_tn_short.png](fntpic/u8g2_font_logisoso24_tn_short.png) u8g2_font_logisoso24_tn  [Logisoso](fntgrplogisoso)
 
 
 ## 25 Pixel Height
@@ -722,21 +1018,353 @@
 
 ![fntpic/u8g2_font_helvB24_tn_short.png](fntpic/u8g2_font_helvB24_tn_short.png) u8g2_font_helvB24_tn  [Adobe X11](fntgrpadobex11)
 
-![fntpic/u8g2_font_helvB24_hf_short.png](fntpic/u8g2_font_helvB24_hf_short.png) u8g2_font_helvB24_hf  [Adobe X11](fntgrpadobex11)
-
-![fntpic/u8g2_font_helvB24_hr_short.png](fntpic/u8g2_font_helvB24_hr_short.png) u8g2_font_helvB24_hr  [Adobe X11](fntgrpadobex11)
-
-![fntpic/u8g2_font_helvB24_hn_short.png](fntpic/u8g2_font_helvB24_hn_short.png) u8g2_font_helvB24_hn  [Adobe X11](fntgrpadobex11)
-
 ![fntpic/u8g2_font_helvR24_tf_short.png](fntpic/u8g2_font_helvR24_tf_short.png) u8g2_font_helvR24_tf  [Adobe X11](fntgrpadobex11)
 
 ![fntpic/u8g2_font_helvR24_tr_short.png](fntpic/u8g2_font_helvR24_tr_short.png) u8g2_font_helvR24_tr  [Adobe X11](fntgrpadobex11)
 
 ![fntpic/u8g2_font_helvR24_tn_short.png](fntpic/u8g2_font_helvR24_tn_short.png) u8g2_font_helvR24_tn  [Adobe X11](fntgrpadobex11)
 
-![fntpic/u8g2_font_helvR24_hf_short.png](fntpic/u8g2_font_helvR24_hf_short.png) u8g2_font_helvR24_hf  [Adobe X11](fntgrpadobex11)
+![fntpic/u8g2_font_ncenB24_tf_short.png](fntpic/u8g2_font_ncenB24_tf_short.png) u8g2_font_ncenB24_tf  [Adobe X11](fntgrpadobex11)
 
-![fntpic/u8g2_font_helvR24_hr_short.png](fntpic/u8g2_font_helvR24_hr_short.png) u8g2_font_helvR24_hr  [Adobe X11](fntgrpadobex11)
+![fntpic/u8g2_font_ncenB24_tr_short.png](fntpic/u8g2_font_ncenB24_tr_short.png) u8g2_font_ncenB24_tr  [Adobe X11](fntgrpadobex11)
 
-![fntpic/u8g2_font_helvR24_hn_short.png](fntpic/u8g2_font_helvR24_hn_short.png) u8g2_font_helvR24_hn  [Adobe X11](fntgrpadobex11)
+![fntpic/u8g2_font_ncenB24_tn_short.png](fntpic/u8g2_font_ncenB24_tn_short.png) u8g2_font_ncenB24_tn  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_ncenR24_tf_short.png](fntpic/u8g2_font_ncenR24_tf_short.png) u8g2_font_ncenR24_tf  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_ncenR24_tr_short.png](fntpic/u8g2_font_ncenR24_tr_short.png) u8g2_font_ncenR24_tr  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_ncenR24_tn_short.png](fntpic/u8g2_font_ncenR24_tn_short.png) u8g2_font_ncenR24_tn  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_fub25_tf_short.png](fntpic/u8g2_font_fub25_tf_short.png) u8g2_font_fub25_tf  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fub25_tr_short.png](fntpic/u8g2_font_fub25_tr_short.png) u8g2_font_fub25_tr  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fub25_tn_short.png](fntpic/u8g2_font_fub25_tn_short.png) u8g2_font_fub25_tn  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fur25_tf_short.png](fntpic/u8g2_font_fur25_tf_short.png) u8g2_font_fur25_tf  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fur25_tr_short.png](fntpic/u8g2_font_fur25_tr_short.png) u8g2_font_fur25_tr  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fur25_tn_short.png](fntpic/u8g2_font_fur25_tn_short.png) u8g2_font_fur25_tn  [Free Universal](fntgrpfreeuniversal)
+
+
+## 26 Pixel Height
+
+![fntpic/u8g2_font_osr26_tf_short.png](fntpic/u8g2_font_osr26_tf_short.png) u8g2_font_osr26_tf  [Old Standard](fntgrpoldstandard)
+
+![fntpic/u8g2_font_osr26_tr_short.png](fntpic/u8g2_font_osr26_tr_short.png) u8g2_font_osr26_tr  [Old Standard](fntgrpoldstandard)
+
+![fntpic/u8g2_font_osr26_tn_short.png](fntpic/u8g2_font_osr26_tn_short.png) u8g2_font_osr26_tn  [Old Standard](fntgrpoldstandard)
+
+![fntpic/u8g2_font_logisoso26_tf_short.png](fntpic/u8g2_font_logisoso26_tf_short.png) u8g2_font_logisoso26_tf  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso26_tr_short.png](fntpic/u8g2_font_logisoso26_tr_short.png) u8g2_font_logisoso26_tr  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso26_tn_short.png](fntpic/u8g2_font_logisoso26_tn_short.png) u8g2_font_logisoso26_tn  [Logisoso](fntgrplogisoso)
+
+
+## 27 Pixel Height
+
+![fntpic/u8g2_font_osb29_tf_short.png](fntpic/u8g2_font_osb29_tf_short.png) u8g2_font_osb29_tf  [Old Standard](fntgrpoldstandard)
+
+![fntpic/u8g2_font_osb29_tr_short.png](fntpic/u8g2_font_osb29_tr_short.png) u8g2_font_osb29_tr  [Old Standard](fntgrpoldstandard)
+
+![fntpic/u8g2_font_osb29_tn_short.png](fntpic/u8g2_font_osb29_tn_short.png) u8g2_font_osb29_tn  [Old Standard](fntgrpoldstandard)
+
+![fntpic/u8g2_font_inr27_mf_short.png](fntpic/u8g2_font_inr27_mf_short.png) u8g2_font_inr27_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr27_mr_short.png](fntpic/u8g2_font_inr27_mr_short.png) u8g2_font_inr27_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr27_mn_short.png](fntpic/u8g2_font_inr27_mn_short.png) u8g2_font_inr27_mn  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb27_mf_short.png](fntpic/u8g2_font_inb27_mf_short.png) u8g2_font_inb27_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb27_mr_short.png](fntpic/u8g2_font_inb27_mr_short.png) u8g2_font_inb27_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb27_mn_short.png](fntpic/u8g2_font_inb27_mn_short.png) u8g2_font_inb27_mn  [Inconsolata](fntgrpinconsolata)
+
+
+## 28 Pixel Height
+
+![fntpic/u8g2_font_logisoso28_tf_short.png](fntpic/u8g2_font_logisoso28_tf_short.png) u8g2_font_logisoso28_tf  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso28_tr_short.png](fntpic/u8g2_font_logisoso28_tr_short.png) u8g2_font_logisoso28_tr  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso28_tn_short.png](fntpic/u8g2_font_logisoso28_tn_short.png) u8g2_font_logisoso28_tn  [Logisoso](fntgrplogisoso)
+
+
+## 29 Pixel Height
+
+![fntpic/u8g2_font_osr29_tf_short.png](fntpic/u8g2_font_osr29_tf_short.png) u8g2_font_osr29_tf  [Old Standard](fntgrpoldstandard)
+
+![fntpic/u8g2_font_osr29_tr_short.png](fntpic/u8g2_font_osr29_tr_short.png) u8g2_font_osr29_tr  [Old Standard](fntgrpoldstandard)
+
+![fntpic/u8g2_font_osr29_tn_short.png](fntpic/u8g2_font_osr29_tn_short.png) u8g2_font_osr29_tn  [Old Standard](fntgrpoldstandard)
+
+
+## 30 Pixel Height
+
+![fntpic/u8g2_font_fub30_tf_short.png](fntpic/u8g2_font_fub30_tf_short.png) u8g2_font_fub30_tf  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fub30_tr_short.png](fntpic/u8g2_font_fub30_tr_short.png) u8g2_font_fub30_tr  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fub30_tn_short.png](fntpic/u8g2_font_fub30_tn_short.png) u8g2_font_fub30_tn  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fur30_tf_short.png](fntpic/u8g2_font_fur30_tf_short.png) u8g2_font_fur30_tf  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fur30_tr_short.png](fntpic/u8g2_font_fur30_tr_short.png) u8g2_font_fur30_tr  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fur30_tn_short.png](fntpic/u8g2_font_fur30_tn_short.png) u8g2_font_fur30_tn  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_inr30_mf_short.png](fntpic/u8g2_font_inr30_mf_short.png) u8g2_font_inr30_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr30_mr_short.png](fntpic/u8g2_font_inr30_mr_short.png) u8g2_font_inr30_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr30_mn_short.png](fntpic/u8g2_font_inr30_mn_short.png) u8g2_font_inr30_mn  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb30_mf_short.png](fntpic/u8g2_font_inb30_mf_short.png) u8g2_font_inb30_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb30_mr_short.png](fntpic/u8g2_font_inb30_mr_short.png) u8g2_font_inb30_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb30_mn_short.png](fntpic/u8g2_font_inb30_mn_short.png) u8g2_font_inb30_mn  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_logisoso30_tf_short.png](fntpic/u8g2_font_logisoso30_tf_short.png) u8g2_font_logisoso30_tf  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso30_tr_short.png](fntpic/u8g2_font_logisoso30_tr_short.png) u8g2_font_logisoso30_tr  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso30_tn_short.png](fntpic/u8g2_font_logisoso30_tn_short.png) u8g2_font_logisoso30_tn  [Logisoso](fntgrplogisoso)
+
+
+## 32 Pixel Height
+
+![fntpic/u8g2_font_logisoso32_tf_short.png](fntpic/u8g2_font_logisoso32_tf_short.png) u8g2_font_logisoso32_tf  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso32_tr_short.png](fntpic/u8g2_font_logisoso32_tr_short.png) u8g2_font_logisoso32_tr  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso32_tn_short.png](fntpic/u8g2_font_logisoso32_tn_short.png) u8g2_font_logisoso32_tn  [Logisoso](fntgrplogisoso)
+
+
+## 33 Pixel Height
+
+![fntpic/u8g2_font_inr33_mf_short.png](fntpic/u8g2_font_inr33_mf_short.png) u8g2_font_inr33_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr33_mr_short.png](fntpic/u8g2_font_inr33_mr_short.png) u8g2_font_inr33_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr33_mn_short.png](fntpic/u8g2_font_inr33_mn_short.png) u8g2_font_inr33_mn  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb33_mf_short.png](fntpic/u8g2_font_inb33_mf_short.png) u8g2_font_inb33_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb33_mr_short.png](fntpic/u8g2_font_inb33_mr_short.png) u8g2_font_inb33_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb33_mn_short.png](fntpic/u8g2_font_inb33_mn_short.png) u8g2_font_inb33_mn  [Inconsolata](fntgrpinconsolata)
+
+
+## 34 Pixel Height
+
+![fntpic/u8g2_font_logisoso34_tf_short.png](fntpic/u8g2_font_logisoso34_tf_short.png) u8g2_font_logisoso34_tf  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso34_tr_short.png](fntpic/u8g2_font_logisoso34_tr_short.png) u8g2_font_logisoso34_tr  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso34_tn_short.png](fntpic/u8g2_font_logisoso34_tn_short.png) u8g2_font_logisoso34_tn  [Logisoso](fntgrplogisoso)
+
+
+## 35 Pixel Height
+
+![fntpic/u8g2_font_fub35_tf_short.png](fntpic/u8g2_font_fub35_tf_short.png) u8g2_font_fub35_tf  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fub35_tr_short.png](fntpic/u8g2_font_fub35_tr_short.png) u8g2_font_fub35_tr  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fub35_tn_short.png](fntpic/u8g2_font_fub35_tn_short.png) u8g2_font_fub35_tn  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fur35_tf_short.png](fntpic/u8g2_font_fur35_tf_short.png) u8g2_font_fur35_tf  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fur35_tr_short.png](fntpic/u8g2_font_fur35_tr_short.png) u8g2_font_fur35_tr  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fur35_tn_short.png](fntpic/u8g2_font_fur35_tn_short.png) u8g2_font_fur35_tn  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_osb35_tf_short.png](fntpic/u8g2_font_osb35_tf_short.png) u8g2_font_osb35_tf  [Old Standard](fntgrpoldstandard)
+
+![fntpic/u8g2_font_osb35_tr_short.png](fntpic/u8g2_font_osb35_tr_short.png) u8g2_font_osb35_tr  [Old Standard](fntgrpoldstandard)
+
+![fntpic/u8g2_font_osb35_tn_short.png](fntpic/u8g2_font_osb35_tn_short.png) u8g2_font_osb35_tn  [Old Standard](fntgrpoldstandard)
+
+![fntpic/u8g2_font_osr35_tf_short.png](fntpic/u8g2_font_osr35_tf_short.png) u8g2_font_osr35_tf  [Old Standard](fntgrpoldstandard)
+
+![fntpic/u8g2_font_osr35_tr_short.png](fntpic/u8g2_font_osr35_tr_short.png) u8g2_font_osr35_tr  [Old Standard](fntgrpoldstandard)
+
+![fntpic/u8g2_font_osr35_tn_short.png](fntpic/u8g2_font_osr35_tn_short.png) u8g2_font_osr35_tn  [Old Standard](fntgrpoldstandard)
+
+
+## 38 Pixel Height
+
+![fntpic/u8g2_font_inr38_mf_short.png](fntpic/u8g2_font_inr38_mf_short.png) u8g2_font_inr38_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr38_mr_short.png](fntpic/u8g2_font_inr38_mr_short.png) u8g2_font_inr38_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr38_mn_short.png](fntpic/u8g2_font_inr38_mn_short.png) u8g2_font_inr38_mn  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb38_mf_short.png](fntpic/u8g2_font_inb38_mf_short.png) u8g2_font_inb38_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb38_mr_short.png](fntpic/u8g2_font_inb38_mr_short.png) u8g2_font_inb38_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb38_mn_short.png](fntpic/u8g2_font_inb38_mn_short.png) u8g2_font_inb38_mn  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_logisoso38_tf_short.png](fntpic/u8g2_font_logisoso38_tf_short.png) u8g2_font_logisoso38_tf  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso38_tr_short.png](fntpic/u8g2_font_logisoso38_tr_short.png) u8g2_font_logisoso38_tr  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso38_tn_short.png](fntpic/u8g2_font_logisoso38_tn_short.png) u8g2_font_logisoso38_tn  [Logisoso](fntgrplogisoso)
+
+
+## 40 Pixel Height
+
+![fntpic/u8g2_font_osb41_tf_short.png](fntpic/u8g2_font_osb41_tf_short.png) u8g2_font_osb41_tf  [Old Standard](fntgrpoldstandard)
+
+![fntpic/u8g2_font_osb41_tr_short.png](fntpic/u8g2_font_osb41_tr_short.png) u8g2_font_osb41_tr  [Old Standard](fntgrpoldstandard)
+
+![fntpic/u8g2_font_osb41_tn_short.png](fntpic/u8g2_font_osb41_tn_short.png) u8g2_font_osb41_tn  [Old Standard](fntgrpoldstandard)
+
+
+## 41 Pixel Height
+
+![fntpic/u8g2_font_osr41_tf_short.png](fntpic/u8g2_font_osr41_tf_short.png) u8g2_font_osr41_tf  [Old Standard](fntgrpoldstandard)
+
+![fntpic/u8g2_font_osr41_tr_short.png](fntpic/u8g2_font_osr41_tr_short.png) u8g2_font_osr41_tr  [Old Standard](fntgrpoldstandard)
+
+![fntpic/u8g2_font_osr41_tn_short.png](fntpic/u8g2_font_osr41_tn_short.png) u8g2_font_osr41_tn  [Old Standard](fntgrpoldstandard)
+
+
+## 42 Pixel Height
+
+![fntpic/u8g2_font_fub42_tf_short.png](fntpic/u8g2_font_fub42_tf_short.png) u8g2_font_fub42_tf  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fub42_tr_short.png](fntpic/u8g2_font_fub42_tr_short.png) u8g2_font_fub42_tr  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fub42_tn_short.png](fntpic/u8g2_font_fub42_tn_short.png) u8g2_font_fub42_tn  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fur42_tf_short.png](fntpic/u8g2_font_fur42_tf_short.png) u8g2_font_fur42_tf  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fur42_tr_short.png](fntpic/u8g2_font_fur42_tr_short.png) u8g2_font_fur42_tr  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fur42_tn_short.png](fntpic/u8g2_font_fur42_tn_short.png) u8g2_font_fur42_tn  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_inr42_mf_short.png](fntpic/u8g2_font_inr42_mf_short.png) u8g2_font_inr42_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr42_mr_short.png](fntpic/u8g2_font_inr42_mr_short.png) u8g2_font_inr42_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr42_mn_short.png](fntpic/u8g2_font_inr42_mn_short.png) u8g2_font_inr42_mn  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb42_mf_short.png](fntpic/u8g2_font_inb42_mf_short.png) u8g2_font_inb42_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb42_mr_short.png](fntpic/u8g2_font_inb42_mr_short.png) u8g2_font_inb42_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb42_mn_short.png](fntpic/u8g2_font_inb42_mn_short.png) u8g2_font_inb42_mn  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_logisoso42_tf_short.png](fntpic/u8g2_font_logisoso42_tf_short.png) u8g2_font_logisoso42_tf  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso42_tr_short.png](fntpic/u8g2_font_logisoso42_tr_short.png) u8g2_font_logisoso42_tr  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso42_tn_short.png](fntpic/u8g2_font_logisoso42_tn_short.png) u8g2_font_logisoso42_tn  [Logisoso](fntgrplogisoso)
+
+
+## 46 Pixel Height
+
+![fntpic/u8g2_font_inr46_mf_short.png](fntpic/u8g2_font_inr46_mf_short.png) u8g2_font_inr46_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr46_mr_short.png](fntpic/u8g2_font_inr46_mr_short.png) u8g2_font_inr46_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr46_mn_short.png](fntpic/u8g2_font_inr46_mn_short.png) u8g2_font_inr46_mn  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb46_mf_short.png](fntpic/u8g2_font_inb46_mf_short.png) u8g2_font_inb46_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb46_mr_short.png](fntpic/u8g2_font_inb46_mr_short.png) u8g2_font_inb46_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb46_mn_short.png](fntpic/u8g2_font_inb46_mn_short.png) u8g2_font_inb46_mn  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_logisoso46_tf_short.png](fntpic/u8g2_font_logisoso46_tf_short.png) u8g2_font_logisoso46_tf  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso46_tr_short.png](fntpic/u8g2_font_logisoso46_tr_short.png) u8g2_font_logisoso46_tr  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso46_tn_short.png](fntpic/u8g2_font_logisoso46_tn_short.png) u8g2_font_logisoso46_tn  [Logisoso](fntgrplogisoso)
+
+
+## 49 Pixel Height
+
+![fntpic/u8g2_font_fur49_tn_short.png](fntpic/u8g2_font_fur49_tn_short.png) u8g2_font_fur49_tn  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_inr49_mf_short.png](fntpic/u8g2_font_inr49_mf_short.png) u8g2_font_inr49_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr49_mr_short.png](fntpic/u8g2_font_inr49_mr_short.png) u8g2_font_inr49_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr49_mn_short.png](fntpic/u8g2_font_inr49_mn_short.png) u8g2_font_inr49_mn  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb49_mf_short.png](fntpic/u8g2_font_inb49_mf_short.png) u8g2_font_inb49_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb49_mr_short.png](fntpic/u8g2_font_inb49_mr_short.png) u8g2_font_inb49_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb49_mn_short.png](fntpic/u8g2_font_inb49_mn_short.png) u8g2_font_inb49_mn  [Inconsolata](fntgrpinconsolata)
+
+
+## 50 Pixel Height
+
+![fntpic/u8g2_font_fub49_tn_short.png](fntpic/u8g2_font_fub49_tn_short.png) u8g2_font_fub49_tn  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_logisoso50_tf_short.png](fntpic/u8g2_font_logisoso50_tf_short.png) u8g2_font_logisoso50_tf  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso50_tr_short.png](fntpic/u8g2_font_logisoso50_tr_short.png) u8g2_font_logisoso50_tr  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso50_tn_short.png](fntpic/u8g2_font_logisoso50_tn_short.png) u8g2_font_logisoso50_tn  [Logisoso](fntgrplogisoso)
+
+
+## 53 Pixel Height
+
+![fntpic/u8g2_font_inr53_mf_short.png](fntpic/u8g2_font_inr53_mf_short.png) u8g2_font_inr53_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr53_mr_short.png](fntpic/u8g2_font_inr53_mr_short.png) u8g2_font_inr53_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr53_mn_short.png](fntpic/u8g2_font_inr53_mn_short.png) u8g2_font_inr53_mn  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb53_mf_short.png](fntpic/u8g2_font_inb53_mf_short.png) u8g2_font_inb53_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb53_mr_short.png](fntpic/u8g2_font_inb53_mr_short.png) u8g2_font_inb53_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb53_mn_short.png](fntpic/u8g2_font_inb53_mn_short.png) u8g2_font_inb53_mn  [Inconsolata](fntgrpinconsolata)
+
+
+## 54 Pixel Height
+
+![fntpic/u8g2_font_logisoso54_tf_short.png](fntpic/u8g2_font_logisoso54_tf_short.png) u8g2_font_logisoso54_tf  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso54_tr_short.png](fntpic/u8g2_font_logisoso54_tr_short.png) u8g2_font_logisoso54_tr  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso54_tn_short.png](fntpic/u8g2_font_logisoso54_tn_short.png) u8g2_font_logisoso54_tn  [Logisoso](fntgrplogisoso)
+
+
+## 57 Pixel Height
+
+![fntpic/u8g2_font_inr57_mn_short.png](fntpic/u8g2_font_inr57_mn_short.png) u8g2_font_inr57_mn  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb57_mn_short.png](fntpic/u8g2_font_inb57_mn_short.png) u8g2_font_inb57_mn  [Inconsolata](fntgrpinconsolata)
+
+
+## 58 Pixel Height
+
+![fntpic/u8g2_font_logisoso58_tf_short.png](fntpic/u8g2_font_logisoso58_tf_short.png) u8g2_font_logisoso58_tf  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso58_tr_short.png](fntpic/u8g2_font_logisoso58_tr_short.png) u8g2_font_logisoso58_tr  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso58_tn_short.png](fntpic/u8g2_font_logisoso58_tn_short.png) u8g2_font_logisoso58_tn  [Logisoso](fntgrplogisoso)
+
+
+## 62 Pixel Height
+
+![fntpic/u8g2_font_inr62_mn_short.png](fntpic/u8g2_font_inr62_mn_short.png) u8g2_font_inr62_mn  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_logisoso62_tn_short.png](fntpic/u8g2_font_logisoso62_tn_short.png) u8g2_font_logisoso62_tn  [Logisoso](fntgrplogisoso)
+
+
+## 63 Pixel Height
+
+![fntpic/u8g2_font_inb63_mn_short.png](fntpic/u8g2_font_inb63_mn_short.png) u8g2_font_inb63_mn  [Inconsolata](fntgrpinconsolata)
 

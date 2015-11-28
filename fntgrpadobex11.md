@@ -41,213 +41,237 @@ Font Copyright Statement: "Copyright (c) 1984, 1987 Adobe Systems Incorporated. 
 ![fntpic/u8g2_font_courB08_tr.png](fntpic/u8g2_font_courB08_tr.png)
 ![fntpic/u8g2_font_courB08_tn.png](fntpic/u8g2_font_courB08_tn.png)
 
-![fntpic/u8g2_font_courB08_mf.png](fntpic/u8g2_font_courB08_mf.png)
-![fntpic/u8g2_font_courB08_mr.png](fntpic/u8g2_font_courB08_mr.png)
-![fntpic/u8g2_font_courB08_mn.png](fntpic/u8g2_font_courB08_mn.png)
-
 ## courB10
 ![fntpic/u8g2_font_courB10_tf.png](fntpic/u8g2_font_courB10_tf.png)
 ![fntpic/u8g2_font_courB10_tr.png](fntpic/u8g2_font_courB10_tr.png)
 ![fntpic/u8g2_font_courB10_tn.png](fntpic/u8g2_font_courB10_tn.png)
-
-![fntpic/u8g2_font_courB10_mf.png](fntpic/u8g2_font_courB10_mf.png)
-![fntpic/u8g2_font_courB10_mr.png](fntpic/u8g2_font_courB10_mr.png)
-![fntpic/u8g2_font_courB10_mn.png](fntpic/u8g2_font_courB10_mn.png)
 
 ## courB12
 ![fntpic/u8g2_font_courB12_tf.png](fntpic/u8g2_font_courB12_tf.png)
 ![fntpic/u8g2_font_courB12_tr.png](fntpic/u8g2_font_courB12_tr.png)
 ![fntpic/u8g2_font_courB12_tn.png](fntpic/u8g2_font_courB12_tn.png)
 
-![fntpic/u8g2_font_courB12_mf.png](fntpic/u8g2_font_courB12_mf.png)
-![fntpic/u8g2_font_courB12_mr.png](fntpic/u8g2_font_courB12_mr.png)
-![fntpic/u8g2_font_courB12_mn.png](fntpic/u8g2_font_courB12_mn.png)
-
 ## courB14
 ![fntpic/u8g2_font_courB14_tf.png](fntpic/u8g2_font_courB14_tf.png)
 ![fntpic/u8g2_font_courB14_tr.png](fntpic/u8g2_font_courB14_tr.png)
 ![fntpic/u8g2_font_courB14_tn.png](fntpic/u8g2_font_courB14_tn.png)
-
-![fntpic/u8g2_font_courB14_mf.png](fntpic/u8g2_font_courB14_mf.png)
-![fntpic/u8g2_font_courB14_mr.png](fntpic/u8g2_font_courB14_mr.png)
-![fntpic/u8g2_font_courB14_mn.png](fntpic/u8g2_font_courB14_mn.png)
 
 ## courB18
 ![fntpic/u8g2_font_courB18_tf.png](fntpic/u8g2_font_courB18_tf.png)
 ![fntpic/u8g2_font_courB18_tr.png](fntpic/u8g2_font_courB18_tr.png)
 ![fntpic/u8g2_font_courB18_tn.png](fntpic/u8g2_font_courB18_tn.png)
 
-![fntpic/u8g2_font_courB18_mf.png](fntpic/u8g2_font_courB18_mf.png)
-![fntpic/u8g2_font_courB18_mr.png](fntpic/u8g2_font_courB18_mr.png)
-![fntpic/u8g2_font_courB18_mn.png](fntpic/u8g2_font_courB18_mn.png)
-
 ## courB24
 ![fntpic/u8g2_font_courB24_tf.png](fntpic/u8g2_font_courB24_tf.png)
 ![fntpic/u8g2_font_courB24_tr.png](fntpic/u8g2_font_courB24_tr.png)
 ![fntpic/u8g2_font_courB24_tn.png](fntpic/u8g2_font_courB24_tn.png)
-
-![fntpic/u8g2_font_courB24_mf.png](fntpic/u8g2_font_courB24_mf.png)
-![fntpic/u8g2_font_courB24_mr.png](fntpic/u8g2_font_courB24_mr.png)
-![fntpic/u8g2_font_courB24_mn.png](fntpic/u8g2_font_courB24_mn.png)
 
 ## courR08
 ![fntpic/u8g2_font_courR08_tf.png](fntpic/u8g2_font_courR08_tf.png)
 ![fntpic/u8g2_font_courR08_tr.png](fntpic/u8g2_font_courR08_tr.png)
 ![fntpic/u8g2_font_courR08_tn.png](fntpic/u8g2_font_courR08_tn.png)
 
-![fntpic/u8g2_font_courR08_mf.png](fntpic/u8g2_font_courR08_mf.png)
-![fntpic/u8g2_font_courR08_mr.png](fntpic/u8g2_font_courR08_mr.png)
-![fntpic/u8g2_font_courR08_mn.png](fntpic/u8g2_font_courR08_mn.png)
-
 ## courR10
 ![fntpic/u8g2_font_courR10_tf.png](fntpic/u8g2_font_courR10_tf.png)
 ![fntpic/u8g2_font_courR10_tr.png](fntpic/u8g2_font_courR10_tr.png)
 ![fntpic/u8g2_font_courR10_tn.png](fntpic/u8g2_font_courR10_tn.png)
-
-![fntpic/u8g2_font_courR10_mf.png](fntpic/u8g2_font_courR10_mf.png)
-![fntpic/u8g2_font_courR10_mr.png](fntpic/u8g2_font_courR10_mr.png)
-![fntpic/u8g2_font_courR10_mn.png](fntpic/u8g2_font_courR10_mn.png)
 
 ## courR12
 ![fntpic/u8g2_font_courR12_tf.png](fntpic/u8g2_font_courR12_tf.png)
 ![fntpic/u8g2_font_courR12_tr.png](fntpic/u8g2_font_courR12_tr.png)
 ![fntpic/u8g2_font_courR12_tn.png](fntpic/u8g2_font_courR12_tn.png)
 
-![fntpic/u8g2_font_courR12_mf.png](fntpic/u8g2_font_courR12_mf.png)
-![fntpic/u8g2_font_courR12_mr.png](fntpic/u8g2_font_courR12_mr.png)
-![fntpic/u8g2_font_courR12_mn.png](fntpic/u8g2_font_courR12_mn.png)
-
 ## courR14
 ![fntpic/u8g2_font_courR14_tf.png](fntpic/u8g2_font_courR14_tf.png)
 ![fntpic/u8g2_font_courR14_tr.png](fntpic/u8g2_font_courR14_tr.png)
 ![fntpic/u8g2_font_courR14_tn.png](fntpic/u8g2_font_courR14_tn.png)
-
-![fntpic/u8g2_font_courR14_mf.png](fntpic/u8g2_font_courR14_mf.png)
-![fntpic/u8g2_font_courR14_mr.png](fntpic/u8g2_font_courR14_mr.png)
-![fntpic/u8g2_font_courR14_mn.png](fntpic/u8g2_font_courR14_mn.png)
 
 ## courR18
 ![fntpic/u8g2_font_courR18_tf.png](fntpic/u8g2_font_courR18_tf.png)
 ![fntpic/u8g2_font_courR18_tr.png](fntpic/u8g2_font_courR18_tr.png)
 ![fntpic/u8g2_font_courR18_tn.png](fntpic/u8g2_font_courR18_tn.png)
 
-![fntpic/u8g2_font_courR18_mf.png](fntpic/u8g2_font_courR18_mf.png)
-![fntpic/u8g2_font_courR18_mr.png](fntpic/u8g2_font_courR18_mr.png)
-![fntpic/u8g2_font_courR18_mn.png](fntpic/u8g2_font_courR18_mn.png)
-
 ## courR24
 ![fntpic/u8g2_font_courR24_tf.png](fntpic/u8g2_font_courR24_tf.png)
 ![fntpic/u8g2_font_courR24_tr.png](fntpic/u8g2_font_courR24_tr.png)
 ![fntpic/u8g2_font_courR24_tn.png](fntpic/u8g2_font_courR24_tn.png)
-
-![fntpic/u8g2_font_courR24_mf.png](fntpic/u8g2_font_courR24_mf.png)
-![fntpic/u8g2_font_courR24_mr.png](fntpic/u8g2_font_courR24_mr.png)
-![fntpic/u8g2_font_courR24_mn.png](fntpic/u8g2_font_courR24_mn.png)
 
 ## helvB08
 ![fntpic/u8g2_font_helvB08_tf.png](fntpic/u8g2_font_helvB08_tf.png)
 ![fntpic/u8g2_font_helvB08_tr.png](fntpic/u8g2_font_helvB08_tr.png)
 ![fntpic/u8g2_font_helvB08_tn.png](fntpic/u8g2_font_helvB08_tn.png)
 
-![fntpic/u8g2_font_helvB08_hf.png](fntpic/u8g2_font_helvB08_hf.png)
-![fntpic/u8g2_font_helvB08_hr.png](fntpic/u8g2_font_helvB08_hr.png)
-![fntpic/u8g2_font_helvB08_hn.png](fntpic/u8g2_font_helvB08_hn.png)
-
 ## helvB10
 ![fntpic/u8g2_font_helvB10_tf.png](fntpic/u8g2_font_helvB10_tf.png)
 ![fntpic/u8g2_font_helvB10_tr.png](fntpic/u8g2_font_helvB10_tr.png)
 ![fntpic/u8g2_font_helvB10_tn.png](fntpic/u8g2_font_helvB10_tn.png)
-
-![fntpic/u8g2_font_helvB10_hf.png](fntpic/u8g2_font_helvB10_hf.png)
-![fntpic/u8g2_font_helvB10_hr.png](fntpic/u8g2_font_helvB10_hr.png)
-![fntpic/u8g2_font_helvB10_hn.png](fntpic/u8g2_font_helvB10_hn.png)
 
 ## helvB12
 ![fntpic/u8g2_font_helvB12_tf.png](fntpic/u8g2_font_helvB12_tf.png)
 ![fntpic/u8g2_font_helvB12_tr.png](fntpic/u8g2_font_helvB12_tr.png)
 ![fntpic/u8g2_font_helvB12_tn.png](fntpic/u8g2_font_helvB12_tn.png)
 
-![fntpic/u8g2_font_helvB12_hf.png](fntpic/u8g2_font_helvB12_hf.png)
-![fntpic/u8g2_font_helvB12_hr.png](fntpic/u8g2_font_helvB12_hr.png)
-![fntpic/u8g2_font_helvB12_hn.png](fntpic/u8g2_font_helvB12_hn.png)
-
 ## helvB14
 ![fntpic/u8g2_font_helvB14_tf.png](fntpic/u8g2_font_helvB14_tf.png)
 ![fntpic/u8g2_font_helvB14_tr.png](fntpic/u8g2_font_helvB14_tr.png)
 ![fntpic/u8g2_font_helvB14_tn.png](fntpic/u8g2_font_helvB14_tn.png)
-
-![fntpic/u8g2_font_helvB14_hf.png](fntpic/u8g2_font_helvB14_hf.png)
-![fntpic/u8g2_font_helvB14_hr.png](fntpic/u8g2_font_helvB14_hr.png)
-![fntpic/u8g2_font_helvB14_hn.png](fntpic/u8g2_font_helvB14_hn.png)
 
 ## helvB18
 ![fntpic/u8g2_font_helvB18_tf.png](fntpic/u8g2_font_helvB18_tf.png)
 ![fntpic/u8g2_font_helvB18_tr.png](fntpic/u8g2_font_helvB18_tr.png)
 ![fntpic/u8g2_font_helvB18_tn.png](fntpic/u8g2_font_helvB18_tn.png)
 
-![fntpic/u8g2_font_helvB18_hf.png](fntpic/u8g2_font_helvB18_hf.png)
-![fntpic/u8g2_font_helvB18_hr.png](fntpic/u8g2_font_helvB18_hr.png)
-![fntpic/u8g2_font_helvB18_hn.png](fntpic/u8g2_font_helvB18_hn.png)
-
 ## helvB24
 ![fntpic/u8g2_font_helvB24_tf.png](fntpic/u8g2_font_helvB24_tf.png)
 ![fntpic/u8g2_font_helvB24_tr.png](fntpic/u8g2_font_helvB24_tr.png)
 ![fntpic/u8g2_font_helvB24_tn.png](fntpic/u8g2_font_helvB24_tn.png)
-
-![fntpic/u8g2_font_helvB24_hf.png](fntpic/u8g2_font_helvB24_hf.png)
-![fntpic/u8g2_font_helvB24_hr.png](fntpic/u8g2_font_helvB24_hr.png)
-![fntpic/u8g2_font_helvB24_hn.png](fntpic/u8g2_font_helvB24_hn.png)
 
 ## helvR08
 ![fntpic/u8g2_font_helvR08_tf.png](fntpic/u8g2_font_helvR08_tf.png)
 ![fntpic/u8g2_font_helvR08_tr.png](fntpic/u8g2_font_helvR08_tr.png)
 ![fntpic/u8g2_font_helvR08_tn.png](fntpic/u8g2_font_helvR08_tn.png)
 
-![fntpic/u8g2_font_helvR08_hf.png](fntpic/u8g2_font_helvR08_hf.png)
-![fntpic/u8g2_font_helvR08_hr.png](fntpic/u8g2_font_helvR08_hr.png)
-![fntpic/u8g2_font_helvR08_hn.png](fntpic/u8g2_font_helvR08_hn.png)
-
 ## helvR10
 ![fntpic/u8g2_font_helvR10_tf.png](fntpic/u8g2_font_helvR10_tf.png)
 ![fntpic/u8g2_font_helvR10_tr.png](fntpic/u8g2_font_helvR10_tr.png)
 ![fntpic/u8g2_font_helvR10_tn.png](fntpic/u8g2_font_helvR10_tn.png)
-
-![fntpic/u8g2_font_helvR10_hf.png](fntpic/u8g2_font_helvR10_hf.png)
-![fntpic/u8g2_font_helvR10_hr.png](fntpic/u8g2_font_helvR10_hr.png)
-![fntpic/u8g2_font_helvR10_hn.png](fntpic/u8g2_font_helvR10_hn.png)
 
 ## helvR12
 ![fntpic/u8g2_font_helvR12_tf.png](fntpic/u8g2_font_helvR12_tf.png)
 ![fntpic/u8g2_font_helvR12_tr.png](fntpic/u8g2_font_helvR12_tr.png)
 ![fntpic/u8g2_font_helvR12_tn.png](fntpic/u8g2_font_helvR12_tn.png)
 
-![fntpic/u8g2_font_helvR12_hf.png](fntpic/u8g2_font_helvR12_hf.png)
-![fntpic/u8g2_font_helvR12_hr.png](fntpic/u8g2_font_helvR12_hr.png)
-![fntpic/u8g2_font_helvR12_hn.png](fntpic/u8g2_font_helvR12_hn.png)
-
 ## helvR14
 ![fntpic/u8g2_font_helvR14_tf.png](fntpic/u8g2_font_helvR14_tf.png)
 ![fntpic/u8g2_font_helvR14_tr.png](fntpic/u8g2_font_helvR14_tr.png)
 ![fntpic/u8g2_font_helvR14_tn.png](fntpic/u8g2_font_helvR14_tn.png)
-
-![fntpic/u8g2_font_helvR14_hf.png](fntpic/u8g2_font_helvR14_hf.png)
-![fntpic/u8g2_font_helvR14_hr.png](fntpic/u8g2_font_helvR14_hr.png)
-![fntpic/u8g2_font_helvR14_hn.png](fntpic/u8g2_font_helvR14_hn.png)
 
 ## helvR18
 ![fntpic/u8g2_font_helvR18_tf.png](fntpic/u8g2_font_helvR18_tf.png)
 ![fntpic/u8g2_font_helvR18_tr.png](fntpic/u8g2_font_helvR18_tr.png)
 ![fntpic/u8g2_font_helvR18_tn.png](fntpic/u8g2_font_helvR18_tn.png)
 
-![fntpic/u8g2_font_helvR18_hf.png](fntpic/u8g2_font_helvR18_hf.png)
-![fntpic/u8g2_font_helvR18_hr.png](fntpic/u8g2_font_helvR18_hr.png)
-![fntpic/u8g2_font_helvR18_hn.png](fntpic/u8g2_font_helvR18_hn.png)
-
 ## helvR24
 ![fntpic/u8g2_font_helvR24_tf.png](fntpic/u8g2_font_helvR24_tf.png)
 ![fntpic/u8g2_font_helvR24_tr.png](fntpic/u8g2_font_helvR24_tr.png)
 ![fntpic/u8g2_font_helvR24_tn.png](fntpic/u8g2_font_helvR24_tn.png)
 
-![fntpic/u8g2_font_helvR24_hf.png](fntpic/u8g2_font_helvR24_hf.png)
-![fntpic/u8g2_font_helvR24_hr.png](fntpic/u8g2_font_helvR24_hr.png)
-![fntpic/u8g2_font_helvR24_hn.png](fntpic/u8g2_font_helvR24_hn.png)
+## ncenB08
+![fntpic/u8g2_font_ncenB08_tf.png](fntpic/u8g2_font_ncenB08_tf.png)
+![fntpic/u8g2_font_ncenB08_tr.png](fntpic/u8g2_font_ncenB08_tr.png)
+![fntpic/u8g2_font_ncenB08_tn.png](fntpic/u8g2_font_ncenB08_tn.png)
+
+## ncenB10
+![fntpic/u8g2_font_ncenB10_tf.png](fntpic/u8g2_font_ncenB10_tf.png)
+![fntpic/u8g2_font_ncenB10_tr.png](fntpic/u8g2_font_ncenB10_tr.png)
+![fntpic/u8g2_font_ncenB10_tn.png](fntpic/u8g2_font_ncenB10_tn.png)
+
+## ncenB12
+![fntpic/u8g2_font_ncenB12_tf.png](fntpic/u8g2_font_ncenB12_tf.png)
+![fntpic/u8g2_font_ncenB12_tr.png](fntpic/u8g2_font_ncenB12_tr.png)
+![fntpic/u8g2_font_ncenB12_tn.png](fntpic/u8g2_font_ncenB12_tn.png)
+
+## ncenB14
+![fntpic/u8g2_font_ncenB14_tf.png](fntpic/u8g2_font_ncenB14_tf.png)
+![fntpic/u8g2_font_ncenB14_tr.png](fntpic/u8g2_font_ncenB14_tr.png)
+![fntpic/u8g2_font_ncenB14_tn.png](fntpic/u8g2_font_ncenB14_tn.png)
+
+## ncenB18
+![fntpic/u8g2_font_ncenB18_tf.png](fntpic/u8g2_font_ncenB18_tf.png)
+![fntpic/u8g2_font_ncenB18_tr.png](fntpic/u8g2_font_ncenB18_tr.png)
+![fntpic/u8g2_font_ncenB18_tn.png](fntpic/u8g2_font_ncenB18_tn.png)
+
+## ncenB24
+![fntpic/u8g2_font_ncenB24_tf.png](fntpic/u8g2_font_ncenB24_tf.png)
+![fntpic/u8g2_font_ncenB24_tr.png](fntpic/u8g2_font_ncenB24_tr.png)
+![fntpic/u8g2_font_ncenB24_tn.png](fntpic/u8g2_font_ncenB24_tn.png)
+
+## ncenR08
+![fntpic/u8g2_font_ncenR08_tf.png](fntpic/u8g2_font_ncenR08_tf.png)
+![fntpic/u8g2_font_ncenR08_tr.png](fntpic/u8g2_font_ncenR08_tr.png)
+![fntpic/u8g2_font_ncenR08_tn.png](fntpic/u8g2_font_ncenR08_tn.png)
+
+## ncenR10
+![fntpic/u8g2_font_ncenR10_tf.png](fntpic/u8g2_font_ncenR10_tf.png)
+![fntpic/u8g2_font_ncenR10_tr.png](fntpic/u8g2_font_ncenR10_tr.png)
+![fntpic/u8g2_font_ncenR10_tn.png](fntpic/u8g2_font_ncenR10_tn.png)
+
+## ncenR12
+![fntpic/u8g2_font_ncenR12_tf.png](fntpic/u8g2_font_ncenR12_tf.png)
+![fntpic/u8g2_font_ncenR12_tr.png](fntpic/u8g2_font_ncenR12_tr.png)
+![fntpic/u8g2_font_ncenR12_tn.png](fntpic/u8g2_font_ncenR12_tn.png)
+
+## ncenR14
+![fntpic/u8g2_font_ncenR14_tf.png](fntpic/u8g2_font_ncenR14_tf.png)
+![fntpic/u8g2_font_ncenR14_tr.png](fntpic/u8g2_font_ncenR14_tr.png)
+![fntpic/u8g2_font_ncenR14_tn.png](fntpic/u8g2_font_ncenR14_tn.png)
+
+## ncenR18
+![fntpic/u8g2_font_ncenR18_tf.png](fntpic/u8g2_font_ncenR18_tf.png)
+![fntpic/u8g2_font_ncenR18_tr.png](fntpic/u8g2_font_ncenR18_tr.png)
+![fntpic/u8g2_font_ncenR18_tn.png](fntpic/u8g2_font_ncenR18_tn.png)
+
+## ncenR24
+![fntpic/u8g2_font_ncenR24_tf.png](fntpic/u8g2_font_ncenR24_tf.png)
+![fntpic/u8g2_font_ncenR24_tr.png](fntpic/u8g2_font_ncenR24_tr.png)
+![fntpic/u8g2_font_ncenR24_tn.png](fntpic/u8g2_font_ncenR24_tn.png)
+
+## timB08
+![fntpic/u8g2_font_timB08_tf.png](fntpic/u8g2_font_timB08_tf.png)
+![fntpic/u8g2_font_timB08_tr.png](fntpic/u8g2_font_timB08_tr.png)
+![fntpic/u8g2_font_timB08_tn.png](fntpic/u8g2_font_timB08_tn.png)
+
+## timB10
+![fntpic/u8g2_font_timB10_tf.png](fntpic/u8g2_font_timB10_tf.png)
+![fntpic/u8g2_font_timB10_tr.png](fntpic/u8g2_font_timB10_tr.png)
+![fntpic/u8g2_font_timB10_tn.png](fntpic/u8g2_font_timB10_tn.png)
+
+## timB12
+![fntpic/u8g2_font_timB12_tf.png](fntpic/u8g2_font_timB12_tf.png)
+![fntpic/u8g2_font_timB12_tr.png](fntpic/u8g2_font_timB12_tr.png)
+![fntpic/u8g2_font_timB12_tn.png](fntpic/u8g2_font_timB12_tn.png)
+
+## timB14
+![fntpic/u8g2_font_timB14_tf.png](fntpic/u8g2_font_timB14_tf.png)
+![fntpic/u8g2_font_timB14_tr.png](fntpic/u8g2_font_timB14_tr.png)
+![fntpic/u8g2_font_timB14_tn.png](fntpic/u8g2_font_timB14_tn.png)
+
+## timB18
+![fntpic/u8g2_font_timB18_tf.png](fntpic/u8g2_font_timB18_tf.png)
+![fntpic/u8g2_font_timB18_tr.png](fntpic/u8g2_font_timB18_tr.png)
+![fntpic/u8g2_font_timB18_tn.png](fntpic/u8g2_font_timB18_tn.png)
+
+## timB24
+![fntpic/u8g2_font_timB24_tf.png](fntpic/u8g2_font_timB24_tf.png)
+![fntpic/u8g2_font_timB24_tr.png](fntpic/u8g2_font_timB24_tr.png)
+![fntpic/u8g2_font_timB24_tn.png](fntpic/u8g2_font_timB24_tn.png)
+
+## timR08
+![fntpic/u8g2_font_timR08_tf.png](fntpic/u8g2_font_timR08_tf.png)
+![fntpic/u8g2_font_timR08_tr.png](fntpic/u8g2_font_timR08_tr.png)
+![fntpic/u8g2_font_timR08_tn.png](fntpic/u8g2_font_timR08_tn.png)
+
+## timR10
+![fntpic/u8g2_font_timR10_tf.png](fntpic/u8g2_font_timR10_tf.png)
+![fntpic/u8g2_font_timR10_tr.png](fntpic/u8g2_font_timR10_tr.png)
+![fntpic/u8g2_font_timR10_tn.png](fntpic/u8g2_font_timR10_tn.png)
+
+## timR12
+![fntpic/u8g2_font_timR12_tf.png](fntpic/u8g2_font_timR12_tf.png)
+![fntpic/u8g2_font_timR12_tr.png](fntpic/u8g2_font_timR12_tr.png)
+![fntpic/u8g2_font_timR12_tn.png](fntpic/u8g2_font_timR12_tn.png)
+
+## timR14
+![fntpic/u8g2_font_timR14_tf.png](fntpic/u8g2_font_timR14_tf.png)
+![fntpic/u8g2_font_timR14_tr.png](fntpic/u8g2_font_timR14_tr.png)
+![fntpic/u8g2_font_timR14_tn.png](fntpic/u8g2_font_timR14_tn.png)
+
+## timR18
+![fntpic/u8g2_font_timR18_tf.png](fntpic/u8g2_font_timR18_tf.png)
+![fntpic/u8g2_font_timR18_tr.png](fntpic/u8g2_font_timR18_tr.png)
+![fntpic/u8g2_font_timR18_tn.png](fntpic/u8g2_font_timR18_tn.png)
+
+## timR24
+![fntpic/u8g2_font_timR24_tf.png](fntpic/u8g2_font_timR24_tf.png)
+![fntpic/u8g2_font_timR24_tr.png](fntpic/u8g2_font_timR24_tr.png)
+![fntpic/u8g2_font_timR24_tn.png](fntpic/u8g2_font_timR24_tn.png)

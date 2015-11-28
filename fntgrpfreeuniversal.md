@@ -1,0 +1,104 @@
+# Reference
+
+** FreeUniversal **
+
+Download location at openfontlibrary.org: http://openfontlibrary.org/font/freeuniversal
+
+# Copyright
+
+License: [OFL (SIL Open Font License)](http://scripts.sil.org/OFL)
+
+Font Copyright Statement: FreeUniveral (c) Stephen Wilson 2009    Original Font Sil-Sophia  Copyright (c) SIL International, 1994-2008.
+
+# Manual Updates
+
+`u8g_font_fub25n`: Numbers fixed by DooMMasteR (Arduino Forum)
+
+# Font Details
+
+
+## fub11
+![fntpic/u8g2_font_fub11_tf.png](fntpic/u8g2_font_fub11_tf.png)
+![fntpic/u8g2_font_fub11_tr.png](fntpic/u8g2_font_fub11_tr.png)
+![fntpic/u8g2_font_fub11_tn.png](fntpic/u8g2_font_fub11_tn.png)
+
+## fub14
+![fntpic/u8g2_font_fub14_tf.png](fntpic/u8g2_font_fub14_tf.png)
+![fntpic/u8g2_font_fub14_tr.png](fntpic/u8g2_font_fub14_tr.png)
+![fntpic/u8g2_font_fub14_tn.png](fntpic/u8g2_font_fub14_tn.png)
+
+## fub17
+![fntpic/u8g2_font_fub17_tf.png](fntpic/u8g2_font_fub17_tf.png)
+![fntpic/u8g2_font_fub17_tr.png](fntpic/u8g2_font_fub17_tr.png)
+![fntpic/u8g2_font_fub17_tn.png](fntpic/u8g2_font_fub17_tn.png)
+
+## fub20
+![fntpic/u8g2_font_fub20_tf.png](fntpic/u8g2_font_fub20_tf.png)
+![fntpic/u8g2_font_fub20_tr.png](fntpic/u8g2_font_fub20_tr.png)
+![fntpic/u8g2_font_fub20_tn.png](fntpic/u8g2_font_fub20_tn.png)
+
+## fub25
+![fntpic/u8g2_font_fub25_tf.png](fntpic/u8g2_font_fub25_tf.png)
+![fntpic/u8g2_font_fub25_tr.png](fntpic/u8g2_font_fub25_tr.png)
+![fntpic/u8g2_font_fub25_tn.png](fntpic/u8g2_font_fub25_tn.png)
+
+## fub30
+![fntpic/u8g2_font_fub30_tf.png](fntpic/u8g2_font_fub30_tf.png)
+![fntpic/u8g2_font_fub30_tr.png](fntpic/u8g2_font_fub30_tr.png)
+![fntpic/u8g2_font_fub30_tn.png](fntpic/u8g2_font_fub30_tn.png)
+
+## fub35
+![fntpic/u8g2_font_fub35_tf.png](fntpic/u8g2_font_fub35_tf.png)
+![fntpic/u8g2_font_fub35_tr.png](fntpic/u8g2_font_fub35_tr.png)
+![fntpic/u8g2_font_fub35_tn.png](fntpic/u8g2_font_fub35_tn.png)
+
+## fub42
+![fntpic/u8g2_font_fub42_tf.png](fntpic/u8g2_font_fub42_tf.png)
+![fntpic/u8g2_font_fub42_tr.png](fntpic/u8g2_font_fub42_tr.png)
+![fntpic/u8g2_font_fub42_tn.png](fntpic/u8g2_font_fub42_tn.png)
+
+## fub49
+![fntpic/u8g2_font_fub49_tn.png](fntpic/u8g2_font_fub49_tn.png)
+
+## fur11
+![fntpic/u8g2_font_fur11_tf.png](fntpic/u8g2_font_fur11_tf.png)
+![fntpic/u8g2_font_fur11_tr.png](fntpic/u8g2_font_fur11_tr.png)
+![fntpic/u8g2_font_fur11_tn.png](fntpic/u8g2_font_fur11_tn.png)
+
+## fur14
+![fntpic/u8g2_font_fur14_tf.png](fntpic/u8g2_font_fur14_tf.png)
+![fntpic/u8g2_font_fur14_tr.png](fntpic/u8g2_font_fur14_tr.png)
+![fntpic/u8g2_font_fur14_tn.png](fntpic/u8g2_font_fur14_tn.png)
+
+## fur17
+![fntpic/u8g2_font_fur17_tf.png](fntpic/u8g2_font_fur17_tf.png)
+![fntpic/u8g2_font_fur17_tr.png](fntpic/u8g2_font_fur17_tr.png)
+![fntpic/u8g2_font_fur17_tn.png](fntpic/u8g2_font_fur17_tn.png)
+
+## fur20
+![fntpic/u8g2_font_fur20_tf.png](fntpic/u8g2_font_fur20_tf.png)
+![fntpic/u8g2_font_fur20_tr.png](fntpic/u8g2_font_fur20_tr.png)
+![fntpic/u8g2_font_fur20_tn.png](fntpic/u8g2_font_fur20_tn.png)
+
+## fur25
+![fntpic/u8g2_font_fur25_tf.png](fntpic/u8g2_font_fur25_tf.png)
+![fntpic/u8g2_font_fur25_tr.png](fntpic/u8g2_font_fur25_tr.png)
+![fntpic/u8g2_font_fur25_tn.png](fntpic/u8g2_font_fur25_tn.png)
+
+## fur30
+![fntpic/u8g2_font_fur30_tf.png](fntpic/u8g2_font_fur30_tf.png)
+![fntpic/u8g2_font_fur30_tr.png](fntpic/u8g2_font_fur30_tr.png)
+![fntpic/u8g2_font_fur30_tn.png](fntpic/u8g2_font_fur30_tn.png)
+
+## fur35
+![fntpic/u8g2_font_fur35_tf.png](fntpic/u8g2_font_fur35_tf.png)
+![fntpic/u8g2_font_fur35_tr.png](fntpic/u8g2_font_fur35_tr.png)
+![fntpic/u8g2_font_fur35_tn.png](fntpic/u8g2_font_fur35_tn.png)
+
+## fur42
+![fntpic/u8g2_font_fur42_tf.png](fntpic/u8g2_font_fur42_tf.png)
+![fntpic/u8g2_font_fur42_tr.png](fntpic/u8g2_font_fur42_tr.png)
+![fntpic/u8g2_font_fur42_tn.png](fntpic/u8g2_font_fur42_tn.png)
+
+## fur49
+![fntpic/u8g2_font_fur49_tn.png](fntpic/u8g2_font_fur49_tn.png)

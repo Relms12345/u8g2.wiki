@@ -132,3 +132,41 @@ under a Creative Commons Attribution Share Alike license
 ![fntpic/u8x8_font_amstrad_cpc_r.png](fntpic/u8x8_font_amstrad_cpc_r.png)
 ![fntpic/u8x8_font_amstrad_cpc_n.png](fntpic/u8x8_font_amstrad_cpc_n.png)
 ![fntpic/u8x8_font_amstrad_cpc_u.png](fntpic/u8x8_font_amstrad_cpc_u.png)
+
+## baby
+![fntpic/u8g2_font_baby_tf.png](fntpic/u8g2_font_baby_tf.png)
+![fntpic/u8g2_font_baby_tr.png](fntpic/u8g2_font_baby_tr.png)
+![fntpic/u8g2_font_baby_tn.png](fntpic/u8g2_font_baby_tn.png)
+
+## blipfest_07
+![fntpic/u8g2_font_blipfest_07_tr.png](fntpic/u8g2_font_blipfest_07_tr.png)
+![fntpic/u8g2_font_blipfest_07_tn.png](fntpic/u8g2_font_blipfest_07_tn.png)
+
+## chikita
+![fntpic/u8g2_font_chikita_tf.png](fntpic/u8g2_font_chikita_tf.png)
+![fntpic/u8g2_font_chikita_tr.png](fntpic/u8g2_font_chikita_tr.png)
+![fntpic/u8g2_font_chikita_tn.png](fntpic/u8g2_font_chikita_tn.png)
+
+## lucasfont_alternate
+![fntpic/u8g2_font_lucasfont_alternate_tf.png](fntpic/u8g2_font_lucasfont_alternate_tf.png)
+![fntpic/u8g2_font_lucasfont_alternate_tr.png](fntpic/u8g2_font_lucasfont_alternate_tr.png)
+![fntpic/u8g2_font_lucasfont_alternate_tn.png](fntpic/u8g2_font_lucasfont_alternate_tn.png)
+
+## p01type
+![fntpic/u8g2_font_p01type_tf.png](fntpic/u8g2_font_p01type_tf.png)
+![fntpic/u8g2_font_p01type_tr.png](fntpic/u8g2_font_p01type_tr.png)
+![fntpic/u8g2_font_p01type_tn.png](fntpic/u8g2_font_p01type_tn.png)
+
+## pixelle_micro
+![fntpic/u8g2_font_pixelle_micro_tr.png](fntpic/u8g2_font_pixelle_micro_tr.png)
+![fntpic/u8g2_font_pixelle_micro_tn.png](fntpic/u8g2_font_pixelle_micro_tn.png)
+
+## robot_de_niro
+![fntpic/u8g2_font_robot_de_niro_tf.png](fntpic/u8g2_font_robot_de_niro_tf.png)
+![fntpic/u8g2_font_robot_de_niro_tr.png](fntpic/u8g2_font_robot_de_niro_tr.png)
+![fntpic/u8g2_font_robot_de_niro_tn.png](fntpic/u8g2_font_robot_de_niro_tn.png)
+
+## trixel_square
+![fntpic/u8g2_font_trixel_square_tf.png](fntpic/u8g2_font_trixel_square_tf.png)
+![fntpic/u8g2_font_trixel_square_tr.png](fntpic/u8g2_font_trixel_square_tr.png)
+![fntpic/u8g2_font_trixel_square_tn.png](fntpic/u8g2_font_trixel_square_tn.png)
