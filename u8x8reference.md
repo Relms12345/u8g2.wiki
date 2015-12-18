@@ -6,9 +6,9 @@ void U8X8::begin(void)
   * **Description:** Simplified setup procedure for the Arduino enviornment.
 This function will reset, configure, clear and disable power save mode of
 the display. `begin` will call  
-  1. [initDisplay](u8x8reference#initDisplay)
-  2. [clearScreen](u8x8reference#clearScreen)
-  3. [setPowerSave](u8x8reference#setPowerSave)
+1. [initDisplay](u8x8reference#initDisplay)
+2. [clearScreen](u8x8reference#clearScreen)
+3. [setPowerSave](u8x8reference#setPowerSave)
   * **Arguments:** -
   * **Returns:** -
   * **See also:** [initDisplay](u8x8reference#initDisplay) [setPowerSave](u8x8reference#setPowerSave) [clearScreen](u8x8reference#clearScreen)
