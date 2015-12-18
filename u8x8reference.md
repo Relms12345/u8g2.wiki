@@ -13,6 +13,17 @@ the display. `begin` will call
   * **Returns:** -
   * **See also:** [initDisplay](u8x8reference#initDisplay) [setPowerSave](u8x8reference#setPowerSave) [clearScreen](u8x8reference#clearScreen)
   * **Example:**
+```
+void setup(void) {
+  u8x8.begin();
+}
+
+void loop(void) {
+  u8x8.setFont(u8x8_font_chroma48medium8_r);
+  u8x8.drawString(0,0,"Hello World!");
+  delay(1000);
+}
+```
 
 
 ## drawString
