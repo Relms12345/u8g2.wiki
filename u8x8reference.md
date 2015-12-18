@@ -1,3 +1,20 @@
+## begin
+  * **C++ Prototype:**
+```
+void U8X8::begin(void)    
+```
+  * **Description:** Simplified setup procedure for the Arduino enviornment.
+This function will reset, configure, clear and disable power save mode of
+the display. `begin` will call  
+  1 [initDisplay](u8x8reference#initDisplay)
+  2 [clearScreen](u8x8reference#clearScreen)
+  3 [setPowerSave](u8x8reference#setPowerSave)
+  * **Arguments:** -
+  * **Returns:** -
+  * **See also:** [initDisplay](u8x8reference#initDisplay) [setPowerSave](u8x8reference#setPowerSave) [clearScreen](u8x8reference#clearScreen)
+  * **Example:**
+
+
 ## drawString
   * **C++ Prototype:**
 ```
@@ -35,7 +52,8 @@ uint8_t u8x8_InitDisplay(u8x8_t *u8x8, uint8_t x, uint8_t y, const char *s);
 before any other procedures draw something on the display. This procedure leaves 
 the display in a power save mode. In order to see something on the screen, 
 disable power save mode first ([setPowerSave](u8x8reference#setPowerSave)).
-This procedure is called by the [begin](u8x8reference#begin) procedure.
+This procedure is called by the [begin](u8x8reference#begin) procedure. Either
+[begin](u8x8reference#begin) or `initDisplay` must be called initially.
   * **Arguments:**
     * `u8x8`: A pointer to the u8x8 structure.
   * **Returns:** -
