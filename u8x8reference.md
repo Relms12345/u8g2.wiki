@@ -1,15 +1,15 @@
 ## drawString
   * **C++ Prototype:**
 ```
-void U8x8::drawString(uint8_t x, uint8_t y, const char *s)    
+void U8X8::drawString(uint8_t x, uint8_t y, const char *s)    
 ```
   * **C Prototype:**
 ```
 uint8_t u8x8_DrawString(u8x8_t *u8x8, uint8_t x, uint8_t y, const char *s);
 ```
-
-  * **Description:** Draw string. The first character is placed in column `x` and row `y`. current color from index 0.
+  * **Description:** Draw a string. The first character is placed in column `x` and row `y`.
   * **Arguments:**
+    * `u8x8`: A pointer to the u8x8 structure.
     * `x`, `y`: Position of the first character.
     * `s`:  Text.
   * **Returns:** -
@@ -22,3 +22,22 @@ u8x8.drawString(0, 0, "Hello World");
 
 
 
+## initDisplay
+  * **C++ Prototype:**
+```
+void U8X8::initDisplay(void)    
+```
+  * **C Prototype:**
+```
+uint8_t u8x8_InitDisplay(u8x8_t *u8x8, uint8_t x, uint8_t y, const char *s);
+```
+  * **Description:** Reset and configure the display. This procedure must be called
+before any other procedures draw something on the display. This procedure leaves 
+the display in a power save mode. In order to see something on the screen, 
+disable power save mode first ([setPowerSave](u8x8reference#setPowerSave)).
+This procedure is called by the [begin](u8x8reference#begin) procedure.
+  * **Arguments:**
+    * `u8x8`: A pointer to the u8x8 structure.
+  * **Returns:** -
+  * **See also:** [setPowerSave](u8x8reference#setPowerSave) [begin](u8x8reference#begin) 
+  * **Example:**
