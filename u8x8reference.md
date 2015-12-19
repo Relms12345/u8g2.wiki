@@ -103,7 +103,7 @@ u8x8.drawString(0, 0, "Hello World");
 u8x8.setFont(u8x8_font_amstrad_cpc_f);
 u8x8.drawString(2, 2, "Umlaut \xe4\xf6\xfc");  
 ```
-![ref/u8x8_hello_world.png](ref/u8x8_hello_world.png)
+![ref/u8x8_umlaut.png](ref/u8x8_umlaut.png)
 
 
 ## initDisplay
