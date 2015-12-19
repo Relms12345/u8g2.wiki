@@ -90,18 +90,18 @@ This procedure is called by the [begin](u8x8reference#begin) procedure. Either
 ## setPowerSave
   * **C++ Prototype:**
 ```
-void U8X8::setPowerSave(void)
+void U8X8::setPowerSave(uint8_t is_enable)
 ```
   * **C Prototype:**
 ```
 uint8_t u8x8_SetPowerSafe(u8x8_t *u8x8, uint8_t is_enable);
 ```
-  * **Description:** Activates (`enable = 1`) or disables (`enable = 0`) the power save mode
+  * **Description:** Activates (`is_enable = 1`) or disables (`is_enable = 0`) the power save mode
 of the display. With activated power save mode, nothing will be seen on the display.
 The content of the RAM of the display is not changed. 
 This procedure is also called from [begin](u8x8reference#begin).
   * **Arguments:**
     * `u8x8`: A pointer to the u8x8 structure.
-    * `enable`: Enable (1) or disable (0) power save mode for the display.
+    * `is_enable`: Enable (1) or disable (0) power save mode for the display.
   * **Returns:** -
   * **See also:** [begin](u8x8reference#begin) 
