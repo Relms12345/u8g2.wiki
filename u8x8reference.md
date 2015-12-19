@@ -26,6 +26,16 @@ void loop(void) {
 ```
 ![ref/u8x8_hello_world.png](ref/u8x8_hello_world.png)
 
+## clear
+  * **C++ Prototype:**
+```
+void U8X8::clear(void)
+```
+  * **Description:** Clears all pixel on the screen and puts the cursor for the [print](u8x8reference#print) function into the upper left corner. 
+  * **Arguments:**
+  * **Returns:** -
+  * **See also:** [print](u8x8reference#print) [home](u8x8reference#home) [clearScreen](u8x8reference#clearScreen)
+
 ## clearScreen
   * **C++ Prototype:**
 ```
@@ -40,7 +50,7 @@ also called from [begin](u8x8reference#begin).
   * **Arguments:**
     * `u8x8`: A pointer to the u8x8 structure.
   * **Returns:** -
-  * **See also:** [begin](u8x8reference#begin) 
+  * **See also:** [begin](u8x8reference#begin) [clear](u8x8reference#clear)
 
 ## drawGlyph
   * **C++ Prototype:**
@@ -189,7 +199,15 @@ void U8X8::getU8x8(void)
   * **See also:** 
   * **Example:**
 
-
+## home
+  * **C++ Prototype:**
+```
+void U8X8::home(void)
+```
+  * **Description:** Puts the cursor for the [print](u8x8reference#print) function into the upper left corner. 
+  * **Arguments:**
+  * **Returns:** -
+  * **See also:** [print](u8x8reference#print) [clear](u8x8reference#clearScreen)
 
 ## initDisplay
   * **C++ Prototype:**
@@ -213,6 +231,18 @@ This procedure is called by the [begin](u8x8reference#begin) procedure. Either
   * **Example:**
 
 
+## print
+  * **C++ Prototype:**
+```
+void U8X8::print(...)
+```
+  * **Description:** This is the Arduino print() function. See the description on the Arduino Web Page [here](https://www.arduino.cc/en/Reference/LiquidCrystalPrint) and [here](https://www.arduino.cc/en/Serial/Print). 
+This procedure will write the text to the current cursor position. The cursor position is set by [home](u8x8reference#home), [clear](u8x8reference#clear) and [setCursor](u8x8reference#setcursor).
+Note: UTF-8 will not work with print().
+  * **Arguments:** See link.
+  * **Returns:** -
+  * **See also:** [print](u8x8reference#print) [home](u8x8reference#home) [clear](u8x8reference#clear) [setCursor](u8x8reference#setcursor)
+
 ## setContrast
   * **C++ Prototype:**
 ```
@@ -227,6 +257,19 @@ Range for 'value': 0 (no contrast) to 255 (maximum contrast or brightness).
   * **Arguments:**
     * `u8x8`: A pointer to the u8x8 structure.
     * `value`: Contrast or brightness from 0 to 255.
+  * **Returns:** -
+  * **See also:** -
+
+
+## setContrast
+  * **C++ Prototype:**
+```
+void U8X8::setCursor(uint8_t x, uint8_t y)
+```
+  * **Description:** Define the cursor for the [print](u8x8reference#print) function. Any output of the [print](u8x8reference#print) 
+function will start at this position.
+  * **Arguments:**
+    * `x`, `y`: Column/row position for the cursor of the [print](u8x8reference#print) function.
   * **Returns:** -
   * **See also:** -
 
