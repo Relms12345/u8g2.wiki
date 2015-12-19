@@ -132,7 +132,7 @@ void U8X8::setContrast(uint8_t value)
 uint8_t u8x8_SetContrast(u8x8_t *u8x8, uint8_t value);
 ```
   * **Description:** Set the contrast or brightness for the display (if supported).
-The range for 'value' is always 0 (no contrast) to 255 (maximum contrast or brightness).
+The range for 'value': 0 (no contrast) to 255 (maximum contrast or brightness).
   * **Arguments:**
     * `u8x8`: A pointer to the u8x8 structure.
     * `value`: Contrast or brightness from 0 to 255.
