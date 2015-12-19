@@ -122,6 +122,42 @@ This procedure is called by the [begin](u8x8reference#begin) procedure. Either
   * **Example:**
 
 
+## setContrast
+  * **C++ Prototype:**
+```
+void U8X8::setContrast(uint8_t value)
+```
+  * **C Prototype:**
+```
+uint8_t u8x8_SetContrast(u8x8_t *u8x8, uint8_t value);
+```
+  * **Description:** Set the contrast or brightness for the display (if supported).
+The range for 'value' is always 0 (no contrast) to 255 (maximum contrast or brightness).
+  * **Arguments:**
+    * `u8x8`: A pointer to the u8x8 structure.
+    * `value`: Contrast or brightness from 0 to 255.
+  * **Returns:** -
+  * **See also:** -
+
+
+## setFlipMode
+  * **C++ Prototype:**
+```
+void U8X8::setFlipMode(uint8_t is_enable)
+```
+  * **C Prototype:**
+```
+uint8_t u8x8_SetFlipMode(u8x8_t *u8x8, uint8_t is_enable);
+```
+  * **Description:** Some displays support a 180 degree rotation of the internal frame buffer.
+This hardware feature can be controlled with this procedure.
+  * **Arguments:**
+    * `u8x8`: A pointer to the u8x8 structure.
+    * `is_enable`: Enable (1) or disable (0) 180 degree rotation of the display content
+  * **Returns:** -
+  * **See also:** -
+
+
 ## setPowerSave
   * **C++ Prototype:**
 ```
