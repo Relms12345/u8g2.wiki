@@ -139,7 +139,7 @@ drawing a string on the display.
   * **Example:**
 ```
 u8x8.setFont(u8x8_font_amstrad_cpc_f);
-u8x8.drawUTF8(2, 2, "Umlaut \xe4\xf6\xfc");  
+u8x8.drawUTF8(2, 2, "Umlaut äöü");  
 ```
 ![ref/u8x8_umlaut.png](ref/u8x8_umlaut.png)
 
