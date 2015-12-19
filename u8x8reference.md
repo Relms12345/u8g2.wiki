@@ -92,7 +92,7 @@ To draw a character with a code greater than 127, use the C/C++ escape sequence 
     * `x`, `y`: Column/row position of the first character.
     * `s`:  Text.
   * **Returns:** -
-  * **See also:** [setFont](u8x8reference#setFont) 
+  * **See also:** [setFont](u8x8reference#setFont) [setDrawUTF8](u8x8reference#setDrawUTF8)
   * **Example:**
 ```
 u8x8.setFont(u8x8_font_amstrad_cpc_r);
@@ -167,6 +167,23 @@ This hardware feature can be controlled with this procedure.
     * `is_enable`: Enable (1) or disable (0) 180 degree rotation of the display content
   * **Returns:** -
   * **See also:** -
+
+## setFont
+  * **C++ Prototype:**
+```
+void U8X8::setFont(const uint8_t *font_8x8)
+```
+  * **C Prototype:**
+```
+uint8_t u8x8_SetFont(u8x8_t *u8x8, const uint8_t *font_8x8);
+```
+  * **Description:** Define a u8x8 font for the glyph and string drawing functions.
+Note: u8g2 font can NOT be used. Available fonts are listed here [here](fntlist8x8).
+  * **Arguments:**
+    * `u8x8`: A pointer to the u8x8 structure.
+    * `font_8x8`: Point to a u8x8 font. A list of available fonts is [here](fntlist8x8).
+  * **Returns:** -
+  * **See also:** [setDrawUTF8](u8x8reference#setDrawUTF8) [setDrawString](u8x8reference#setDrawString) [setDrawGlyph](u8x8reference#setDrawGlyph) [List of u8x8 fonts](fntlist8x8)
 
 ## setInverseFont
   * **C++ Prototype:**
