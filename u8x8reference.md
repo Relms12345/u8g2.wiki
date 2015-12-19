@@ -181,7 +181,7 @@ uint8_t u8x8_SetFont(u8x8_t *u8x8, const uint8_t *font_8x8);
 Note: u8g2 font can NOT be used. Available fonts are listed here [here](fntlist8x8).
 The last character of the font name denotes the character set in the font:
 
-| font name  | Description |
+| Font Name  | Description |
 |-------------|-----------|
 | xxx_f | All 256 glyphs are included in the font |
 | xxx_r | Characters from 0 to 127 are included (if available) |
