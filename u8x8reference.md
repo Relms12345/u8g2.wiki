@@ -92,7 +92,7 @@ To draw a character with a code greater than 127, use the C/C++ escape sequence 
     * `x`, `y`: Column/row position of the first character.
     * `s`:  Text.
   * **Returns:** -
-  * **See also:** [setFont](u8x8reference#setFont) [setDrawUTF8](u8x8reference#setDrawUTF8)
+  * **See also:** [setFont](u8x8reference#setFont) [drawUTF8](u8x8reference#drawUTF8)
   * **Example:**
 ```
 u8x8.setFont(u8x8_font_amstrad_cpc_r);
