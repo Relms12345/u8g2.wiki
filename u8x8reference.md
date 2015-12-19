@@ -24,7 +24,23 @@ void loop(void) {
   delay(1000);
 }
 ```
+![ref/u8x8_hello_world.png](ref/u8x8_hello_world.png)
 
+## clearScreen
+  * **C++ Prototype:**
+```
+void U8X8::clearScreen(void)    
+```
+  * **C Prototype:**
+```
+uint8_t u8x8_ClearScreen(u8x8_t *u8x8);
+```
+  * **Description:** Clears all pixel on the screen. This procedure is
+also called from [begin](u8x8reference#begin).
+  * **Arguments:**
+    * `u8x8`: A pointer to the u8x8 structure.
+  * **Returns:** -
+  * **See also:** [begin](u8x8reference#begin) 
 
 ## drawString
   * **C++ Prototype:**
@@ -57,7 +73,7 @@ void U8X8::initDisplay(void)
 ```
   * **C Prototype:**
 ```
-uint8_t u8x8_InitDisplay(u8x8_t *u8x8, uint8_t x, uint8_t y, const char *s);
+uint8_t u8x8_InitDisplay(u8x8_t *u8x8);
 ```
   * **Description:** Reset and configure the display. This procedure must be called
 before any other procedures draw something on the display. This procedure leaves 
@@ -70,3 +86,22 @@ This procedure is called by the [begin](u8x8reference#begin) procedure. Either
   * **Returns:** -
   * **See also:** [setPowerSave](u8x8reference#setPowerSave) [begin](u8x8reference#begin) 
   * **Example:**
+
+## setPowerSave
+  * **C++ Prototype:**
+```
+void U8X8::setPowerSave(void)
+```
+  * **C Prototype:**
+```
+uint8_t u8x8_SetPowerSafe(u8x8_t *u8x8, uint8_t is_enable);
+```
+  * **Description:** Activates (`enable = 1`) or disables (`enable = 0`) the power save mode
+of the display. With activated power save mode, nothing will be seen on the display.
+The content of the RAM of the display is not changed. 
+This procedure is also called from [begin](u8x8reference#begin).
+  * **Arguments:**
+    * `u8x8`: A pointer to the u8x8 structure.
+    * `enable`: Enable (1) or disable (0) power save mode for the display.
+  * **Returns:** -
+  * **See also:** [begin](u8x8reference#begin) 
