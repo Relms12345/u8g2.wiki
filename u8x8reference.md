@@ -86,8 +86,7 @@ values for `x` are 0 to 15.
 Use [setFont](u8x8reference#setFont) to assign a suitable font before 
 drawing a string on the display.
 To draw a character with a code greater than 127, use the C/C++ escape sequence "\xab" (hex value ab) or
-"\xyz" (octal value xyz). Another option to access glyphs with code values above 127, is to use [setDrawUTF8](u8x8reference#setDrawUTF8).
-However, a code editor with UTF-8 support is required for this (like the Arduino IDE).
+"\xyz" (octal value xyz). Another option to access glyphs with code values above 127, would be to use [setDrawUTF8](u8x8reference#setDrawUTF8).
   * **Arguments:**
     * `u8x8`: A pointer to the u8x8 structure.
     * `x`, `y`: Column/row position of the first character.
@@ -100,7 +99,6 @@ u8x8.setFont(u8x8_font_amstrad_cpc_r);
 u8x8.drawString(0, 0, "Hello World");  
 ```
 ![ref/u8x8_hello_world.png](ref/u8x8_hello_world.png)
-
 
 
 ## initDisplay
