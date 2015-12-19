@@ -135,7 +135,7 @@ drawing a string on the display.
     * `x`, `y`: Column/row position of the first character.
     * `s`:  UTF-8 encoded text.
   * **Returns:** -
-  * **See also:** [setFont](u8x8reference#setfont) [drawUTF8](u8x8reference#drawutf8)
+  * **See also:** [setFont](u8x8reference#setfont) [drawString](u8x8reference#drawstring)
   * **Example:**
 ```
 u8x8.setFont(u8x8_font_amstrad_cpc_f);
