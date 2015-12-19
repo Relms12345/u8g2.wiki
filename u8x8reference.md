@@ -237,11 +237,18 @@ This procedure is called by the [begin](u8x8reference#begin) procedure. Either
 void U8X8::print(...)
 ```
   * **Description:** This is the Arduino print() function. See the description on the Arduino Web Page [here](https://www.arduino.cc/en/Reference/LiquidCrystalPrint) and [here](https://www.arduino.cc/en/Serial/Print). 
-This procedure will write the text to the current cursor position. The cursor position is set by [home](u8x8reference#home), [clear](u8x8reference#clear) and [setCursor](u8x8reference#setcursor).
-Note: UTF-8 will not work with print().
+This procedure will write the text to the current cursor position with the current font, set by [setFont](u8x8reference#setfont). The cursor position is set by [home](u8x8reference#home), [clear](u8x8reference#clear) and [setCursor](u8x8reference#setcursor).
+Note: UTF-8 will not work with print(). 
   * **Arguments:** See link.
   * **Returns:** -
-  * **See also:** [print](u8x8reference#print) [home](u8x8reference#home) [clear](u8x8reference#clear) [setCursor](u8x8reference#setcursor)
+  * **See also:** [print](u8x8reference#print) [home](u8x8reference#home) [clear](u8x8reference#clear) [setCursor](u8x8reference#setcursor) [setFont](u8x8reference#setfont)
+  * **Example:**
+```
+u8x8.setFont(u8x8_font_amstrad_cpc_r);
+u8x8.setCursor(0, 0);
+u8x8.print("Hello World");  
+```
+![ref/u8x8_hello_world.png](ref/u8x8_hello_world.png)
 
 ## setContrast
   * **C++ Prototype:**
@@ -261,7 +268,7 @@ Range for 'value': 0 (no contrast) to 255 (maximum contrast or brightness).
   * **See also:** -
 
 
-## setContrast
+## setCursor
   * **C++ Prototype:**
 ```
 void U8X8::setCursor(uint8_t x, uint8_t y)
@@ -272,6 +279,14 @@ function will start at this position.
     * `x`, `y`: Column/row position for the cursor of the [print](u8x8reference#print) function.
   * **Returns:** -
   * **See also:** -
+  * **See also:** [print](u8x8reference#print) [home](u8x8reference#home)
+  * **Example:**
+```
+u8x8.setFont(u8x8_font_amstrad_cpc_r);
+u8x8.setCursor(0, 0);
+u8x8.print("Hello World");  
+```
+![ref/u8x8_hello_world.png](ref/u8x8_hello_world.png)
 
 
 ## setFlipMode
