@@ -33,7 +33,7 @@ void U8X8::clearScreen(void)
 ```
   * **C Prototype:**
 ```
-uint8_t u8x8_ClearScreen(u8x8_t *u8x8);
+void u8x8_ClearScreen(u8x8_t *u8x8);
 ```
   * **Description:** Clears all pixel on the screen. This procedure is
 also called from [begin](u8x8reference#begin).
@@ -49,7 +49,7 @@ void U8X8::drawGlyph(uint8_t x, uint8_t y, uint8_t encoding)
 ```
   * **C Prototype:**
 ```
-uint8_t u8x8_DrawGlyph(u8x8_t *u8x8, uint8_t x, uint8_t y, uint8_t encoding);
+void u8x8_DrawGlyph(u8x8_t *u8x8, uint8_t x, uint8_t y, uint8_t encoding);
 ```
   * **Description:** Draw a single character. 
 The character is placed in column `x` and row `y`.
@@ -78,7 +78,7 @@ void U8X8::drawString(uint8_t x, uint8_t y, const char *s)
 ```
   * **C Prototype:**
 ```
-uint8_t u8x8_DrawString(u8x8_t *u8x8, uint8_t x, uint8_t y, const char *s);
+void u8x8_DrawString(u8x8_t *u8x8, uint8_t x, uint8_t y, const char *s);
 ```
   * **Description:** Draw a string. The first character is placed in column `x` and row `y`.
 A graphics display with 128x64 pixel has 16 colums and 8 rows. For such a display suitable
@@ -116,7 +116,7 @@ void U8X8::drawUTF8(uint8_t x, uint8_t y, const char *s)
 ```
   * **C Prototype:**
 ```
-uint8_t u8x8_DrawUTF8(u8x8_t *u8x8, uint8_t x, uint8_t y, const char *s);
+void u8x8_DrawUTF8(u8x8_t *u8x8, uint8_t x, uint8_t y, const char *s);
 ```
   * **Description:** Draw a string which is encoded as UTF-8. There are two
 preconditions for the use of this function: (A) the C/C++ compiler must support
@@ -146,6 +146,50 @@ u8x8.drawUTF8(2, 2, "Umlaut äöü");
 ```
 ![ref/u8x8_umlaut.png](ref/u8x8_umlaut.png)
 
+## getCols
+  * **C++ Prototype:**
+```
+uint8_t U8X8::getCols(void)    
+```
+  * **C Prototype:**
+```
+uint8_t u8x8_GetCols(u8x8_t *u8x8);
+```
+  * **Description:** Return the number of columns for the display. Usually, this is the pixel width divided by 8.
+  * **Arguments:**
+    * `u8x8`: A pointer to the u8x8 structure.
+  * **Returns:** -
+  * **See also:** [drawString](u8x8reference#drawstring)
+  * **Example:**
+
+## getRows
+  * **C++ Prototype:**
+```
+uint8_t U8X8::getRows(void)    
+```
+  * **C Prototype:**
+```
+uint8_t u8x8_GetRows(u8x8_t *u8x8);
+```
+  * **Description:** Return the number of rows for the display. Usually, this is the pixel height divided by 8.
+  * **Arguments:**
+    * `u8x8`: A pointer to the u8x8 structure.
+  * **Returns:** -
+  * **See also:** [drawString](u8x8reference#drawstring)
+  * **Example:**
+
+## getU8x8
+  * **C++ Prototype:**
+```
+void U8X8::getU8x8(void)    
+```
+  * **Description:** Return a pointer to the u8x8 c structure. This pointer can be used as first argument for the C functions.
+  * **Arguments:** -
+  * **Returns:** A pointer to the internal u8x8 structure
+  * **See also:** 
+  * **Example:**
+
+
 
 ## initDisplay
   * **C++ Prototype:**
@@ -154,7 +198,7 @@ void U8X8::initDisplay(void)
 ```
   * **C Prototype:**
 ```
-uint8_t u8x8_InitDisplay(u8x8_t *u8x8);
+void u8x8_InitDisplay(u8x8_t *u8x8);
 ```
   * **Description:** Reset and configure the display. This procedure must be called
 before any other procedures draw something on the display. This procedure leaves 
@@ -176,7 +220,7 @@ void U8X8::setContrast(uint8_t value)
 ```
   * **C Prototype:**
 ```
-uint8_t u8x8_SetContrast(u8x8_t *u8x8, uint8_t value);
+void u8x8_SetContrast(u8x8_t *u8x8, uint8_t value);
 ```
   * **Description:** Set the contrast or brightness for the display (if supported).
 Range for 'value': 0 (no contrast) to 255 (maximum contrast or brightness).
@@ -194,7 +238,7 @@ void U8X8::setFlipMode(uint8_t is_enable)
 ```
   * **C Prototype:**
 ```
-uint8_t u8x8_SetFlipMode(u8x8_t *u8x8, uint8_t is_enable);
+void u8x8_SetFlipMode(u8x8_t *u8x8, uint8_t is_enable);
 ```
   * **Description:** Some displays support a 180 degree rotation of the internal frame buffer.
 This hardware feature can be controlled with this procedure.
@@ -211,7 +255,7 @@ void U8X8::setFont(const uint8_t *font_8x8)
 ```
   * **C Prototype:**
 ```
-uint8_t u8x8_SetFont(u8x8_t *u8x8, const uint8_t *font_8x8);
+void u8x8_SetFont(u8x8_t *u8x8, const uint8_t *font_8x8);
 ```
   * **Description:** Define a u8x8 font for the glyph and string drawing functions.
 Note: u8g2 font can NOT be used. Available fonts are listed here [here](fntlist8x8).
@@ -236,7 +280,7 @@ void U8X8::setInverseFont(uint8_t is_enable)
 ```
   * **C Prototype:**
 ```
-uint8_t u8x8_SetInverseFont(u8x8_t *u8x8, uint8_t is_enable);
+void u8x8_SetInverseFont(u8x8_t *u8x8, uint8_t is_enable);
 ```
   * **Description:** Activates (`is_enable = 1`) or disables (`is_enable = 0`) inverted glyph drawing.
 This will affect the procedures [drawString](u8x8reference#drawsrting) [drawGlyph](u8x8reference#drawglyph)
@@ -264,7 +308,7 @@ void U8X8::setPowerSave(uint8_t is_enable)
 ```
   * **C Prototype:**
 ```
-uint8_t u8x8_SetPowerSafe(u8x8_t *u8x8, uint8_t is_enable);
+void u8x8_SetPowerSafe(u8x8_t *u8x8, uint8_t is_enable);
 ```
   * **Description:** Activates (`is_enable = 1`) or disables (`is_enable = 0`) the power save mode
 of the display. With activated power save mode, nothing will be seen on the display.
