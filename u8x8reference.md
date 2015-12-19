@@ -83,7 +83,7 @@ uint8_t u8x8_DrawString(u8x8_t *u8x8, uint8_t x, uint8_t y, const char *s);
   * **Description:** Draw a string. The first character is placed in column `x` and row `y`.
 A graphics display with 128x64 pixel has 16 colums and 8 rows. For such a display suitable
 values for `x` are 0 to 15. 
-Use [setFont](u8x8reference#setFont) to assign a suitable font before 
+Use [setFont](u8x8reference#setFont) to assign a font before 
 drawing a string on the display.
 To draw a character with a code greater than 127, use the C/C++ escape sequence "\xab" (hex value ab) or
 "\xyz" (octal value xyz). Another option to access glyphs with code values above 127, would be to use [drawUTF8](u8x8reference#drawutf8).
@@ -109,6 +109,39 @@ This is the character map of the font. The hex code can be derived from this cha
 
 ![fntpic/u8x8_font_amstrad_cpc_f.png](fntpic/u8x8_font_amstrad_cpc_f.png)
 
+## drawUTF8
+  * **C++ Prototype:**
+```
+void U8X8::drawUTF8(uint8_t x, uint8_t y, const char *s)    
+```
+  * **C Prototype:**
+```
+uint8_t u8x8_DrawUTF8(u8x8_t *u8x8, uint8_t x, uint8_t y, const char *s);
+```
+  * **Description:** Draw a string which is encoded as UTF-8. There are two
+preconditions for the use of this function: (A) the C/C++ compiler must support
+UTF-8 encoding (this is default for the gnu compiler, which is also used for 
+most Arduino boards) and (B) the code editor/IDE must support and store the
+C/C++ code as UTF-8 (true for the Arduino IDE). If these conditions are met,
+you can use the character directly in the string (of course the character must
+exist in the font file).
+The first character is placed in column `x` and row `y`.
+A graphics display with 128x64 pixel has 16 colums and 8 rows. For such a display suitable
+values for `x` are 0 to 15. 
+Use [setFont](u8x8reference#setFont) to assign a font before 
+drawing a string on the display.
+  * **Arguments:**
+    * `u8x8`: A pointer to the u8x8 structure.
+    * `x`, `y`: Column/row position of the first character.
+    * `s`:  UTF-8 encoded text.
+  * **Returns:** -
+  * **See also:** [setFont](u8x8reference#setfont) [drawUTF8](u8x8reference#drawutf8)
+  * **Example:**
+```
+u8x8.setFont(u8x8_font_amstrad_cpc_f);
+u8x8.drawUTF8(2, 2, "Umlaut \xe4\xf6\xfc");  
+```
+![ref/u8x8_umlaut.png](ref/u8x8_umlaut.png)
 
 
 ## initDisplay
