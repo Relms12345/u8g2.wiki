@@ -123,7 +123,7 @@ preconditions for the use of this function: (A) the C/C++ compiler must support
 UTF-8 encoding (this is default for the gnu compiler, which is also used for 
 most Arduino boards) and (B) the code editor/IDE must support and store the
 C/C++ code as UTF-8 (true for the Arduino IDE). If these conditions are met,
-you can use the character directly in the string (of course the character must
+you can use the character with code value greater than 127 directly in the string (of course the character must
 exist in the font file).
 The first character is placed in column `x` and row `y`.
 A graphics display with 128x64 pixel has 16 colums and 8 rows. For such a display suitable
