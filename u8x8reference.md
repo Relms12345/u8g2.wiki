@@ -19,7 +19,7 @@ void setup(void) {
 }
 
 void loop(void) {
-  u8x8.setFont(u8x8_font_chroma48medium8_r);
+  u8x8.setFont(u8x8_font_amstrad_cpc_r);
   u8x8.drawString(0,0,"Hello World!");
   delay(1000);
 }
@@ -42,6 +42,35 @@ also called from [begin](u8x8reference#begin).
   * **Returns:** -
   * **See also:** [begin](u8x8reference#begin) 
 
+## drawGlyph
+  * **C++ Prototype:**
+```
+void U8X8::drawGlyph(uint8_t x, uint8_t y, uint8_t encoding)
+```
+  * **C Prototype:**
+```
+uint8_t u8x8_DrawGlyph(u8x8_t *u8x8, uint8_t x, uint8_t y, uint8_t encoding);
+```
+  * **Description:** Draw a single character. 
+The character is placed in column `x` and row `y`.
+A graphics display with 128x64 pixel has 16 colums and 8 rows. For such a display suitable
+values for `x` are 0 to 15. In u8x8 a font may contain up to
+255 characters.
+  * **Arguments:**
+    * `u8x8`: A pointer to the u8x8 structure.
+    * `x`, `y`: Column/row position of the character on the display.
+    * `s`:  Text.
+  * **Returns:** -
+  * **See also:** [setFont](u8x8reference#setFont) 
+  * **Example:**
+```
+u8x8.setFont(u8x8_font_amstrad_cpc_r);
+u8x8.drawString(0, 0, "A");
+u8x8.drawString(u8x8.getCols()-1, u8x8.getRows()-1, "B");
+```
+![ref/u8x8_tile_size.png](ref/u8x8_tile_size.png)
+
+
 ## drawString
   * **C++ Prototype:**
 ```
@@ -52,14 +81,19 @@ void U8X8::drawString(uint8_t x, uint8_t y, const char *s)
 uint8_t u8x8_DrawString(u8x8_t *u8x8, uint8_t x, uint8_t y, const char *s);
 ```
   * **Description:** Draw a string. The first character is placed in column `x` and row `y`.
+A graphics display with 128x64 pixel has 16 colums and 8 rows. For such a display suitable
+values for `x` are 0 to 15. 
+Use [setFont](u8x8reference#setFont) to assign a suitable font before 
+drawing a string on the display.
   * **Arguments:**
     * `u8x8`: A pointer to the u8x8 structure.
-    * `x`, `y`: Position of the first character.
+    * `x`, `y`: Column/row position of the first character.
     * `s`:  Text.
   * **Returns:** -
   * **See also:** [setFont](u8x8reference#setFont) 
   * **Example:**
 ```
+u8x8.setFont(u8x8_font_amstrad_cpc_r);
 u8x8.drawString(0, 0, "Hello World");  
 ```
 ![ref/u8x8_hello_world.png](ref/u8x8_hello_world.png)
@@ -86,6 +120,7 @@ This procedure is called by the [begin](u8x8reference#begin) procedure. Either
   * **Returns:** -
   * **See also:** [setPowerSave](u8x8reference#setPowerSave) [begin](u8x8reference#begin) 
   * **Example:**
+
 
 ## setPowerSave
   * **C++ Prototype:**
