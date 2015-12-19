@@ -157,6 +157,33 @@ This hardware feature can be controlled with this procedure.
   * **Returns:** -
   * **See also:** -
 
+## setInverseFont
+  * **C++ Prototype:**
+```
+void U8X8::setInverseFont(uint8_t is_enable)
+```
+  * **C Prototype:**
+```
+uint8_t u8x8_SetInverseFont(u8x8_t *u8x8, uint8_t is_enable);
+```
+  * **Description:** Activates (`is_enable = 1`) or disables (`is_enable = 0`) inverted glyph drawing.
+This will affect the procedures [drawSting](u8x8reference#drawSting) [drawGlyph](u8x8reference#drawGlyph)
+and [drawUTF8](u8x8reference#drawUTF8).
+  * **Arguments:**
+    * `u8x8`: A pointer to the u8x8 structure.
+    * `is_enable`: Enable (1) or disable (0) pixel inversion of the characters.
+  * **Returns:** -
+  * **See also:** [drawSting](u8x8reference#drawSting) [drawGlyph](u8x8reference#drawGlyph) [drawUTF8](u8x8reference#drawUTF8) 
+```
+u8x8.setFont(u8x8_font_amstrad_cpc_r);
+u8x8.setInverseFont(1);
+u8x8.drawString(2, 2, "Inverse");
+u8x8.setInverseFont(0);
+u8x8.drawString(2, 3, "Normal");
+```
+![ref/u8x8_inverse.png](ref/u8x8_inverse.png)
+
+
 
 ## setPowerSave
   * **C++ Prototype:**
