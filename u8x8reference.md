@@ -1,3 +1,49 @@
+
+  * [C++ Example](#c-example)
+  * [Reference](#reference)
+    * [begin](#begin)
+    * [clear](#clear)
+    * [clearScreen](#clearscreen)
+    * [drawGlyph](#drawglyph)
+    * [drawString](#drawstring)
+    * [drawUTF8](#drawutf8)
+    * [getCols](#getcols)
+    * [getRows](#getrows)
+    * [getU8x8](#getu8x8)
+    * [home](#home)
+    * [initDisplay](#initdisplay)
+    * [print](#print)
+    * [setContrast](#setcontrast)
+    * [setCursor](#setcursor)
+    * [setFlipMode](#setflipmode)
+    * [setFont](#setfont)
+    * [setInverseFont](#setinversefont)
+    * [setPowerSave](#setpowersave)
+
+# C++ Example
+
+
+```
+#include <Arduino.h>
+#include <SPI.h>
+#include <U8x8lib.h>
+
+U8X8_SSD1306_128X64_4W_SW_SPI u8x8(/* clock=*/ 13, /* data=*/ 11, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
+
+void setup(void) {
+  u8x8.begin();
+}
+
+void loop(void) {
+  u8x8.setFont(u8x8_font_chroma48medium8_r);
+  u8x8.drawString(0,0,"Hello World!");
+  delay(1000);
+}
+```
+
+
+# Reference
+
 ## begin
   * **C++ Prototype:**
 ```
