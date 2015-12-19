@@ -85,6 +85,9 @@ A graphics display with 128x64 pixel has 16 colums and 8 rows. For such a displa
 values for `x` are 0 to 15. 
 Use [setFont](u8x8reference#setFont) to assign a suitable font before 
 drawing a string on the display.
+To draw a character with a code greater than 127, use the C/C++ escape sequence "\xab" (hex value ab) or
+"\xyz" (octal value xyz). Another option to access glyphs with code values above 127, is to use [setDrawUTF8](u8x8reference#setDrawUTF8).
+However, a code editor with UTF-8 support is required for this (like the Arduino IDE).
   * **Arguments:**
     * `u8x8`: A pointer to the u8x8 structure.
     * `x`, `y`: Column/row position of the first character.
@@ -132,7 +135,7 @@ void U8X8::setContrast(uint8_t value)
 uint8_t u8x8_SetContrast(u8x8_t *u8x8, uint8_t value);
 ```
   * **Description:** Set the contrast or brightness for the display (if supported).
-The range for 'value': 0 (no contrast) to 255 (maximum contrast or brightness).
+Range for 'value': 0 (no contrast) to 255 (maximum contrast or brightness).
   * **Arguments:**
     * `u8x8`: A pointer to the u8x8 structure.
     * `value`: Contrast or brightness from 0 to 255.
