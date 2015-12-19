@@ -183,15 +183,15 @@ The last character of the font name denotes the character set in the font:
 
 | Font Name  | Description |
 |-------------|-----------|
-| xxx_f | All 256 glyphs are included in the font |
-| xxx_r | Characters from 0 to 127 are included (if available) |
-| xxx_u | Numbers and uppercase letters are included |
-| xxx_n | Numbers and some extra glyphs for date and time printing are included |
+| u8x8_xxx_f | All 256 glyphs are included in the font |
+| u8x8_xxx_r | Characters from 0 to 127 are included (if available) |
+| u8x8_xxx_u | Numbers and uppercase letters are included |
+| u8x8_xxx_n | Numbers and some extra glyphs for date and time printing are included |
   * **Arguments:**
     * `u8x8`: A pointer to the u8x8 structure.
     * `font_8x8`: Point to a u8x8 font. A list of available fonts is [here](fntlist8x8).
   * **Returns:** -
-  * **See also:** [setDrawUTF8](u8x8reference#setDrawUTF8) [setDrawString](u8x8reference#setDrawString) [setDrawGlyph](u8x8reference#setDrawGlyph) [List of u8x8 fonts](fntlist8x8)
+  * **See also:** [drawUTF8](u8x8reference#drawUTF8) [drawString](u8x8reference#drawString) [drawGlyph](u8x8reference#drawGlyph) [List of u8x8 fonts](fntlist8x8)
 
 ## setInverseFont
   * **C++ Prototype:**
