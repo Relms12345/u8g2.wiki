@@ -65,8 +65,8 @@ values for `x` are 0 to 15. In u8x8 a font may contain up to
   * **Example:**
 ```
 u8x8.setFont(u8x8_font_amstrad_cpc_r);
-u8x8.drawString(0, 0, "A");
-u8x8.drawString(u8x8.getCols()-1, u8x8.getRows()-1, "B");
+u8x8.drawGlyph(0, 0, 'A');
+u8x8.drawGlyph(u8x8.getCols()-1, u8x8.getRows()-1, 'B');
 ```
 ![ref/u8x8_tile_size.png](ref/u8x8_tile_size.png)
 
