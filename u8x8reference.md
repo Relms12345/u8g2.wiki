@@ -6,12 +6,12 @@ void U8X8::begin(void)
   * **Description:** Simplified setup procedure for the Arduino enviornment.
 This function will reset, configure, clear and disable power save mode of
 the display. `begin` will call  
-1. [initDisplay](u8x8reference#initDisplay)
-2. [clearScreen](u8x8reference#clearScreen)
-3. [setPowerSave](u8x8reference#setPowerSave)
+1. [initDisplay](u8x8reference#initdisplay)
+2. [clearScreen](u8x8reference#clearscreen)
+3. [setPowerSave](u8x8reference#setpowersave)
   * **Arguments:** -
   * **Returns:** -
-  * **See also:** [initDisplay](u8x8reference#initDisplay) [setPowerSave](u8x8reference#setPowerSave) [clearScreen](u8x8reference#clearScreen)
+  * **See also:** [initDisplay](u8x8reference#initdisplay) [setPowerSave](u8x8reference#setpowersave) [clearScreen](u8x8reference#clearscreen)
   * **Example:**
 ```
 void setup(void) {
@@ -61,7 +61,7 @@ values for `x` are 0 to 15. In u8x8 a font may contain up to
     * `x`, `y`: Column/row position of the character on the display.
     * `s`:  Text.
   * **Returns:** -
-  * **See also:** [setFont](u8x8reference#setFont) 
+  * **See also:** [setFont](u8x8reference#setfont) 
   * **Example:**
 ```
 u8x8.setFont(u8x8_font_amstrad_cpc_r);
@@ -86,13 +86,13 @@ values for `x` are 0 to 15.
 Use [setFont](u8x8reference#setFont) to assign a suitable font before 
 drawing a string on the display.
 To draw a character with a code greater than 127, use the C/C++ escape sequence "\xab" (hex value ab) or
-"\xyz" (octal value xyz). Another option to access glyphs with code values above 127, would be to use [setDrawUTF8](u8x8reference#setDrawUTF8).
+"\xyz" (octal value xyz). Another option to access glyphs with code values above 127, would be to use [drawUTF8](u8x8reference#drawutf8).
   * **Arguments:**
     * `u8x8`: A pointer to the u8x8 structure.
     * `x`, `y`: Column/row position of the first character.
     * `s`:  Text.
   * **Returns:** -
-  * **See also:** [setFont](u8x8reference#setFont) [drawUTF8](u8x8reference#drawUTF8)
+  * **See also:** [setFont](u8x8reference#setfont) [drawUTF8](u8x8reference#drawutf8)
   * **Example:**
 ```
 u8x8.setFont(u8x8_font_amstrad_cpc_r);
@@ -129,7 +129,7 @@ This procedure is called by the [begin](u8x8reference#begin) procedure. Either
   * **Arguments:**
     * `u8x8`: A pointer to the u8x8 structure.
   * **Returns:** -
-  * **See also:** [setPowerSave](u8x8reference#setPowerSave) [begin](u8x8reference#begin) 
+  * **See also:** [setPowerSave](u8x8reference#setpowersave) [begin](u8x8reference#begin) 
   * **Example:**
 
 
@@ -191,7 +191,7 @@ The last character of the font name denotes the character set in the font:
     * `u8x8`: A pointer to the u8x8 structure.
     * `font_8x8`: Point to a u8x8 font. A list of available fonts is [here](fntlist8x8).
   * **Returns:** -
-  * **See also:** [drawUTF8](u8x8reference#drawUTF8) [drawString](u8x8reference#drawString) [drawGlyph](u8x8reference#drawGlyph) [List of u8x8 fonts](fntlist8x8)
+  * **See also:** [drawUTF8](u8x8reference#drawutf8) [drawString](u8x8reference#drawstring) [drawGlyph](u8x8reference#drawglyph) [List of u8x8 fonts](fntlist8x8)
 
 ## setInverseFont
   * **C++ Prototype:**
@@ -203,13 +203,13 @@ void U8X8::setInverseFont(uint8_t is_enable)
 uint8_t u8x8_SetInverseFont(u8x8_t *u8x8, uint8_t is_enable);
 ```
   * **Description:** Activates (`is_enable = 1`) or disables (`is_enable = 0`) inverted glyph drawing.
-This will affect the procedures [drawSting](u8x8reference#drawSting) [drawGlyph](u8x8reference#drawGlyph)
+This will affect the procedures [drawString](u8x8reference#drawsrting) [drawGlyph](u8x8reference#drawglyph)
 and [drawUTF8](u8x8reference#drawUTF8).
   * **Arguments:**
     * `u8x8`: A pointer to the u8x8 structure.
     * `is_enable`: Enable (1) or disable (0) pixel inversion of the characters.
   * **Returns:** -
-  * **See also:** [drawSting](u8x8reference#drawSting) [drawGlyph](u8x8reference#drawGlyph) [drawUTF8](u8x8reference#drawUTF8) 
+  * **See also:** [drawString](u8x8reference#drawstring) [drawGlyph](u8x8reference#drawglyph) [drawUTF8](u8x8reference#drawutf8) 
 ```
 u8x8.setFont(u8x8_font_amstrad_cpc_r);
 u8x8.setInverseFont(1);
