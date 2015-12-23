@@ -3,7 +3,7 @@
   * [Reference](#reference)
     * [begin](#begin)
     * [clear](#clear)
-    * [clearScreen](#clearscreen)
+    * [clearDisplay](#cleardisplay)
     * [drawGlyph](#drawglyph)
     * [drawString](#drawstring)
     * [drawUTF8](#drawutf8)
@@ -53,11 +53,11 @@ void U8X8::begin(void)
 This function will reset, configure, clear and disable power save mode of
 the display. `begin` will call  
 1. [initDisplay](u8x8reference#initdisplay)
-2. [clearScreen](u8x8reference#clearscreen)
+2. [clearDisplay](u8x8reference#cleardisplay)
 3. [setPowerSave](u8x8reference#setpowersave)
   * **Arguments:** -
   * **Returns:** -
-  * **See also:** [initDisplay](u8x8reference#initdisplay) [setPowerSave](u8x8reference#setpowersave) [clearScreen](u8x8reference#clearscreen)
+  * **See also:** [initDisplay](u8x8reference#initdisplay) [setPowerSave](u8x8reference#setpowersave) [clearDisplay](u8x8reference#cleardisplay)
   * **Example:**
 ```
 void setup(void) {
@@ -80,16 +80,16 @@ void U8X8::clear(void)
   * **Description:** Clears all pixel on the screen and puts the cursor for the [print](u8x8reference#print) function into the upper left corner. 
   * **Arguments:**
   * **Returns:** -
-  * **See also:** [print](u8x8reference#print) [home](u8x8reference#home) [clearScreen](u8x8reference#clearScreen)
+  * **See also:** [print](u8x8reference#print) [home](u8x8reference#home) [clearDisplay](u8x8reference#cleardisplay)
 
-## clearScreen
+## clearDisplay
   * **C++ Prototype:**
 ```
-void U8X8::clearScreen(void)    
+void U8X8::clearDisplay(void)    
 ```
   * **C Prototype:**
 ```
-void u8x8_ClearScreen(u8x8_t *u8x8);
+void u8x8_ClearDisplay(u8x8_t *u8x8);
 ```
   * **Description:** Clears all pixel on the screen. This procedure is
 also called from [begin](u8x8reference#begin).
@@ -253,7 +253,7 @@ void U8X8::home(void)
   * **Description:** Puts the cursor for the [print](u8x8reference#print) function into the upper left corner. 
   * **Arguments:**
   * **Returns:** -
-  * **See also:** [print](u8x8reference#print) [clear](u8x8reference#clearScreen)
+  * **See also:** [print](u8x8reference#print) [clear](u8x8reference#clear)
 
 ## initDisplay
   * **C++ Prototype:**
