@@ -5,7 +5,7 @@
 
 ## SSD1306 128X64_NONAME
 | Controller "ssd1306", Display "128x64_noname" |
-|--|
+|---|
 | u8x8_Setup(u8x8_d_ssd1306_128x64_noname, u8x8_cad_001, u8x8_byte_4wire_sw_spi, <uC specific>) |
 | u8x8_Setup(u8x8_d_ssd1306_128x64_noname, u8x8_cad_001, u8x8_byte_3wire_sw_spi, <uC specific>) |
 | u8x8_Setup(u8x8_d_ssd1306_128x64_noname, u8x8_cad_001, u8x8_byte_8bit_6800mode, <uC specific>) |
@@ -14,7 +14,7 @@
 
 ## UC1701 DOGS102
 | Controller "uc1701", Display "dogs102" |
-|--|
+|---|
 | u8x8_Setup(u8x8_d_uc1701_dogs102, u8x8_cad_001, u8x8_byte_4wire_sw_spi, <uC specific>) |
 | u8x8_Setup(u8x8_d_uc1701_dogs102, u8x8_cad_001, u8x8_byte_3wire_sw_spi, <uC specific>) |
 | u8x8_Setup(u8x8_d_uc1701_dogs102, u8x8_cad_001, u8x8_byte_8bit_6800mode, <uC specific>) |

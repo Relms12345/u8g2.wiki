@@ -5,7 +5,7 @@
 
 ## SSD1306 128X64_NONAME
 | Controller "ssd1306", Display "128x64_noname" |
-|--|
+|---|
 | U8X8_SSD1306_128X64_NONAME_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_SSD1306_128X64_NONAME_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1306_128X64_NONAME_3W_SW_SPI(clock, data, cs [, reset]) |
@@ -15,7 +15,7 @@
 
 ## UC1701 DOGS102
 | Controller "uc1701", Display "dogs102" |
-|--|
+|---|
 | U8X8_UC1701_DOGS102_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_UC1701_DOGS102_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1701_DOGS102_3W_SW_SPI(clock, data, cs [, reset]) |
