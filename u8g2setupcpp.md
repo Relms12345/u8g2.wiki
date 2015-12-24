@@ -4,9 +4,8 @@
 # Reference
 
 ## SSD1306 128X64_NONAME
-
 | Controller "ssd1306", Display "128x64_noname" | Descirption |
-|--|--|
+|---|---|
 | U8G2_SSD1306_128X64_NONAME_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
 | U8G2_SSD1306_128X64_NONAME_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
 | U8G2_SSD1306_128X64_NONAME_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
@@ -28,7 +27,7 @@
 
 ## UC1701 DOGS102
 | Controller "uc1701", Display "dogs102" | Descirption |
-|--|--|
+|---|---|
 | U8G2_UC1701_DOGS102_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 104 bytes |
 | U8G2_UC1701_DOGS102_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 208 bytes |
 | U8G2_UC1701_DOGS102_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | full framebuffer, size = 832 bytes |
