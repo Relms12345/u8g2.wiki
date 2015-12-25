@@ -85,7 +85,7 @@ If supported `U8G2_R2` is identical to `u8g2::setFlipMode(1)`.
 
 
 | Pin Argument | Description | Datasheet Names |
-|---|---|
+|---|---|---|
 | clock | SPI or I2C clock line | SCL, SCLK, ... |
 | data | SPI or I2C data line | SDA, MOSI, SDIN, ... |
 | d0 ... d7 | Data lines of the parallel interface | D0 ... D7 |
