@@ -1,6 +1,45 @@
 
 # Introduction
 
+## Constructor Name
+
+The name of the Arduino C++ constructor has the following parts:
+
+| No | Description | Example |
+|---|---|---|
+| 1 | Prefix | `U8G2_` |
+| 2 | Display Controller | `UC1701` |
+| 3 | Display Name | `DOGS102` |
+| 4 | Buffer Size | `1`, `2` or `F` (full frame buffer) |
+| 5 | Communication | `4W_SW_SPI` |
+
+## Communication
+
+The communication protocol is part of the constructor name (see above).
+The following communication protocolls are supported:
+
+| Communication | Description |
+|---|---|
+| 4W_SW_SPI | 4-wire (clock, data, cs and dc) software emulated SPI |
+| 4W_HW_SPI | 4-wire (clock, data, cs and dc) hardware SPI (based on Arduino SPI library) |
+| 3W_SW_SPI | 3-wire (clock, data and cs) software emulated SPI |
+| SW_I2C | Siftware emulated I2C/TWI  |
+| 6800 | 8-bit parallel interface, 6800 protocol |
+| 8080 | 8-bit parallel interface, 8080 protocol |
+
+## Rotation
+
+The software emulated display rotation is the first argument of the constructor.
+
+| Rotation | Description  |
+|---|---|
+| U8G2_R0 | No rotation, landscape |
+| U8G2_R1 | 90 degree clockwise rotation |
+| U8G2_R2 | 180 degree clockwise rotation |
+| U8G2_R3 | 270 degree clockwise rotation |
+
+If supported `U8G2_R2` is identical to `u8g2::setFlipMode(1)`.
+
 # Reference
 
 ## SSD1306 128X64_NONAME
