@@ -7,11 +7,23 @@ The name of the Arduino C++ constructor has the following parts:
 
 | No | Description | Example |
 |---|---|---|
-| 1 | Prefix | `U8G2_` |
+| 1 | Prefix | `U8G2` |
 | 2 | Display Controller | `UC1701` |
 | 3 | Display Name | `DOGS102` |
 | 4 | Buffer Size | `1`, `2` or `F` (full frame buffer) |
 | 5 | Communication | `4W_SW_SPI` |
+
+These parts are connect with `_`. The full construcor name for the example will be `U8G2_UC1701_DOGS102_1_4W_SW_SPI`.
+
+## Buffer Size
+
+| Communication | Description |
+|---|---|
+| Buffer | Description |
+| `1` | Only one page of the display memory is stored in the microcontroller RAM. Use a `firstPage()`/`nextPage()` loop for drawing on the display. |
+| `2` | Same as `1`, but maintains two pages in the microctroller RAM. This will up to two times faster than `1`. |
+| `F` | Keep a copy of the full display frame buffer in the microcontroller RAM. Use  `sendClear()` the RAM and `sendBuffer()` to transfer the microcontroller RAM to the display.  |
+
 
 ## Communication
 
@@ -20,12 +32,12 @@ The following communication protocolls are supported:
 
 | Communication | Description |
 |---|---|
-| 4W_SW_SPI | 4-wire (clock, data, cs and dc) software emulated SPI |
-| 4W_HW_SPI | 4-wire (clock, data, cs and dc) hardware SPI (based on Arduino SPI library) |
-| 3W_SW_SPI | 3-wire (clock, data and cs) software emulated SPI |
-| SW_I2C | Siftware emulated I2C/TWI  |
-| 6800 | 8-bit parallel interface, 6800 protocol |
-| 8080 | 8-bit parallel interface, 8080 protocol |
+| `4W_SW_SPI` | 4-wire (clock, data, cs and dc) software emulated SPI |
+| `4W_HW_SPI` | 4-wire (clock, data, cs and dc) hardware SPI (based on Arduino SPI library) |
+| `3W_SW_SPI` | 3-wire (clock, data and cs) software emulated SPI |
+| `SW_I2C` | Siftware emulated I2C/TWI  |
+| `6800` | 8-bit parallel interface, 6800 protocol |
+| `8080` | 8-bit parallel interface, 8080 protocol |
 
 ## Rotation
 
@@ -33,10 +45,10 @@ The software emulated display rotation is the first argument of the constructor.
 
 | Rotation | Description  |
 |---|---|
-| U8G2_R0 | No rotation, landscape |
-| U8G2_R1 | 90 degree clockwise rotation |
-| U8G2_R2 | 180 degree clockwise rotation |
-| U8G2_R3 | 270 degree clockwise rotation |
+| `U8G2_R0` | No rotation, landscape |
+| `U8G2_R1` | 90 degree clockwise rotation |
+| `U8G2_R2` | 180 degree clockwise rotation |
+| `U8G2_R3` | 270 degree clockwise rotation |
 
 If supported `U8G2_R2` is identical to `u8g2::setFlipMode(1)`.
 
