@@ -1,6 +1,31 @@
 
 # Introduction
 
+The constructor defines display, RAM buffer size, communication protocol.
+The arguments of the constructor define the rotation of the display and how the display is connected to the Arduino board.
+
+```
+/* Constructor */
+U8G2_UC1701_DOGS102_1_4W_SW_SPI u8g2(U8G2_R0, /* clock=*/ 13, /* data=*/ 11, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
+
+/* u8g2.begin() is required and will sent the setup/init sequence to the display */
+void setup(void) {
+  u8g2.begin();
+}
+
+/* draw something on the display with the `firstPage()`/`nextPage()` loop*/
+void loop(void) {
+  u8g2.firstPage();
+  do {
+    u8g2.setFont(u8g2_font_ncenB14_tr);
+    u8g2.drawStr(0,20,"Hello World!");
+  } while ( u8g2.nextPage() );
+  delay(1000);
+}
+```
+
+
+
 ## Constructor Name
 
 The name of the Arduino C++ constructor has the following parts:
