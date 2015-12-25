@@ -5,7 +5,7 @@
     * [Constructor Name](#constructor-name)
     * [Communication](#communication)
     * [Wiring](#wiring)
-  * [Reference](#reference)
+  * [Constructor Reference](#constructor-reference)
     * [SSD1306 128X64_NONAME](#ssd1306-128x64_noname)
     * [UC1701 DOGS102](#uc1701-dogs102)
   * [Links ](#links-)
@@ -87,7 +87,7 @@ The following communication protocolls are supported:
 | enable | "Write" for the 8080 interface, "enable" for the 6800 interface | 8080: WR, 6800: E |
 | reset | Reset line | |
 
-# Reference
+# Constructor Reference
 
 ## SSD1306 128X64_NONAME
 | Controller "ssd1306", Display "128x64_noname" |

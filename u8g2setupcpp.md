@@ -7,7 +7,7 @@
     * [Communication](#communication)
     * [Rotation](#rotation)
     * [Wiring](#wiring)
-  * [Reference](#reference)
+  * [Constructor Reference](#constructor-reference)
     * [SSD1306 128X64_NONAME](#ssd1306-128x64_noname)
     * [UC1701 DOGS102](#uc1701-dogs102)
   * [Links](#links)
@@ -117,7 +117,7 @@ If supported `U8G2_R2` is identical to `u8g2::setFlipMode(1)`.
 
 
 
-# Reference
+# Constructor Reference
 
 ## SSD1306 128X64_NONAME
 | Controller "ssd1306", Display "128x64_noname" | Descirption |
