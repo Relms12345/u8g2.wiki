@@ -1,4 +1,16 @@
 
+[tocstart]: # (toc start)
+
+  * [Press Start 2P](#press-start-2p)
+    * [Reference](#reference)
+    * [Copyright](#copyright)
+  * [PC Senior](#pc-senior)
+    * [Reference](#reference)
+    * [Copyright (from zip file)](#copyright-from-zip-file)
+    * [pressstart2p](#pressstart2p)
+    * [pcsenior](#pcsenior)
+
+[tocend]: # (toc end)
 
 This page contains fonts from http://zone38.net/font/.
 

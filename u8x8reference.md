@@ -1,4 +1,6 @@
 
+[tocstart]: # (toc start)
+
   * [C++ Example](#c-example)
   * [Reference](#reference)
     * [begin](#begin)
@@ -19,6 +21,8 @@
     * [setFont](#setfont)
     * [setInverseFont](#setinversefont)
     * [setPowerSave](#setpowersave)
+
+[tocend]: # (toc end)
 
 # C++ Example
 

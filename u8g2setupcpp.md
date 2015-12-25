@@ -1,4 +1,19 @@
 
+[tocstart]: # (toc start)
+
+  * [Introduction](#introduction)
+    * [Constructor Name](#constructor-name)
+    * [Buffer Size](#buffer-size)
+    * [Communication](#communication)
+    * [Rotation](#rotation)
+    * [Wiring](#wiring)
+  * [Reference](#reference)
+    * [SSD1306 128X64_NONAME](#ssd1306-128x64_noname)
+    * [UC1701 DOGS102](#uc1701-dogs102)
+  * [Links](#links)
+
+[tocend]: # (toc end)
+
 # Introduction
 
 To setup u8g2, use the correct constructur for your display.
