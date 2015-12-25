@@ -41,6 +41,7 @@ The name of the Arduino C++ constructor has the following parts:
 | 5 | Communication | `4W_SW_SPI` |
 
 These parts are connect with `_`. The full construcor name for the example will be `U8G2_UC1701_DOGS102_1_4W_SW_SPI`.
+All available construcor names are listed in the [reference](#reference) section below.
 
 ## Buffer Size
 
