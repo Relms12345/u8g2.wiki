@@ -51,8 +51,8 @@ These parts are connect with `_`. The full construcor name for the example will 
 | `2` | Same as `1`, but maintains two pages in the microctroller RAM. This will up to two times faster than `1`. |
 | `F` | Keep a copy of the full display frame buffer in the microcontroller RAM. Use  `sendClear()` the RAM and `sendBuffer()` to transfer the microcontroller RAM to the display.  |
 
-The full buffer `F` option can be used only, if there is sufficient RAM available in the microcontroller RAM. Use option `1` or `2` on a microcontroller with small amount of RAM. 
-The `u8x8` library calls of u8g2lib can be used if there is not even RAM for one page (option `1`).
+The full buffer `F` option can be used only, if there is sufficient RAM available in the microcontroller. Use option `1` or `2` on a microcontroller with small amount of RAM. 
+The `u8x8` API can be used if there is not even RAM for one page (option `1`).
 
 ## Communication
 
