@@ -1,8 +1,10 @@
 
 # Introduction
 
-The constructor defines display, RAM buffer size, communication protocol.
+Use a suitable constructor for the Arduino C++ interface to u8g2. 
+The constructor defines display, RAM buffer size and communication protocol.
 The arguments of the constructor define the rotation of the display and how the display is connected to the Arduino board.
+This is the "Hello World" example for the Arduino C++ interface:
 
 ```
 /* Constructor */
