@@ -49,7 +49,8 @@ These parts are connect with `_`. The full construcor name for the example will 
 | Buffer | Description |
 | `1` | Only one page of the display memory is stored in the microcontroller RAM. Use a `firstPage()`/`nextPage()` loop for drawing on the display. |
 | `2` | Same as `1`, but maintains two pages in the microctroller RAM. This will up to two times faster than `1`. |
-| `F` | Keep a copy of the full display frame buffer in the microcontroller RAM. Use  `sendClear()` the RAM and `sendBuffer()` to transfer the microcontroller RAM to the display.  |
+| `F` | Keep a copy of the full display frame buffer in the microcontroller RAM. Use  `sendClear()` the RAM and `sendBuffer()` 
+to transfer the microcontroller RAM to the display.  |
 
 
 ## Communication
