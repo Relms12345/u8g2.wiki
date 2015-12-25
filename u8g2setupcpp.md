@@ -57,7 +57,7 @@ All available construcor names are listed in the [reference](#reference) section
 | `F` | Keep a copy of the full display frame buffer in the microcontroller RAM. Use  `sendClear()` the RAM and `sendBuffer()` to transfer the microcontroller RAM to the display.  |
 
 The full buffer `F` option can be used only, if there is sufficient RAM available in the microcontroller. Use option `1` or `2` on a microcontroller with small amount of RAM. 
-The `u8x8` API can be used if there is not even RAM for one page (option `1`).
+The [u8x8 API](u8x8setupcpp) can be used if there is not even RAM for one page (option `1`).
 
 ## Communication
 
