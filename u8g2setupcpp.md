@@ -7,6 +7,10 @@ The arguments of the constructor define the rotation of the display and how the 
 This is the "Hello World" example for the Arduino C++ interface:
 
 ```
+#include <Arduino.h>
+#include <SPI.h>
+#include <U8g2lib.h>
+
 /* Constructor */
 U8G2_UC1701_DOGS102_1_4W_SW_SPI u8g2(U8G2_R0, /* clock=*/ 13, /* data=*/ 11, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
 

@@ -1,6 +1,79 @@
 
 # Introduction
 
+U8x8lib is the direct write, zero RAM, text only library part of [U8g2lib](u8g2setupcpp).
+To setup u8x8, use the correct constructur for your display.
+The constructor name defines display and communication protocol.
+The arguments of the constructor defines how the display is connected to the Arduino board.
+This is the "Hello World" example for the Arduino C++ interface:
+
+```
+#include <Arduino.h>
+#include <SPI.h>
+#include <U8x8lib.h>
+
+/* Constructor */
+U8X8_SSD1306_128X64_NONAME_4W_SW_SPI u8x8(/* clock=*/ 13, /* data=*/ 11, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
+
+/* u8x8.begin() is required and will sent the setup/init sequence to the display */
+void setup(void)
+{
+  u8x8.begin();
+}
+
+void loop(void)
+{
+  u8x8.setFont(u8x8_font_chroma48medium8_r);
+  u8x8.drawString(0,0,"Hello World!");
+  delay(1000);
+}
+```
+
+[setFont()](u8x8reference#setfont) and [drawString()](u8x8reference#drawstring) are described in the u8x8 reference manual.
+
+## Constructor Name
+
+The name of the Arduino C++ constructor has the following parts:
+
+| No | Description | Example |
+|---|---|---|
+| 1 | Prefix | `U8X8` |
+| 2 | Display Controller | `UC1701` |
+| 3 | Display Name | `DOGS102` |
+| 4 | Communication | `4W_SW_SPI` |
+
+These parts are connect with `_`. The full construcor name for the example will be `U8X8_UC1701_DOGS102_4W_SW_SPI`.
+All available construcor names are listed in the [reference](#reference) section below.
+
+The main difference between U8x8 and U8g2 is the local memory. U8x8 directly writes to the display and does not require any additional buffer or RAM.
+
+## Communication
+
+The communication protocol is part of the constructor name (see above).
+The following communication protocolls are supported:
+
+| Communication | Description |
+|---|---|
+| `4W_SW_SPI` | 4-wire (clock, data, cs and dc) software emulated SPI |
+| `4W_HW_SPI` | 4-wire (clock, data, cs and dc) hardware SPI (based on Arduino SPI library) |
+| `3W_SW_SPI` | 3-wire (clock, data and cs) software emulated SPI |
+| `SW_I2C` | Siftware emulated I2C/TWI  |
+| `6800` | 8-bit parallel interface, 6800 protocol |
+| `8080` | 8-bit parallel interface, 8080 protocol |
+
+## Wiring
+
+
+| Pin Argument | Description | Datasheet Names |
+|---|---|---|
+| clock | SPI or I2C clock line | SCL, SCLK, ... |
+| data | SPI or I2C data line | SDA, MOSI, SDIN, ... |
+| d0 ... d7 | Data lines of the parallel interface | D0 ... D7 |
+| cs | Chip select line | CS | 
+| dc | Data/command selection line (register select) | D/C, A0, RS, ... |
+| enable | "Write" for the 8080 interface, "enable" for the 6800 interface | 8080: WR, 6800: E |
+| reset | Reset line | |
+
 # Reference
 
 ## SSD1306 128X64_NONAME
