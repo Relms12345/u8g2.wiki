@@ -55,6 +55,8 @@
 
 [tocend]: # (toc end)
 
+**NOTE:** Fonts on this page will be available with v1.09 of u8glib.
+
 # Reference
 
 Fonts on this page are part of the [X11 distribution](http://www.x.org/).
