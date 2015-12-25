@@ -1,7 +1,7 @@
 
 # Introduction
 
-Use a suitable constructor for the Arduino C++ interface to u8g2. 
+To setup u8g2, use the correct constructur for your display.
 The constructor defines display, RAM buffer size and communication protocol.
 The arguments of the constructor define the rotation of the display and how the display is connected to the Arduino board.
 This is the "Hello World" example for the Arduino C++ interface:
@@ -80,6 +80,22 @@ The software emulated display rotation is the first argument of the constructor.
 | `U8G2_R3` | 270 degree clockwise rotation |
 
 If supported `U8G2_R2` is identical to `u8g2::setFlipMode(1)`.
+
+## Wiring
+
+
+| Pin Argument | Description | Datasheet Names |
+|---|---|
+| clock | SPI or I2C clock line | SCL, SCLK, ... |
+| data | SPI or I2C data line | SDA, MOSI, SDIN, ... |
+| d0 ... d7 | Data lines of the parallel interface | D0 ... D7 |
+| cs | Chip select line | CS | 
+| dc | Data/command selection line (register select) | D/C, A0, RS, ... |
+| enable | "Write" for the 8080 interface, "enable" for the 6800 interface | 8080: WR, 6800: E |
+| reset | Reset line | |
+
+
+
 
 # Reference
 
