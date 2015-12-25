@@ -22,7 +22,6 @@
 
 # C++ Example
 
-
 ```
 #include <Arduino.h>
 #include <SPI.h>
@@ -41,6 +40,7 @@ void loop(void) {
 }
 ```
 
+All available constructors are listed in the [setup guide](u8x8setupcpp).
 
 # Reference
 
@@ -49,7 +49,8 @@ void loop(void) {
 ```
 void U8X8::begin(void)    
 ```
-  * **Description:** Simplified setup procedure for the Arduino enviornment.
+  * **Description:** Simplified setup procedure of the display for the Arduino enviornment.
+See the [setup guide](u8x8setupcpp) for the selection of a suitable U8x8 constructor.
 This function will reset, configure, clear and disable power save mode of
 the display. `begin` will call  
 1. [initDisplay](u8x8reference#initdisplay)
