@@ -29,7 +29,7 @@ void loop(void)
 }
 ```
 
-[setFont()](u8x8reference#setfont) and [drawString()](u8x8reference#drawstring) are described in the u8x8 reference manual.
+[setFont()](u8x8reference#setfont) and [drawString()](u8x8reference#drawstring) are described in the [u8x8 reference manual](u8x8reference).
 
 ## Constructor Name
 
