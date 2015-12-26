@@ -1,3 +1,10 @@
+
+[tocstart]: # (toc start)
+
+  * [Rebuild](#rebuild)
+
+[tocend]: # (toc end)
+
 # Rebuild
 
 Rebuilding a all font c code, font pictures and all font related md files:
