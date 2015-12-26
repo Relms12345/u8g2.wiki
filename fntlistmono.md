@@ -142,13 +142,13 @@
 
 ![fntpic/u8g2_font_profont12_mn_short.png](fntpic/u8g2_font_profont12_mn_short.png) u8g2_font_profont12_mn  [Profont](fntgrpprofont)
 
-![fntpic/u8g2_font_amstrad_cpc_8f_short.png](fntpic/u8g2_font_amstrad_cpc_8f_short.png) u8g2_font_amstrad_cpc_8f  [Fontstruct](fntgrpfontstruct)
+![fntpic/u8g2_font_amstrad_cpc_extended_8f_short.png](fntpic/u8g2_font_amstrad_cpc_extended_8f_short.png) u8g2_font_amstrad_cpc_extended_8f  [Fontstruct](fntgrpfontstruct)
 
-![fntpic/u8g2_font_amstrad_cpc_8r_short.png](fntpic/u8g2_font_amstrad_cpc_8r_short.png) u8g2_font_amstrad_cpc_8r  [Fontstruct](fntgrpfontstruct)
+![fntpic/u8g2_font_amstrad_cpc_extended_8r_short.png](fntpic/u8g2_font_amstrad_cpc_extended_8r_short.png) u8g2_font_amstrad_cpc_extended_8r  [Fontstruct](fntgrpfontstruct)
 
-![fntpic/u8g2_font_amstrad_cpc_8n_short.png](fntpic/u8g2_font_amstrad_cpc_8n_short.png) u8g2_font_amstrad_cpc_8n  [Fontstruct](fntgrpfontstruct)
+![fntpic/u8g2_font_amstrad_cpc_extended_8n_short.png](fntpic/u8g2_font_amstrad_cpc_extended_8n_short.png) u8g2_font_amstrad_cpc_extended_8n  [Fontstruct](fntgrpfontstruct)
 
-![fntpic/u8g2_font_amstrad_cpc_8u_short.png](fntpic/u8g2_font_amstrad_cpc_8u_short.png) u8g2_font_amstrad_cpc_8u  [Fontstruct](fntgrpfontstruct)
+![fntpic/u8g2_font_amstrad_cpc_extended_8u_short.png](fntpic/u8g2_font_amstrad_cpc_extended_8u_short.png) u8g2_font_amstrad_cpc_extended_8u  [Fontstruct](fntgrpfontstruct)
 
 ![fntpic/u8g2_font_pressstart2p_8f_short.png](fntpic/u8g2_font_pressstart2p_8f_short.png) u8g2_font_pressstart2p_8f  [Codeman38](fntgrpcodeman38)
 

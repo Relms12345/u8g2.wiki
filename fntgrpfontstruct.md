@@ -1,6 +1,9 @@
 
 [tocstart]: # (toc start)
 
+  * [Amstrad CPC extended](#amstrad-cpc-extended)
+    * [Reference](#reference)
+    * [Copyright](#copyright)
   * [Baby](#baby)
     * [Reference](#reference)
     * [Copyright](#copyright)
@@ -26,7 +29,7 @@
     * [Reference](#reference)
     * [Copyright](#copyright)
   * [Font Details](#font-details)
-    * [amstrad_cpc](#amstrad_cpc)
+    * [amstrad_cpc_extended](#amstrad_cpc_extended)
     * [baby](#baby)
     * [blipfest_07](#blipfest_07)
     * [chikita](#chikita)
@@ -39,6 +42,23 @@
 [tocend]: # (toc end)
 
 This page contains fonts from http://fontstruct.com.
+
+# Amstrad CPC extended
+
+This font is called `amstrad_cpc` in u8g2. Additionally encodings 128 to 159 
+had been added by this project.
+
+## Reference
+
+Link: http://fontstruct.com/fontstructions/show/25590
+
+## Copyright
+
+The FontStruction "Amstrad CPC extended"
+(http://fontstruct.com/fontstructions/show/25590) by "ruboku" is licensed
+under a Creative Commons Attribution license
+(http://creativecommons.org/licenses/by/3.0/).
+
 
 # Baby
 
@@ -160,16 +180,16 @@ under a Creative Commons Attribution Share Alike license
 
 
 
-## amstrad_cpc
-![fntpic/u8g2_font_amstrad_cpc_8f.png](fntpic/u8g2_font_amstrad_cpc_8f.png)
-![fntpic/u8g2_font_amstrad_cpc_8r.png](fntpic/u8g2_font_amstrad_cpc_8r.png)
-![fntpic/u8g2_font_amstrad_cpc_8n.png](fntpic/u8g2_font_amstrad_cpc_8n.png)
-![fntpic/u8g2_font_amstrad_cpc_8u.png](fntpic/u8g2_font_amstrad_cpc_8u.png)
+## amstrad_cpc_extended
+![fntpic/u8g2_font_amstrad_cpc_extended_8f.png](fntpic/u8g2_font_amstrad_cpc_extended_8f.png)
+![fntpic/u8g2_font_amstrad_cpc_extended_8r.png](fntpic/u8g2_font_amstrad_cpc_extended_8r.png)
+![fntpic/u8g2_font_amstrad_cpc_extended_8n.png](fntpic/u8g2_font_amstrad_cpc_extended_8n.png)
+![fntpic/u8g2_font_amstrad_cpc_extended_8u.png](fntpic/u8g2_font_amstrad_cpc_extended_8u.png)
 
-![fntpic/u8x8_font_amstrad_cpc_f.png](fntpic/u8x8_font_amstrad_cpc_f.png)
-![fntpic/u8x8_font_amstrad_cpc_r.png](fntpic/u8x8_font_amstrad_cpc_r.png)
-![fntpic/u8x8_font_amstrad_cpc_n.png](fntpic/u8x8_font_amstrad_cpc_n.png)
-![fntpic/u8x8_font_amstrad_cpc_u.png](fntpic/u8x8_font_amstrad_cpc_u.png)
+![fntpic/u8x8_font_amstrad_cpc_extended_f.png](fntpic/u8x8_font_amstrad_cpc_extended_f.png)
+![fntpic/u8x8_font_amstrad_cpc_extended_r.png](fntpic/u8x8_font_amstrad_cpc_extended_r.png)
+![fntpic/u8x8_font_amstrad_cpc_extended_n.png](fntpic/u8x8_font_amstrad_cpc_extended_n.png)
+![fntpic/u8x8_font_amstrad_cpc_extended_u.png](fntpic/u8x8_font_amstrad_cpc_extended_u.png)
 
 ## baby
 ![fntpic/u8g2_font_baby_tf.png](fntpic/u8g2_font_baby_tf.png)
