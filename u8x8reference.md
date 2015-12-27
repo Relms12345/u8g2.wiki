@@ -70,7 +70,7 @@ void setup(void) {
 }
 
 void loop(void) {
-  u8x8.setFont(u8x8_font_amstrad_cpc_r);
+  u8x8.setFont(u8x8_font_amstrad_cpc_extended_r);
   u8x8.drawString(0,0,"Hello World!");
   delay(1000);
 }
@@ -125,7 +125,7 @@ values for `x` are 0 to 15. In u8x8 a font may contain up to
   * **See also:** [setFont](u8x8reference#setfont) 
   * **Example:**
 ```
-u8x8.setFont(u8x8_font_amstrad_cpc_r);
+u8x8.setFont(u8x8_font_amstrad_cpc_extended_r);
 u8x8.drawGlyph(0, 0, 'A');
 u8x8.drawGlyph(u8x8.getCols()-1, u8x8.getRows()-1, 'B');
 ```
@@ -156,19 +156,19 @@ To draw a character with a code greater than 127, use the C/C++ escape sequence 
   * **See also:** [setFont](u8x8reference#setfont) [drawUTF8](u8x8reference#drawutf8)
   * **Example:**
 ```
-u8x8.setFont(u8x8_font_amstrad_cpc_r);
+u8x8.setFont(u8x8_font_amstrad_cpc_extended_r);
 u8x8.drawString(0, 0, "Hello World");  
 ```
 ![ref/u8x8_hello_world.png](ref/u8x8_hello_world.png)
 ```
-u8x8.setFont(u8x8_font_amstrad_cpc_f);
+u8x8.setFont(u8x8_font_amstrad_cpc_extended_f);
 u8x8.drawString(2, 2, "Umlaut \xe4\xf6\xfc");  
 ```
 ![ref/u8x8_umlaut.png](ref/u8x8_umlaut.png)
 
 This is the character map of the font. The hex code can be derived from this chart:
 
-![fntpic/u8x8_font_amstrad_cpc_f.png](fntpic/u8x8_font_amstrad_cpc_f.png)
+![fntpic/u8x8_font_amstrad_cpc_extended_f.png](fntpic/u8x8_font_amstrad_cpc_extended_f.png)
 
 ## drawUTF8
   * **C++ Prototype:**
@@ -202,7 +202,7 @@ drawing a string on the display.
   * **See also:** [setFont](u8x8reference#setfont) [drawString](u8x8reference#drawstring)
   * **Example:**
 ```
-u8x8.setFont(u8x8_font_amstrad_cpc_f);
+u8x8.setFont(u8x8_font_amstrad_cpc_extended_f);
 u8x8.drawUTF8(2, 2, "Umlaut äöü");  
 ```
 ![ref/u8x8_umlaut.png](ref/u8x8_umlaut.png)
@@ -295,7 +295,7 @@ Note: UTF-8 will not work with print().
   * **See also:** [print](u8x8reference#print) [home](u8x8reference#home) [clear](u8x8reference#clear) [setCursor](u8x8reference#setcursor) [setFont](u8x8reference#setfont)
   * **Example:**
 ```
-u8x8.setFont(u8x8_font_amstrad_cpc_r);
+u8x8.setFont(u8x8_font_amstrad_cpc_extended_r);
 u8x8.setCursor(0, 0);
 u8x8.print("Hello World");  
 ```
@@ -333,7 +333,7 @@ function will start at this position.
   * **See also:** [print](u8x8reference#print) [home](u8x8reference#home)
   * **Example:**
 ```
-u8x8.setFont(u8x8_font_amstrad_cpc_r);
+u8x8.setFont(u8x8_font_amstrad_cpc_extended_r);
 u8x8.setCursor(0, 0);
 u8x8.print("Hello World");  
 ```
@@ -400,7 +400,7 @@ and [drawUTF8](u8x8reference#drawUTF8).
   * **Returns:** -
   * **See also:** [drawString](u8x8reference#drawstring) [drawGlyph](u8x8reference#drawglyph) [drawUTF8](u8x8reference#drawutf8) 
 ```
-u8x8.setFont(u8x8_font_amstrad_cpc_r);
+u8x8.setFont(u8x8_font_amstrad_cpc_extended_r);
 u8x8.setInverseFont(1);
 u8x8.drawString(2, 2, "Inverse");
 u8x8.setInverseFont(0);
