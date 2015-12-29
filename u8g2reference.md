@@ -60,5 +60,60 @@ void loop(void) {
 ```
 ![ref/u8g2_hello_world.png](ref/u8g2_hello_world.png)
 
+## clear
+  * **C++ Prototype:**
+```
+void U8G2::clear(void)
+```
+  * **Description:** Clears all pixel in the buffer and puts the cursor for the [print](u8g2reference#print) function into the upper left corner. 
+`clear` will call  
+1. [home](u8g2reference#home)
+2. [clearBuffer](u8g2reference#clearbuffer)
+  * **Arguments:**
+  * **Returns:** -
+  * **See also:** [print](u8g2reference#print) [home](u8g2reference#home) [clearBuffer](u8g2reference#clearbuffer))
+
+## clearBuffer
+  * **C++ Prototype:**
+```
+void U8G2::clearBuffer(void)    
+```
+  * **C Prototype:**
+```
+void u8g2_ClearBuffer(u8g2_t *u8g2);
+```
+  * **Description:** Clears all pixel in the memory frame buffer. Use  [sendBuffer](u8g2reference#sendbuffer) to transfer
+the cleared frame buffer to the display. In most cases, this procedure is useful only with a full frame buffer in the RAM of the 
+microcontroller (Constructor with buffer option "f", see [here](u8g2setupcpp#buffer-size))
+  * **Arguments:**
+    * `u8g2`: A pointer to the u8g2 structure.
+  * **Returns:** -
+  * **See also:** [sendBuffer](u8g2reference#sendbuffer)
+  * **Example:**
+```
+void loop(void) {
+  u8g2.clearBuffer();
+  // ... write something to the buffer 
+  u8g2.sendBuffer();
+  delay(1000);
+```
+
+## clearDisplay
+  * **C++ Prototype:**
+```
+void U8G2::clearDisplay(void)    
+```
+  * **C Prototype:**
+```
+void u8g2_ClearDisplay(u8g2_t *u8g2);
+```
+  * **Description:** Clears all pixel on the connected display. This procedure is
+also called from [begin](u8x8reference#begin). Usually there is no need to call this function except for the init procedure. 
+Other procedures like [sendBuffer](u8g2reference#sendbuffer) and [nextPage](u8g2reference#nextpage) will overwrite (and clear) the display.
+  * **Arguments:**
+    * `u8g2`: A pointer to the u8g2 structure.
+  * **Returns:** -
+  * **See also:** [begin](u8g2reference#begin)
+
 
 

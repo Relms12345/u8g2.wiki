@@ -62,7 +62,7 @@ the display. `begin` will call
 3. [setPowerSave](u8x8reference#setpowersave)
   * **Arguments:** -
   * **Returns:** -
-  * **See also:** [initDisplay](u8x8reference#initdisplay) [setPowerSave](u8x8reference#setpowersave) [clearDisplay](u8x8reference#cleardisplay)
+  * **See also:** [initDisplay](u8x8reference#initdisplay) [setPowerSave](u8x8reference#setpowersave) [clearDisplay](u8x8reference#cleardisplay) [U8G2::begin](u8g2reference#begin)
   * **Example:**
 ```
 void setup(void) {
@@ -83,6 +83,10 @@ void loop(void) {
 void U8X8::clear(void)
 ```
   * **Description:** Clears all pixel on the screen and puts the cursor for the [print](u8x8reference#print) function into the upper left corner. 
+`clear` will call  
+1. [home](u8x8reference#home)
+2. [clearDisplay](u8x8reference#cleardisplay)
+  
   * **Arguments:**
   * **Returns:** -
   * **See also:** [print](u8x8reference#print) [home](u8x8reference#home) [clearDisplay](u8x8reference#cleardisplay)
