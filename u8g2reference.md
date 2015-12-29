@@ -109,7 +109,7 @@ void u8g2_ClearDisplay(u8g2_t *u8g2);
 ```
   * **Description:** Clears all pixel on the connected display. This procedure is
 also called from [begin](u8x8reference#begin). Usually there is no need to call this function except for the init procedure. 
-Other procedures like [sendBuffer](u8g2reference#sendbuffer) and [nextPage](u8g2reference#nextpage) will overwrite (and clear) the display.
+Other procedures like [sendBuffer](u8g2reference#sendbuffer) and [nextPage](u8g2reference#nextpage) will also overwrite (and clear) the display.
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
   * **Returns:** -
