@@ -276,7 +276,7 @@ void u8x8_InitDisplay(u8x8_t *u8x8);
   * **Description:** Reset and configure the display. This procedure must be called
 before any other procedures draw something on the display. This procedure leaves 
 the display in a power save mode. In order to see something on the screen, 
-disable power save mode first ([setPowerSave](u8x8reference#setPowerSave)).
+disable power save mode first ([setPowerSave](u8x8reference#setpowersave)).
 This procedure is called by the [begin](u8x8reference#begin) procedure. Either
 [begin](u8x8reference#begin) or `initDisplay` must be called initially.
   * **Arguments:**

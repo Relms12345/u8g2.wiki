@@ -116,4 +116,35 @@ Other procedures like [sendBuffer](u8g2reference#sendbuffer) and [nextPage](u8g2
   * **See also:** [begin](u8g2reference#begin)
 
 
+## home
+  * **C++ Prototype:**
+```
+void U8G2::home(void)
+```
+  * **Description:** Puts the cursor for the [print](u8g2reference#print) function into the upper left corner. Parts of the text might be invisible after this command
+  if the glyph reference is not at the top of the characters..
+  * **Arguments:**
+  * **Returns:** -
+  * **See also:** [print](u8g2reference#print) [clear](u8g2reference#clear)
+
+## initDisplay
+  * **C++ Prototype:**
+```
+void U8G2::initDisplay(void)    
+```
+  * **C Prototype:**
+```
+void u8g2_InitDisplay(u8g2_t *u8g2);
+```
+  * **Description:** Reset and configure the display. This procedure must be called
+before any other procedures draw something on the display. This procedure leaves 
+the display in a power save mode. In order to see something on the screen, 
+disable power save mode first ([setPowerSave](u8g2reference#setpowersave)).
+This procedure is called by the [begin](u8x8reference#begin) procedure. Either
+[begin](u8x8reference#begin) or `initDisplay` must be called initially.
+  * **Arguments:**
+    * `u8g2`: A pointer to the u8g2 structure.
+  * **Returns:** -
+  * **See also:** [setPowerSave](u8g2reference#setpowersave) [begin](u8g2reference#begin) 
+  * **Example:**
 
