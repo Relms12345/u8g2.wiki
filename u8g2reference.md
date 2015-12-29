@@ -148,3 +148,22 @@ This procedure is called by the [begin](u8x8reference#begin) procedure. Either
   * **See also:** [setPowerSave](u8g2reference#setpowersave) [begin](u8g2reference#begin) 
   * **Example:**
 
+## print
+  * **C++ Prototype:**
+```
+void U8G2::print(...)
+```
+  * **Description:** This is the Arduino print() function. See the description on the Arduino Web Page [here](https://www.arduino.cc/en/Reference/LiquidCrystalPrint) and [here](https://www.arduino.cc/en/Serial/Print). 
+This procedure will write the text to the current cursor position with the current font, set by [setFont](u8g2reference#setfont). The cursor position can be set by [setcursor](u8g2reference#setcursor).
+Note: UTF-8 will not work with print(). 
+  * **Arguments:** See link.
+  * **Returns:** -
+  * **See also:** [print](u8x8reference#print) [setCursor](u8x8reference#setcursor) [setFont](u8x8reference#setfont)
+  * **Example:**
+```
+u8g2.setFont(u8g2_font_ncenB14_tr);
+u8g2.setCursor(0, 15);
+u8g2.print("Hello World!");
+
+```
+![ref/u8g2_hello_world.png](ref/u8g2_hello_world.png)
