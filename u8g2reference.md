@@ -154,7 +154,7 @@ This procedure is called by the [begin](u8x8reference#begin) procedure. Either
 void U8G2::print(...)
 ```
   * **Description:** This is the Arduino print() function. See the description on the Arduino Web Page [here](https://www.arduino.cc/en/Reference/LiquidCrystalPrint) and [here](https://www.arduino.cc/en/Serial/Print). 
-This procedure will write the text to the current cursor position with the current font, set by [setFont](u8g2reference#setfont). The cursor position can be set by [setcursor](u8g2reference#setcursor).
+This procedure will write the text to the current cursor position with the current font, set by [setFont](u8g2reference#setfont). The cursor position can be set by [setCursor](u8g2reference#setcursor).
 Note: UTF-8 will not work with print(). 
   * **Arguments:** See link.
   * **Returns:** -
@@ -164,6 +164,42 @@ Note: UTF-8 will not work with print().
 u8g2.setFont(u8g2_font_ncenB14_tr);
 u8g2.setCursor(0, 15);
 u8g2.print("Hello World!");
+```
+![ref/u8g2_hello_world.png](ref/u8g2_hello_world.png)
 
+## setContrast
+  * **C++ Prototype:**
+```
+void U8G2::setContrast(uint8_t value)
+```
+  * **C Prototype:**
+```
+void u8g2_SetContrast(u8g2_t *u8g2, uint8_t value);
+```
+  * **Description:** Set the contrast or brightness for the display (if supported).
+Range for 'value': 0 (no contrast) to 255 (maximum contrast or brightness).
+  * **Arguments:**
+    * `u8g2`: A pointer to the u8g2 structure.
+    * `value`: Contrast or brightness from 0 to 255.
+  * **Returns:** -
+  * **See also:** -
+
+## setCursor
+  * **C++ Prototype:**
+```
+void U8G2::setCursor(u8g2_uint_t x, u8g2_uint_t y)
+```
+  * **Description:** Define the cursor for the [print](u8g2reference#print) function. Any output of the [print](u8g2reference#print) 
+function will start at this position.
+  * **Arguments:**
+    * `x`, `y`: Pixel position for the cursor of the [print](u8g2reference#print) function.
+  * **Returns:** -
+  * **See also:** -
+  * **See also:** [print](u8g2reference#print) [home](u8g2reference#home)
+  * **Example:**
+```
+u8g2.setFont(u8g2_font_ncenB14_tr);
+u8g2.setCursor(0, 15);
+u8g2.print("Hello World!");
 ```
 ![ref/u8g2_hello_world.png](ref/u8g2_hello_world.png)
