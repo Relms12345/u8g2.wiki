@@ -69,7 +69,7 @@ All available construcor names are listed in the [reference](#reference) section
 | Buffer | Description |
 | `1` | Only one page of the display memory is stored in the microcontroller RAM. Use a `firstPage()`/`nextPage()` loop for drawing on the display. |
 | `2` | Same as `1`, but maintains two pages in the microctroller RAM. This will up to two times faster than `1`. |
-| `F` | Keep a copy of the full display frame buffer in the microcontroller RAM. Use  (`clearBuffer()`)[u8g2reference#clearbuffer] to clear the RAM and (`sendBuffer()`)[u8g2reference#sendbuffer] to transfer the microcontroller RAM to the display.  |
+| `F` | Keep a copy of the full display frame buffer in the microcontroller RAM. Use  `(clearBuffer())[u8g2reference#clearbuffer]` to clear the RAM and `(sendBuffer())[u8g2reference#sendbuffer]` to transfer the microcontroller RAM to the display.  |
 
 The full buffer `F` option can be used only, if there is sufficient RAM available in the microcontroller. Use option `1` or `2` on a microcontroller with small amount of RAM. 
 The [u8x8 API](u8x8setupcpp) can be used if there is not even RAM for one page (option `1`).
