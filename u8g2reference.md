@@ -17,7 +17,7 @@ void loop(void) {
   u8g2.firstPage();
   do {
     u8g2.setFont(u8g2_font_ncenB14_tr);
-    u8g2.drawStr(0,20,"Hello World!");
+    u8g2.drawStr(0,15,"Hello World!");
   } while ( u8g2.nextPage() );
   delay(1000);
 }
@@ -43,18 +43,20 @@ the display. `begin` will call
 3. [setPowerSave](u8g2reference#setpowersave)
   * **Arguments:** -
   * **Returns:** -
-  * **See also:** [initDisplay](u8g2reference#initdisplay) [setPowerSave](u8g2reference#setpowersave) [clearDisplay](u8g2reference#cleardisplay)
+  * **See also:** [initDisplay](u8g2reference#initdisplay) [setPowerSave](u8g2reference#setpowersave) [clearDisplay](u8g2reference#cleardisplay) [U8X8::begin](u8x8reference#begin)
   * **Example:**
 ```
 void setup(void) {
-  u8x8.begin();
+  u8g2.begin();
 }
 
 void loop(void) {
-  u8x8.setFont(u8x8_font_amstrad_cpc_extended_r);
-  u8x8.drawString(0,0,"Hello World!");
+  u8g2.firstPage();
+  do {
+    u8g2.setFont(u8g2_font_ncenB14_tr);
+    u8g2.drawStr(0,20,"Hello World!");
+  } while ( u8g2.nextPage() );
   delay(1000);
-}
 ```
 ![ref/u8g2_hello_world.png](ref/u8g2_hello_world.png)
 
