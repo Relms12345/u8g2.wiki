@@ -236,17 +236,17 @@ The last two characters of the font name define the type and character set for t
 
 | Font Name  | Font Type |
 |-------------|-----------|
-| u8x8_xxx_tx| Transparent gylphs with variable width |
-| u8x8_xxx_mx | Monospace/fixed width glyphs  |
-| u8x8_xxx_hx | Glyphs with variable width and common height |
-| u8x8_xxx_8x | Monospace/fixed width glyphs in a 8x8 box |
+| u8g2_xxx_tx| Transparent gylphs with variable width |
+| u8g2_xxx_mx | Monospace/fixed width glyphs  |
+| u8g2_xxx_hx | Glyphs with variable width and common height |
+| u8g2_xxx_8x | Monospace/fixed width glyphs in a 8x8 box |
 
 | Font Name  | Character Set |
 |-------------|-----------|
-| u8x8_xxx_xf | All 256 glyphs are included in the font |
-| u8x8_xxx_xr | Only characters from 0 to 127 are included  |
-| u8x8_xxx_xu | Numbers and uppercase letters |
-| u8x8_xxx_xn | Numbers and some extra glyphs for date and time printing are included |
+| u8g2_xxx_xf | All 256 glyphs are included in the font |
+| u8g2_xxx_xr | Only characters from 0 to 127 are included  |
+| u8g2_xxx_xu | Numbers and uppercase letters |
+| u8g2_xxx_xn | Numbers and some extra glyphs for date and time printing are included |
 
 
   * **Arguments:**
