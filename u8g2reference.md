@@ -203,3 +203,54 @@ u8g2.setCursor(0, 15);
 u8g2.print("Hello World!");
 ```
 ![ref/u8g2_hello_world.png](ref/u8g2_hello_world.png)
+
+## setFlipMode
+  * **C++ Prototype:**
+```
+void U8G2::setFlipMode(uint8_t is_enable)
+```
+  * **C Prototype:**
+```
+void u8g2_SetFlipMode(u8g2_t *u8g2, uint8_t is_enable);
+```
+  * **Description:** Some displays support a 180 degree rotation of the internal frame buffer.
+This hardware feature can be controlled with this procedure.
+  * **Arguments:**
+    * `u8g2`: A pointer to the u8g2 structure.
+    * `is_enable`: Enable (1) or disable (0) 180 degree rotation of the display content
+  * **Returns:** -
+  * **See also:** -
+
+## setFont
+  * **C++ Prototype:**
+```
+void U8G2::setFont(const uint8_t *font)
+```
+  * **C Prototype:**
+```
+void u8g2_SetFont(u8g2_t *u8g2, const uint8_t *font);
+```
+  * **Description:** Define a u8g2 font for the glyph and string drawing functions.
+Note: u8x8 font can NOT be used. Available fonts are listed here [here](fntlistall).
+The last two characters of the font name define the type and character set for the font:
+
+| Font Name  | Font Type |
+|-------------|-----------|
+| u8x8_xxx_tx| Transparent gylphs with variable width |
+| u8x8_xxx_mx | Monospace/fixed width glyphs  |
+| u8x8_xxx_hx | Glyphs with variable width and common height |
+| u8x8_xxx_8x | Monospace/fixed width glyphs in a 8x8 box |
+
+| Font Name  | Character Set |
+|-------------|-----------|
+| u8x8_xxx_xf | All 256 glyphs are included in the font |
+| u8x8_xxx_xr | Only characters from 0 to 127 are included  |
+| u8x8_xxx_xu | Numbers and uppercase letters |
+| u8x8_xxx_xn | Numbers and some extra glyphs for date and time printing are included |
+
+
+  * **Arguments:**
+    * `u8g2`: A pointer to the u8g2 structure.
+    * `font`: Point to a u8g2 font. A list of available fonts is [here](fntlistall).
+  * **Returns:** -
+  * **See also:** [drawUTF8](u8g2reference#drawutf8) [drawString](u8g2reference#drawstring) [drawGlyph](u8g2reference#drawglyph) [List of u8g2 fonts](fntlistall)
