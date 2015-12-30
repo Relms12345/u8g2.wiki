@@ -254,3 +254,22 @@ The last two characters of the font name define the type and character set for t
     * `font`: Point to a u8g2 font. A list of available fonts is [here](fntlistall).
   * **Returns:** -
   * **See also:** [drawUTF8](u8g2reference#drawutf8) [drawString](u8g2reference#drawstring) [drawGlyph](u8g2reference#drawglyph) [List of u8g2 fonts](fntlistall)
+
+## setPowerSave
+  * **C++ Prototype:**
+```
+void U8G2::setPowerSave(uint8_t is_enable)
+```
+  * **C Prototype:**
+```
+void u8g2_SetPowerSave(u8x8_t *u8x8, uint8_t is_enable);
+```
+  * **Description:** Activates (`is_enable = 1`) or disables (`is_enable = 0`) the power save mode
+of the display. With activated power save mode, nothing will be visible on the display.
+The content of the RAM of the display is not changed. 
+This procedure is also called from [begin](u8g2reference#begin).
+  * **Arguments:**
+    * `u8g2`: A pointer to the u8g2 structure.
+    * `is_enable`: Enable (1) or disable (0) power save mode for the display.
+  * **Returns:** -
+  * **See also:** [begin](u8g2reference#begin) 

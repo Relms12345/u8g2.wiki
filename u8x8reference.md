@@ -421,10 +421,10 @@ void U8X8::setPowerSave(uint8_t is_enable)
 ```
   * **C Prototype:**
 ```
-void u8x8_SetPowerSafe(u8x8_t *u8x8, uint8_t is_enable);
+void u8x8_SetPowerSave(u8x8_t *u8x8, uint8_t is_enable);
 ```
   * **Description:** Activates (`is_enable = 1`) or disables (`is_enable = 0`) the power save mode
-of the display. With activated power save mode, nothing will be seen on the display.
+of the display. With activated power save mode, nothing will be visible on the display.
 The content of the RAM of the display is not changed. 
 This procedure is also called from [begin](u8x8reference#begin).
   * **Arguments:**
