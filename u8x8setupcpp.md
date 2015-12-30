@@ -70,7 +70,7 @@ The following communication protocolls are supported:
 | `4W_SW_SPI` | 4-wire (clock, data, cs and dc) software emulated SPI |
 | `4W_HW_SPI` | 4-wire (clock, data, cs and dc) hardware SPI (based on Arduino SPI library) |
 | `3W_SW_SPI` | 3-wire (clock, data and cs) software emulated SPI |
-| `SW_I2C` | Siftware emulated I2C/TWI  |
+| `SW_I2C` | Software emulated I2C/TWI  |
 | `6800` | 8-bit parallel interface, 6800 protocol |
 | `8080` | 8-bit parallel interface, 8080 protocol |
 
