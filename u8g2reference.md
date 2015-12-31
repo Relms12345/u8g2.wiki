@@ -198,7 +198,7 @@ Advantage: No escape codes are required
 and the source code is more readable. The glyph can be copied and paste into the
 editor from a "char set" tool. Disadvantage: The code is less portable
 and the `strlen` function will not return the number of visible characters. Use 
-[getUTF8Len](u8g2reference#getutf8len) instead of `strlen`.
+[getUTF8Len](u8x8reference#getutf8len) instead of `strlen`.
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
     * `x`, `y`: Position of the first character on the display.
@@ -212,6 +212,22 @@ and the `strlen` function will not return the number of visible characters. Use
     u8g2.drawUTF8(5, 20, "Snowman: ☃");	
 ```
 ![ref/u8g2_snowman_utf8.png](ref/u8g2_snowman_utf8.png)
+
+## getStrWidth
+  * **C++ Prototype:**
+```
+u8g2_uint_t U8G2::getStrWidth(const char *s)
+```
+  * **C Prototype:**
+```
+u8g2_uint_t u8g2_GetStringWidth(u8g2_t *u8g2, const char *s);
+```
+  * **Description:** Return the pixel width of string.
+  * **Arguments:**
+    * `u8g2`: A pointer to the u8g2 structure.
+    * `s`:  text.
+  * **Returns:** Width of the string if drawn with the current font ([setFont](u8g2reference#setfont)). 
+  * **See also:** [setFont](u8g2reference#setfont) [drawStr](u8g2reference#drawstr)
 
 
 ## home
