@@ -126,7 +126,7 @@ void u8g2_DrawGlyph(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, uint16_t encodin
 ```
   * **Description:** Draw a single character. 
 The character is placed at the specified pixel posion `x` and `y`.
-U8g2 support the lower 16 bit of the unicode character range (plane 0/Basic Multilingual Plane): The `encoding` can be any value from 0 to 65535, 
+U8g2 supports the lower 16 bit of the unicode character range (plane 0/Basic Multilingual Plane): The `encoding` can be any value from 0 to 65535, 
 The glyph can be drawn only, if the encoding exists in the active font.
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
@@ -134,7 +134,17 @@ The glyph can be drawn only, if the encoding exists in the active font.
     * `encoding`:  Unicode value of the character.
   * **Returns:** -
   * **See also:** [setFont](u8g2reference#setfont) 
-  * **Example:** The "snowman" glyph has the unicode 9731 (dezimal)/2603 (hex): "☃".
+  * **Example:** The "snowman" glyph is part of the unicode weather symbols and
+has the unicode 9731 (dezimal) / 2603 (hex): "☃".
+The "snowman" is also part of the u8g2 font `u8g2_font_unifont_t_symbols` (see below).
+```
+    u8g2.setFont(&u8g2_font_unifont_t_symbols);
+    u8g2.drawGlyph(5, 20, 0x2603);	/* dec 9731/hex 2603 Snowman */
+```
+![ref/u8g2_snowman_glyph.png](ref/u8g2_snowman_glyph.png)
+
+
+![fntpic/u8g2_font_unifont_t_symbols.png](fntpic/u8g2_font_unifont_t_symbols.png)
 
 
 ## home
