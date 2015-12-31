@@ -126,7 +126,7 @@ void u8g2_DrawGlyph(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, uint16_t encodin
 ```
   * **Description:** Draw a single character. 
 The character is placed at the specified pixel posion `x` and `y`.
-U8g2 supports the lower 16 bit of the unicode character range (plane 0/Basic Multilingual Plane): The `encoding` can be any value from 0 to 65535, 
+U8g2 supports the lower 16 bit of the unicode character range (plane 0/Basic Multilingual Plane): The `encoding` can be any value from 0 to 65535.
 The glyph can be drawn only, if the encoding exists in the active font.
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
@@ -145,6 +145,37 @@ The "snowman" is also part of the u8g2 font `u8g2_font_unifont_t_symbols` (see b
 
 
 ![fntpic/u8g2_font_unifont_t_symbols.png](fntpic/u8g2_font_unifont_t_symbols.png)
+
+## drawStr
+  * **C++ Prototype:**
+```
+u8g2_uint_t U8g2::drawStr(u8g2_uint_t x, u8g2_uint_t y, const char *s)    
+```
+  * **C Prototype:**
+```
+u8g2_uint_t u8g2_DrawStr(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, const char *s);
+```
+  * **Description:** Draw a string. The first character is placed at position `x` and`y`.
+Use [setFont](u8x8reference#setFont) to assign a font before 
+drawing a string on the display.
+To draw a character with with encoding 127 to 255, use the C/C++ escape sequence "\xab" (hex value ab) or
+"\xyz" (octal value xyz). This function can not draw any glyph with encoding greater
+or equal to 256. Use [drawUTF8](u8g2reference#drawutf8) 
+or [drawGlyph](u8g2reference#drawglyph) to access glyphs with encoding 
+greater or equal to 256.
+  * **Arguments:**
+    * `u8g2`: A pointer to the u8g2 structure.
+    * `x`, `y`: Position of the first character on the display.
+    * `s`:  Text.
+  * **Returns:** `x` plus the width of the string. 
+  * **Note:** Use the `print` function to print the value of a numeric variable.
+  * **See also:** [setFont](u8g2reference#setfont) [drawUTF8](u8g2reference#drawutf8) [drawGlyph](u8g2reference#drawglyph)
+  * **Example:**
+```
+    u8g2.setFont(u8g2_font_ncenB14_tr);
+    u8g2.drawStr(0,20,"Hello World!");
+```
+![ref/u8g2_hello_world.png](ref/u8g2_hello_world.png)
 
 
 ## home
