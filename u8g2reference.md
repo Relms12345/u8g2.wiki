@@ -54,7 +54,7 @@ void loop(void) {
   u8g2.firstPage();
   do {
     u8g2.setFont(u8g2_font_ncenB14_tr);
-    u8g2.drawStr(0,20,"Hello World!");
+    u8g2.drawStr(0,15,"Hello World!");
   } while ( u8g2.nextPage() );
   delay(1000);
 ```
@@ -173,7 +173,7 @@ greater or equal to 256.
   * **Example:**
 ```
     u8g2.setFont(u8g2_font_ncenB14_tr);
-    u8g2.drawStr(0,20,"Hello World!");
+    u8g2.drawStr(0,15,"Hello World!");
 ```
 ![ref/u8g2_hello_world.png](ref/u8g2_hello_world.png)
 
