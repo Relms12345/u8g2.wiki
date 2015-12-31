@@ -115,6 +115,27 @@ Other procedures like [sendBuffer](u8g2reference#sendbuffer) and [nextPage](u8g2
   * **Returns:** -
   * **See also:** [begin](u8g2reference#begin)
 
+## drawGlyph
+  * **C++ Prototype:**
+```
+void U8G2::drawGlyph(u8g2_uint_t x, u8g2_uint_t y, uint16_t encoding)
+```
+  * **C Prototype:**
+```
+void u8g2_DrawGlyph(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, uint16_t encoding);
+```
+  * **Description:** Draw a single character. 
+The character is placed at the specified pixel posion `x` and `y`.
+U8g2 support the lower 16 bit of the unicode character range (plane 0/Basic Multilingual Plane): The `encoding` can be any value from 0 to 65535, 
+The glyph can be drawn only, if the encoding exists in the active font.
+  * **Arguments:**
+    * `u8g2`: A pointer to the u8g2 structure.
+    * `x`, `y`: Position of the character on the display.
+    * `encoding`:  Unicode value of the character.
+  * **Returns:** -
+  * **See also:** [setFont](u8g2reference#setfont) 
+  * **Example:** -
+
 
 ## home
   * **C++ Prototype:**
