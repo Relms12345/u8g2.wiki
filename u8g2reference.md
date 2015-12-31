@@ -158,7 +158,7 @@ u8g2_uint_t u8g2_DrawStr(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, const char 
   * **Description:** Draw a string. The first character is placed at position `x` and`y`.
 Use [setFont](u8x8reference#setFont) to assign a font before 
 drawing a string on the display.
-To draw a character with with encoding 127 to 255, use the C/C++ escape sequence "\xab" (hex value ab) or
+To draw a character with encoding 127 to 255, use the C/C++ escape sequence "\xab" (hex value ab) or
 "\xyz" (octal value xyz). This function can not draw any glyph with encoding greater
 or equal to 256. Use [drawUTF8](u8g2reference#drawutf8) 
 or [drawGlyph](u8g2reference#drawglyph) to access glyphs with encoding 
