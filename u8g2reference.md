@@ -177,6 +177,42 @@ greater or equal to 256.
 ```
 ![ref/u8g2_hello_world.png](ref/u8g2_hello_world.png)
 
+## drawUTF8
+  * **C++ Prototype:**
+```
+u8g2_uint_t U8g2::drawUTF8(u8g2_uint_t x, u8g2_uint_t y, const char *s)    
+```
+  * **C Prototype:**
+```
+u8g2_uint_t u8g2_DrawUTF8(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, const char *s);
+```
+  * **Description:** Draw a string which is encoded as UTF-8. There are two
+preconditions for the use of this function: (A) the C/C++ compiler must support
+UTF-8 encoding (this is default for the gnu compiler, which is also used for 
+most Arduino boards) and (B) the code editor/IDE must support and store the
+C/C++ code as UTF-8 (true for the Arduino IDE). If these conditions are met,
+you can use the character with code value greater than 127 directly in the string 
+(of course the character must
+exist in the font file, see also [setFont](u8g2reference#setfont)). 
+Advantage: No escape codes are required
+and the source code is more readable. The glyph can be copied and paste into the
+editor from "char set" tool. Disadvantage: The code is less portable
+and the `strlen` function will not return the number of visible characters. Use 
+[getUTF8Len](u8g2reference#getutf8len) instead of `strlen`.
+  * **Arguments:**
+    * `u8g2`: A pointer to the u8g2 structure.
+    * `x`, `y`: Position of the first character on the display.
+    * `s`:  UTF-8 encoded text.
+  * **Returns:** `x` plus the width of the string. 
+  * **Note:** Use the [print](u8g2reference#print) function to print the value of a numeric variable.
+  * **See also:** [setFont](u8g2reference#setfont) [drawStr](u8g2reference#drawstr) [print](u8g2reference#print)
+  * **Example:**
+```
+    u8g2.setFont(&u8g2_font_unifont_t_symbols);
+    u8g2.drawUTF8(5, 20, "Snowman: ☃");	
+```
+![ref/u8g2_snowman_utf8.png](ref/u8g2_snowman_utf8.png)
+
 
 ## home
   * **C++ Prototype:**
