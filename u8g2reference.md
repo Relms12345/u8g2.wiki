@@ -134,7 +134,7 @@ The glyph can be drawn only, if the encoding exists in the active font.
     * `encoding`:  Unicode value of the character.
   * **Returns:** -
   * **See also:** [setFont](u8g2reference#setfont) 
-  * **Example:** -
+  * **Example:** &#9731
 
 
 ## home
