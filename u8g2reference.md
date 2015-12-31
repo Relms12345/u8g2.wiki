@@ -196,7 +196,7 @@ you can use the character with code value greater than 127 directly in the strin
 exist in the font file, see also [setFont](u8g2reference#setfont)). 
 Advantage: No escape codes are required
 and the source code is more readable. The glyph can be copied and paste into the
-editor from "char set" tool. Disadvantage: The code is less portable
+editor from a "char set" tool. Disadvantage: The code is less portable
 and the `strlen` function will not return the number of visible characters. Use 
 [getUTF8Len](u8g2reference#getutf8len) instead of `strlen`.
   * **Arguments:**
