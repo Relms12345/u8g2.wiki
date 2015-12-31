@@ -134,7 +134,7 @@ The glyph can be drawn only, if the encoding exists in the active font.
     * `encoding`:  Unicode value of the character.
   * **Returns:** -
   * **See also:** [setFont](u8g2reference#setfont) 
-  * **Example:** &#9731
+  * **Example:** The "snowman" glyph has the unicode 9731 (dezimal)/2603 (hex): "☃".
 
 
 ## home
