@@ -168,8 +168,8 @@ greater or equal to 256.
     * `x`, `y`: Position of the first character on the display.
     * `s`:  Text.
   * **Returns:** `x` plus the width of the string. 
-  * **Note:** Use the `print` function to print the value of a numeric variable.
-  * **See also:** [setFont](u8g2reference#setfont) [drawUTF8](u8g2reference#drawutf8) [drawGlyph](u8g2reference#drawglyph)
+  * **Note:** Use the [print](u8g2reference#print) function to print the value of a numeric variable.
+  * **See also:** [setFont](u8g2reference#setfont) [drawUTF8](u8g2reference#drawutf8) [drawGlyph](u8g2reference#drawglyph) [print](u8g2reference#print)
   * **Example:**
 ```
     u8g2.setFont(u8g2_font_ncenB14_tr);
