@@ -229,6 +229,22 @@ u8g2_uint_t u8g2_GetStringWidth(u8g2_t *u8g2, const char *s);
   * **Returns:** Width of the string if drawn with the current font ([setFont](u8g2reference#setfont)). 
   * **See also:** [setFont](u8g2reference#setfont) [drawStr](u8g2reference#drawstr)
 
+## getUTF8Width
+  * **C++ Prototype:**
+```
+u8g2_uint_t U8G2::getUTF8Width(const char *s)
+```
+  * **C Prototype:**
+```
+u8g2_uint_t u8g2_GetUTF8Width(u8g2_t *u8g2, const char *s);
+```
+  * **Description:** Return the pixel width of an UTF-8 encoded string.
+  * **Arguments:**
+    * `u8g2`: A pointer to the u8g2 structure.
+    * `s`:  UTF-8 encoded text.
+  * **Returns:** Width of the string if drawn with the current font ([setFont](u8g2reference#setfont)). 
+  * **See also:** [setFont](u8g2reference#setfont) [drawStr](u8g2reference#drawutf8)
+
 
 ## home
   * **C++ Prototype:**
