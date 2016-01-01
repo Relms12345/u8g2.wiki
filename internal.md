@@ -28,4 +28,23 @@ The updated font md files will clear the TOC. This has to be rebuild also:
 tools/mdtoc$ make wiki
 ```
 
+# Release
+
+# Arduino IDE
+
+## Library 
+
+A library, which has been installed via local zip file, is located in the
+"Arduino/libraries" folder. It can be delteded from that folder also (tested with 
+Arduino v1.6.7).
+
+
+# Test Devices
+
+## Digispark
+
+Additional Boards Manager URLs:
+```
+http://digistump.com/package_digistump_index.json
+```
 
