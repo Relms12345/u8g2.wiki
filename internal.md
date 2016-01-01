@@ -45,6 +45,6 @@ Arduino v1.6.7).
  * Github: https://github.com/digistump/DigistumpArduino
  * Boards Manager URL: http://digistump.com/package_digistump_index.json
  * Product Specification: https://digistump.com/wiki/digispark/tutorials/digispark
- * Defines: __AVR_ATtiny85__
+ * Defines: `__AVR_ATtiny85__`
  * Test Environment: Arduino 1.6.5 on Linux Desktop
 
