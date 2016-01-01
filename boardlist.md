@@ -3,6 +3,8 @@
 | Arduino Uno | ok |      ok     |    ok     | n.a. |    ok    | n.a. | ok | ok |
 | Digispark  | ? |      n.a.     |    ?     | n.a. |    ok    | n.a. | ? | ? |
 
-*n.a.*: Not available/not implemented
-*ok*: Implemented and successfully tested
-*?*: Implemented, not tested, may not work
+**n.a.**: Not available/not implemented
+
+**ok**: Implemented and successfully tested
+
+**?**: Implemented, not tested, may not work
