@@ -43,6 +43,8 @@ Arduino v1.6.7).
 
 ## Digispark
 
+https://github.com/digistump/DigistumpArduino
+
 Additional Boards Manager URLs:
 ```
 http://digistump.com/package_digistump_index.json
