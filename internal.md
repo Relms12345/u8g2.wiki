@@ -44,6 +44,7 @@ Arduino v1.6.7).
 ## Digispark ATTiny Model A (LED at Pin 1)
  * Github: https://github.com/digistump/DigistumpArduino
  * Boards Manager URL: http://digistump.com/package_digistump_index.json
+ * Board: Digispark Default 16.5 MHz
  * Product Specification: https://digistump.com/wiki/digispark/tutorials/digispark
  * Defines: `__AVR_ATtiny85__`
  * Test Environment: Arduino 1.6.5 on Linux Desktop
