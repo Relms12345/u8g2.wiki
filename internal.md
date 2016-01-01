@@ -47,4 +47,5 @@ Arduino v1.6.7).
  * Product Specification: https://digistump.com/wiki/digispark/tutorials/digispark
  * Defines: `__AVR_ATtiny85__`
  * Test Environment: Arduino 1.6.5 on Linux Desktop
+ * Display: SSD1306 I2C OLED, Pin 0: Data, Pin 2: Clock
 
