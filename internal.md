@@ -41,12 +41,8 @@ Arduino v1.6.7).
 
 # Test Devices
 
-## Digispark
-
-https://github.com/digistump/DigistumpArduino
-
-Additional Boards Manager URLs:
-```
-http://digistump.com/package_digistump_index.json
-```
+## Digispark ATTiny Model A (LED at Pin 1)
+ * Github: https://github.com/digistump/DigistumpArduino
+ * Boards Manager URL: http://digistump.com/package_digistump_index.json
+ * Test Environment: 1.6.5 on AMD Desktop
 
