@@ -2,6 +2,11 @@
 [tocstart]: # (toc start)
 
   * [Rebuild](#rebuild)
+  * [Release](#release)
+  * [Arduino IDE](#arduino-ide)
+    * [Library ](#library-)
+  * [Test Devices](#test-devices)
+    * [Digispark ATTiny Model A (LED at Pin 1)](#digispark-attiny-model-a-led-at-pin-1)
 
 [tocend]: # (toc end)
 
