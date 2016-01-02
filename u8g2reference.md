@@ -213,6 +213,36 @@ and the `strlen` function will not return the number of visible characters. Use
 ```
 ![ref/u8g2_snowman_utf8.png](ref/u8g2_snowman_utf8.png)
 
+## firstPage
+  * **C++ Prototype:**
+```
+void U8G2::firstPage(void)
+```
+  * **C Prototype:**
+```
+void u8g2_FirstPage(u8g2_t *u8g2);
+```
+  * **Description:** This command is part of the (picture) loop which renders the 
+content of the display. This command must be used together with [nextPage](u8g2reference#nextPage).
+There are some restrictions: Do not change the content when executing this loop. 
+Always redraw everything. It is not possible to redraw only parts oft the content.
+The advantage is lesser RAM consumption compared to a full frame buffer in RAM, see 
+[sendBuffer](u8g2reference#sendBuffer).
+  * **Arguments:**
+    * `u8g2`: A pointer to the u8g2 structure.
+  * **Returns:** -
+  * **See also:** [nextPage](u8g2reference#nextPage)
+  * **Example:**
+```  
+  u8g2.firstPage();
+  do {
+    /* all graphics commands have to appear within the loop body. */    
+    u8g2.setFont(u8g2_font_ncenB14_tr);
+    u8g2.drawStr(0,20,"Hello World!");
+  } while ( u8g2.nextPage() );
+
+```
+
 ## getStrWidth
   * **C++ Prototype:**
 ```
@@ -277,6 +307,36 @@ This procedure is called by the [begin](u8x8reference#begin) procedure. Either
   * **Returns:** -
   * **See also:** [setPowerSave](u8g2reference#setpowersave) [begin](u8g2reference#begin) 
   * **Example:**
+
+## nextPage
+  * **C++ Prototype:**
+```
+uint8_t U8G2::nextPage(void)
+```
+  * **C Prototype:**
+```
+uint8_t u8g2_NextPage(u8g2_t *u8g2);
+```
+  * **Description:** This command is part of the (picture) loop which renders the 
+content of the display. This command must be used together with [firstPage](u8g2reference#firstPage).
+There are some restrictions: Do not change the content when executing this loop. 
+Always redraw everything. It is not possible to redraw only parts oft the content.
+The advantage is lesser RAM consumption compared to a full frame buffer in RAM, see 
+[sendBuffer](u8g2reference#sendBuffer).
+  * **Arguments:**
+    * `u8g2`: A pointer to the u8g2 structure.
+  * **Returns:** 0, once the loop is completed (all data transfered to the display).
+  * **See also:** [firstPage](u8g2reference#firstPage)
+  * **Example:**
+```  
+  u8g2.firstPage();
+  do {
+    /* all graphics commands have to appear within the loop body. */    
+    u8g2.setFont(u8g2_font_ncenB14_tr);
+    u8g2.drawStr(0,20,"Hello World!");
+  } while ( u8g2.nextPage() );
+
+```
 
 ## print
   * **C++ Prototype:**
