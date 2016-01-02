@@ -223,15 +223,15 @@ void U8G2::firstPage(void)
 void u8g2_FirstPage(u8g2_t *u8g2);
 ```
   * **Description:** This command is part of the (picture) loop which renders the 
-content of the display. This command must be used together with [nextPage](u8g2reference#nextPage).
+content of the display. This command must be used together with [nextPage](u8g2reference#nextpage).
 There are some restrictions: Do not change the content when executing this loop. 
 Always redraw everything. It is not possible to redraw only parts oft the content.
 The advantage is lesser RAM consumption compared to a full frame buffer in RAM, see 
-[sendBuffer](u8g2reference#sendBuffer).
+[sendBuffer](u8g2reference#sendbuffer).
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
   * **Returns:** -
-  * **See also:** [nextPage](u8g2reference#nextPage)
+  * **See also:** [nextPage](u8g2reference#nextpage)
   * **Example:**
 ```  
   u8g2.firstPage();
@@ -318,15 +318,15 @@ uint8_t U8G2::nextPage(void)
 uint8_t u8g2_NextPage(u8g2_t *u8g2);
 ```
   * **Description:** This command is part of the (picture) loop which renders the 
-content of the display. This command must be used together with [firstPage](u8g2reference#firstPage).
+content of the display. This command must be used together with [firstPage](u8g2reference#firstpage).
 There are some restrictions: Do not change the content when executing this loop. 
 Always redraw everything. It is not possible to redraw only parts oft the content.
 The advantage is lesser RAM consumption compared to a full frame buffer in RAM, see 
-[sendBuffer](u8g2reference#sendBuffer).
+[sendBuffer](u8g2reference#sendbuffer).
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
   * **Returns:** 0, once the loop is completed (all data transfered to the display).
-  * **See also:** [firstPage](u8g2reference#firstPage)
+  * **See also:** [firstpage](u8g2reference#firstpage)
   * **Example:**
 ```  
   u8g2.firstPage();
@@ -356,6 +356,33 @@ u8g2.setCursor(0, 15);
 u8g2.print("Hello World!");
 ```
 ![ref/u8g2_hello_world.png](ref/u8g2_hello_world.png)
+
+## sendBuffer
+  * **C++ Prototype:**
+```
+void U8G2::sendBuffer(void)    
+```
+  * **C Prototype:**
+```
+void u8g2_SendBuffer(u8g2_t *u8g2);
+```
+  * **Description:** Send the content of the memory frame buffer to the display. 
+Use  [clearBuffer](u8g2reference#clearbuffer) to clear the buffer and the
+draw functions to draw something into the frame buffer.
+This procedure is useful only with a full frame buffer in the RAM of the 
+microcontroller (Constructor with buffer option "f", see [here](u8g2setupcpp#buffer-size))
+  * **Arguments:**
+    * `u8g2`: A pointer to the u8g2 structure.
+  * **Returns:** -
+  * **See also:** [clearBuffer](u8g2reference#clearbuffer)
+  * **Example:**
+```
+void loop(void) {
+  u8g2.clearBuffer();
+  // ... write something to the buffer 
+  u8g2.sendBuffer();
+  delay(1000);
+```
 
 ## setContrast
   * **C++ Prototype:**
