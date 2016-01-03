@@ -55,3 +55,7 @@ Arduino v1.6.7).
  * Test Environment: Arduino 1.6.5 on Linux Desktop
  * Display: SSD1306 I2C OLED, Pin 0: Data, Pin 2: Clock
 
+# Images
+ * LED light, white background
+ * ISO 200, Cloud, 1/60 (A)
+
