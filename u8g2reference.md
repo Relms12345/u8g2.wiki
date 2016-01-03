@@ -1,30 +1,4 @@
 
-[tocstart]: # (toc start)
-
-  * [C++ Example](#c-example)
-  * [Reference](#reference)
-    * [begin](#begin)
-    * [clear](#clear)
-    * [clearBuffer](#clearbuffer)
-    * [clearDisplay](#cleardisplay)
-    * [drawGlyph](#drawglyph)
-    * [drawStr](#drawstr)
-    * [drawUTF8](#drawutf8)
-    * [firstPage](#firstpage)
-    * [getStrWidth](#getstrwidth)
-    * [getUTF8Width](#getutf8width)
-    * [home](#home)
-    * [initDisplay](#initdisplay)
-    * [nextPage](#nextpage)
-    * [print](#print)
-    * [sendBuffer](#sendbuffer)
-    * [setContrast](#setcontrast)
-    * [setCursor](#setcursor)
-    * [setFlipMode](#setflipmode)
-    * [setFont](#setfont)
-    * [setPowerSave](#setpowersave)
-
-[tocend]: # (toc end)
 
 # C++ Example
 
@@ -276,7 +250,7 @@ u8g2_uint_t U8G2::getStrWidth(const char *s)
 ```
   * **C Prototype:**
 ```
-u8g2_uint_t u8g2_GetStringWidth(u8g2_t *u8g2, const char *s);
+u8g2_uint_t u8g2_GetStrWidth(u8g2_t *u8g2, const char *s);
 ```
   * **Description:** Return the pixel width of string.
   * **Arguments:**
