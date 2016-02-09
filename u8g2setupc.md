@@ -16,37 +16,47 @@
 ## SSD1306 128X64_NONAME
 | Controller "ssd1306", Display "128x64_noname" | Descirption |
 |---|---|
-| u8g2_Setup_ssd1306_128x64_noname_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, <uC specific>) | page buffer, size = 128 bytes |
-| u8g2_Setup_ssd1306_128x64_noname_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, <uC specific>) | page buffer, size = 256 bytes |
-| u8g2_Setup_ssd1306_128x64_noname_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, <uC specific>) | full framebuffer, size = 1024 bytes |
-| u8g2_Setup_ssd1306_128x64_noname_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, <uC specific>) | page buffer, size = 128 bytes |
-| u8g2_Setup_ssd1306_128x64_noname_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, <uC specific>) | page buffer, size = 256 bytes |
-| u8g2_Setup_ssd1306_128x64_noname_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, <uC specific>) | full framebuffer, size = 1024 bytes |
-| u8g2_Setup_ssd1306_128x64_noname_1(u8g2, rotation, u8x8_byte_8bit_6800mode, <uC specific>) | page buffer, size = 128 bytes |
-| u8g2_Setup_ssd1306_128x64_noname_2(u8g2, rotation, u8x8_byte_8bit_6800mode, <uC specific>) | page buffer, size = 256 bytes |
-| u8g2_Setup_ssd1306_128x64_noname_f(u8g2, rotation, u8x8_byte_8bit_6800mode, <uC specific>) | full framebuffer, size = 1024 bytes |
-| u8g2_Setup_ssd1306_128x64_noname_1(u8g2, rotation, u8x8_byte_8bit_8080mode, <uC specific>) | page buffer, size = 128 bytes |
-| u8g2_Setup_ssd1306_128x64_noname_2(u8g2, rotation, u8x8_byte_8bit_8080mode, <uC specific>) | page buffer, size = 256 bytes |
-| u8g2_Setup_ssd1306_128x64_noname_f(u8g2, rotation, u8x8_byte_8bit_8080mode, <uC specific>) | full framebuffer, size = 1024 bytes |
-| u8g2_Setup_ssd1306_128x64_noname_1(u8g2, rotation, u8x8_byte_ssd13xx_sw_i2c, <uC specific>) | page buffer, size = 128 bytes |
-| u8g2_Setup_ssd1306_128x64_noname_2(u8g2, rotation, u8x8_byte_ssd13xx_sw_i2c, <uC specific>) | page buffer, size = 256 bytes |
-| u8g2_Setup_ssd1306_128x64_noname_f(u8g2, rotation, u8x8_byte_ssd13xx_sw_i2c, <uC specific>) | full framebuffer, size = 1024 bytes |
+| u8g2_Setup_ssd1306_128x64_noname_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1306_128x64_noname_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1306_128x64_noname_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 1024 bytes |
+| u8g2_Setup_ssd1306_128x64_noname_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1306_128x64_noname_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1306_128x64_noname_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 1024 bytes |
+| u8g2_Setup_ssd1306_128x64_noname_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1306_128x64_noname_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1306_128x64_noname_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | full framebuffer, size = 1024 bytes |
+| u8g2_Setup_ssd1306_128x64_noname_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1306_128x64_noname_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1306_128x64_noname_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 1024 bytes |
+| u8g2_Setup_ssd1306_128x64_noname_1(u8g2, rotation, u8x8_byte_ssd13xx_sw_i2c, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1306_128x64_noname_2(u8g2, rotation, u8x8_byte_ssd13xx_sw_i2c, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1306_128x64_noname_f(u8g2, rotation, u8x8_byte_ssd13xx_sw_i2c, uC specific) | full framebuffer, size = 1024 bytes |
+
+## ST7920 192X32
+| Controller "st7920", Display "192x32" | Descirption |
+|---|---|
+| u8g2_Setup_st7920_192x32_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 192 bytes |
+| u8g2_Setup_st7920_192x32_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 384 bytes |
+| u8g2_Setup_st7920_192x32_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | full framebuffer, size = 768 bytes |
+| u8g2_Setup_st7920_192x32_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 192 bytes |
+| u8g2_Setup_st7920_192x32_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 384 bytes |
+| u8g2_Setup_st7920_192x32_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 768 bytes |
 
 ## UC1701 DOGS102
 | Controller "uc1701", Display "dogs102" | Descirption |
 |---|---|
-| u8g2_Setup_uc1701_dogs102_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, <uC specific>) | page buffer, size = 104 bytes |
-| u8g2_Setup_uc1701_dogs102_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, <uC specific>) | page buffer, size = 208 bytes |
-| u8g2_Setup_uc1701_dogs102_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, <uC specific>) | full framebuffer, size = 832 bytes |
-| u8g2_Setup_uc1701_dogs102_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, <uC specific>) | page buffer, size = 104 bytes |
-| u8g2_Setup_uc1701_dogs102_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, <uC specific>) | page buffer, size = 208 bytes |
-| u8g2_Setup_uc1701_dogs102_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, <uC specific>) | full framebuffer, size = 832 bytes |
-| u8g2_Setup_uc1701_dogs102_1(u8g2, rotation, u8x8_byte_8bit_6800mode, <uC specific>) | page buffer, size = 104 bytes |
-| u8g2_Setup_uc1701_dogs102_2(u8g2, rotation, u8x8_byte_8bit_6800mode, <uC specific>) | page buffer, size = 208 bytes |
-| u8g2_Setup_uc1701_dogs102_f(u8g2, rotation, u8x8_byte_8bit_6800mode, <uC specific>) | full framebuffer, size = 832 bytes |
-| u8g2_Setup_uc1701_dogs102_1(u8g2, rotation, u8x8_byte_8bit_8080mode, <uC specific>) | page buffer, size = 104 bytes |
-| u8g2_Setup_uc1701_dogs102_2(u8g2, rotation, u8x8_byte_8bit_8080mode, <uC specific>) | page buffer, size = 208 bytes |
-| u8g2_Setup_uc1701_dogs102_f(u8g2, rotation, u8x8_byte_8bit_8080mode, <uC specific>) | full framebuffer, size = 832 bytes |
+| u8g2_Setup_uc1701_dogs102_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 104 bytes |
+| u8g2_Setup_uc1701_dogs102_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 208 bytes |
+| u8g2_Setup_uc1701_dogs102_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 832 bytes |
+| u8g2_Setup_uc1701_dogs102_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 104 bytes |
+| u8g2_Setup_uc1701_dogs102_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 208 bytes |
+| u8g2_Setup_uc1701_dogs102_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 832 bytes |
+| u8g2_Setup_uc1701_dogs102_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 104 bytes |
+| u8g2_Setup_uc1701_dogs102_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 208 bytes |
+| u8g2_Setup_uc1701_dogs102_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | full framebuffer, size = 832 bytes |
+| u8g2_Setup_uc1701_dogs102_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 104 bytes |
+| u8g2_Setup_uc1701_dogs102_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 208 bytes |
+| u8g2_Setup_uc1701_dogs102_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 832 bytes |
 
 # Links
  * [U8g2 C Setup](u8g2setupc)
