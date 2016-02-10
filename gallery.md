@@ -1,4 +1,11 @@
 
+[tocstart]: # (toc start)
+
+  * [3 Dec 2015: DOGS102 (UC1701 controller)](#3-dec-2015-dogs102-uc1701-controller)
+  * [3 Dec 2015: SSD1306 Test board](#3-dec-2015-ssd1306-test-board)
+
+[tocend]: # (toc end)
+
 # 3 Dec 2015: DOGS102 (UC1701 controller)
 
 ![img/uc1701_dogs102_uno_board.jpg](img/uc1701_dogs102_uno_board.jpg)

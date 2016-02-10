@@ -4,6 +4,7 @@
   * [Introduction](#introduction)
   * [Setup Function Reference](#setup-function-reference)
     * [SSD1306 128X64_NONAME](#ssd1306-128x64_noname)
+    * [ST7920 192X32](#st7920-192x32)
     * [UC1701 DOGS102](#uc1701-dogs102)
   * [Links](#links)
 
