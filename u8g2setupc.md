@@ -42,6 +42,9 @@
 | u8g2_Setup_st7920_192x32_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 192 bytes |
 | u8g2_Setup_st7920_192x32_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 384 bytes |
 | u8g2_Setup_st7920_192x32_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 768 bytes |
+| u8g2_Setup_st7920_192x32_1(u8g2, rotation, u8x8_byte_st7920_sw_spi, uC specific) | page buffer, size = 192 bytes |
+| u8g2_Setup_st7920_192x32_2(u8g2, rotation, u8x8_byte_st7920_sw_spi, uC specific) | page buffer, size = 384 bytes |
+| u8g2_Setup_st7920_192x32_f(u8g2, rotation, u8x8_byte_st7920_sw_spi, uC specific) | full framebuffer, size = 768 bytes |
 
 ## UC1701 DOGS102
 | Controller "uc1701", Display "dogs102" | Descirption |
