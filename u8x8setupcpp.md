@@ -102,9 +102,22 @@ The following communication protocolls are supported:
 ## ST7920 192X32
 | Controller "st7920", Display "192x32" |
 |---|
-| U8X8_ST7920_192X32_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7920_192X32_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
-| U8X8_ST7920_192X32_ST7920_SW_SPI(clock, data, cs [, reset]) |
+
+## ST7920 192X32
+| Controller "st7920", Display "192x32" |
+|---|
+| U8X8_ST7920_192X32_SW_SPI(clock, data, cs [, reset]) |
+
+## ST7920 128X64
+| Controller "st7920", Display "128x64" |
+|---|
+| U8X8_ST7920_128X64_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## ST7920 128X64
+| Controller "st7920", Display "128x64" |
+|---|
+| U8X8_ST7920_128X64_SW_SPI(clock, data, cs [, reset]) |
 
 ## UC1701 DOGS102
 | Controller "uc1701", Display "dogs102" |
