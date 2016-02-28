@@ -97,6 +97,10 @@ The following communication protocolls are supported:
 | U8X8_SSD1306_128X64_NONAME_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_SSD1306_128X64_NONAME_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1306_128X64_NONAME_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SSD1306 128X64_NONAME
+| Controller "ssd1306", Display "128x64_noname" |
+|---|
 | U8X8_SSD1306_128X64_NONAME_SW_I2C(clock,  data [,  reset]) |
 
 ## ST7920 192X32
