@@ -13,7 +13,7 @@
 
 # Rebuild
 
-Rebuilding a all font c code, font pictures and all font related md files:
+Rebuilding a all font c code, font pictures and all font related md (Github markdown) files:
 ```
 tools/font/build$ make clean
 tools/font/build$ make build1
@@ -33,6 +33,7 @@ The updated font md files will clear the TOC. This has to be rebuild also:
 ```
 tools/mdtoc$ make wiki
 ```
+The makefile target "wiki" will update all markdown files in the wiki. All modified markdown files will get a generated table of content. Labels are inserted before and after the TOC. Do not delete these labels.
 
 # Release
 
