@@ -498,6 +498,39 @@ The last two characters of the font name define the type and character set for t
   * **Returns:** -
   * **See also:** [drawUTF8](u8g2reference#drawutf8) [drawString](u8g2reference#drawstring) [drawGlyph](u8g2reference#drawglyph) [List of u8g2 fonts](fntlistall)
 
+## setFontPosBaseline
+## setFontPosBottom
+## setFontPosTop
+## setFontPosCenter
+  * **C++ Prototype:**
+```
+void U8G2::setFontPosBaseline(void)
+void U8G2::setFontPosBottom(void)
+void U8G2::setFontPosTop(void)
+void U8G2::setFontPosCenter(void)
+```
+  * **C Prototype:**
+```
+void u8g2_SetFontPosBaseline(u8g2_t *u8g2);
+void u8g2_SetFontPosBottom(u8g2_t *u8g2);
+void u8g2_SetFontPosTop(u8g2_t *u8g2);
+void u8g2_SetFontPosCenter(u8g2_t *u8g2);
+```
+  * **Description:** Change the reference position for the glyph and string draw 
+functions. By default the reference position is "Baseline".
+  * **Arguments:**
+    * `u8g2`: A pointer to the u8g2 structure.
+  * **Returns:** -
+  * **See also:** [drawUTF8](u8g2reference#drawutf8) [drawString](u8g2reference#drawstring) [drawGlyph](u8g2reference#drawglyph)
+  * **Example:**
+```
+u8g2.setFont(u8g2_font_ncenB18_tf);  // change ref pos to vertical center of the font
+u8g2.setFontPosCenter();
+u8g2.drawStr(5, 20, "Agi");
+```
+![ref/u8g2_pos_center.png](ref/u8g2_pos_center.png)
+
+
 ## setPowerSave
   * **C++ Prototype:**
 ```
