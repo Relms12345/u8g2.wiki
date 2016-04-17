@@ -4,8 +4,15 @@
 
 [tocend]: # (toc end)
 
-U8g2 is a graphics library for embedded devices. The Arduino library u8g2 can be installed within the library manager of the Arduino IDE.
-
+U8g2 is a graphics library for embedded devices. The Arduino library u8g2 can be installed within the library manager of the Arduino IDE. U8g2 also includes U8x8 library:
+ * U8g2
+   * Includes all graphics procedures (line/box/circle draw).
+   * Supports many fonts. (Almost) no restriction on the font height.
+   * Requires some memory in the microcontroller to render the display.
+ * U8x8
+   * Text output only (character) device.
+   * Only fonts allowed with fixed size per character (8x8 pixel).
+   * Writes directly to the display. No buffer in the microcontroller required.
 
 
 Overview
