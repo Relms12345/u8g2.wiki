@@ -4,7 +4,7 @@
 
 [tocend]: # (toc end)
 
-Welcome to the u8g2 wiki!
+U8g2 is a graphics library for embedded devices. The Arduino library u8g2 can be installed within the library manager of the Arduino IDE.
 
 Overview
 
@@ -22,4 +22,4 @@ Reference
 
 Other
 
- * [U8g2 developer information](internal)
+ * [U8g2 Developer Information](internal)
