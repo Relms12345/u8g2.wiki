@@ -9,6 +9,11 @@
     * [Wiring](#wiring)
   * [Constructor Reference](#constructor-reference)
     * [SSD1306 128X64_NONAME](#ssd1306-128x64_noname)
+    * [SSD1306 128X64_NONAME](#ssd1306-128x64_noname)
+    * [ST7920 192X32](#st7920-192x32)
+    * [ST7920 192X32](#st7920-192x32)
+    * [ST7920 128X64](#st7920-128x64)
+    * [ST7920 128X64](#st7920-128x64)
     * [UC1701 DOGS102](#uc1701-dogs102)
   * [Links](#links)
 

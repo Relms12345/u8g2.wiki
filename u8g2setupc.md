@@ -4,7 +4,11 @@
   * [Introduction](#introduction)
   * [Setup Function Reference](#setup-function-reference)
     * [SSD1306 128X64_NONAME](#ssd1306-128x64_noname)
+    * [SSD1306 128X64_NONAME](#ssd1306-128x64_noname)
     * [ST7920 192X32](#st7920-192x32)
+    * [ST7920 192X32](#st7920-192x32)
+    * [ST7920 128X64](#st7920-128x64)
+    * [ST7920 128X64](#st7920-128x64)
     * [UC1701 DOGS102](#uc1701-dogs102)
   * [Links](#links)
 
@@ -33,9 +37,9 @@
 ## SSD1306 128X64_NONAME
 | Controller "ssd1306", Display "128x64_noname" | Descirption |
 |---|---|
-| u8g2_Setup_ssd1306_i2c_128x64_noname_1(u8g2, rotation, u8x8_byte_ssd13xx_sw_i2c, uC specific) | page buffer, size = 128 bytes |
-| u8g2_Setup_ssd1306_i2c_128x64_noname_2(u8g2, rotation, u8x8_byte_ssd13xx_sw_i2c, uC specific) | page buffer, size = 256 bytes |
-| u8g2_Setup_ssd1306_i2c_128x64_noname_f(u8g2, rotation, u8x8_byte_ssd13xx_sw_i2c, uC specific) | full framebuffer, size = 1024 bytes |
+| u8g2_Setup_ssd1306_i2c_128x64_noname_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1306_i2c_128x64_noname_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1306_i2c_128x64_noname_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | full framebuffer, size = 1024 bytes |
 
 ## ST7920 192X32
 | Controller "st7920", Display "192x32" | Descirption |
