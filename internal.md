@@ -28,6 +28,13 @@ The font pictures must be copied manually to the wiki:
 tools/font/build$ cp *.png ~/git/u8g2.wiki/fntpic/.
 ```
 
+Some pictures are too large for the build processor. These pictures have to be generated with bdfconv. 
+After this, overwrite the incomplete pictures.
+```
+tools/font/bdfconv$ make chinese
+tools/font/bdfconv$ cp u8g2_font_*.png ~/git/u8g2.wiki/fntpic/.
+```
+
 
 The updated font md files will clear the TOC. This has to be rebuild also:
 ```
