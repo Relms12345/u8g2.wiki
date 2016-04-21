@@ -529,6 +529,18 @@
 
 ![fntpic/u8g2_font_unifont_t_cyrillic_short.png](fntpic/u8g2_font_unifont_t_cyrillic_short.png) u8g2_font_unifont_t_cyrillic  [Unifont](fntgrpunifont)
 
+![fntpic/u8g2_font_unifont_t_chinese1_short.png](fntpic/u8g2_font_unifont_t_chinese1_short.png) u8g2_font_unifont_t_chinese1  [Unifont](fntgrpunifont)
+
+![fntpic/u8g2_font_unifont_t_chinese2_short.png](fntpic/u8g2_font_unifont_t_chinese2_short.png) u8g2_font_unifont_t_chinese2  [Unifont](fntgrpunifont)
+
+![fntpic/u8g2_font_unifont_t_chinese3_short.png](fntpic/u8g2_font_unifont_t_chinese3_short.png) u8g2_font_unifont_t_chinese3  [Unifont](fntgrpunifont)
+
+![fntpic/u8g2_font_gb16st_t_1_short.png](fntpic/u8g2_font_gb16st_t_1_short.png) u8g2_font_gb16st_t_1  [Academia Sinica](fntgrpacademiasinica)
+
+![fntpic/u8g2_font_gb16st_t_2_short.png](fntpic/u8g2_font_gb16st_t_2_short.png) u8g2_font_gb16st_t_2  [Academia Sinica](fntgrpacademiasinica)
+
+![fntpic/u8g2_font_gb16st_t_3_short.png](fntpic/u8g2_font_gb16st_t_3_short.png) u8g2_font_gb16st_t_3  [Academia Sinica](fntgrpacademiasinica)
+
 ![fntpic/u8g2_font_unifont_t_symbols_short.png](fntpic/u8g2_font_unifont_t_symbols_short.png) u8g2_font_unifont_t_symbols  [Unifont](fntgrpunifont)
 
 ![fntpic/u8g2_font_courB12_tf_short.png](fntpic/u8g2_font_courB12_tf_short.png) u8g2_font_courB12_tf  [Adobe X11](fntgrpadobex11)
@@ -739,6 +751,12 @@
 ![fntpic/u8g2_font_10x20_mf_short.png](fntpic/u8g2_font_10x20_mf_short.png) u8g2_font_10x20_mf  [X11](fntgrpx11)
 
 ![fntpic/u8g2_font_10x20_mr_short.png](fntpic/u8g2_font_10x20_mr_short.png) u8g2_font_10x20_mr  [X11](fntgrpx11)
+
+![fntpic/u8g2_font_gb24st_t_1_short.png](fntpic/u8g2_font_gb24st_t_1_short.png) u8g2_font_gb24st_t_1  [Academia Sinica](fntgrpacademiasinica)
+
+![fntpic/u8g2_font_gb24st_t_2_short.png](fntpic/u8g2_font_gb24st_t_2_short.png) u8g2_font_gb24st_t_2  [Academia Sinica](fntgrpacademiasinica)
+
+![fntpic/u8g2_font_gb24st_t_3_short.png](fntpic/u8g2_font_gb24st_t_3_short.png) u8g2_font_gb24st_t_3  [Academia Sinica](fntgrpacademiasinica)
 
 ![fntpic/u8g2_font_timB14_tf_short.png](fntpic/u8g2_font_timB14_tf_short.png) u8g2_font_timB14_tf  [Adobe X11](fntgrpadobex11)
 

@@ -22,6 +22,10 @@
     * [setCursor](#setcursor)
     * [setFlipMode](#setflipmode)
     * [setFont](#setfont)
+    * [setFontPosBaseline](#setfontposbaseline)
+    * [setFontPosBottom](#setfontposbottom)
+    * [setFontPosTop](#setfontpostop)
+    * [setFontPosCenter](#setfontposcenter)
     * [setPowerSave](#setpowersave)
 
 [tocend]: # (toc end)
