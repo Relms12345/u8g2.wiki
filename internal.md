@@ -42,8 +42,7 @@ The makefile target "wiki" will update all markdown files in the wiki. All modif
 ## Library 
 
 A library, which has been installed via local zip file, is located in the
-"Arduino/libraries" folder. It can be delteded from that folder also (tested with 
-Arduino v1.6.7).
+"Arduino/libraries" folder. 
 
 
 # Test Devices
