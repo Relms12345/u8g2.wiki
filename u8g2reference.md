@@ -8,6 +8,7 @@
     * [clearBuffer](#clearbuffer)
     * [clearDisplay](#cleardisplay)
     * [drawBox](#drawbox)
+    * [drawFrame](#drawframe)
     * [drawGlyph](#drawglyph)
     * [drawStr](#drawstr)
     * [drawUTF8](#drawutf8)
