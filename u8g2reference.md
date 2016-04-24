@@ -493,14 +493,14 @@ Exceptions:
     functions will always set the buffer to the pixel value 0. The `color` argument
     of this function is ignored
     * [drawGlyph](u8g2reference#drawGlyph): All font drawing procedures 
-    will use this `color'` argument as foreground color. 
+    will use this `color` argument as foreground color. 
     In none-transparent mode ([setFontMode](u8g2reference#setFontMode)) the 
     complement of the color value will be the background color.
   * **Arguments:**
     * `color`: 0 (clear pixel value in the display RAM) or 1 (set pixel value)
   * **Returns:** -
-  * **See also:** [drawBox](u8g2reference#drawBox) [drawGlyph](u8g2reference#drawGlyph)
-  * **Example:**
+  * **See also:** [drawBox](u8g2reference#drawBox) [drawGlyph](u8g2reference#drawGlyph) [setFontMode](u8g2reference#setFontMode)
+  * **Example:** String on background pattern with color values 0 and 1 in transparent mode:
   
 ![ref/u8g2_color.png](ref/u8g2_color.png)
 
