@@ -209,7 +209,7 @@ for drawing.
   * **See also:** [drawDisc](u8g2reference#drawDisc) [setDrawColor](u8g2reference#setDrawColor) 
   * **Example:**
 ```
-  u8g2.drawCircle(20, 25, 10);
+  u8g2.drawCircle(20, 25, 10, U8G2_DRAW_ALL);
 ```
 ![ref/u8g2_circle.png](ref/u8g2_circle.png)
 
