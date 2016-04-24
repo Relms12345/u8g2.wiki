@@ -475,6 +475,32 @@ u8g2.print("Hello World!");
 ```
 ![ref/u8g2_hello_world.png](ref/u8g2_hello_world.png)
 
+## setDrawColor
+  * **C++/Arduino Prototype:**
+```
+void U8G2::setDrawColor(uint8_t color)
+```
+  * **C Prototype:**
+```
+void u8g2_setDrawColor(u8g2_t *u8g2, uint8_t color);
+```
+  * **Description:** Defines the bit value (color index) for all drawing functions.
+All drawing function will change the display memory to this bit value. Default value is 0. 
+For example the [drawBox](u8g2reference#drawBox) procedure will set all
+pixels for the defined area to the bit value, provided here.
+Exceptions:
+    * [clear](u8g2reference#clear), [clearBuffer](u8g2reference#clearBuffer): Both 
+    functions will always set the buffer to the pixel value 0. The `color'` argument
+    of this function is ignored
+    * [drawGlyph](u8g2reference#drawGlyph): All font drawing procedures 
+    will used this `color'` argument as foreground color. The complement of this
+    value will be the background color.
+  * **Arguments:**
+    * `color`: 0 (clear pixel value in the display RAM) or 1 (set pixel value)
+  * **Returns:** -
+  * **See also:** [drawBox](u8g2reference#drawBox) [drawGlyph](u8g2reference#drawGlyph)
+  * **Example:**
+
 ## setFlipMode
   * **C++/Arduino Prototype:**
 ```
