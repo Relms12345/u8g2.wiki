@@ -176,6 +176,36 @@ u8g.drawBox(3,7,25,15);
 ```
 ![ref/u8g2_box.png](ref/u8g2_box.png)
 
+## drawFrame
+  * **C++/Arduino:**
+```
+void U8G2::drawFrame(u8g2_uint_t x, u8g2_uint_t y, u8g2_uint_t w, u8g2_uint_t h)
+```
+  * **C:**
+```
+void u8g2_DrawFrame(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, u8g2_uint_t w, u8g2_uint_t h)
+```
+  * **Description:** Draw a frame (empty box), starting at x/y position (upper left edge). The box has width `w` and height `h`. 
+Parts of the frame can be outside of the display boundaries.
+This procedure will use the current color ([setDrawColor](u8g2reference#setDrawColor)) 
+to draw the box. 
+For a monochrome display, the color index 0 will clear a pixel and 
+the color index 1 will set a pixel.
+  * **Arguments:**
+    * `u8g2` : Pointer to the `u8g2` structure (C interface only).
+    * `x`:  X-position of upper left edge.
+    * `y`:  Y-position of upper left edge.
+    * `w`:  Width of the box.
+    * `h`:  Height of the box.
+  * **Returns:**
+  * **See also:** [drawBox](u8g2reference#drawBox) [setDrawColor](u8g2reference#setDrawColor) 
+  * **Example:**
+```
+u8g.drawFrame(3,7,25,15);
+```
+![ref/u8g2_frame.png](ref/u8g2_frame.png)
+
+
 ## drawGlyph
   * **C++/Arduino Prototype:**
 ```
