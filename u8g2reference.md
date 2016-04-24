@@ -162,10 +162,10 @@ void u8g2_DrawBox(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, u8g2_uint_t w, u8g
     * `w`:  Width of the box.
     * `h`:  Height of the box.
   * **Returns:**
-  * **Note:**
+  * **See also:** [drawFrame](u8g2reference#drawFrame) 
   * **Example:**
 ```
-u8g.drawBox(10,12,20,30);
+u8g.drawBox(3,7,25,15);
 ```
 ![ref/u8g2_box.png](ref/u8g2_box.png)
 
