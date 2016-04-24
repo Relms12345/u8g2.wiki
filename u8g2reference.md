@@ -195,8 +195,8 @@ the color index 1 will set a pixel.
     * `u8g2` : Pointer to the `u8g2` structure (C interface only).
     * `x`:  X-position of upper left edge.
     * `y`:  Y-position of upper left edge.
-    * `w`:  Width of the box.
-    * `h`:  Height of the box.
+    * `w`:  Width of the frame.
+    * `h`:  Height of the frame.
   * **Returns:**
   * **See also:** [drawBox](u8g2reference#drawBox) [setDrawColor](u8g2reference#setDrawColor) 
   * **Example:**
