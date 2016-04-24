@@ -1,12 +1,13 @@
 
 [tocstart]: # (toc start)
 
-  * [C++/Arduino Example](#c-example)
+  * [C++/Arduino Example](#carduino-example)
   * [Reference](#reference)
     * [begin](#begin)
     * [clear](#clear)
     * [clearBuffer](#clearbuffer)
     * [clearDisplay](#cleardisplay)
+    * [drawBox](#drawbox)
     * [drawGlyph](#drawglyph)
     * [drawStr](#drawstr)
     * [drawUTF8](#drawutf8)
@@ -20,6 +21,7 @@
     * [sendBuffer](#sendbuffer)
     * [setContrast](#setcontrast)
     * [setCursor](#setcursor)
+    * [setDrawColor](#setdrawcolor)
     * [setFlipMode](#setflipmode)
     * [setFont](#setfont)
     * [setFontPosBaseline](#setfontposbaseline)
