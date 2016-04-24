@@ -154,7 +154,11 @@ void U8G2::drawBox(u8g2_uint_t x, u8g2_uint_t y, u8g2_uint_t w, u8g2_uint_t h)
 ```
 void u8g2_DrawBox(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, u8g2_uint_t w, u8g2_uint_t h)
 ```
-  * **Description:** Draw a box (filled frame), starting at x/y position (upper left edge). The box has width `w` and height `h`. Parts of the box can be outside of the display boundaries.This procedure uses the current color index to draw the box. For a monochrome display, the color index 0 will usually clear a pixel and the color index 1 will set a pixel.
+  * **Description:** Draw a box (filled frame), starting at x/y position (upper left edge). The box has width `w` and height `h`. Parts of the box can be outside of the display boundaries.
+This procedure will use the current color ([setDrawColor](u8g2reference#setDrawColor)) 
+to draw the box. 
+For a monochrome display, the color index 0 will clear a pixel and 
+the color index 1 will set a pixel.
   * **Arguments:**
     * `u8g2` : Pointer to the `u8g2` structure (C interface only).
     * `x`:  X-position of upper left edge.
@@ -162,7 +166,7 @@ void u8g2_DrawBox(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, u8g2_uint_t w, u8g
     * `w`:  Width of the box.
     * `h`:  Height of the box.
   * **Returns:**
-  * **See also:** [drawFrame](u8g2reference#drawFrame) 
+  * **See also:** [drawFrame](u8g2reference#drawFrame) [setDrawColor](u8g2reference#setDrawColor) 
   * **Example:**
 ```
 u8g.drawBox(3,7,25,15);
