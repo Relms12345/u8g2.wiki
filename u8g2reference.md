@@ -547,7 +547,7 @@ The last two characters of the font name define the type and character set for t
 | u8g2_xxx_xr | Only characters from 0 to 127 are included  |
 | u8g2_xxx_xu | Numbers and uppercase letters |
 | u8g2_xxx_xn | Numbers and some extra glyphs for date and time printing are included |
-| u8g2_xxx_x_<other> | Special selection of glyphs. See the font picture for details |
+| u8g2_xxx_x_something | Special selection of glyphs. See the font picture for details |
 
 
   * **Arguments:**
