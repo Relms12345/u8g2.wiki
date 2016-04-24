@@ -195,8 +195,8 @@ Possible values for `opt` are:`U8G2_DRAW_UPPER_RIGHT`,
 These values can be combined with the `|` operator.
 This procedure will use the current color ([setDrawColor](u8g2reference#setDrawColor)) 
 for drawing.
- * **Arguments:**
-    * `u8g` : Pointer to the `u8g` structure (C interface only).
+  * **Arguments:**
+    * `u8g2` : Pointer to the `u8g2` structure (C interface only).
     * `x0`, `y0`:  Position of the center of the circle.
     * `rad`:  Defines the size of the circle: Radus = `rad`.
     * `opt`: Selects some or all sections of the circle.
@@ -209,7 +209,7 @@ for drawing.
   * **See also:** [drawDisc](u8g2reference#drawDisc) [setDrawColor](u8g2reference#setDrawColor) 
   * **Example:**
 ```
-  u8g.drawCircle(20, 25, 10);
+  u8g2.drawCircle(20, 25, 10);
 ```
 ![ref/u8g2_circle.png](ref/u8g2_circle.png)
 
