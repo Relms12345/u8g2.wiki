@@ -1,13 +1,12 @@
 
 [tocstart]: # (toc start)
 
-  * [C++/Arduino Example](#carduino-example)
+  * [C++/Arduino Example](#c-example)
   * [Reference](#reference)
     * [begin](#begin)
     * [clear](#clear)
     * [clearBuffer](#clearbuffer)
     * [clearDisplay](#cleardisplay)
-    * [drawBox](#drawbox)
     * [drawGlyph](#drawglyph)
     * [drawStr](#drawstr)
     * [drawUTF8](#drawutf8)
@@ -21,10 +20,8 @@
     * [sendBuffer](#sendbuffer)
     * [setContrast](#setcontrast)
     * [setCursor](#setcursor)
-    * [setDrawColor](#setdrawcolor)
     * [setFlipMode](#setflipmode)
     * [setFont](#setfont)
-    * [setFontMode](#setfontmode)
     * [setFontPosBaseline](#setfontposbaseline)
     * [setFontPosBottom](#setfontposbottom)
     * [setFontPosTop](#setfontpostop)
@@ -504,6 +501,7 @@ Exceptions:
   * **Returns:** -
   * **See also:** [drawBox](u8g2reference#drawBox) [drawGlyph](u8g2reference#drawGlyph)
   * **Example:**
+  
 ![ref/u8g2_color.png](ref/u8g2_color.png)
 
 ## setFlipMode
