@@ -1,7 +1,7 @@
 
 [tocstart]: # (toc start)
 
-  * [C++ Example](#c-example)
+  * [C++/Arduino Example](#c-example)
   * [Reference](#reference)
     * [begin](#begin)
     * [clear](#clear)
@@ -30,7 +30,7 @@
 
 [tocend]: # (toc end)
 
-# C++ Example
+# C++/Arduino Example
 
 ```
 #include <Arduino.h>
@@ -60,7 +60,7 @@ All available constructors are listed in the [setup guide](u8g2setupcpp).
 # Reference
 
 ## begin
-  * **C++ Prototype:**
+  * **C++/Arduino Prototype:**
 ```
 void U8G2::begin(void)    
 ```
@@ -91,7 +91,7 @@ void loop(void) {
 ![ref/u8g2_hello_world.png](ref/u8g2_hello_world.png)
 
 ## clear
-  * **C++ Prototype:**
+  * **C++/Arduino Prototype:**
 ```
 void U8G2::clear(void)
 ```
@@ -104,7 +104,7 @@ void U8G2::clear(void)
   * **See also:** [print](u8g2reference#print) [home](u8g2reference#home) [clearBuffer](u8g2reference#clearbuffer))
 
 ## clearBuffer
-  * **C++ Prototype:**
+  * **C++/Arduino Prototype:**
 ```
 void U8G2::clearBuffer(void)    
 ```
@@ -129,7 +129,7 @@ void loop(void) {
 ```
 
 ## clearDisplay
-  * **C++ Prototype:**
+  * **C++/Arduino Prototype:**
 ```
 void U8G2::clearDisplay(void)    
 ```
@@ -145,8 +145,32 @@ Other procedures like [sendBuffer](u8g2reference#sendbuffer) and [nextPage](u8g2
   * **Returns:** -
   * **See also:** [begin](u8g2reference#begin)
 
+## drawBox
+  * **C++/Arduino:**
+```
+void U8G2::drawBox(u8g2_uint_t x, u8g2_uint_t y, u8g2_uint_t w, u8g2_uint_t h)
+```
+  * **C:**
+```
+void u8g2_DrawBox(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, u8g2_uint_t w, u8g2_uint_t h)
+```
+  * **Description:** Draw a box (filled frame), starting at x/y position (upper left edge). The box has width `w` and height `h`. Parts of the box can be outside of the display boundaries.This procedure uses the current color index to draw the box. For a monochrome display, the color index 0 will usually clear a pixel and the color index 1 will set a pixel.
+  * **Arguments:**
+    * `u8g2` : Pointer to the `u8g2` structure (C interface only).
+    * `x`:  X-position of upper left edge.
+    * `y`:  Y-position of upper left edge.
+    * `w`:  Width of the box.
+    * `h`:  Height of the box.
+  * **Returns:**
+  * **Note:**
+  * **Example:**
+```
+u8g.drawBox(10,12,20,30);
+```
+![ref/u8g2_box.png](ref/u8g2_box.png)
+
 ## drawGlyph
-  * **C++ Prototype:**
+  * **C++/Arduino Prototype:**
 ```
 void U8G2::drawGlyph(u8g2_uint_t x, u8g2_uint_t y, uint16_t encoding)
 ```
@@ -177,7 +201,7 @@ The "snowman" is also part of the u8g2 font `u8g2_font_unifont_t_symbols` (see b
 ![fntpic/u8g2_font_unifont_t_symbols.png](fntpic/u8g2_font_unifont_t_symbols.png)
 
 ## drawStr
-  * **C++ Prototype:**
+  * **C++/Arduino Prototype:**
 ```
 u8g2_uint_t U8g2::drawStr(u8g2_uint_t x, u8g2_uint_t y, const char *s)    
 ```
@@ -188,7 +212,7 @@ u8g2_uint_t u8g2_DrawStr(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, const char 
   * **Description:** Draw a string. The first character is placed at position `x` and`y`.
 Use [setFont](u8x8reference#setFont) to assign a font before 
 drawing a string on the display.
-To draw a character with encoding 127 to 255, use the C/C++ escape sequence "\xab" (hex value ab) or
+To draw a character with encoding 127 to 255, use the C/C++/Arduino escape sequence "\xab" (hex value ab) or
 "\xyz" (octal value xyz). This function can not draw any glyph with encoding greater
 or equal to 256. Use [drawUTF8](u8g2reference#drawutf8) 
 or [drawGlyph](u8g2reference#drawglyph) to access glyphs with encoding 
@@ -208,7 +232,7 @@ greater or equal to 256.
 ![ref/u8g2_hello_world.png](ref/u8g2_hello_world.png)
 
 ## drawUTF8
-  * **C++ Prototype:**
+  * **C++/Arduino Prototype:**
 ```
 u8g2_uint_t U8g2::drawUTF8(u8g2_uint_t x, u8g2_uint_t y, const char *s)    
 ```
@@ -217,10 +241,10 @@ u8g2_uint_t U8g2::drawUTF8(u8g2_uint_t x, u8g2_uint_t y, const char *s)
 u8g2_uint_t u8g2_DrawUTF8(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, const char *s);
 ```
   * **Description:** Draw a string which is encoded as UTF-8. There are two
-preconditions for the use of this function: (A) the C/C++ compiler must support
+preconditions for the use of this function: (A) the C/C++/Arduino compiler must support
 UTF-8 encoding (this is default for the gnu compiler, which is also used for 
 most Arduino boards) and (B) the code editor/IDE must support and store the
-C/C++ code as UTF-8 (true for the Arduino IDE). If these conditions are met,
+C/C++/Arduino code as UTF-8 (true for the Arduino IDE). If these conditions are met,
 you can use the character with code value greater than 127 directly in the string 
 (of course the character must
 exist in the font file, see also [setFont](u8g2reference#setfont)). 
@@ -244,7 +268,7 @@ and the `strlen` function will not return the number of visible characters. Use
 ![ref/u8g2_snowman_utf8.png](ref/u8g2_snowman_utf8.png)
 
 ## firstPage
-  * **C++ Prototype:**
+  * **C++/Arduino Prototype:**
 ```
 void U8G2::firstPage(void)
 ```
@@ -274,7 +298,7 @@ The advantage is lesser RAM consumption compared to a full frame buffer in RAM, 
 ```
 
 ## getStrWidth
-  * **C++ Prototype:**
+  * **C++/Arduino Prototype:**
 ```
 u8g2_uint_t U8G2::getStrWidth(const char *s)
 ```
@@ -290,7 +314,7 @@ u8g2_uint_t u8g2_GetStrWidth(u8g2_t *u8g2, const char *s);
   * **See also:** [setFont](u8g2reference#setfont) [drawStr](u8g2reference#drawstr)
 
 ## getUTF8Width
-  * **C++ Prototype:**
+  * **C++/Arduino Prototype:**
 ```
 u8g2_uint_t U8G2::getUTF8Width(const char *s)
 ```
@@ -307,7 +331,7 @@ u8g2_uint_t u8g2_GetUTF8Width(u8g2_t *u8g2, const char *s);
 
 
 ## home
-  * **C++ Prototype:**
+  * **C++/Arduino Prototype:**
 ```
 void U8G2::home(void)
 ```
@@ -318,7 +342,7 @@ void U8G2::home(void)
   * **See also:** [print](u8g2reference#print) [clear](u8g2reference#clear)
 
 ## initDisplay
-  * **C++ Prototype:**
+  * **C++/Arduino Prototype:**
 ```
 void U8G2::initDisplay(void)    
 ```
@@ -339,7 +363,7 @@ This procedure is called by the [begin](u8x8reference#begin) procedure. Either
   * **Example:**
 
 ## nextPage
-  * **C++ Prototype:**
+  * **C++/Arduino Prototype:**
 ```
 uint8_t U8G2::nextPage(void)
 ```
@@ -369,7 +393,7 @@ The advantage is lesser RAM consumption compared to a full frame buffer in RAM, 
 ```
 
 ## print
-  * **C++ Prototype:**
+  * **C++/Arduino Prototype:**
 ```
 void U8G2::print(...)
 ```
@@ -388,7 +412,7 @@ u8g2.print("Hello World!");
 ![ref/u8g2_hello_world.png](ref/u8g2_hello_world.png)
 
 ## sendBuffer
-  * **C++ Prototype:**
+  * **C++/Arduino Prototype:**
 ```
 void U8G2::sendBuffer(void)    
 ```
@@ -415,7 +439,7 @@ void loop(void) {
 ```
 
 ## setContrast
-  * **C++ Prototype:**
+  * **C++/Arduino Prototype:**
 ```
 void U8G2::setContrast(uint8_t value)
 ```
@@ -432,7 +456,7 @@ Range for 'value': 0 (no contrast) to 255 (maximum contrast or brightness).
   * **See also:** -
 
 ## setCursor
-  * **C++ Prototype:**
+  * **C++/Arduino Prototype:**
 ```
 void U8G2::setCursor(u8g2_uint_t x, u8g2_uint_t y)
 ```
@@ -452,7 +476,7 @@ u8g2.print("Hello World!");
 ![ref/u8g2_hello_world.png](ref/u8g2_hello_world.png)
 
 ## setFlipMode
-  * **C++ Prototype:**
+  * **C++/Arduino Prototype:**
 ```
 void U8G2::setFlipMode(uint8_t is_enable)
 ```
@@ -469,7 +493,7 @@ This hardware feature can be controlled with this procedure.
   * **See also:** -
 
 ## setFont
-  * **C++ Prototype:**
+  * **C++/Arduino Prototype:**
 ```
 void U8G2::setFont(const uint8_t *font)
 ```
@@ -506,7 +530,7 @@ The last two characters of the font name define the type and character set for t
 ## setFontPosBottom
 ## setFontPosTop
 ## setFontPosCenter
-  * **C++ Prototype:**
+  * **C++/Arduino Prototype:**
 ```
 void U8G2::setFontPosBaseline(void)
 void U8G2::setFontPosBottom(void)
@@ -536,7 +560,7 @@ u8g2.drawStr(5, 20, "Agi");
 
 
 ## setPowerSave
-  * **C++ Prototype:**
+  * **C++/Arduino Prototype:**
 ```
 void U8G2::setPowerSave(uint8_t is_enable)
 ```
