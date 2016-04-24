@@ -1,12 +1,13 @@
 
 [tocstart]: # (toc start)
 
-  * [C++/Arduino Example](#c-example)
+  * [C++/Arduino Example](#carduino-example)
   * [Reference](#reference)
     * [begin](#begin)
     * [clear](#clear)
     * [clearBuffer](#clearbuffer)
     * [clearDisplay](#cleardisplay)
+    * [drawBox](#drawbox)
     * [drawGlyph](#drawglyph)
     * [drawStr](#drawstr)
     * [drawUTF8](#drawutf8)
@@ -20,8 +21,10 @@
     * [sendBuffer](#sendbuffer)
     * [setContrast](#setcontrast)
     * [setCursor](#setcursor)
+    * [setDrawColor](#setdrawcolor)
     * [setFlipMode](#setflipmode)
     * [setFont](#setfont)
+    * [setFontMode](#setfontmode)
     * [setFontPosBaseline](#setfontposbaseline)
     * [setFontPosBottom](#setfontposbottom)
     * [setFontPosTop](#setfontpostop)
@@ -493,13 +496,15 @@ Exceptions:
     functions will always set the buffer to the pixel value 0. The `color` argument
     of this function is ignored
     * [drawGlyph](u8g2reference#drawGlyph): All font drawing procedures 
-    will use this `color'` argument as foreground color. The complement of this
-    value will be the background color.
+    will use this `color'` argument as foreground color. 
+    In none-transparent mode ([setFontMode](u8g2reference#setFontMode)) the 
+    complement of the color value will be the background color.
   * **Arguments:**
     * `color`: 0 (clear pixel value in the display RAM) or 1 (set pixel value)
   * **Returns:** -
   * **See also:** [drawBox](u8g2reference#drawBox) [drawGlyph](u8g2reference#drawGlyph)
   * **Example:**
+![ref/u8g2_color.png](ref/u8g2_color.png)
 
 ## setFlipMode
   * **C++/Arduino Prototype:**
