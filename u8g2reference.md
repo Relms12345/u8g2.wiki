@@ -1,13 +1,12 @@
 
 [tocstart]: # (toc start)
 
-  * [C++/Arduino Example](#carduino-example)
+  * [C++/Arduino Example](#c-example)
   * [Reference](#reference)
     * [begin](#begin)
     * [clear](#clear)
     * [clearBuffer](#clearbuffer)
     * [clearDisplay](#cleardisplay)
-    * [drawBox](#drawbox)
     * [drawGlyph](#drawglyph)
     * [drawStr](#drawstr)
     * [drawUTF8](#drawutf8)
@@ -21,7 +20,6 @@
     * [sendBuffer](#sendbuffer)
     * [setContrast](#setcontrast)
     * [setCursor](#setcursor)
-    * [setDrawColor](#setdrawcolor)
     * [setFlipMode](#setflipmode)
     * [setFont](#setfont)
     * [setFontPosBaseline](#setfontposbaseline)
@@ -492,10 +490,10 @@ For example the [drawBox](u8g2reference#drawBox) procedure will set all
 pixels for the defined area to the bit value, provided here.
 Exceptions:
     * [clear](u8g2reference#clear), [clearBuffer](u8g2reference#clearBuffer): Both 
-    functions will always set the buffer to the pixel value 0. The `color'` argument
+    functions will always set the buffer to the pixel value 0. The `color` argument
     of this function is ignored
     * [drawGlyph](u8g2reference#drawGlyph): All font drawing procedures 
-    will used this `color'` argument as foreground color. The complement of this
+    will use this `color'` argument as foreground color. The complement of this
     value will be the background color.
   * **Arguments:**
     * `color`: 0 (clear pixel value in the display RAM) or 1 (set pixel value)
@@ -554,6 +552,51 @@ The last two characters of the font name define the type and character set for t
   * **Returns:** -
   * **See also:** [drawUTF8](u8g2reference#drawutf8) [drawString](u8g2reference#drawstring) [drawGlyph](u8g2reference#drawglyph) [List of u8g2 fonts](fntlistall)
 
+## setFontMode
+  * **C++/Arduino Prototype:**
+```
+void U8G2::setFontMode(uint8_t is_transparent)
+```
+  * **C Prototype:**
+```
+void u8g2_SetFontMode(u8g2_t *u8g2, uint8_t is_transparent);
+```
+  * **Description:** Defines, whether the glyph and string drawing functions will
+write the background color (mode 0, `is_transparent = 0`) or 
+not (mode 1, `is_transparent = 1`). 
+Default mode is 1 (background color of the characters is not changed).
+  * **Arguments:**
+    * `u8g2`: A pointer to the u8g2 structure.
+    * `is_transparent`: Enable (1) or disable (0) transparent mode.
+  * **Returns:** -
+  * **Note:** Always choose a suitable font, depending on the font mode:
+  
+| Font Name  | Font Type | Suitable for... |
+|-------------|-----------|--------|
+| u8g2_xxx_tx| Transparent gylphs with variable width | `is_transparent = 1` |
+| u8g2_xxx_mx | Monospace/fixed width glyphs  | `is_transparent = 0` |
+| u8g2_xxx_hx | Glyphs with variable width and common height |`is_transparent = 0` |
+| u8g2_xxx_8x | Monospace/fixed width glyphs in a 8x8 box |`is_transparent = 0` |
+  
+  * **See also:** [setDrawColor](u8g2reference#setDrawColor) [setFont](u8g2reference#setFont)
+  * **Example:** This example shows all four combinations with 
+the color value ([setDrawColor](u8g2reference#setDrawColor)). 
+  
+```
+/* write background pattern, then: */
+u8g2.setFontMode(0);
+u8g2.setDrawColor(1);
+u8g2.drawStr(3, 15, "Color=1, Mode 0");
+u8g2.setDrawColor(0);
+u8g2.drawStr(3, 30, "Color=0, Mode 0");
+u8g2.setFontMode(1);
+u8g2.setDrawColor(1);
+u8g2.drawStr(3, 45, "Color=1, Mode 1");
+u8g2.setDrawColor(0);
+u8g2.drawStr(3, 60, "Color=0, Mode 1");
+```
+![ref/u8g2_fontmode.png](ref/u8g2_fontmode.png)
+
 ## setFontPosBaseline
 ## setFontPosBottom
 ## setFontPosTop
@@ -594,7 +637,7 @@ void U8G2::setPowerSave(uint8_t is_enable)
 ```
   * **C Prototype:**
 ```
-void u8g2_SetPowerSave(u8x8_t *u8x8, uint8_t is_enable);
+void u8g2_SetPowerSave(u8g2_t *u8g2, uint8_t is_enable);
 ```
   * **Description:** Activates (`is_enable = 1`) or disables (`is_enable = 0`) the power save mode
 of the display. With activated power save mode, nothing will be visible on the display.
