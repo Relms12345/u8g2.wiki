@@ -555,14 +555,11 @@ The last two characters of the font name define the type and character set for t
     * `font`: Point to a u8g2 font. A list of available fonts is [here](fntlistall).
   * **Returns:** -
   * **See also:** [drawUTF8](u8g2reference#drawutf8) [drawString](u8g2reference#drawstring) [drawGlyph](u8g2reference#drawglyph) [List of u8g2 fonts](fntlistall)
-  * **Example:** 
-    * `u8g2_font_5x7_tr`:
+  * **Example:** Fonts `u8g2_font_5x7_tr` and `u8g2_font_pressstart2p_8u`
     
 ![fntpic/u8g2_font_5x7_tr.png](fntpic/u8g2_font_5x7_tr.png)
 
-    * `u8g2_font_pressstart2p_8u`:
-
-![u8g2_font_pressstart2p_8u.png](u8g2_font_pressstart2p_8u.png)
+![fntpic/u8g2_font_pressstart2p_8u.png](fntpic/u8g2_font_pressstart2p_8u.png)
 
 ## setFontMode
   * **C++/Arduino Prototype:**
