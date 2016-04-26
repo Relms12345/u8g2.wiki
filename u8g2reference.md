@@ -18,6 +18,7 @@
     * [drawRBox](#drawrbox)
     * [drawRFrame](#drawrframe)
     * [drawStr](#drawstr)
+    * [drawTriangle](#drawtriangle)
     * [drawUTF8](#drawutf8)
     * [drawVLine](#drawvline)
     * [firstPage](#firstpage)
@@ -457,6 +458,34 @@ greater or equal to 256.
     u8g2.drawStr(0,15,"Hello World!");
 ```
 ![ref/u8g2_hello_world.png](ref/u8g2_hello_world.png)
+
+
+## drawTriangle
+  * **C++/Arduino:**
+```
+ void U8G2::drawTriangle(int16_t x0, int16_t y0, int16_t x1, int16_t y1, int16_t x2, int16_t y2)
+```
+  * **C:**
+  ```
+void u8g2_DrawTriangle(u8g2_t *u8g2, int16_t x0, int16_t y0, int16_t x1, int16_t y1, int16_t x2, int16_t y2)
+```
+  * **Description:** Draw a triangle (filled polygon). Arguments are 16 bit and the polygon is clipped to the size of the display. 
+Multiple polygons are drawn so that they exactly match without overlap:The left side of a polygon is drawn, the right side is not draw. 
+The upper side is only draw if it is flat. 
+  * **Arguments:**
+    * `u8g2` : Pointer to the `u8g2` structure (C interface only).
+    * `x0`:  X-position point 0.
+    * `y0`:  Y-position point 0.
+    * `x1`:  X-position point 1.
+    * `y1`:  Y-position point 1.
+    * `x2`:  X-position point 2.
+    * `y2`:  Y-position point 2.
+  * **Returns:** -
+  * **Example:**
+```
+u8g.drawTriangle(20,5, 27,50, 5,32);
+```
+![ref/u8g2_triangle.png](ref/u8g2_triangle.png)
 
 
 
