@@ -479,7 +479,7 @@ and the `strlen` function will not return the number of visible characters. Use
     * `u8g2` : Pointer to the `u8g2` structure (C interface only).
     * `x`:  X-position.
     * `y`:  Y-position.
-    * `w`:  Length of the horizontal line.
+    * `h`:  Length of the vertical line.
   * **Returns:** -
   * **See also:** [setDrawColor](u8g2reference#setdrawcolor), [drawHLine](u8g2reference#drawhline)
 
