@@ -14,8 +14,10 @@
     * [drawFilledEllipse](#drawfilledellipse)
     * [drawFrame](#drawframe)
     * [drawGlyph](#drawglyph)
+    * [drawHLine](#drawhline)
     * [drawStr](#drawstr)
     * [drawUTF8](#drawutf8)
+    * [drawVLine](#drawvline)
     * [firstPage](#firstpage)
     * [getStrWidth](#getstrwidth)
     * [getUTF8Width](#getutf8width)
@@ -369,6 +371,28 @@ The "snowman" is also part of the u8g2 font `u8g2_font_unifont_t_symbols` (see b
 
 ![fntpic/u8g2_font_unifont_t_symbols.png](fntpic/u8g2_font_unifont_t_symbols.png)
 
+
+## drawHLine
+  * **C++/Arduino:** 
+```
+  void U8G2::drawHLine(u8g2_uint_t x, u8g2_uint_t y, u8g2_uint_t w)
+```
+  * **C:**
+```
+  void u8g2_DrawHLine(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, u8g2_uint_t w)
+```  
+  * **Description:** Draw a horizontal line, starting at x/y position (left edge). The width (length) of the line is `w` pixel. Parts of the line can be outside of the display boundaries.
+  This procedure uses the current color index to draw the line. Color index 0 will clear a pixel and the color index 1 will set a pixel.
+  * **Arguments:**
+    * `u8g2` : Pointer to the `u8g2` structure (C interface only).
+    * `x`:  X-position.
+    * `y`:  Y-position.
+    * `w`:  Length of the horizontal line.
+  * **Returns:** -
+  * **See also:** [setDrawColor](u8g2reference#setdrawcolor), [drawVLine](u8g2reference#drawvline)
+
+
+
 ## drawStr
   * **C++/Arduino Prototype:**
 ```
@@ -399,6 +423,8 @@ greater or equal to 256.
     u8g2.drawStr(0,15,"Hello World!");
 ```
 ![ref/u8g2_hello_world.png](ref/u8g2_hello_world.png)
+
+
 
 ## drawUTF8
   * **C++/Arduino Prototype:**
@@ -435,6 +461,29 @@ and the `strlen` function will not return the number of visible characters. Use
     u8g2.drawUTF8(5, 20, "Snowman: ☃");	
 ```
 ![ref/u8g2_snowman_utf8.png](ref/u8g2_snowman_utf8.png)
+
+
+
+## drawVLine
+  * **C++/Arduino:** 
+```
+  void U8G2::drawVLine(u8g2_uint_t x, u8g2_uint_t y, u8g2_uint_t h)
+```
+  * **C:**
+```
+  void u8g2_DrawVLine(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, u8g2_uint_t h)
+```  
+  * **Description:** Draw a vertical line, starting at x/y position (upper end). The height (length) of the line is `h` pixel. Parts of the line can be outside of the display boundaries.
+  This procedure uses the current color index to draw the line. Color index 0 will clear a pixel and the color index 1 will set a pixel.
+  * **Arguments:**
+    * `u8g2` : Pointer to the `u8g2` structure (C interface only).
+    * `x`:  X-position.
+    * `y`:  Y-position.
+    * `w`:  Length of the horizontal line.
+  * **Returns:** -
+  * **See also:** [setDrawColor](u8g2reference#setdrawcolor), [drawHLine](u8g2reference#drawhline)
+
+
 
 ## firstPage
   * **C++/Arduino Prototype:**
