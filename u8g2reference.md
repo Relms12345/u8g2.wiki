@@ -15,6 +15,7 @@
     * [drawFrame](#drawframe)
     * [drawGlyph](#drawglyph)
     * [drawHLine](#drawhline)
+    * [drawPixel](#drawpixel)
     * [drawRBox](#drawrbox)
     * [drawRFrame](#drawrframe)
     * [drawStr](#drawstr)
@@ -393,6 +394,26 @@ The "snowman" is also part of the u8g2 font `u8g2_font_unifont_t_symbols` (see b
     * `w`:  Length of the horizontal line.
   * **Returns:** -
   * **See also:** [setDrawColor](u8g2reference#setdrawcolor), [drawVLine](u8g2reference#drawvline)
+
+
+## drawPixel
+  * **C++/Arduino:**
+```
+void U8GLIB::drawPixel(u8g2_uint_t x, u8g2_uint_t y)
+```
+  * **C:**
+```
+void u8g2_DrawPixel(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y)
+```
+  * **Description:** Draw a pixel at the specified x/y position. Position (0,0) is at the upper left corner of the display.
+The position may be outside the display boundaries.This procedure uses the current color index to draw the pixel. 
+The color index 0 will clear a pixel and the color index 1 will set a pixel.
+  * **Arguments:**
+    * `u8g2` : Pointer to the `u8g2` structure (C interface only).
+    * `x`:  X-position.
+    * `y`:  Y-position.
+  * **Returns:**
+  * **See also:** [setDrawColor](u8g2reference#setdrawcolor)
 
 
 ## drawRBox
