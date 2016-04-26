@@ -8,6 +8,10 @@
     * [clearBuffer](#clearbuffer)
     * [clearDisplay](#cleardisplay)
     * [drawBox](#drawbox)
+    * [drawCircle](#drawcircle)
+    * [drawDisc](#drawdisc)
+    * [drawEllipse](#drawellipse)
+    * [drawFilledEllipse](#drawfilledellipse)
     * [drawFrame](#drawframe)
     * [drawGlyph](#drawglyph)
     * [drawStr](#drawstr)
@@ -260,7 +264,7 @@ Depending on `opt`, it is possible to draw only some sections of the disc.
 Possible values for `opt` are:`U8G_DRAW_UPPER_RIGHT`, `U8G_DRAW_UPPER_LEFT`, `U8G_DRAW_LOWER_LEFT`, `U8G_DRAW_LOWER_RIGHT`, `U8G_DRAW_ALL`.
 These values can be combined with the `|` operator. The diameter is twice the radius plus one.
   * **Arguments:**
-    * `u8g` : Pointer to the `u8g` structure (C interface only).
+    * `u8g2` : Pointer to the `u8g2` structure (C interface only).
     * `x0`, `y0`:  Position of the center of the filled circle.
     * `rx`, `ry`:  Defines the size of the ellipse.
     * `opt`: Selects some or all sections of the ellipse.
@@ -288,7 +292,7 @@ void u8g_DrawFilledEllipse(u8g2_t *u8g2, u8g2_uint_t x0, u8g2_uint_t y0, u8g2_ui
 ```
   * **Description:** Draw a filled ellipse with radus `rx` and 'ry' at position `(x0, y0)`.  `rx*ry` must be lower than  1024 in 8 Bit mode of u8g2.Depending on `opt`, it is possible to draw only some sections of the disc. Possible values for `opt` are:`U8G_DRAW_UPPER_RIGHT`, `U8G_DRAW_UPPER_LEFT`, `U8G_DRAW_LOWER_LEFT`, `U8G_DRAW_LOWER_RIGHT`, `U8G_DRAW_ALL`.These values can be combined with the `|` operator.
   * **Arguments:**
-    * `u8g` : Pointer to the `u8g` structure (C interface only).
+    * `u8g2` : Pointer to the `u8g2` structure (C interface only).
     * `x0`, `y0`:  Position of the center of the filled circle.
     * `rx`, `ry`:  Defines the size of the ellipse.
     * `opt`: Selects some or all sections of the ellipse.
