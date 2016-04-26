@@ -15,6 +15,8 @@
     * [drawFrame](#drawframe)
     * [drawGlyph](#drawglyph)
     * [drawHLine](#drawhline)
+    * [drawRBox](#drawrbox)
+    * [drawRFrame](#drawrframe)
     * [drawStr](#drawstr)
     * [drawUTF8](#drawutf8)
     * [drawVLine](#drawvline)
@@ -390,6 +392,38 @@ The "snowman" is also part of the u8g2 font `u8g2_font_unifont_t_symbols` (see b
     * `w`:  Length of the horizontal line.
   * **Returns:** -
   * **See also:** [setDrawColor](u8g2reference#setdrawcolor), [drawVLine](u8g2reference#drawvline)
+
+
+## drawRBox
+## drawRFrame
+  * **C++/Arduino:** 
+```
+void U8G2::drawRBox(u8g2_uint_t x, u8g2_uint_t y, u8g2_uint_t w, u8g2_uint_t h, u8g2_uint_t r)
+void U8G2::drawRFrame(u8g2_uint_t x, u8g2_uint_t y, u8g2_uint_t w, u8g2_uint_t h, u8g2_uint_t r)
+```
+  * **C:** 
+```
+void u8g2_DrawRBox(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, u8g2_uint_t w, u8g2_uint_t h, u8g2_uint_t r)
+void u8g2_DrawRFrame(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, u8g2_uint_t w, u8g2_uint_t h, u8g2_uint_t r)
+```
+  * **Description:** Draw a box/frame with round edges, starting at x/y position (upper left edge). The box/frame has width `w` and height `h`.
+Parts of the box can be outside of the display boundaries. Edges have radius `r`. 
+It is required that `w >= 2*(r+1)` and `h >= 2*(r+1)`. This condition is not checked. Behavior is undefined if `w` or `h` is smaller than `2*(r+1)`.
+This procedure uses the current color index to draw the box. For a monochrome display, the color index 0 will clear a pixel and the color index 1 will set a pixel.
+  * **Arguments:**
+    * `u8g2` : Pointer to the `u8g2` structure (C interface only).
+    * `x`:  X-position of upper left edge.
+    * `y`:  Y-position of upper left edge.
+    * `w`:  Width of the box.
+    * `h`:  Height of the box.
+    * `r`:  Radius for the four edges.
+  * **Returns:** -
+  * **See also:** [setDrawColor](u8g2reference#setdrawcolor), [drawFrame](u8g2reference#drawframe), [drawBox](u8g2reference#drawbox)
+  * **Example:**
+```
+    u8g2.drawRFrame(20,15,30,22,7);
+```
+![ref/u8g2_rframe.png](ref/u8g2_rframe.png)
 
 
 
