@@ -213,6 +213,42 @@ for drawing.
 ```
 ![ref/u8g2_circle.png](ref/u8g2_circle.png)
 
+## drawDisc
+  * **C++/Arduino:** 
+```
+void U8G2:drawDisc(u8g2_uint_t x0, u8g2_uint_t y0, u8g2_uint_t rad, uint8_t opt = U8G_DRAW_ALL)
+```
+  * **C:**
+```
+void u8g2_DrawDisc(u8g2_t *u8g2, u8g2_uint_t x0, u8g2_uint_t y0, u8g2_uint_t rad, uint8_t opt)
+```
+  * **Description:** Draw a filled circle with radus `rad` at position `(x0, y0)`. 
+The diameter of the circle is `2*rad+1`. 
+Depending on `opt`, it is possible to draw only some sections of the disc. 
+Possible values for `opt` are:`U8G2_DRAW_UPPER_RIGHT`, 
+`U8G2_DRAW_UPPER_LEFT`, `U8G2_DRAW_LOWER_LEFT`, 
+`U8G2_DRAW_LOWER_RIGHT`, `U8G2_DRAW_ALL`.
+These values can be combined with the `|` operator.
+This procedure will use the current color ([setDrawColor](u8g2reference#setDrawColor)) 
+for drawing.
+  * **Arguments:**
+    * `u8g2` : Pointer to the `u8g2` structure (C interface only).
+    * `x0`, `y0`:  Position of the center of the disc.
+    * `rad`:  Defines the size of the circle: Radus = `rad`.
+    * `opt`: Selects some or all sections of the disc.
+      * `U8G2_DRAW_UPPER_RIGHT`
+      * `U8G2_DRAW_UPPER_LEFT`
+      * `U8G2_DRAW_LOWER_LEFT`
+      * `U8G2_DRAW_LOWER_RIGHT`
+      * `U8G2_DRAW_ALL`
+  * **Returns:**
+  * **See also:** [drawCircle](u8g2reference#drawCircle) [setDrawColor](u8g2reference#setDrawColor) 
+  * **Example:**
+```
+  u8g2.drawDisc(20, 25, 10, U8G2_DRAW_ALL);
+```
+![ref/u8g2_disc.png](ref/u8g2_disc.png)
+
 
 
 ## drawFrame
