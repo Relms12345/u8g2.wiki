@@ -784,7 +784,7 @@ void U8G2::setDrawColor(uint8_t color)
 ```
   * **C Prototype:**
 ```
-void u8g2_setDrawColor(u8g2_t *u8g2, uint8_t color);
+void u8g2_SetDrawColor(u8g2_t *u8g2, uint8_t color);
 ```
   * **Description:** Defines the bit value (color index) for all drawing functions.
 All drawing function will change the display memory to this bit value. Default value is 0. 
