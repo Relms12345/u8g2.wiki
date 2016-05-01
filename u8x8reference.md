@@ -354,7 +354,10 @@ void U8X8::setFlipMode(uint8_t is_enable)
 void u8x8_SetFlipMode(u8x8_t *u8x8, uint8_t is_enable);
 ```
   * **Description:** Some displays support a 180 degree rotation of the internal frame buffer.
-This hardware feature can be controlled with this procedure.
+This hardware feature can be controlled with this procedure. 
+Important: Redraw the complete display after changing the flip mode. 
+Best is to clear the display first, then change the flip mode and finally redraw
+the content. Results will be undefined for any existing content on the screen.
   * **Arguments:**
     * `u8x8`: A pointer to the u8x8 structure.
     * `is_enable`: Enable (1) or disable (0) 180 degree rotation of the display content

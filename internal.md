@@ -2,12 +2,17 @@
 [tocstart]: # (toc start)
 
   * [Rebuild](#rebuild)
+  * [New Displays](#new-displays)
   * [Release](#release)
   * [Arduino IDE](#arduino-ide)
     * [Library ](#library-)
   * [Test Devices](#test-devices)
     * [Digispark ATTiny Model A (LED at Pin 1)](#digispark-attiny-model-a-led-at-pin-1)
   * [Images](#images)
+  * [Defines](#defines)
+    * [GCC](#gcc)
+    * [`F_CPU`](#`f_cpu`)
+    * [Identify Environment](#identify-environment)
 
 [tocend]: # (toc end)
 
