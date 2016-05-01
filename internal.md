@@ -46,6 +46,56 @@ The makefile target "wiki" will update all markdown files in the wiki. All modif
 
 Every display has its own display procedure. All display specific communication happens through this procedure. The procedure should be located in a c file with the prefix `u8x8_d_` and the function name *must* have the following form: `u8x8_d_<controller>_<display>()`
 
+Example:
+```
+uint8_t u8x8_d_uc1701_dogs102(u8x8_t *u8x8, uint8_t msg, uint8_t arg_int, void *arg_ptr)
+{
+  uint8_t x, c;
+  uint8_t *ptr;
+  switch(msg)
+  {
+    case U8X8_MSG_DISPLAY_SETUP_MEMORY:
+      // make a call to u8x8_d_helper_display_setup_memory 
+      // do NOT communicate with the display 
+      u8x8_d_helper_display_setup_memory(u8x8, <adr of display info struct>);
+      break;
+    case U8X8_MSG_DISPLAY_INIT:
+      // setup the communication interface
+      // init the display by sending an init sequence
+      u8x8_d_helper_display_init(u8x8);  
+      u8x8_cad_SendSequence(u8x8, <adr of the init sequence>);
+      break;
+    case U8X8_MSG_DISPLAY_SET_POWER_SAVE:
+      // arg_int == 0: wakeup, normal mode
+      // arg_int == 1: power safe 
+      ...
+      break;
+#ifdef U8X8_WITH_SET_FLIP_MODE
+    case U8X8_MSG_DISPLAY_SET_FLIP_MODE:
+      // This case should be compiled only with U8X8_WITH_SET_FLIP_MODE
+      // arg_int == 0: normal, native orientation
+      // arg_int == 1: 180 degree rotation
+      ...
+      break;
+#endif
+#ifdef U8X8_WITH_SET_CONTRAST
+    case U8X8_MSG_DISPLAY_SET_CONTRAST:
+      // This case should be compiled only with U8X8_WITH_SET_CONTRAST
+      // arg_int: 0 (no contrast/brightness) to 255 (max contrast/brightness)
+      ...
+      break;
+#endif
+    case U8X8_MSG_DISPLAY_DRAW_TILE:
+      /* arg_ptr: (u8x8_tile_t *) */
+      /* arg_int: How often u8x8_tile_t should be repeated */
+      ...
+      break;
+    default:
+      return 0;
+  }
+  return 1;
+}
+```
 
 
 
