@@ -567,6 +567,36 @@ and the `strlen` function will not return the number of visible characters. Use
   * **Returns:** -
   * **See also:** [setDrawColor](u8g2reference#setdrawcolor), [drawHLine](u8g2reference#drawhline)
 
+## drawXBM
+  * **C++/Arduino:**
+```
+void U8G2::drawXBM(u8g2_uint_t x, u8g2_uint_t y, u8g2_uint_t w, u8g2_uint_t h, const uint8_t *bitmap)
+```
+  * **C:**
+```
+void u8g2_DrawXBM(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, u8g2_uint_t w, u8g2_uint_t h, const uint8_t *bitmap)
+```
+  * **Description:** Draw a [XBM Bitmap](http://en.wikipedia.org/wiki/X_BitMap). Position (x,y) is the upper left corner of the bitmap. XBM contains monochrome, 1-bit bitmaps. This procedure only draws pixel values 1. The current color index is used for drawing (see [setColorIndex](userreference#setcolorindex)). Pixel with value 0 are not drawn (transparent). Many tools can save a bitmap as XBM. The result will look like this **Example:**
+```
+#define u8g_logo_width 38
+#define u8g_logo_height 24
+static unsigned char u8g_logo_bits[] = {
+   0xff, 0xff, 0xff, 0xff, 0x3f, 0xff, 0xff, 0xff, 0xff, 0x3f, 0xe0, 0xe0,
+...
+   0xff, 0x3f, 0xff, 0xff, 0xff, 0xff, 0x3f, 0xff, 0xff, 0xff, 0xff, 0x3f };
+```
+ This could can be copied directly into your code. Use `drawXBM` to draw this bitmap at (0,0):
+```
+u8g.drawXBM( 0, 0, u8g_logo_width, u8g_logo_height, u8g_logo_bits);
+```
+  * **Arguments:**
+    * `u8g` : Pointer to the `u8g` structure (C interface only).
+    * `x`:  X-position.
+    * `y`:  Y-position.
+    * `w`:  Width of the bitmap.
+    * `h`:  Height of the bitmap.
+    * `bitmap`:  Pointer to the start of the bitmap.
+  * **Returns:**
 
 
 ## firstPage
