@@ -22,6 +22,7 @@
     * [drawTriangle](#drawtriangle)
     * [drawUTF8](#drawutf8)
     * [drawVLine](#drawvline)
+    * [drawXBM](#drawxbm)
     * [firstPage](#firstpage)
     * [getStrWidth](#getstrwidth)
     * [getUTF8Width](#getutf8width)
