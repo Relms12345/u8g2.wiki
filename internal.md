@@ -47,6 +47,12 @@ tools/mdtoc$ make wiki
 ```
 The makefile target "wiki" will update all markdown files in the wiki. All modified markdown files will get a generated table of content. Labels are inserted before and after the TOC. Do not delete these labels.
 
+To update the examples, call the .ino updater:
+```
+tools/inoupdate$ make ino
+```
+This will the constructor list for the examples.
+
 # New Displays
 
 Every display has its own display procedure. All display specific communication happens through this procedure. The procedure should be located in a c file with the prefix `u8x8_d_` and the function name *must* have the following form: `u8x8_d_<controller>_<display>()`
