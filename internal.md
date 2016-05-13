@@ -55,6 +55,8 @@ This will the constructor list for the examples.
 
 # New Displays
 
+## Display Procedure
+
 Every display has its own display procedure. All display specific communication happens through this procedure. The procedure should be located in a c file with the prefix `u8x8_d_` and the function name *must* have the following form: `u8x8_d_<controller>_<display>()`
 
 Example:
@@ -108,8 +110,27 @@ uint8_t u8x8_d_<controller>_<display>(u8x8_t *u8x8, uint8_t msg, uint8_t arg_int
 }
 ```
 
+## Update u8x8.h
+
+The prototype of the display procedure
+```
+uint8_t u8x8_d_<controller>_<display>(u8x8_t *u8x8, uint8_t msg, uint8_t arg_int, void *arg_ptr)
+```
+has to be added to u8x8.h
 
 
+
+## Rebuild Code
+
+Locate
+```
+tools/codebuild$ 
+```
+
+Update the C file with the new controller/display. Then rebuild the code with
+```
+tools/codebuild$ make build
+```
 
 
 # Release
