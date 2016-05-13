@@ -150,6 +150,58 @@ If supported `U8G2_R2` is identical to `u8g2::setFlipMode(1)`.
 | U8G2_SSD1306_128X64_NONAME_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 256 bytes |
 | U8G2_SSD1306_128X64_NONAME_F_SW_I2C(rotation, clock,  data [,  reset]) | full framebuffer, size = 1024 bytes |
 
+## SH1106 128X64_NONAME
+| Controller "sh1106", Display "128x64_noname" | Descirption |
+|---|---|
+| U8G2_SH1106_128X64_NONAME_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
+| U8G2_SH1106_128X64_NONAME_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_SH1106_128X64_NONAME_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
+| U8G2_SH1106_128X64_NONAME_1_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 128 bytes |
+| U8G2_SH1106_128X64_NONAME_2_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_SH1106_128X64_NONAME_F_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
+| U8G2_SH1106_128X64_NONAME_1_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 128 bytes |
+| U8G2_SH1106_128X64_NONAME_2_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 256 bytes |
+| U8G2_SH1106_128X64_NONAME_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) | full framebuffer, size = 1024 bytes |
+| U8G2_SH1106_128X64_NONAME_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 128 bytes |
+| U8G2_SH1106_128X64_NONAME_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_SH1106_128X64_NONAME_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
+| U8G2_SH1106_128X64_NONAME_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 128 bytes |
+| U8G2_SH1106_128X64_NONAME_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_SH1106_128X64_NONAME_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
+
+## SH1106 128X64_NONAME
+| Controller "sh1106", Display "128x64_noname" | Descirption |
+|---|---|
+| U8G2_SH1106_128X64_NONAME_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 128 bytes |
+| U8G2_SH1106_128X64_NONAME_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 256 bytes |
+| U8G2_SH1106_128X64_NONAME_F_SW_I2C(rotation, clock,  data [,  reset]) | full framebuffer, size = 1024 bytes |
+
+## SSD1306 128X32_UNIVISION
+| Controller "ssd1306", Display "128x32_univision" | Descirption |
+|---|---|
+| U8G2_SSD1306_128X32_UNIVISION_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
+| U8G2_SSD1306_128X32_UNIVISION_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_SSD1306_128X32_UNIVISION_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | full framebuffer, size = 512 bytes |
+| U8G2_SSD1306_128X32_UNIVISION_1_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 128 bytes |
+| U8G2_SSD1306_128X32_UNIVISION_2_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_SSD1306_128X32_UNIVISION_F_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 512 bytes |
+| U8G2_SSD1306_128X32_UNIVISION_1_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 128 bytes |
+| U8G2_SSD1306_128X32_UNIVISION_2_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 256 bytes |
+| U8G2_SSD1306_128X32_UNIVISION_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) | full framebuffer, size = 512 bytes |
+| U8G2_SSD1306_128X32_UNIVISION_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 128 bytes |
+| U8G2_SSD1306_128X32_UNIVISION_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_SSD1306_128X32_UNIVISION_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 512 bytes |
+| U8G2_SSD1306_128X32_UNIVISION_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 128 bytes |
+| U8G2_SSD1306_128X32_UNIVISION_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_SSD1306_128X32_UNIVISION_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 512 bytes |
+
+## SSD1306 128X32_UNIVISION
+| Controller "ssd1306", Display "128x32_univision" | Descirption |
+|---|---|
+| U8G2_SSD1306_128X32_UNIVISION_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 128 bytes |
+| U8G2_SSD1306_128X32_UNIVISION_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 256 bytes |
+| U8G2_SSD1306_128X32_UNIVISION_F_SW_I2C(rotation, clock,  data [,  reset]) | full framebuffer, size = 512 bytes |
+
 ## ST7920 192X32
 | Controller "st7920", Display "192x32" | Descirption |
 |---|---|
