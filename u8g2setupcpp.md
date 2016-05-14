@@ -10,6 +10,10 @@
   * [Constructor Reference](#constructor-reference)
     * [SSD1306 128X64_NONAME](#ssd1306-128x64_noname)
     * [SSD1306 128X64_NONAME](#ssd1306-128x64_noname)
+    * [SH1106 128X64_NONAME](#sh1106-128x64_noname)
+    * [SH1106 128X64_NONAME](#sh1106-128x64_noname)
+    * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
+    * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
     * [ST7920 192X32](#st7920-192x32)
     * [ST7920 192X32](#st7920-192x32)
     * [ST7920 128X64](#st7920-128x64)
@@ -149,6 +153,9 @@ If supported `U8G2_R2` is identical to `u8g2::setFlipMode(1)`.
 | U8G2_SSD1306_128X64_NONAME_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 128 bytes |
 | U8G2_SSD1306_128X64_NONAME_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 256 bytes |
 | U8G2_SSD1306_128X64_NONAME_F_SW_I2C(rotation, clock,  data [,  reset]) | full framebuffer, size = 1024 bytes |
+| U8G2_SSD1306_128X64_NONAME_1_HW_I2C(rotation, [reset]) | page buffer, size = 128 bytes |
+| U8G2_SSD1306_128X64_NONAME_2_HW_I2C(rotation, [reset]) | page buffer, size = 256 bytes |
+| U8G2_SSD1306_128X64_NONAME_F_HW_I2C(rotation, [reset]) | full framebuffer, size = 1024 bytes |
 
 ## SH1106 128X64_NONAME
 | Controller "sh1106", Display "128x64_noname" | Descirption |
@@ -175,6 +182,9 @@ If supported `U8G2_R2` is identical to `u8g2::setFlipMode(1)`.
 | U8G2_SH1106_128X64_NONAME_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 128 bytes |
 | U8G2_SH1106_128X64_NONAME_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 256 bytes |
 | U8G2_SH1106_128X64_NONAME_F_SW_I2C(rotation, clock,  data [,  reset]) | full framebuffer, size = 1024 bytes |
+| U8G2_SH1106_128X64_NONAME_1_HW_I2C(rotation, [reset]) | page buffer, size = 128 bytes |
+| U8G2_SH1106_128X64_NONAME_2_HW_I2C(rotation, [reset]) | page buffer, size = 256 bytes |
+| U8G2_SH1106_128X64_NONAME_F_HW_I2C(rotation, [reset]) | full framebuffer, size = 1024 bytes |
 
 ## SSD1306 128X32_UNIVISION
 | Controller "ssd1306", Display "128x32_univision" | Descirption |
@@ -201,6 +211,9 @@ If supported `U8G2_R2` is identical to `u8g2::setFlipMode(1)`.
 | U8G2_SSD1306_128X32_UNIVISION_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 128 bytes |
 | U8G2_SSD1306_128X32_UNIVISION_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 256 bytes |
 | U8G2_SSD1306_128X32_UNIVISION_F_SW_I2C(rotation, clock,  data [,  reset]) | full framebuffer, size = 512 bytes |
+| U8G2_SSD1306_128X32_UNIVISION_1_HW_I2C(rotation, [reset]) | page buffer, size = 128 bytes |
+| U8G2_SSD1306_128X32_UNIVISION_2_HW_I2C(rotation, [reset]) | page buffer, size = 256 bytes |
+| U8G2_SSD1306_128X32_UNIVISION_F_HW_I2C(rotation, [reset]) | full framebuffer, size = 512 bytes |
 
 ## ST7920 192X32
 | Controller "st7920", Display "192x32" | Descirption |

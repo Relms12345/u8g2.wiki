@@ -8,6 +8,10 @@
   * [Constructor Reference](#constructor-reference)
     * [SSD1306 128X64_NONAME](#ssd1306-128x64_noname)
     * [SSD1306 128X64_NONAME](#ssd1306-128x64_noname)
+    * [SH1106 128X64_NONAME](#sh1106-128x64_noname)
+    * [SH1106 128X64_NONAME](#sh1106-128x64_noname)
+    * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
+    * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
     * [ST7920 192X32](#st7920-192x32)
     * [ST7920 192X32](#st7920-192x32)
     * [ST7920 128X64](#st7920-128x64)
@@ -107,6 +111,7 @@ The following communication protocolls are supported:
 | Controller "ssd1306", Display "128x64_noname" |
 |---|
 | U8X8_SSD1306_128X64_NONAME_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SSD1306_128X64_NONAME_HW_I2C([reset]) |
 
 ## SH1106 128X64_NONAME
 | Controller "sh1106", Display "128x64_noname" |
@@ -121,6 +126,7 @@ The following communication protocolls are supported:
 | Controller "sh1106", Display "128x64_noname" |
 |---|
 | U8X8_SH1106_128X64_NONAME_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SH1106_128X64_NONAME_HW_I2C([reset]) |
 
 ## SSD1306 128X32_UNIVISION
 | Controller "ssd1306", Display "128x32_univision" |
@@ -135,6 +141,7 @@ The following communication protocolls are supported:
 | Controller "ssd1306", Display "128x32_univision" |
 |---|
 | U8X8_SSD1306_128X32_UNIVISION_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SSD1306_128X32_UNIVISION_HW_I2C([reset]) |
 
 ## ST7920 192X32
 | Controller "st7920", Display "192x32" |

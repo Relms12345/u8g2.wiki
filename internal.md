@@ -3,6 +3,9 @@
 
   * [Rebuild](#rebuild)
   * [New Displays](#new-displays)
+    * [Display Procedure](#display-procedure)
+    * [Update u8x8.h](#update-u8x8h)
+    * [Rebuild Code](#rebuild-code)
   * [Release](#release)
   * [Arduino IDE](#arduino-ide)
     * [Library ](#library-)
