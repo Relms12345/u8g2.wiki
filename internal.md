@@ -183,3 +183,15 @@ A library, which has been installed via local zip file, is located in the
   * `__AVR_ARCH__`: Values 2 and 25 are ATTiny
   * `__XTENSA__`, `__xtensa__`: gcc predefined for xtensa architecture (ESP8266)
   * `ARDUINO_ARCH_ESP8266`, `ESP8266`: Defined by the esp8266 Arduino board file
+  * `__AVR_ARCH__`: Build-in macro that resolves to a decimal number that identifies the architecture. Possible values are:
+    * 2: avr2, ATTiny
+    * 25: avr25, ATTiny with MOVW instruction
+    * 3: avr3 
+    * 31: avr31
+    * 35: avr35 (ata5505, ata6617c, ata664251, atmega16u2, atmega32u2, atmega8u2, attiny1634, attiny167, at90usb162, at90usb82)
+    * 4: avr4 (ATMega with 8KB)
+    * 5: avr5 (ATMega with 16KB to 64KB)
+    * 51: avr51 (ATMega with 128KB)
+    * 6: avr6 (ATMega with > 128KB)
+
+    for mcu=avr2, avr25, avr3, avr31, avr35, avr4, avr5, avr51, avr6, 
