@@ -13,6 +13,7 @@
     * [ST7920 192X32](#st7920-192x32)
     * [ST7920 128X64](#st7920-128x64)
     * [ST7920 128X64](#st7920-128x64)
+    * [LS913B7DH03 128X128](#ls913b7dh03-128x128)
     * [UC1701 DOGS102](#uc1701-dogs102)
   * [Links](#links)
 
@@ -127,6 +128,13 @@
 | u8g2_Setup_st7920_s_128x64_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 128 bytes |
 | u8g2_Setup_st7920_s_128x64_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 256 bytes |
 | u8g2_Setup_st7920_s_128x64_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 1024 bytes |
+
+## LS913B7DH03 128X128
+| Controller "ls913b7dh03", Display "128x128" | Descirption |
+|---|---|
+| u8g2_Setup_ls913b7dh03_128x128_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ls913b7dh03_128x128_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ls913b7dh03_128x128_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 2048 bytes |
 
 ## UC1701 DOGS102
 | Controller "uc1701", Display "dogs102" | Descirption |
