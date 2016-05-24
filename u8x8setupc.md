@@ -13,7 +13,7 @@
     * [ST7920 192X32](#st7920-192x32)
     * [ST7920 128X64](#st7920-128x64)
     * [ST7920 128X64](#st7920-128x64)
-    * [LS913B7DH03 128X128](#ls913b7dh03-128x128)
+    * [LS013B7DH03 128X128](#ls013b7dh03-128x128)
     * [UC1701 DOGS102](#uc1701-dogs102)
   * [Links](#links)
 
@@ -85,10 +85,10 @@
 |---|
 | u8x8_Setup(u8x8_d_st7920_128x64, u8x8_cad_st7920_spi, u8x8_byte_4wire_sw_spi, uC specific) |
 
-## LS913B7DH03 128X128
-| Controller "ls913b7dh03", Display "128x128" |
+## LS013B7DH03 128X128
+| Controller "ls013b7dh03", Display "128x128" |
 |---|
-| u8x8_Setup(u8x8_d_ls913b7dh03_128x128, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_ls013b7dh03_128x128, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
 
 ## UC1701 DOGS102
 | Controller "uc1701", Display "dogs102" |

@@ -16,7 +16,7 @@
     * [ST7920 192X32](#st7920-192x32)
     * [ST7920 128X64](#st7920-128x64)
     * [ST7920 128X64](#st7920-128x64)
-    * [LS913B7DH03 128X128](#ls913b7dh03-128x128)
+    * [LS013B7DH03 128X128](#ls013b7dh03-128x128)
     * [UC1701 DOGS102](#uc1701-dogs102)
   * [Links ](#links-)
 
@@ -164,11 +164,11 @@ The following communication protocolls are supported:
 |---|
 | U8X8_ST7920_128X64_SW_SPI(clock, data, cs [, reset]) |
 
-## LS913B7DH03 128X128
-| Controller "ls913b7dh03", Display "128x128" |
+## LS013B7DH03 128X128
+| Controller "ls013b7dh03", Display "128x128" |
 |---|
-| U8X8_LS913B7DH03_128X128_4W_SW_SPI(clock, data, cs, dc [, reset]) |
-| U8X8_LS913B7DH03_128X128_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_LS013B7DH03_128X128_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_LS013B7DH03_128X128_4W_HW_SPI(cs, dc [, reset]) |
 
 ## UC1701 DOGS102
 | Controller "uc1701", Display "dogs102" |
