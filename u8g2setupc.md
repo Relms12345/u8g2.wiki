@@ -15,6 +15,7 @@
     * [ST7920 128X64](#st7920-128x64)
     * [LS013B7DH03 128X128](#ls013b7dh03-128x128)
     * [UC1701 DOGS102](#uc1701-dogs102)
+    * [ST7565 DOGM128](#st7565-dogm128)
   * [Links](#links)
 
 [tocend]: # (toc end)
@@ -151,6 +152,22 @@
 | u8g2_Setup_uc1701_dogs102_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 104 bytes |
 | u8g2_Setup_uc1701_dogs102_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 208 bytes |
 | u8g2_Setup_uc1701_dogs102_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 832 bytes |
+
+## ST7565 DOGM128
+| Controller "st7565", Display "dogm128" | Descirption |
+|---|---|
+| u8g2_Setup_st7565_dogm128_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_st7565_dogm128_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_st7565_dogm128_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 1024 bytes |
+| u8g2_Setup_st7565_dogm128_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_st7565_dogm128_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_st7565_dogm128_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 1024 bytes |
+| u8g2_Setup_st7565_dogm128_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_st7565_dogm128_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_st7565_dogm128_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | full framebuffer, size = 1024 bytes |
+| u8g2_Setup_st7565_dogm128_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_st7565_dogm128_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_st7565_dogm128_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 1024 bytes |
 
 # Links
  * [U8g2 C Setup](u8g2setupc)

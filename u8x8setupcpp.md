@@ -18,6 +18,7 @@
     * [ST7920 128X64](#st7920-128x64)
     * [LS013B7DH03 128X128](#ls013b7dh03-128x128)
     * [UC1701 DOGS102](#uc1701-dogs102)
+    * [ST7565 DOGM128](#st7565-dogm128)
   * [Links ](#links-)
 
 [tocend]: # (toc end)
@@ -178,6 +179,15 @@ The following communication protocolls are supported:
 | U8X8_UC1701_DOGS102_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_UC1701_DOGS102_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_UC1701_DOGS102_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## ST7565 DOGM128
+| Controller "st7565", Display "dogm128" |
+|---|
+| U8X8_ST7565_DOGM128_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_ST7565_DOGM128_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7565_DOGM128_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST7565_DOGM128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_ST7565_DOGM128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
 # Links 
  * [U8g2 C Setup](u8g2setupc)
