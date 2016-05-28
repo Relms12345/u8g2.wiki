@@ -4,9 +4,9 @@ This list includes some boards which had been tested. Many other boards may also
 |---|---|---|---|---|---|---|---|---|
 | Arduino Uno | ok |      ok     |    ok     | n.a. |    ok    | n.a. | ok | ok |
 | Digispark  | ? |      n.a.     |    ?     | n.a. |    ok (U8x8 only)    | n.a. | ? | ? |
-| Adafruit Feather M0 Basic Proto | ? | ? | ? | ok | ok | ? | ? |
-| Adafruit Feather ESP8266 |  ? | ? | ? | ok | ok | ? | ? |
-| Adafruit Feather 32u4 | ? | ? | ? | ok | ok | ? | ? |
+| Adafruit Feather M0 Basic Proto | ? | ? | ? | n.a. | ok | ok | ? | ? |
+| Adafruit Feather ESP8266 |  ? | ? | ? | n.a. | ok | ok | ? | ? |
+| Adafruit Feather 32u4 | ? | ? | ? | n.a. | ok | ok | ? | ? |
 
 **n.a.**: Not available/not implemented
 
