@@ -8,16 +8,22 @@
     * [m2icon_5](#m2icon_5)
     * [m2icon_7](#m2icon_7)
     * [m2icon_9](#m2icon_9)
+    * [freedoomr10](#freedoomr10)
+    * [freedoomr25](#freedoomr25)
 
 [tocend]: # (toc end)
 
 # Reference
 
-These fonts are part of u8glib.
+Created or contributed fonts to u8glib and u8g2.
 
 # Copyright
 
-Public domain, created by the author of u8glib and u8g2.
+u8glib_4, m2icon_5, m2icon_5, m2icon_9: Public domain, created by the author of u8glib and u8g2.
+
+freedoomr10r: Contributed to u8glib, ported to u8g2. Copyright: Public domain.
+
+freedoomr25n: Contributed to u8glib, ported to u8g2. Copyright: Feel free to do whatever you want with it... this font is Free in all human and lawful senses.
 
 # Font Details
 
@@ -38,3 +44,13 @@ Public domain, created by the author of u8glib and u8g2.
 
 ## m2icon_9
 ![fntpic/u8g2_font_m2icon_9_tf.png](fntpic/u8g2_font_m2icon_9_tf.png)
+
+## freedoomr10
+![fntpic/u8g2_font_freedoomr10_tu.png](fntpic/u8g2_font_freedoomr10_tu.png)
+
+![fntpic/u8g2_font_freedoomr10_mu.png](fntpic/u8g2_font_freedoomr10_mu.png)
+
+## freedoomr25
+![fntpic/u8g2_font_freedoomr25_tn.png](fntpic/u8g2_font_freedoomr25_tn.png)
+
+![fntpic/u8g2_font_freedoomr25_mn.png](fntpic/u8g2_font_freedoomr25_mn.png)

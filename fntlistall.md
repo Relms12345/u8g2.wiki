@@ -701,6 +701,10 @@
 
 ## 12 Pixel Height
 
+![fntpic/u8g2_font_freedoomr10_tu_short.png](fntpic/u8g2_font_freedoomr10_tu_short.png) u8g2_font_freedoomr10_tu  [U8glib](fntgrpu8g)
+
+![fntpic/u8g2_font_freedoomr10_mu_short.png](fntpic/u8g2_font_freedoomr10_mu_short.png) u8g2_font_freedoomr10_mu  [U8glib](fntgrpu8g)
+
 ![fntpic/u8g2_font_7x14_tn_short.png](fntpic/u8g2_font_7x14_tn_short.png) u8g2_font_7x14_tn  [X11](fntgrpx11)
 
 ![fntpic/u8g2_font_7x14_mn_short.png](fntpic/u8g2_font_7x14_mn_short.png) u8g2_font_7x14_mn  [X11](fntgrpx11)
@@ -1120,6 +1124,10 @@
 
 
 ## 26 Pixel Height
+
+![fntpic/u8g2_font_freedoomr25_tn_short.png](fntpic/u8g2_font_freedoomr25_tn_short.png) u8g2_font_freedoomr25_tn  [U8glib](fntgrpu8g)
+
+![fntpic/u8g2_font_freedoomr25_mn_short.png](fntpic/u8g2_font_freedoomr25_mn_short.png) u8g2_font_freedoomr25_mn  [U8glib](fntgrpu8g)
 
 ![fntpic/u8g2_font_osr26_tf_short.png](fntpic/u8g2_font_osr26_tf_short.png) u8g2_font_osr26_tf  [Old Standard](fntgrpoldstandard)
 

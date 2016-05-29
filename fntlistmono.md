@@ -16,6 +16,7 @@
     * [19 Pixel Height](#19-pixel-height)
     * [21 Pixel Height](#21-pixel-height)
     * [24 Pixel Height](#24-pixel-height)
+    * [26 Pixel Height](#26-pixel-height)
     * [27 Pixel Height](#27-pixel-height)
     * [30 Pixel Height](#30-pixel-height)
     * [33 Pixel Height](#33-pixel-height)
@@ -268,6 +269,8 @@
 
 ## 12 Pixel Height
 
+![fntpic/u8g2_font_freedoomr10_mu_short.png](fntpic/u8g2_font_freedoomr10_mu_short.png) u8g2_font_freedoomr10_mu  [U8glib](fntgrpu8g)
+
 ![fntpic/u8g2_font_7x14_mn_short.png](fntpic/u8g2_font_7x14_mn_short.png) u8g2_font_7x14_mn  [X11](fntgrpx11)
 
 ![fntpic/u8g2_font_7x14B_mn_short.png](fntpic/u8g2_font_7x14B_mn_short.png) u8g2_font_7x14B_mn  [X11](fntgrpx11)
@@ -363,6 +366,11 @@
 ![fntpic/u8g2_font_inb24_mr_short.png](fntpic/u8g2_font_inb24_mr_short.png) u8g2_font_inb24_mr  [Inconsolata](fntgrpinconsolata)
 
 ![fntpic/u8g2_font_inb24_mn_short.png](fntpic/u8g2_font_inb24_mn_short.png) u8g2_font_inb24_mn  [Inconsolata](fntgrpinconsolata)
+
+
+## 26 Pixel Height
+
+![fntpic/u8g2_font_freedoomr25_mn_short.png](fntpic/u8g2_font_freedoomr25_mn_short.png) u8g2_font_freedoomr25_mn  [U8glib](fntgrpu8g)
 
 
 ## 27 Pixel Height
