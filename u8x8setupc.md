@@ -16,6 +16,7 @@
     * [LS013B7DH03 128X128](#ls013b7dh03-128x128)
     * [UC1701 DOGS102](#uc1701-dogs102)
     * [ST7565 DOGM128](#st7565-dogm128)
+    * [ST7565 NHD_C12832](#st7565-nhd_c12832)
   * [Links](#links)
 
 [tocend]: # (toc end)
@@ -91,21 +92,29 @@
 |---|
 | u8x8_Setup(u8x8_d_ls013b7dh03_128x128, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
 
-## UC1701 DOGS102
-| Controller "uc1701", Display "dogs102" |
+## UC1701 EA_DOGS102
+| Controller "uc1701", Display "ea_dogs102" |
 |---|
-| u8x8_Setup(u8x8_d_uc1701_dogs102, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
-| u8x8_Setup(u8x8_d_uc1701_dogs102, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
-| u8x8_Setup(u8x8_d_uc1701_dogs102, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
-| u8x8_Setup(u8x8_d_uc1701_dogs102, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+| u8x8_Setup(u8x8_d_uc1701_ea_dogs102, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_uc1701_ea_dogs102, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_uc1701_ea_dogs102, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_uc1701_ea_dogs102, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
 
-## ST7565 DOGM128
-| Controller "st7565", Display "dogm128" |
+## ST7565 EA_DOGM128
+| Controller "st7565", Display "ea_dogm128" |
 |---|
-| u8x8_Setup(u8x8_d_st7565_dogm128, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
-| u8x8_Setup(u8x8_d_st7565_dogm128, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
-| u8x8_Setup(u8x8_d_st7565_dogm128, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
-| u8x8_Setup(u8x8_d_st7565_dogm128, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+| u8x8_Setup(u8x8_d_st7565_ea_dogm128, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st7565_ea_dogm128, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st7565_ea_dogm128, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_st7565_ea_dogm128, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
+## ST7565 NHD_C12832
+| Controller "st7565", Display "nhd_c12832" |
+|---|
+| u8x8_Setup(u8x8_d_st7565_nhd_c12832, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st7565_nhd_c12832, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st7565_nhd_c12832, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_st7565_nhd_c12832, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
 
 # Links
  * [U8g2 C Setup](u8g2setupc)

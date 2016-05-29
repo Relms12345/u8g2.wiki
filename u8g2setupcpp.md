@@ -21,6 +21,7 @@
     * [LS013B7DH03 128X128](#ls013b7dh03-128x128)
     * [UC1701 DOGS102](#uc1701-dogs102)
     * [ST7565 DOGM128](#st7565-dogm128)
+    * [ST7565 NHD_C12832](#st7565-nhd_c12832)
   * [Links](#links)
 
 [tocend]: # (toc end)
@@ -255,43 +256,62 @@ If supported `U8G2_R2` is identical to `u8g2::setFlipMode(1)`.
 | U8G2_LS013B7DH03_128X128_2_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 256 bytes |
 | U8G2_LS013B7DH03_128X128_F_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 2048 bytes |
 
-## UC1701 DOGS102
-| Controller "uc1701", Display "dogs102" | Descirption |
+## UC1701 EA_DOGS102
+| Controller "uc1701", Display "ea_dogs102" | Descirption |
 |---|---|
-| U8G2_UC1701_DOGS102_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 104 bytes |
-| U8G2_UC1701_DOGS102_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 208 bytes |
-| U8G2_UC1701_DOGS102_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | full framebuffer, size = 832 bytes |
-| U8G2_UC1701_DOGS102_1_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 104 bytes |
-| U8G2_UC1701_DOGS102_2_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 208 bytes |
-| U8G2_UC1701_DOGS102_F_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 832 bytes |
-| U8G2_UC1701_DOGS102_1_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 104 bytes |
-| U8G2_UC1701_DOGS102_2_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 208 bytes |
-| U8G2_UC1701_DOGS102_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) | full framebuffer, size = 832 bytes |
-| U8G2_UC1701_DOGS102_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 104 bytes |
-| U8G2_UC1701_DOGS102_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 208 bytes |
-| U8G2_UC1701_DOGS102_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 832 bytes |
-| U8G2_UC1701_DOGS102_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 104 bytes |
-| U8G2_UC1701_DOGS102_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 208 bytes |
-| U8G2_UC1701_DOGS102_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 832 bytes |
+| U8G2_UC1701_EA_DOGS102_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 104 bytes |
+| U8G2_UC1701_EA_DOGS102_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 208 bytes |
+| U8G2_UC1701_EA_DOGS102_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | full framebuffer, size = 832 bytes |
+| U8G2_UC1701_EA_DOGS102_1_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 104 bytes |
+| U8G2_UC1701_EA_DOGS102_2_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 208 bytes |
+| U8G2_UC1701_EA_DOGS102_F_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 832 bytes |
+| U8G2_UC1701_EA_DOGS102_1_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 104 bytes |
+| U8G2_UC1701_EA_DOGS102_2_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 208 bytes |
+| U8G2_UC1701_EA_DOGS102_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) | full framebuffer, size = 832 bytes |
+| U8G2_UC1701_EA_DOGS102_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 104 bytes |
+| U8G2_UC1701_EA_DOGS102_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 208 bytes |
+| U8G2_UC1701_EA_DOGS102_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 832 bytes |
+| U8G2_UC1701_EA_DOGS102_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 104 bytes |
+| U8G2_UC1701_EA_DOGS102_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 208 bytes |
+| U8G2_UC1701_EA_DOGS102_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 832 bytes |
 
-## ST7565 DOGM128
-| Controller "st7565", Display "dogm128" | Descirption |
+## ST7565 EA_DOGM128
+| Controller "st7565", Display "ea_dogm128" | Descirption |
 |---|---|
-| U8G2_ST7565_DOGM128_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
-| U8G2_ST7565_DOGM128_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
-| U8G2_ST7565_DOGM128_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
-| U8G2_ST7565_DOGM128_1_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 128 bytes |
-| U8G2_ST7565_DOGM128_2_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 256 bytes |
-| U8G2_ST7565_DOGM128_F_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
-| U8G2_ST7565_DOGM128_1_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 128 bytes |
-| U8G2_ST7565_DOGM128_2_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 256 bytes |
-| U8G2_ST7565_DOGM128_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) | full framebuffer, size = 1024 bytes |
-| U8G2_ST7565_DOGM128_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 128 bytes |
-| U8G2_ST7565_DOGM128_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 256 bytes |
-| U8G2_ST7565_DOGM128_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
-| U8G2_ST7565_DOGM128_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 128 bytes |
-| U8G2_ST7565_DOGM128_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 256 bytes |
-| U8G2_ST7565_DOGM128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
+| U8G2_ST7565_EA_DOGM128_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
+| U8G2_ST7565_EA_DOGM128_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_ST7565_EA_DOGM128_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
+| U8G2_ST7565_EA_DOGM128_1_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 128 bytes |
+| U8G2_ST7565_EA_DOGM128_2_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_ST7565_EA_DOGM128_F_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
+| U8G2_ST7565_EA_DOGM128_1_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 128 bytes |
+| U8G2_ST7565_EA_DOGM128_2_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 256 bytes |
+| U8G2_ST7565_EA_DOGM128_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) | full framebuffer, size = 1024 bytes |
+| U8G2_ST7565_EA_DOGM128_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 128 bytes |
+| U8G2_ST7565_EA_DOGM128_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_ST7565_EA_DOGM128_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
+| U8G2_ST7565_EA_DOGM128_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 128 bytes |
+| U8G2_ST7565_EA_DOGM128_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_ST7565_EA_DOGM128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
+
+## ST7565 NHD_C12832
+| Controller "st7565", Display "nhd_c12832" | Descirption |
+|---|---|
+| U8G2_ST7565_NHD_C12832_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
+| U8G2_ST7565_NHD_C12832_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_ST7565_NHD_C12832_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | full framebuffer, size = 512 bytes |
+| U8G2_ST7565_NHD_C12832_1_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 128 bytes |
+| U8G2_ST7565_NHD_C12832_2_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_ST7565_NHD_C12832_F_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 512 bytes |
+| U8G2_ST7565_NHD_C12832_1_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 128 bytes |
+| U8G2_ST7565_NHD_C12832_2_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 256 bytes |
+| U8G2_ST7565_NHD_C12832_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) | full framebuffer, size = 512 bytes |
+| U8G2_ST7565_NHD_C12832_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 128 bytes |
+| U8G2_ST7565_NHD_C12832_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_ST7565_NHD_C12832_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 512 bytes |
+| U8G2_ST7565_NHD_C12832_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 128 bytes |
+| U8G2_ST7565_NHD_C12832_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_ST7565_NHD_C12832_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 512 bytes |
 
 # Links
  * [U8g2 C Setup](u8g2setupc)

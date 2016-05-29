@@ -19,6 +19,7 @@
     * [LS013B7DH03 128X128](#ls013b7dh03-128x128)
     * [UC1701 DOGS102](#uc1701-dogs102)
     * [ST7565 DOGM128](#st7565-dogm128)
+    * [ST7565 NHD_C12832](#st7565-nhd_c12832)
   * [Links ](#links-)
 
 [tocend]: # (toc end)
@@ -171,23 +172,32 @@ The following communication protocolls are supported:
 | U8X8_LS013B7DH03_128X128_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_LS013B7DH03_128X128_4W_HW_SPI(cs, dc [, reset]) |
 
-## UC1701 DOGS102
-| Controller "uc1701", Display "dogs102" |
+## UC1701 EA_DOGS102
+| Controller "uc1701", Display "ea_dogs102" |
 |---|
-| U8X8_UC1701_DOGS102_4W_SW_SPI(clock, data, cs, dc [, reset]) |
-| U8X8_UC1701_DOGS102_4W_HW_SPI(cs, dc [, reset]) |
-| U8X8_UC1701_DOGS102_3W_SW_SPI(clock, data, cs [, reset]) |
-| U8X8_UC1701_DOGS102_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
-| U8X8_UC1701_DOGS102_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_UC1701_EA_DOGS102_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_UC1701_EA_DOGS102_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1701_EA_DOGS102_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_UC1701_EA_DOGS102_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_UC1701_EA_DOGS102_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
-## ST7565 DOGM128
-| Controller "st7565", Display "dogm128" |
+## ST7565 EA_DOGM128
+| Controller "st7565", Display "ea_dogm128" |
 |---|
-| U8X8_ST7565_DOGM128_4W_SW_SPI(clock, data, cs, dc [, reset]) |
-| U8X8_ST7565_DOGM128_4W_HW_SPI(cs, dc [, reset]) |
-| U8X8_ST7565_DOGM128_3W_SW_SPI(clock, data, cs [, reset]) |
-| U8X8_ST7565_DOGM128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
-| U8X8_ST7565_DOGM128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_ST7565_EA_DOGM128_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_ST7565_EA_DOGM128_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7565_EA_DOGM128_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST7565_EA_DOGM128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_ST7565_EA_DOGM128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## ST7565 NHD_C12832
+| Controller "st7565", Display "nhd_c12832" |
+|---|
+| U8X8_ST7565_NHD_C12832_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_ST7565_NHD_C12832_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7565_NHD_C12832_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST7565_NHD_C12832_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_ST7565_NHD_C12832_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
 # Links 
  * [U8g2 C Setup](u8g2setupc)

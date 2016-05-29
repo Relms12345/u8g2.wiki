@@ -599,6 +599,24 @@ u8g.drawXBM( 0, 0, u8g_logo_width, u8g_logo_height, u8g_logo_bits);
     * `bitmap`:  Pointer to the start of the bitmap.
   * **Returns:**
 
+## enableUTF8Print
+  * **C++/Arduino Prototype:**
+```
+void U8G2::enableUTF8Print(void)
+```
+  * **Description:** Activates UTF8 support for the Arduino `print` function. 
+  When activated, unicode symbols are allowed for strings passed to the
+  `print` function. Usually this function is called after `begin()`:
+```
+void setup(void) {
+  u8g2.begin();
+  u8g2.enableUTF8Print();		// enable UTF8 support for the Arduino print() function
+}
+```
+  * **Arguments:** -
+  * **Returns:** -
+  * **See also:** [print](u8g2reference#print), [disableUTF8Print](u8g2reference#disableUTF8Print)
+
 
 ## firstPage
   * **C++/Arduino Prototype:**
