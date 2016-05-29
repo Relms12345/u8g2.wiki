@@ -7,6 +7,7 @@
     * [clear](#clear)
     * [clearBuffer](#clearbuffer)
     * [clearDisplay](#cleardisplay)
+    * [disableUTF8Print](#disableutf8print)
     * [drawBox](#drawbox)
     * [drawCircle](#drawcircle)
     * [drawDisc](#drawdisc)
@@ -160,6 +161,17 @@ Other procedures like [sendBuffer](u8g2reference#sendbuffer) and [nextPage](u8g2
     * `u8g2`: A pointer to the u8g2 structure.
   * **Returns:** -
   * **See also:** [begin](u8g2reference#begin)
+
+## disableUTF8Print
+  * **C++/Arduino Prototype:**
+```
+void U8G2::disableUTF8Print(void)
+```
+  * **Description:** Disables UTF8 support for the Arduino `print` function. 
+  This is also the default setting.
+  * **Arguments:** -
+  * **Returns:** -
+  * **See also:** [print](u8g2reference#print), [enableUTF8Print](u8g2reference#enableUTF8Print)
 
 ## drawBox
   * **C++/Arduino:**
