@@ -610,13 +610,28 @@ void U8G2::enableUTF8Print(void)
 ```
 void setup(void) {
   u8g2.begin();
-  u8g2.enableUTF8Print();		// enable UTF8 support for the Arduino print() function
+  u8g2.enableUTF8Print();		// enable UTF8 support for the Arduino print()
 }
 ```
   * **Arguments:** -
   * **Returns:** -
   * **See also:** [print](u8g2reference#print), [disableUTF8Print](u8g2reference#disableUTF8Print)
-
+  * **Example:**
+```  
+void setup(void) {
+  u8g2.begin();
+  u8g2.enableUTF8Print();		// enable UTF8 support for the Arduino print() function
+}
+void loop(void) {
+  u8g2.setFont(u8g2_font_unifont_t_chinese2);  // use chinese2 for all the glyphs of "你好世界"
+  u8g2.firstPage();
+  do {
+    u8g2.setCursor(0, 40);
+    u8g2.print("你好世界");		// Chinese "Hello World" 
+  } while ( u8g2.nextPage() );
+  delay(1000);
+}
+```  
 
 ## firstPage
   * **C++/Arduino Prototype:**
@@ -750,10 +765,10 @@ void U8G2::print(...)
 ```
   * **Description:** This is the Arduino print() function. See the description on the Arduino Web Page [here](https://www.arduino.cc/en/Reference/LiquidCrystalPrint) and [here](https://www.arduino.cc/en/Serial/Print). 
 This procedure will write the text to the current cursor position with the current font, set by [setFont](u8g2reference#setfont). The cursor position can be set by [setCursor](u8g2reference#setcursor).
-Note: UTF-8 will not work with print(). 
+Support for UTF-8 can be enabled with [enableUTF8Print](u8g2reference#enableUTF8Print). 
   * **Arguments:** See link.
   * **Returns:** -
-  * **See also:** [print](u8x8reference#print) [setCursor](u8x8reference#setcursor) [setFont](u8x8reference#setfont)
+  * **See also:** [print (U8x8)](u8x8reference#print), [enableUTF8Print](u8g2reference#enableUTF8Print), [setCursor](u8g2reference#setcursor), [setFont](u8g2reference#setfont)
   * **Example:**
 ```
 u8g2.setFont(u8g2_font_ncenB14_tr);
