@@ -14,8 +14,8 @@
     * [ST7920 128X64](#st7920-128x64)
     * [ST7920 128X64](#st7920-128x64)
     * [LS013B7DH03 128X128](#ls013b7dh03-128x128)
-    * [UC1701 DOGS102](#uc1701-dogs102)
-    * [ST7565 DOGM128](#st7565-dogm128)
+    * [UC1701 EA_DOGS102](#uc1701-ea_dogs102)
+    * [ST7565 EA_DOGM128](#st7565-ea_dogm128)
     * [ST7565 NHD_C12832](#st7565-nhd_c12832)
   * [Links](#links)
 

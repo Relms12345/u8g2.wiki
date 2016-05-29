@@ -23,6 +23,7 @@
     * [drawUTF8](#drawutf8)
     * [drawVLine](#drawvline)
     * [drawXBM](#drawxbm)
+    * [enableUTF8Print](#enableutf8print)
     * [firstPage](#firstpage)
     * [getStrWidth](#getstrwidth)
     * [getUTF8Width](#getutf8width)
