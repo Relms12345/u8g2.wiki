@@ -1111,3 +1111,35 @@ This procedure is also called from [begin](u8g2reference#begin).
     * `is_enable`: Enable (1) or disable (0) power save mode for the display.
   * **Returns:** -
   * **See also:** [begin](u8g2reference#begin) 
+
+## userInterfaceInputValue
+  * **C++/Arduino Prototype:**
+```
+uint8_t U8G2::userInterfaceInputValue(const char *title, const char *pre, uint8_t *value, uint8_t lo, uint8_t hi, uint8_t digits, const char *post) {
+```
+  * **C Prototype:**
+```
+uint8_t u8g2_UserInterfaceInputValue(u8g2_t *u8g2, const char *title, const char *pre, uint8_t *value, uint8_t lo, uint8_t hi, uint8_t digits, const char *post);
+```
+  * **Description:** Requests the input of a 8-bit value.
+All display output and key processing is done inside this function.
+  * **Arguments:**
+    * `u8g2`: A pointer to the u8g2 structure.
+    * `title`: Multiline description for the value (Lines have to be separated with `\n`).
+    * `pre`: Text before the `value`.
+    * `value`: A variable which contains the input from the user.
+    * `lo`: Lowest value, which can be selected by the user.    
+    * `hi`: Highest value, which can be selected by the user.
+    * `digits`: Number of digits  (1 to 3).
+    * `post`: Text after the `value`.
+  * **Returns:** 1, if the user has pressed the select button. 0 if the user has pressed the home/cancel button.
+The selected value will be stored in `value` only if the user has pressed the select key.
+  * **See also:** [begin](u8g2reference#begin) 
+  * **Example:**
+``` 
+    u8g2.userInterfaceInputValue("Select Voltage", "DAC= ", &v, 0, 5, 1, " V");
+```
+ 
+![ref/u8g2_pos_center.png](ref/u8g2_input_value.png)
+
+
