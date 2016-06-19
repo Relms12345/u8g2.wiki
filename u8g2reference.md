@@ -26,6 +26,8 @@
     * [drawXBM](#drawxbm)
     * [enableUTF8Print](#enableutf8print)
     * [firstPage](#firstpage)
+    * [getAscent](#getascent)
+    * [getDescent](#getdescent)
     * [getStrWidth](#getstrwidth)
     * [getUTF8Width](#getutf8width)
     * [home](#home)
@@ -43,6 +45,9 @@
     * [setFontPosBottom](#setfontposbottom)
     * [setFontPosTop](#setfontpostop)
     * [setFontPosCenter](#setfontposcenter)
+    * [setFontRefHeightAll](#setfontrefheightall)
+    * [setFontRefHeightExtendedText](#setfontrefheightextendedtext)
+    * [setFontRefHeightText](#setfontrefheighttext)
     * [setPowerSave](#setpowersave)
 
 [tocend]: # (toc end)
@@ -676,6 +681,43 @@ The advantage is lesser RAM consumption compared to a full frame buffer in RAM, 
 
 ```
 
+## getAscent
+  * **C++/Arduino:** 
+```
+int8_t U8GLIB::getAscent(void)
+```
+  * **C:**
+```
+int8_t u8g_GetAscent(u8g_t *u8g)
+```
+  * **Description:** Returns the reference height of the glyphs above the baseline (ascent).
+This value depends on the current reference height (see [setFontRefHeightAll](u8g2reference#setfontrefheightall)).
+  * **Arguments:**
+    * `u8g2` : Pointer to the `u8g2` structure (C interface only).
+  * **Returns:**The ascent of the current font.
+  * **See also:** [setFont](u8g2reference#setfont) [getDescent](u8g2reference#getdescent) [setFontRefHeightAll](u8g2reference#setfontrefheightall)
+  * **Example:** In the picture below, the ascent is 18 and the descent value is -5 (minus 5!).
+![ref/u8g2_ascent_descent.png](ref/u8g2_ascent_descent.png)
+
+## getDescent
+  * **C++/Arduino:**
+```
+int8_t U8G2::getDescent(void)
+```
+  * **C:**
+```
+int8_t u8g2_GetDescent(u8g2_t *u8g2)
+```
+  * **Description:** Returns the reference height of the glyphs below the baseline (descent). For most fonts, this value will be negative.
+This value depends on the current reference height (see [setFontRefHeightAll](u8g2reference#setfontrefheightall)).
+  * **Arguments:**
+    * `u8g2` : Pointer to the `u8g2` structure (C interface only).
+  * **Returns:**The descent of the current font.
+  * **See also:** [setFont](u8g2reference#setfont) [getDescent](u8g2reference#getdescent) [setFontRefHeightAll](u8g2reference#setfontrefheightall)
+  * **Example:** In the picture below, the ascent is 18 and the descent value is -5 (minus 5!).
+![ref/u8g2_ascent_descent.png](ref/u8g2_ascent_descent.png)
+
+
 ## getStrWidth
   * **C++/Arduino Prototype:**
 ```
@@ -1019,6 +1061,36 @@ u8g2.setFontPosCenter();
 u8g2.drawStr(5, 20, "Agi");
 ```
 ![ref/u8g2_pos_center.png](ref/u8g2_pos_center.png)
+
+
+## setFontRefHeightAll
+## setFontRefHeightExtendedText
+## setFontRefHeightText
+  * **C++/Arduino:** 
+```
+void U8G2::setFontRefHeightAll(void)
+void U8G2::setFontRefExtendedHeightText(void)
+void U8G2::setFontRefHeightText(void)
+```
+  * **C:** 
+```
+void u8g2_SetFontRefHeightAll(u8g2_t *u8g2)
+void u8g2_SetFontRefHeightExtendedText(u8g2_t *u8g2)
+void u8g2_SetFontRefHeightText(u8g2_t *u8g2)
+```
+  * **Description:** A call to one of these procedure will define the calculation
+method for the ascent and descent of the current font. 
+This method will be used for the current and all other fonts, 
+which will be set with `setFont()`. 
+Changing this calculation method has an effect on `getAscent()` and `getDescent()`. 
+Default is `setFontRefHeightText()`.
+    * `setFontRefHeightAll`: Ascent will be the highest ascent of all glyphs of the current font. Descent will be the highest descent of all glyphs of the current font.
+    * `setFontRefHeightExtendedText`: Ascent will be the largest ascent of "A", "1" or "(" of the current font. Descent will be the descent of "g" or "(" of the current font (this is the default after startup).
+    * `setFontRefHeightText`: Ascent will be the ascent of "A" or "1" of the current font. Descent will be the descent "g" of the current font.
+  * **Arguments:**
+    * `u8g2` : Pointer to the `u8g2` structure (C interface only).
+  * **Returns:**
+  * **See also:** [getAscent](u8g2reference#getAscent) [getDescent](u8g2reference#getDescent) 
 
 
 ## setPowerSave
