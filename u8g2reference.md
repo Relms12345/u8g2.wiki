@@ -50,7 +50,7 @@
     * [setFontRefHeightText](#setfontrefheighttext)
     * [setPowerSave](#setpowersave)
     * [userInterfaceInputValue](#userinterfaceinputvalue)
-    * [userInterfaceInputValue](#userinterfaceinputvalue)
+    * [userInterfaceMessage](#userinterfacemessage)
 
 [tocend]: # (toc end)
 
@@ -1144,7 +1144,7 @@ u8g2.userInterfaceInputValue("Select Voltage", "DAC= ", &v, 0, 5, 1, " V");
  ![ref/u8g2_pos_center.png](ref/u8g2_input_value.png)
 
 
-## userInterfaceInputValue
+## userInterfaceMessage
   * **C++/Arduino Prototype:**
 ```
 uint8_t U8G2::userInterfaceMessage(const char *title1, const char *title2, const char *title3, const char *buttons)
