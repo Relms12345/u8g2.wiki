@@ -1085,8 +1085,8 @@ which will be set with `setFont()`.
 Changing this calculation method has an effect on `getAscent()` and `getDescent()`. 
 Default is `setFontRefHeightText()`.
     * `setFontRefHeightAll`: Ascent will be the highest ascent of all glyphs of the current font. Descent will be the highest descent of all glyphs of the current font.
-    * `setFontRefHeightExtendedText`: Ascent will be the largest ascent of "A", "1" or "(" of the current font. Descent will be the descent of "g" or "(" of the current font (this is the default after startup).
-    * `setFontRefHeightText`: Ascent will be the ascent of "A" or "1" of the current font. Descent will be the descent "g" of the current font.
+    * `setFontRefHeightExtendedText`: Ascent will be the largest ascent of "A", "1" or "(" of the current font. Descent will be the descent of "g" or "(" of the current font.
+    * `setFontRefHeightText`: Ascent will be the ascent of "A" or "1" of the current font. Descent will be the descent "g" of the current font (this is the default after startup).
   * **Arguments:**
     * `u8g2` : Pointer to the `u8g2` structure (C interface only).
   * **Returns:**
