@@ -49,6 +49,8 @@
     * [setFontRefHeightExtendedText](#setfontrefheightextendedtext)
     * [setFontRefHeightText](#setfontrefheighttext)
     * [setPowerSave](#setpowersave)
+    * [userInterfaceInputValue](#userinterfaceinputvalue)
+    * [userInterfaceInputValue](#userinterfaceinputvalue)
 
 [tocend]: # (toc end)
 
@@ -1137,8 +1139,35 @@ The selected value will be stored in `value` only if the user has pressed the se
   * **See also:** [begin](u8g2reference#begin) 
   * **Example:**
 ``` 
-    u8g2.userInterfaceInputValue("Select Voltage", "DAC= ", &v, 0, 5, 1, " V");
+u8g2.userInterfaceInputValue("Select Voltage", "DAC= ", &v, 0, 5, 1, " V");
 ```
  ![ref/u8g2_pos_center.png](ref/u8g2_input_value.png)
+
+
+## userInterfaceInputValue
+  * **C++/Arduino Prototype:**
+```
+uint8_t U8G2::userInterfaceMessage(const char *title1, const char *title2, const char *title3, const char *buttons)
+```
+  * **C Prototype:**
+```
+uint8_t u8g2_UserInterfaceMessage(u8g2_t *u8g2, const char *title1, const char *title2, const char *title3, const char *buttons);
+```
+  * **Description:** Displays a message text and wait for user input. The user can press one button or select
+between two or more buttons. 
+  * **Arguments:**
+    * `u8g2`: A pointer to the u8g2 structure.
+    * `title1`: First multiline description (Lines have to be separated with `\n`).
+    * `title2`: Second multiline description (Lines have to be separated with `\n`).
+    * `title3`: Third multiline description (Lines have to be separated with `\n`).
+    * `button`: One or more buttons, separated with `\n`.
+  * **Returns:** 1 to n for if one of the buttons had been selected. 0 if the user has pressed the home/cancel button.
+  * **See also:** [begin](u8g2reference#begin) 
+  * **Example:**
+``` 
+u8g2_UserInterfaceMessage(&u8g2, "Title1", "Title2", "Title3", " Ok \n Cancel ");
+```
+ ![ref/u8g2_pos_center.png](ref/u8g2_message.png)
+
 
 
