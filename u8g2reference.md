@@ -1139,7 +1139,6 @@ The selected value will be stored in `value` only if the user has pressed the se
 ``` 
     u8g2.userInterfaceInputValue("Select Voltage", "DAC= ", &v, 0, 5, 1, " V");
 ```
- 
-![ref/u8g2_pos_center.png](ref/u8g2_input_value.png)
+ ![ref/u8g2_pos_center.png](ref/u8g2_input_value.png)
 
 
