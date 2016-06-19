@@ -1165,7 +1165,9 @@ between two or more buttons.
   * **See also:** [begin](u8g2reference#begin) 
   * **Example:**
 ``` 
-u8g2_UserInterfaceMessage(&u8g2, "Title1", "Title2", "Title3", " Ok \n Cancel ");
+u8g2.setFont(u8g2_font_6x10_tf);
+u8g2.setFontRefHeightAll();  	/* this will add some extra space for the text inside the buttons */
+u8g2.userInterfaceMessage("Title1", "Title2", "Title3", " Ok \n Cancel ");
 ```
  ![ref/u8g2_pos_center.png](ref/u8g2_message.png)
 
