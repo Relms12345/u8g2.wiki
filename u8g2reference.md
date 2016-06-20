@@ -8,6 +8,7 @@
     * [clearBuffer](#clearbuffer)
     * [clearDisplay](#cleardisplay)
     * [disableUTF8Print](#disableutf8print)
+    * [drawBitmap](#drawbitmap)
     * [drawBox](#drawbox)
     * [drawCircle](#drawcircle)
     * [drawDisc](#drawdisc)
@@ -189,6 +190,25 @@ void U8G2::disableUTF8Print(void)
   * **Arguments:** -
   * **Returns:** -
   * **See also:** [print](u8g2reference#print), [enableUTF8Print](u8g2reference#enableUTF8Print)
+
+
+## drawBitmap
+  * **C++/Arduino:**
+```
+void U8G2::drawBitmap(u8g2_uint_t x, u8g2_uint_t y, u8g2_uint_t cnt, u8g2_uint_t h, const uint8_t *bitmap)
+```
+  * **C:**
+```
+void u8g2_DrawBitmap(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, u8g2_uint_t cnt, u8g2_uint_t h, const uint8_t *bitmap)
+```
+  * **Description:** Draw a bitmap at the specified x/y position (upper left corner of the bitmap). Parts of the bitmap may be outside the display boundaries.The bitmap is specified by the array `bitmap`. A cleared bit means: Do not draw a pixel. A set bit inside the array means: Write pixel with the current color index.For a monochrome display, the color index 0 will usually clear a pixel and the color index 1 will set a pixel.
+  * **Arguments:**
+    * `u8g` : Pointer to the `u8g` structure (C interface only).
+    * `x`:  X-position (left position of the bitmap).
+    * `y`:  Y-position (upper position of the bitmap).
+    * `cnt`: Number of bytes of the bitmap in horizontal direction. The width of the bitmap is `cnt*8`.
+    * `h`: Height of the bitmap.
+  * **Returns:**-
 
 ## drawBox
   * **C++/Arduino:**
