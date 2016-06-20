@@ -737,6 +737,7 @@ int8_t U8G2::getMenuEvent(void)
 ```
   * **Description:** Returns a key press event. The pin numbers of up to six pins must
 be set with the [begin](u8g2reference#begin) function.
+
 | getMenuEvent return values |
 | :----: |
 | U8X8_MSG_GPIO_MENU_SELECT | 
@@ -745,6 +746,7 @@ be set with the [begin](u8g2reference#begin) function.
 | U8X8_MSG_GPIO_MENU_HOME |
 | U8X8_MSG_GPIO_MENU_UP |
 | U8X8_MSG_GPIO_MENU_DOWN |
+
   * **Arguments:** -
   * **Returns:** 0, if no button was pressed or a key pressed event.
   * **See also:** [begin](u8g2reference#begin)
