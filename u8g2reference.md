@@ -28,6 +28,7 @@
     * [firstPage](#firstpage)
     * [getAscent](#getascent)
     * [getDescent](#getdescent)
+    * [getMenuEvent](#getmenuevent)
     * [getStrWidth](#getstrwidth)
     * [getUTF8Width](#getutf8width)
     * [home](#home)
@@ -87,12 +88,19 @@ All available constructors are listed in the [setup guide](u8g2setupcpp).
 ## begin
   * **C++/Arduino Prototype:**
 ```
-void U8G2::begin(void)    
-```
+void U8G2::begin(void)
+void U8G2::begin(uint8_t menu_select_pin, uint8_t menu_next_pin, uint8_t menu_prev_pin, uint8_t menu_up_pin = U8X8_PIN_NONE, uint8_t menu_down_pin = U8X8_PIN_NONE, uint8_t menu_home_pin = U8X8_PIN_NONE)
+ ```
   * **Description:** Simplified setup procedure of the display for the Arduino enviornment.
 See the [setup guide](u8g2setupcpp) for the selection of a suitable U8g2 constructor.
 This function will reset, configure, clear and disable power save mode of
-the display. `begin` will call  
+the display. 
+U8g2 can also detect key press events. Up to six buttons can be observed. The Arduino pin number 
+can be assigned here. Use `U8X8_PIN_NONE` if there is no switch connected to the pin.
+The switch has to connect the GPIO pin with GND (low active button). 
+Use [getMenuEvent](u8g2reference#getmenuevent) to check for any key press event.
+Select, next and prev pins are also required for the user interface procedures (for example 
+[userInterfaceMessage](u8g2reference#userinterfacemessage). `begin` will call  
 1. [initDisplay](u8g2reference#initdisplay)
 2. [clearDisplay](u8g2reference#cleardisplay)
 3. [setPowerSave](u8g2reference#setpowersave)
@@ -120,10 +128,11 @@ void loop(void) {
 ```
 void U8G2::clear(void)
 ```
-  * **Description:** Clears all pixel in the buffer and puts the cursor for the [print](u8g2reference#print) function into the upper left corner. 
+  * **Description:** Clears all pixel on the display and the buffer. Puts the cursor for the [print](u8g2reference#print) function into the upper left corner. 
 `clear` will call  
 1. [home](u8g2reference#home)
-2. [clearBuffer](u8g2reference#clearbuffer)
+2. [clearDisplay](u8g2reference#cleardisplay)
+3. [clearBuffer](u8g2reference#clearbuffer)
   * **Arguments:**
   * **Returns:** -
   * **See also:** [print](u8g2reference#print) [home](u8g2reference#home) [clearBuffer](u8g2reference#clearbuffer))
@@ -720,6 +729,25 @@ This value depends on the current reference height (see [setFontRefHeightAll](u8
   * **Example:** In the picture below, the ascent is 18 and the descent value is -5 (minus 5!).
 ![ref/u8g2_ascent_descent.png](ref/u8g2_ascent_descent.png)
 
+
+## getMenuEvent
+  * **C++/Arduino:**
+```
+int8_t U8G2::getMenuEvent(void)
+```
+  * **Description:** Returns a key press event. The pin numbers of up to six pins must
+be set with the [begin](u8g2reference#begin) function.
+| getMenuEvent return values |
+| :----: |
+| U8X8_MSG_GPIO_MENU_SELECT | 
+| U8X8_MSG_GPIO_MENU_NEXT |
+| U8X8_MSG_GPIO_MENU_PREV |
+| U8X8_MSG_GPIO_MENU_HOME |
+| U8X8_MSG_GPIO_MENU_UP |
+| U8X8_MSG_GPIO_MENU_DOWN |
+  * **Arguments:** -
+  * **Returns:** 0, if no button was pressed or a key pressed event.
+  * **See also:** [begin](u8g2reference#begin)
 
 ## getStrWidth
   * **C++/Arduino Prototype:**
