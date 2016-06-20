@@ -51,6 +51,7 @@
     * [setPowerSave](#setpowersave)
     * [userInterfaceInputValue](#userinterfaceinputvalue)
     * [userInterfaceMessage](#userinterfacemessage)
+    * [userInterfaceSelectionList](#userinterfaceselectionlist)
 
 [tocend]: # (toc end)
 
@@ -1170,6 +1171,30 @@ u8g2.setFontRefHeightAll();  	/* this will add some extra space for the text ins
 u8g2.userInterfaceMessage("Title1", "Title2", "Title3", " Ok \n Cancel ");
 ```
  ![ref/u8g2_pos_center.png](ref/u8g2_message.png)
+
+## userInterfaceSelectionList
+  * **C++/Arduino Prototype:**
+```
+uint8_t U8G2::userInterfaceSelectionList(const char *title, uint8_t start_pos, const char *sl)
+```
+  * **C Prototype:**
+```
+uint8_t u8g2_UserInterfaceSelectionList(u8g2_t *u8g2, const char *title, uint8_t start_pos, const char *sl)
+```
+  * **Description:** Display a list of scrollable and selectable options. The user can select one of the options. 
+  * **Arguments:**
+    * `u8g2`: A pointer to the u8g2 structure.
+    * `start_pos`: The element, which is highlighted first (starts with 1).
+    * `sl`: List of options, one per line (Lines have to be separated with `\n`).
+  * **Returns:** 1 to n for if one of the buttons had been selected. 0 if the user has pressed the home/cancel button.
+  * **See also:** [begin](u8g2reference#begin) 
+  * **Example:**
+``` 
+u8g2.userInterfaceSelectionList("Title", 1, "abcdef\nghijkl\nmnopqr");
+```
+ ![ref/u8g2_pos_center.png](ref/u8g2_selection_list.png)
+
+
 
 
 
