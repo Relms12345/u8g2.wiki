@@ -100,7 +100,7 @@ can be assigned here. Use `U8X8_PIN_NONE` if there is no switch connected to the
 The switch has to connect the GPIO pin with GND (low active button). 
 Use [getMenuEvent](u8g2reference#getmenuevent) to check for any key press event.
 Select, next and prev pins are also required for the user interface procedures (for example 
-[userInterfaceMessage](u8g2reference#userinterfacemessage). `begin` will call  
+[userInterfaceMessage](u8g2reference#userinterfacemessage) ). `begin` will call  
 1. [initDisplay](u8g2reference#initdisplay)
 2. [clearDisplay](u8g2reference#cleardisplay)
 3. [setPowerSave](u8g2reference#setpowersave)
