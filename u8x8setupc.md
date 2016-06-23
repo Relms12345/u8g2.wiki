@@ -89,6 +89,7 @@
 | Controller "st7920", Display "192x32" |
 |---|
 | u8x8_Setup(u8x8_d_st7920_192x32, u8x8_cad_st7920_spi, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st7920_192x32, u8x8_cad_st7920_spi, uc specific, uC specific) |
 
 ## ST7920 128X64
 | Controller "st7920", Display "128x64" |
@@ -99,6 +100,7 @@
 | Controller "st7920", Display "128x64" |
 |---|
 | u8x8_Setup(u8x8_d_st7920_128x64, u8x8_cad_st7920_spi, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st7920_128x64, u8x8_cad_st7920_spi, uc specific, uC specific) |
 
 ## LS013B7DH03 128X128
 | Controller "ls013b7dh03", Display "128x128" |

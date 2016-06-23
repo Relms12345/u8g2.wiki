@@ -253,6 +253,9 @@ If supported `U8G2_R2` is identical to `u8g2::setFlipMode(1)`.
 | U8G2_ST7920_192X32_1_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 192 bytes |
 | U8G2_ST7920_192X32_2_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 384 bytes |
 | U8G2_ST7920_192X32_F_SW_SPI(rotation, clock, data, cs [, reset]) | full framebuffer, size = 768 bytes |
+| U8G2_ST7920_192X32_1_HW_SPI(rotation, cs [, reset]) | page buffer, size = 192 bytes |
+| U8G2_ST7920_192X32_2_HW_SPI(rotation, cs [, reset]) | page buffer, size = 384 bytes |
+| U8G2_ST7920_192X32_F_HW_SPI(rotation, cs [, reset]) | full framebuffer, size = 768 bytes |
 
 ## ST7920 128X64
 | Controller "st7920", Display "128x64" | Descirption |
@@ -267,6 +270,9 @@ If supported `U8G2_R2` is identical to `u8g2::setFlipMode(1)`.
 | U8G2_ST7920_128X64_1_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 128 bytes |
 | U8G2_ST7920_128X64_2_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 256 bytes |
 | U8G2_ST7920_128X64_F_SW_SPI(rotation, clock, data, cs [, reset]) | full framebuffer, size = 1024 bytes |
+| U8G2_ST7920_128X64_1_HW_SPI(rotation, cs [, reset]) | page buffer, size = 128 bytes |
+| U8G2_ST7920_128X64_2_HW_SPI(rotation, cs [, reset]) | page buffer, size = 256 bytes |
+| U8G2_ST7920_128X64_F_HW_SPI(rotation, cs [, reset]) | full framebuffer, size = 1024 bytes |
 
 ## LS013B7DH03 128X128
 | Controller "ls013b7dh03", Display "128x128" | Descirption |

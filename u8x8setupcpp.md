@@ -169,6 +169,7 @@ The following communication protocolls are supported:
 | Controller "st7920", Display "192x32" |
 |---|
 | U8X8_ST7920_192X32_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST7920_192X32_HW_SPI(cs [, reset]) |
 
 ## ST7920 128X64
 | Controller "st7920", Display "128x64" |
@@ -179,6 +180,7 @@ The following communication protocolls are supported:
 | Controller "st7920", Display "128x64" |
 |---|
 | U8X8_ST7920_128X64_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST7920_128X64_HW_SPI(cs [, reset]) |
 
 ## LS013B7DH03 128X128
 | Controller "ls013b7dh03", Display "128x128" |
