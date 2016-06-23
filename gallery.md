@@ -1,10 +1,37 @@
 
 [tocstart]: # (toc start)
 
+  * [23 Jun 2015: LD7032 60x32 OLED](#23-jun-2015-ld7032-60x32-oled)
+  * [23 Jun 2015: Arduboy (SSD1306 controller)](#23-jun-2015-arduboy-ssd1306-controller)
   * [3 Dec 2015: DOGS102 (UC1701 controller)](#3-dec-2015-dogs102-uc1701-controller)
   * [3 Dec 2015: SSD1306 Test board](#3-dec-2015-ssd1306-test-board)
 
 [tocend]: # (toc end)
+
+# 23 Jun 2015: LD7032 60x32 OLED
+
+![img/ld7032.jpg](img/ld7032.jpg)
+
+A very small OLED with the LD7032 controller. Unfortunately, u8x8 API is not
+supported, but the normal u8g2 procedures work fine.
+
+```
+//U8G2_LD7032_60X32_1_4W_SW_SPI u8g2(U8G2_R0, /* clock=*/ 11, /* data=*/ 12, /* cs=*/ 9, /* dc=*/ 10, /* reset=*/ 8);	// SW SPI Nano Board
+```
+
+
+# 23 Jun 2015: Arduboy (SSD1306 controller)
+
+![img/arduboy.jpg](img/arduboy.jpg)
+
+I finally received my own Arduboy. Of course I ported U8g2 to the Ardoboy environment.
+There is also a special edition of "Little Rook Chess" included in the examples:
+Buttons and display of the Arduboy are supported.
+
+This is the Arduboy 1.0 (Kickstarter Edition) constructor for U8g2:
+```
+U8G2_SSD1306_128X64_NONAME_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 12, /* dc=*/ 4, /* reset=*/ 6);	// Arduboy (Production, Kickstarter Edition)
+```
 
 # 3 Dec 2015: DOGS102 (UC1701 controller)
 

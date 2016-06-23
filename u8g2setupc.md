@@ -10,6 +10,7 @@
     * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
     * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
     * [LD7032 60X32](#ld7032-60x32)
+    * [LD7032 60X32](#ld7032-60x32)
     * [ST7920 192X32](#st7920-192x32)
     * [ST7920 192X32](#st7920-192x32)
     * [ST7920 128X64](#st7920-128x64)
@@ -110,6 +111,16 @@
 | u8g2_Setup_ld7032_60x32_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 64 bytes |
 | u8g2_Setup_ld7032_60x32_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 128 bytes |
 | u8g2_Setup_ld7032_60x32_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 256 bytes |
+
+## LD7032 60X32
+| Controller "ld7032", Display "60x32" | Descirption |
+|---|---|
+| u8g2_Setup_ld7032_i2c_60x32_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 64 bytes |
+| u8g2_Setup_ld7032_i2c_60x32_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ld7032_i2c_60x32_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | full framebuffer, size = 256 bytes |
+| u8g2_Setup_ld7032_i2c_60x32_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 64 bytes |
+| u8g2_Setup_ld7032_i2c_60x32_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ld7032_i2c_60x32_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 256 bytes |
 
 ## ST7920 192X32
 | Controller "st7920", Display "192x32" | Descirption |

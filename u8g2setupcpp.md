@@ -15,6 +15,7 @@
     * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
     * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
     * [LD7032 60X32](#ld7032-60x32)
+    * [LD7032 60X32](#ld7032-60x32)
     * [ST7920 192X32](#st7920-192x32)
     * [ST7920 192X32](#st7920-192x32)
     * [ST7920 128X64](#st7920-128x64)
@@ -228,6 +229,16 @@ If supported `U8G2_R2` is identical to `u8g2::setFlipMode(1)`.
 | U8G2_LD7032_60X32_1_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 64 bytes |
 | U8G2_LD7032_60X32_2_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 128 bytes |
 | U8G2_LD7032_60X32_F_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 256 bytes |
+
+## LD7032 60X32
+| Controller "ld7032", Display "60x32" | Descirption |
+|---|---|
+| U8G2_LD7032_60X32_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 64 bytes |
+| U8G2_LD7032_60X32_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 128 bytes |
+| U8G2_LD7032_60X32_F_SW_I2C(rotation, clock,  data [,  reset]) | full framebuffer, size = 256 bytes |
+| U8G2_LD7032_60X32_1_HW_I2C(rotation, [reset]) | page buffer, size = 64 bytes |
+| U8G2_LD7032_60X32_2_HW_I2C(rotation, [reset]) | page buffer, size = 128 bytes |
+| U8G2_LD7032_60X32_F_HW_I2C(rotation, [reset]) | full framebuffer, size = 256 bytes |
 
 ## ST7920 192X32
 | Controller "st7920", Display "192x32" | Descirption |
