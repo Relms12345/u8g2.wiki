@@ -26,9 +26,12 @@ the display controller through a physical bus (usually two or more data lines),
 a communication protocol and a command sequence. Often a display supports more 
 than one physical bus. You have to select and setup the correct bus.
 
-The physical bus is selected by connecting special pins to GND or +5V.
-For this SSD1306 oled, the PCB has severl solder pads (labeled as BS0, BS1 and BS2):
+The physical bus is selected by connecting special pins to GND (Low) or +5V (High).
+This SSD1306 oled, the PCB has several solder pads (labeled as BS0, BS1 and BS2)
+to setup the physical bus:
+
 ![img/oled_selectable_bus.jpg](img/oled_selectable_bus.jpg)
+
 A small table on the left side gives hints about what setting will setup which bus.
 Typically the busses are:
  * 3SPI, 3-wire SPI: Serial Peripheral Interface with three signals: Clock, Data and Chip-Select.
@@ -36,10 +39,22 @@ Typically the busses are:
  * I2C, IIC or TWI:  Inter-Integrated Circuit Bus which has two signals: Clock (SCL) and Data (SDA).
  * 8080: A 8-Bit bus which requires 8 data lines, chip select and a write strobe signal.
  * 6800: Another 8-Bit bus, but with a different protocol.
- 
- 
- 
 
+At this point of time, it is often a good idea to read the datasheet of the display 
+controller or the manual for your display for instruction on how to setup a specific
+bus.
+
+Sometimes the bus is just fixed and can not be changed. For this oled with 
+SSD1306 controller nothing can be changed:
+
+![img/oled_i2c.jpg](img/oled_i2c.jpg)
+ 
+The type of the bus can be guessed from the number of pins and their lables. In
+this case, it seems to be a I2C bus.
+
+For our initial example the PCB looks like this:
+
+![img/st7920_psb.jpg](img/st7920_psb.jpg)
 
 
 
