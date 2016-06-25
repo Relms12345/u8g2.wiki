@@ -8,6 +8,9 @@
 
 [tocend]: # (toc end)
 
+
+
+
 # 25 Jun 2015: ST7920 128x64 LCD
 
 ![img/st7920.jpg](img/st7920.jpg)
@@ -42,6 +45,9 @@ This is the Arduboy 1.0 (Kickstarter Edition) constructor for U8g2:
 ```
 U8G2_SSD1306_128X64_NONAME_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 12, /* dc=*/ 4, /* reset=*/ 6);	// Arduboy (Production, Kickstarter Edition)
 ```
+
+![img/arduboy_little_rook_chess.jpg](img/arduboy_little_rook_chess.jpg)
+
 
 # 3 Dec 2015: DOGS102 (UC1701 controller)
 
