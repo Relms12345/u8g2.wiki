@@ -222,12 +222,27 @@ void loop(void) {
  * Fast
  * No RAM required
  * No graphics possible
+ * Not available for all displays
  
 ### Setup
 Use the U8x8 constructor from [here](u8x8setupcpp). For example:
 
-`U8G2_ST7920_128X64_` **1**  `_SW_SPI(rotation, clock, data, cs [, reset])`
+`U8X8_ST7565_EA_DOGM128_4W_SW_SPI(clock, data, cs, dc [, reset])`
  
+### Usage
+All draw commands directly write to the display.
+
+### Example
+```
+void setup(void) {
+  u8x8.begin();
+}
+
+void loop(void) {
+  u8x8.setFont(u8x8_font_chroma48medium8_r);
+  u8x8.drawString(0,1,"Hello World!");
+}
+```
 
 
 
