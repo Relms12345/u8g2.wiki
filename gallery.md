@@ -8,6 +8,16 @@
 
 [tocend]: # (toc end)
 
+# 25 Jun 2015: ST7920 128x64 LCD
+
+![img/st7920.jpg](img/st7920.jpg)
+
+This is one of the common ST7920 based LCDs. 
+
+```
+U8G2_ST7920_128X64_1_SW_SPI u8g2(U8G2_R0, /* clock=*/ 13, /* data=*/ 11, /* CS=*/ 10, /* reset=*/ 8);
+```
+
 # 23 Jun 2015: LD7032 60x32 OLED
 
 ![img/ld7032.jpg](img/ld7032.jpg)
