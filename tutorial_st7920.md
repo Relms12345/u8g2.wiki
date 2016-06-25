@@ -140,8 +140,9 @@ void loop(void) {
 
 
 
+# U8g2 full buffer and page buffer mode
 
-
+tbd
 
 
 
