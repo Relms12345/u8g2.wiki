@@ -151,6 +151,7 @@ U8g2 supports three different drawing modes:
 
 ### Pro/Cons
  * Fast
+ * All graphics procedures can be used
  * Requires a lot of RAM
  
 ### Setup
@@ -160,13 +161,11 @@ must include the "F" character. For example:
 `U8G2_ST7920_128X64_` **F**  `_SW_SPI(rotation, clock, data, cs [, reset])`
 
 ### Usage
-
  1. Clear the buffer with [u8g2.clearBuffer()](u8g2reference#clearbuffer).
  2. Draw something with the usual draw commands.
  3. Send the buffer to the display with [u8g2.sendBuffer()](u8g2reference#sendbuffer).
 
 ### Example
-
 ```
 void setup(void) {
   u8g2.begin();
@@ -179,11 +178,39 @@ void loop(void) {
   u8g2.sendBuffer();
 }
 ```
+## Page buffer mode (Picture Loop)
 
-
+### Pro/Cons
+ * All graphics procedures can be used
+ * Only a little bit of RAM is required
+ * Slow
  
+### Setup
+Use the U8g2 constructor from [here](u8g2setupcpp). The constructor
+must include the "1" or "2" character. For example:
 
+`U8G2_ST7920_128X64_` **1**  `_SW_SPI(rotation, clock, data, cs [, reset])`
+ 
+### Usage
+ 1. Call [u8g2.firstPage()](u8g2reference#firstPage).
+ 2. Start a do-while loop
+ 3. Inside the loop-body: Draw something with the usual draw commands.
+ 4. Loop as long as [u8g2.nextPage()](u8g2reference#nextPage) returns true.
+ 
+### Example
+```
+void setup(void) {
+  u8g2.begin();
+}
 
+void loop(void) {
+  u8g2.firstPage();
+  do {
+    u8g2.setFont(u8g2_font_ncenB14_tr);
+    u8g2.drawStr(0,24,"Hello World!");
+  } while ( u8g2.nextPage() );
+}
+```
 
 
 
