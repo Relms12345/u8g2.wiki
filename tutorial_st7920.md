@@ -161,9 +161,9 @@ must include the "F" character. For example:
 
 ### Usage
 
- # Clear the buffer with [u8g2.clearBuffer()](u8g2reference#clearbuffer).
- # Draw something with the usual draw commands.
- # Send the buffer to the display with [u8g2.sendBuffer()](u8g2reference#sendbuffer).
+ 1. Clear the buffer with [u8g2.clearBuffer()](u8g2reference#clearbuffer).
+ 2. Draw something with the usual draw commands.
+ 3. Send the buffer to the display with [u8g2.sendBuffer()](u8g2reference#sendbuffer).
 
 ### Example
 
