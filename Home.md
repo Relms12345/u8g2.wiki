@@ -20,6 +20,7 @@ Overview
 
  * [Gallery](gallery)
  * [Supported Arduino Boards](boardlist)
+ * [Setup Tutorial](setup_tutorial)
 
 Code Reference
 
