@@ -197,6 +197,10 @@ must include the "1" or "2" character. For example:
  3. Inside the loop-body: Draw something with the usual draw commands.
  4. Loop as long as [u8g2.nextPage()](u8g2reference#nextPage) returns true.
  
+There are some limitations here. Always create the same picture inside the
+loop body.  See details [here](https://github.com/olikraus/u8glib/wiki/tpictureloop).
+
+ 
 ### Example
 ```
 void setup(void) {
