@@ -83,6 +83,7 @@ My suggestion is to write down the wiring. Here is the example for the ST7920 di
 | RS, Chip Select | 10 |
 | RST, Reset | 8 |
 
+![img/st7920.jpg](img/st7920.jpg)
 
 
 
