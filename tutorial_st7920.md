@@ -154,12 +154,33 @@ U8g2 supports three different drawing modes:
  * Requires a lot of RAM
  
 ### Setup
-Use the U8g2 constructor from [here](u8g2setupcpp). 
+Use the U8g2 constructor from [here](u8g2setupcpp). The constructor
+must include the "F" character. For example:
 
 `U8G2_ST7920_128X64_` **F**  `_SW_SPI(rotation, clock, data, cs [, reset])`
 
+### Usage
 
- 
+ # Clear the buffer with [u8g2.clearBuffer()](u8g2reference#clearbuffer).
+ # Draw something with the usual draw commands.
+ # Send the buffer to the display with [u8g2.sendBuffer()](u8g2reference#sendbuffer).
+
+### Example
+
+```
+void setup(void) {
+  u8g2.begin();
+}
+
+void loop(void) {
+  u8g2.clearBuffer();
+  u8g2.setFont(u8g2_font_ncenB14_tr);
+  u8g2.drawStr(0,20,"Hello World!");
+  u8g2.sendBuffer();
+}
+```
+
+
  
 
 
