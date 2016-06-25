@@ -1,15 +1,13 @@
 
 [tocstart]: # (toc start)
 
+  * [25 Jun 2015: ST7920 128x64 LCD](#25-jun-2015-st7920-128x64-lcd)
   * [23 Jun 2015: LD7032 60x32 OLED](#23-jun-2015-ld7032-60x32-oled)
   * [23 Jun 2015: Arduboy (SSD1306 controller)](#23-jun-2015-arduboy-ssd1306-controller)
   * [3 Dec 2015: DOGS102 (UC1701 controller)](#3-dec-2015-dogs102-uc1701-controller)
   * [3 Dec 2015: SSD1306 Test board](#3-dec-2015-ssd1306-test-board)
 
 [tocend]: # (toc end)
-
-
-
 
 # 25 Jun 2015: ST7920 128x64 LCD
 

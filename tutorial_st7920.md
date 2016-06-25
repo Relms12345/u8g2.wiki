@@ -1,5 +1,17 @@
 
+[tocstart]: # (toc start)
 
+  * [How to connect a display to U8g2 Library?](#how-to-connect-a-display-to-u8g2-library)
+    * [Identify the display](#identify-the-display)
+    * [Select a physical bus](#select-a-physical-bus)
+    * [Identify digital lines](#identify-digital-lines)
+    * [U8g2 initialization](#u8g2-initialization)
+  * [U8g2 full buffer,  page buffer and u8x8 mode](#u8g2-full-buffer--page-buffer-and-u8x8-mode)
+    * [Full screen buffer mode](#full-screen-buffer-mode)
+    * [Page buffer mode (Picture Loop)](#page-buffer-mode-picture-loop)
+    * [U8x8 character mode](#u8x8-character-mode)
+
+[tocend]: # (toc end)
 
 # How to connect a display to U8g2 Library?
 
