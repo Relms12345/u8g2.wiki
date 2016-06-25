@@ -106,47 +106,26 @@ The following communication protocolls are supported:
 ## SSD1306 128X64_NONAME
 | Controller "ssd1306", Display "128x64_noname" |
 |---|
-| U8X8_SSD1306_128X64_NONAME_4W_SW_SPI(clock, data, cs, dc [, reset]) |
-| U8X8_SSD1306_128X64_NONAME_4W_HW_SPI(cs, dc [, reset]) |
-| U8X8_SSD1306_128X64_NONAME_3W_SW_SPI(clock, data, cs [, reset]) |
-| U8X8_SSD1306_128X64_NONAME_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
-| U8X8_SSD1306_128X64_NONAME_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
 ## SSD1306 128X64_NONAME
 | Controller "ssd1306", Display "128x64_noname" |
 |---|
-| U8X8_SSD1306_128X64_NONAME_SW_I2C(clock,  data [,  reset]) |
-| U8X8_SSD1306_128X64_NONAME_HW_I2C([reset]) |
 
 ## SH1106 128X64_NONAME
 | Controller "sh1106", Display "128x64_noname" |
 |---|
-| U8X8_SH1106_128X64_NONAME_4W_SW_SPI(clock, data, cs, dc [, reset]) |
-| U8X8_SH1106_128X64_NONAME_4W_HW_SPI(cs, dc [, reset]) |
-| U8X8_SH1106_128X64_NONAME_3W_SW_SPI(clock, data, cs [, reset]) |
-| U8X8_SH1106_128X64_NONAME_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
-| U8X8_SH1106_128X64_NONAME_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
 ## SH1106 128X64_NONAME
 | Controller "sh1106", Display "128x64_noname" |
 |---|
-| U8X8_SH1106_128X64_NONAME_SW_I2C(clock,  data [,  reset]) |
-| U8X8_SH1106_128X64_NONAME_HW_I2C([reset]) |
 
 ## SSD1306 128X32_UNIVISION
 | Controller "ssd1306", Display "128x32_univision" |
 |---|
-| U8X8_SSD1306_128X32_UNIVISION_4W_SW_SPI(clock, data, cs, dc [, reset]) |
-| U8X8_SSD1306_128X32_UNIVISION_4W_HW_SPI(cs, dc [, reset]) |
-| U8X8_SSD1306_128X32_UNIVISION_3W_SW_SPI(clock, data, cs [, reset]) |
-| U8X8_SSD1306_128X32_UNIVISION_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
-| U8X8_SSD1306_128X32_UNIVISION_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
 ## SSD1306 128X32_UNIVISION
 | Controller "ssd1306", Display "128x32_univision" |
 |---|
-| U8X8_SSD1306_128X32_UNIVISION_SW_I2C(clock,  data [,  reset]) |
-| U8X8_SSD1306_128X32_UNIVISION_HW_I2C([reset]) |
 
 ## LD7032 60X32
 | Controller "ld7032", Display "60x32" |
@@ -191,29 +170,14 @@ The following communication protocolls are supported:
 ## UC1701 EA_DOGS102
 | Controller "uc1701", Display "ea_dogs102" |
 |---|
-| U8X8_UC1701_EA_DOGS102_4W_SW_SPI(clock, data, cs, dc [, reset]) |
-| U8X8_UC1701_EA_DOGS102_4W_HW_SPI(cs, dc [, reset]) |
-| U8X8_UC1701_EA_DOGS102_3W_SW_SPI(clock, data, cs [, reset]) |
-| U8X8_UC1701_EA_DOGS102_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
-| U8X8_UC1701_EA_DOGS102_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
 ## ST7565 EA_DOGM128
 | Controller "st7565", Display "ea_dogm128" |
 |---|
-| U8X8_ST7565_EA_DOGM128_4W_SW_SPI(clock, data, cs, dc [, reset]) |
-| U8X8_ST7565_EA_DOGM128_4W_HW_SPI(cs, dc [, reset]) |
-| U8X8_ST7565_EA_DOGM128_3W_SW_SPI(clock, data, cs [, reset]) |
-| U8X8_ST7565_EA_DOGM128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
-| U8X8_ST7565_EA_DOGM128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
 ## ST7565 NHD_C12832
 | Controller "st7565", Display "nhd_c12832" |
 |---|
-| U8X8_ST7565_NHD_C12832_4W_SW_SPI(clock, data, cs, dc [, reset]) |
-| U8X8_ST7565_NHD_C12832_4W_HW_SPI(cs, dc [, reset]) |
-| U8X8_ST7565_NHD_C12832_3W_SW_SPI(clock, data, cs [, reset]) |
-| U8X8_ST7565_NHD_C12832_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
-| U8X8_ST7565_NHD_C12832_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
 # Links 
  * [U8g2 C Setup](u8g2setupc)
