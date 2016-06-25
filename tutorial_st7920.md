@@ -3,7 +3,7 @@
 
 # How to connect a display to U8g2 Library?
 
-## Identifiy the display
+## Identify the display
 
 You need to know the controller and the size of your display (Note: "Controllerless"
 displays are not supported by U8g2).
@@ -84,6 +84,38 @@ My suggestion is to write down the wiring. Here is the example for the ST7920 di
 | RST, Reset | 8 |
 
 ![img/st7920.jpg](img/st7920.jpg)
+
+Remember to connect PSB pin with GND. Also apply correct voltage to the V0 input 
+for this type of display (see datasheet).
+
+## U8g2 initialization
+
+U8g2 needs to know which output pin is connected to which input of the display:
+The pin numbers are provided as list of arguments to the U8g2 constructor.
+The position within the list is important and indicates the function/purpose
+of the pin.
+
+From the table  [here](u8g2setupcpp#st7920-128x64), the constructor
+has the following template:
+
+```
+U8G2_ST7920_128X64_1_SW_SPI(rotation, clock, data, cs [, reset])
+```
+
+After something which is called "rotation", the constructor expects the pin number
+for the clock line, the data line and the chip select line (cs). The reset
+line can be provided optionally.
+
+The examples include similar constructor calls. You can uncomment one of them
+and update the pin numbers, if required:
+
+```
+U8G2_ST7920_128X64_1_SW_SPI u8g2(U8G2_R0, 13, 11, 10, 8);
+```
+
+
+
+
 
 
 
