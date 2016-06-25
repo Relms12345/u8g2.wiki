@@ -140,9 +140,27 @@ void loop(void) {
 
 
 
-# U8g2 full buffer and page buffer mode
+# U8g2 full buffer,  page buffer and u8x8 mode
 
-tbd
+U8g2 supports three different drawing modes:
+ * Full screen buffer mode
+ * Page mode (This is the U8glib picture loop)
+ * U8x8, character only mode
+ 
+## Full screen buffer mode
+
+### Pro/Cons
+ * Fast
+ * Requires a lot of RAM
+ 
+### Setup
+Use the U8g2 constructor from [here](u8g2setupcpp). 
+
+`U8G2_ST7920_128X64_` **F**  `_SW_SPI(rotation, clock, data, cs [, reset])`
+
+
+ 
+ 
 
 
 
