@@ -77,7 +77,7 @@ to select specific pins for hardware accelerated bus communication).
 My suggestion is to write down the wiring. Here is the example for the ST7920 display.
 
 | Display Pin | Arduino Pin Number |
-| ----- | ----- | 
+| :----- | :----- | 
 | E, Clock | 13 |
 | RW, Data, MOSI | 11 |
 | RS, Chip Select | 10 |
