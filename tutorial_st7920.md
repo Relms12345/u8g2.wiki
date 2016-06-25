@@ -19,7 +19,7 @@ uncomment the matching constructor.
 
 For this example, locate the [ST7920 128x64 section](u8g2setupcpp#st7920-128x64).
 
-## Wire your display
+## Select a physical bus
 
 Graphics information has to be sent to the display. This information is received by
 the display controller through a physical bus (usually two or more data lines),  
@@ -50,11 +50,44 @@ SSD1306 controller nothing can be changed:
 ![img/oled_i2c.jpg](img/oled_i2c.jpg)
  
 The type of the bus can be guessed from the number of pins and their lables. In
-this case, it seems to be a I2C bus.
+this case, it seems to be a I2C bus because of the SCL and SDA lables.
 
 For our initial example the PCB looks like this:
 
 ![img/st7920_psb.jpg](img/st7920_psb.jpg)
+
+According to the ST7920 datasheet, the PSB pin selects between the 8-Bit and the
+serial (SPI) bus. For the serial bus, pin "RS" is "Chip-Select", pin "E" will 
+be the clock input and  pin "RW" acts as data line. 
+
+Note: In the picture, PSB is connected to BLK, which in turn is connected to GND. 
+This will select the serial bus for the ST7920 display.
+
+## Identify digital lines
+
+The display must be connected to the Arduino board in order to transfer
+data from the Arduino board to the display. Depending on the selected
+physical bus, several pins have to be connected to the outputs of the 
+Arduino board.
+
+In general, U8g2 can use any outputs of your Arduino Board. 
+So it does not matter which output pin is used (However it might be clever
+to select specific pins for hardware accelerated bus communication). 
+
+My suggestion is to write down the wiring. Here is the example for the ST7920 display.
+
+| Display Pin | Arduino Pin Number |
+| ----- | ----- | 
+| E, Clock | 13 |
+| RW, Data, MOSI | 11 |
+| RS, Chip Select | 10 |
+| RST, Reset | 8 |
+
+
+
+
+
+
 
 
 
