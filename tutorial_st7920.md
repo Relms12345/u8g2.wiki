@@ -17,7 +17,35 @@ the display. Select a constructor from this page:
 Often the constructor is also mentioned in the examples. But you may need to 
 uncomment the matching constructor.
 
-For this example, locate the ST7920 128x64 [section](u8g2setupcpp#st7920-128x64).
+For this example, locate the [ST7920 128x64 section](u8g2setupcpp#st7920-128x64).
+
+## Wire your display
+
+Graphics information has to be sent to the display. This information is received by
+the display controller through a physical bus (usually two or more data lines),  
+a communication protocol and a command sequence. Often a display supports more 
+than one physical bus. You have to select and setup the correct bus.
+
+The physical bus is selected by connecting special pins to GND or +5V.
+For this SSD1306 oled, the PCB has severl solder pads (labeled as BS0, BS1 and BS2):
+![img/oled_selectable_bus.jpg](img/oled_selectable_bus.jpg)
+A small table on the left side gives hints about what setting will setup which bus.
+Typically the busses are:
+ * 3SPI, 3-wire SPI: Serial Peripheral Interface with three signals: Clock, Data and Chip-Select.
+ * 4SPI, 4-Wire SPI: Same as 3SPI, but with one additional line for commands and data (often labeled as D/C, RS or A0)
+ * I2C, IIC or TWI:  Inter-Integrated Circuit Bus which has two signals: Clock (SCL) and Data (SDA).
+ * 8080: A 8-Bit bus which requires 8 data lines, chip select and a write strobe signal.
+ * 6800: Another 8-Bit bus, but with a different protocol.
+ 
+ 
+ 
+
+
+
+
+
+
+
 
 
 
