@@ -149,7 +149,7 @@ U8g2 supports three different drawing modes:
  
 ## Full screen buffer mode
 
-### Pro/Cons
+### Pros and Cons
  * Fast
  * All graphics procedures can be used
  * Requires a lot of RAM
@@ -180,7 +180,7 @@ void loop(void) {
 ```
 ## Page buffer mode (Picture Loop)
 
-### Pro/Cons
+### Pros and Cons
  * All graphics procedures can be used
  * Only a little bit of RAM is required
  * Slow
@@ -197,7 +197,7 @@ must include the "1" or "2" character. For example:
  3. Inside the loop-body: Draw something with the usual draw commands.
  4. Loop as long as [u8g2.nextPage()](u8g2reference#nextPage) returns true.
  
-There are some limitations here. Always create the same picture inside the
+Note: Always create the same picture inside the
 loop body.  See details [here](https://github.com/olikraus/u8glib/wiki/tpictureloop).
 
  
@@ -216,6 +216,18 @@ void loop(void) {
 }
 ```
 
+## U8x8 character mode
+
+### Pros and Cons
+ * Fast
+ * No RAM required
+ * No graphics possible
+ 
+### Setup
+Use the U8x8 constructor from [here](u8x8setupcpp). For example:
+
+`U8G2_ST7920_128X64_` **1**  `_SW_SPI(rotation, clock, data, cs [, reset])`
+ 
 
 
 
