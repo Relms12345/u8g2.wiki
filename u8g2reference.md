@@ -447,6 +447,31 @@ The "snowman" is also part of the u8g2 font `u8g2_font_unifont_t_symbols` (see b
   * **See also:** [setDrawColor](u8g2reference#setdrawcolor), [drawVLine](u8g2reference#drawvline)
 
 
+## drawLine
+  * **C++/Arduino:**
+```
+void U8G2::drawLine(u8g2_uint_t x0, u8g2_uint_t y0, u8g2_uint_t x1, u8g2_uint_t y1)
+```
+  * **C:**
+```
+void u8g2_DrawBox(u8g2_t *u8g2, u8g2_uint_t x0, u8g2_uint_t y0, u8g2_uint_t x1, u8g2_uint_t y1)
+```
+  * **Description:** Draw a line between two points.
+This procedure will use the current color ([setDrawColor](u8g2reference#setDrawColor)). 
+  * **Arguments:**
+    * `u8g2` : Pointer to the `u8g2` structure (C interface only).
+    * `x0`:  X-position of the first point.
+    * `y0`:  Y-position of the first point.
+    * `x1`:  X-position of the second point.
+    * `y1`:  Y-position of the second point.
+  * **Returns:**
+  * **See also:** [drawPixel](u8g2reference#drawPixel) [setDrawColor](u8g2reference#setDrawColor) 
+  * **Example:**
+```
+u8g.drawLine(20, 5, 5, 32);
+```
+![ref/u8g2_line.png](ref/u8g2_line.png)
+
 ## drawPixel
   * **C++/Arduino:**
 ```
@@ -1037,6 +1062,39 @@ The last two characters of the font name define the type and character set for t
 ![fntpic/u8g2_font_5x7_tr.png](fntpic/u8g2_font_5x7_tr.png)
 
 ![fntpic/u8g2_font_pressstart2p_8u.png](fntpic/u8g2_font_pressstart2p_8u.png)
+
+
+## drawLine
+  * **C++/Arduino:**
+```
+void U8G2::setFontDirection(uint8_t dir)
+```
+  * **C:**
+```
+void u8g2_SetFontDirection(uint8_t dir)
+```
+  * **Description:** The arguments defines the drawing direction of all strings or glyphs.
+  | Argument | String Rotation | Description | 
+  | --- | --- | --- |
+  | 0 | 0 degree | Left to right | 
+  | 1 | 90 degree | Top to down | 
+  | 2 | 180 degree | Right to left | 
+  | 3 | 270 degree | Down to top |   
+  * **Arguments:**
+    * `u8g2` : Pointer to the `u8g2` structure (C interface only).
+    * `dir`:  Writing direction/string rotation.
+  * **Returns:**
+  * **See also:** [drawStr](u8g2reference#drawStr)
+  * **Example:**
+```
+u8g2.setFont(u8g2_font_ncenB14_tf);
+u8g2.setFontDirection(0);
+u8g2.drawStr(15, 20, "Abc");
+u8g2.setFontDirection(1);
+u8g2.drawStr(15, 20, "Abc");
+```
+![ref/u8g2_font_direction.png](ref/u8g2_font_direction.png)
+
 
 ## setFontMode
   * **C++/Arduino Prototype:**
