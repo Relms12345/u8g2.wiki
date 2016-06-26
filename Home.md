@@ -20,6 +20,7 @@ Overview
 
  * [Gallery](gallery)
  * [Intoduction to U8g2](setup_tutorial)
+ * [U8g vs. U8glib (with code porting guide)](u8gvsu8g2)
  * [Supported Arduino Boards](boardlist)
 
 Code Reference
