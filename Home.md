@@ -19,8 +19,8 @@ The Arduino library U8g2 can be installed from the library manager of the Arduin
 Overview
 
  * [Gallery](gallery)
+ * [Intoduction to U8g2](setup_tutorial)
  * [Supported Arduino Boards](boardlist)
- * [Setup Tutorial](setup_tutorial)
 
 Code Reference
 
