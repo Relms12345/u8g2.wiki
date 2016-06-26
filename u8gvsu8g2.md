@@ -66,10 +66,12 @@ mapped automatically. If the font name is unknown, please choose a different fon
 - `getFontAscent()` and `getFontDescent()` are renamed to `getAscent()` and `getDescent()`
 The old names are still supported.
 - Signal names are renamed in the constructor calls:
+
 | U8glib | U8g2 |
 | --- | --- |
 | U8glib sck | U8g2 clock |
 | U8glib mosi | U8g2 data |
 | U8glib a0 | U8g2 dc |
+
 - `getHeight()` renamed to `getDisplayHeight()`, old name still exists
 - `getWidth()` renamed to `getDisplayWidth()`, old name still exists
