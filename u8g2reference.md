@@ -454,7 +454,7 @@ void U8G2::drawLine(u8g2_uint_t x0, u8g2_uint_t y0, u8g2_uint_t x1, u8g2_uint_t 
 ```
   * **C:**
 ```
-void u8g2_DrawBox(u8g2_t *u8g2, u8g2_uint_t x0, u8g2_uint_t y0, u8g2_uint_t x1, u8g2_uint_t y1)
+void u8g2_DrawLine(u8g2_t *u8g2, u8g2_uint_t x0, u8g2_uint_t y0, u8g2_uint_t x1, u8g2_uint_t y1)
 ```
   * **Description:** Draw a line between two points.
 This procedure will use the current color ([setDrawColor](u8g2reference#setDrawColor)). 
@@ -1064,7 +1064,7 @@ The last two characters of the font name define the type and character set for t
 ![fntpic/u8g2_font_pressstart2p_8u.png](fntpic/u8g2_font_pressstart2p_8u.png)
 
 
-## drawLine
+## setFontDirection
   * **C++/Arduino:**
 ```
 void U8G2::setFontDirection(uint8_t dir)
@@ -1074,12 +1074,14 @@ void U8G2::setFontDirection(uint8_t dir)
 void u8g2_SetFontDirection(uint8_t dir)
 ```
   * **Description:** The arguments defines the drawing direction of all strings or glyphs.
+  
   | Argument | String Rotation | Description | 
   | --- | --- | --- |
   | 0 | 0 degree | Left to right | 
   | 1 | 90 degree | Top to down | 
   | 2 | 180 degree | Right to left | 
   | 3 | 270 degree | Down to top |   
+  
   * **Arguments:**
     * `u8g2` : Pointer to the `u8g2` structure (C interface only).
     * `dir`:  Writing direction/string rotation.
