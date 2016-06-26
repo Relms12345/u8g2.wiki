@@ -12,13 +12,6 @@
     * [SH1106 128X64_NONAME](#sh1106-128x64_noname)
     * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
     * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
-    * [LD7032 60X32](#ld7032-60x32)
-    * [LD7032 60X32](#ld7032-60x32)
-    * [ST7920 192X32](#st7920-192x32)
-    * [ST7920 192X32](#st7920-192x32)
-    * [ST7920 128X64](#st7920-128x64)
-    * [ST7920 128X64](#st7920-128x64)
-    * [LS013B7DH03 128X128](#ls013b7dh03-128x128)
     * [UC1701 EA_DOGS102](#uc1701-ea_dogs102)
     * [ST7565 EA_DOGM128](#st7565-ea_dogm128)
     * [ST7565 NHD_C12832](#st7565-nhd_c12832)
@@ -147,46 +140,6 @@ The following communication protocolls are supported:
 |---|
 | U8X8_SSD1306_128X32_UNIVISION_SW_I2C(clock,  data [,  reset]) |
 | U8X8_SSD1306_128X32_UNIVISION_HW_I2C([reset]) |
-
-## LD7032 60X32
-| Controller "ld7032", Display "60x32" |
-|---|
-| U8X8_LD7032_60X32_4W_SW_SPI(clock, data, cs, dc [, reset]) |
-| U8X8_LD7032_60X32_4W_HW_SPI(cs, dc [, reset]) |
-
-## LD7032 60X32
-| Controller "ld7032", Display "60x32" |
-|---|
-| U8X8_LD7032_60X32_SW_I2C(clock,  data [,  reset]) |
-| U8X8_LD7032_60X32_HW_I2C([reset]) |
-
-## ST7920 192X32
-| Controller "st7920", Display "192x32" |
-|---|
-| U8X8_ST7920_192X32_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
-
-## ST7920 192X32
-| Controller "st7920", Display "192x32" |
-|---|
-| U8X8_ST7920_192X32_SW_SPI(clock, data, cs [, reset]) |
-| U8X8_ST7920_192X32_HW_SPI(cs [, reset]) |
-
-## ST7920 128X64
-| Controller "st7920", Display "128x64" |
-|---|
-| U8X8_ST7920_128X64_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
-
-## ST7920 128X64
-| Controller "st7920", Display "128x64" |
-|---|
-| U8X8_ST7920_128X64_SW_SPI(clock, data, cs [, reset]) |
-| U8X8_ST7920_128X64_HW_SPI(cs [, reset]) |
-
-## LS013B7DH03 128X128
-| Controller "ls013b7dh03", Display "128x128" |
-|---|
-| U8X8_LS013B7DH03_128X128_4W_SW_SPI(clock, data, cs, dc [, reset]) |
-| U8X8_LS013B7DH03_128X128_4W_HW_SPI(cs, dc [, reset]) |
 
 ## UC1701 EA_DOGS102
 | Controller "uc1701", Display "ea_dogs102" |
