@@ -1271,7 +1271,7 @@ between two or more buttons.
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
     * `title1`: First multiline description (Lines have to be separated with `\n`).
-    * `title2`: Second multiline description (Lines have to be separated with `\n`).
+    * `title2`: Second singleline description (One line is drawn until first `\n` or `\0`).
     * `title3`: Third multiline description (Lines have to be separated with `\n`).
     * `button`: One or more buttons, separated with `\n`.
   * **Returns:** 1 to n for if one of the buttons had been selected. 0 if the user has pressed the home/cancel button.
