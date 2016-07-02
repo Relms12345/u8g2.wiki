@@ -341,6 +341,20 @@ If supported `U8G2_R2` is identical to `u8g2::setFlipMode(1)`.
 | U8G2_ST7565_NHD_C12832_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 256 bytes |
 | U8G2_ST7565_NHD_C12832_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 512 bytes |
 
+## T6963 240X128
+| Controller "t6963", Display "240x128" | Descirption |
+|---|---|
+| U8G2_T6963_240X128_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 240 bytes |
+| U8G2_T6963_240X128_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 480 bytes |
+| U8G2_T6963_240X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 3840 bytes |
+
+## T6963 128X64
+| Controller "t6963", Display "128x64" | Descirption |
+|---|---|
+| U8G2_T6963_128X64_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 128 bytes |
+| U8G2_T6963_128X64_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_T6963_128X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
+
 # Links
  * [U8g2 C Setup](u8g2setupc)
  * [U8g2 C++ Setup](u8g2setupcpp)
