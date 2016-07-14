@@ -355,6 +355,25 @@ If supported `U8G2_R2` is identical to `u8g2::setFlipMode(1)`.
 | U8G2_T6963_128X64_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 256 bytes |
 | U8G2_T6963_128X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
 
+## SSD1322 256X64
+| Controller "ssd1322", Display "256x64" | Descirption |
+|---|---|
+| U8G2_SSD1322_256X64_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_SSD1322_256X64_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 512 bytes |
+| U8G2_SSD1322_256X64_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | full framebuffer, size = 2048 bytes |
+| U8G2_SSD1322_256X64_1_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_SSD1322_256X64_2_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 512 bytes |
+| U8G2_SSD1322_256X64_F_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 2048 bytes |
+| U8G2_SSD1322_256X64_1_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 256 bytes |
+| U8G2_SSD1322_256X64_2_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 512 bytes |
+| U8G2_SSD1322_256X64_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) | full framebuffer, size = 2048 bytes |
+| U8G2_SSD1322_256X64_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_SSD1322_256X64_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 512 bytes |
+| U8G2_SSD1322_256X64_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 2048 bytes |
+| U8G2_SSD1322_256X64_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_SSD1322_256X64_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 512 bytes |
+| U8G2_SSD1322_256X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 2048 bytes |
+
 # Links
  * [U8g2 C Setup](u8g2setupc)
  * [U8g2 C++ Setup](u8g2setupcpp)
