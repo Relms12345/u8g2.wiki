@@ -19,6 +19,9 @@
     * [UC1701 EA_DOGS102](#uc1701-ea_dogs102)
     * [ST7565 EA_DOGM128](#st7565-ea_dogm128)
     * [ST7565 NHD_C12832](#st7565-nhd_c12832)
+    * [T6963 240X128](#t6963-240x128)
+    * [T6963 128X64](#t6963-128x64)
+    * [SSD1322 256X64](#ssd1322-256x64)
   * [Links](#links)
 
 [tocend]: # (toc end)

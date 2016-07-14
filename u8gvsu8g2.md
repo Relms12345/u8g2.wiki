@@ -1,4 +1,12 @@
 
+[tocstart]: # (toc start)
+
+  * [U8g vs. U8g2](#u8g-vs-u8g2)
+    * [Improvements](#improvements)
+    * [How to port U8g code?](#how-to-port-u8g-code)
+
+[tocend]: # (toc end)
+
 # U8g vs. U8g2
 
 ## Improvements
