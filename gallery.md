@@ -1,6 +1,7 @@
 
 [tocstart]: # (toc start)
 
+  * [16 Jul 2015: T6963 240x128 LCD](#16-jul-2015-t6963-240x128-lcd)
   * [25 Jun 2015: ST7920 128x64 LCD](#25-jun-2015-st7920-128x64-lcd)
   * [23 Jun 2015: LD7032 60x32 OLED](#23-jun-2015-ld7032-60x32-oled)
   * [23 Jun 2015: Arduboy (SSD1306 controller)](#23-jun-2015-arduboy-ssd1306-controller)
@@ -8,6 +9,19 @@
   * [3 Dec 2015: SSD1306 Test board](#3-dec-2015-ssd1306-test-board)
 
 [tocend]: # (toc end)
+
+# 16 Jul 2015: T6963 240x128 LCD
+
+![img/t6963.jpg](img/t6963.jpg)
+
+I reactivated my old T6963 for testing with u8g2. The black box at the 
+upper right is the negative voltage generater. The 9V battery is used for
+the backlight LED.
+
+```
+U8G2_T6963_240X128_1_8080 u8g2(U8G2_R0, 8, 9, 10, 11, 4, 5, 6, 7, /*enable=*/ 17, /*cs=*/ 14, /*dc=*/ 15, /*reset=*/ 16); // Connect RD with +5V, FS0 and FS1 with GND
+```
+
 
 # 25 Jun 2015: ST7920 128x64 LCD
 

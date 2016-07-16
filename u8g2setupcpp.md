@@ -7,6 +7,7 @@
     * [Communication](#communication)
     * [Rotation](#rotation)
     * [Wiring](#wiring)
+    * [16 Bit Mode](#16-bit-mode)
   * [Constructor Reference](#constructor-reference)
     * [SSD1306 128X64_NONAME](#ssd1306-128x64_noname)
     * [SSD1306 128X64_NONAME](#ssd1306-128x64_noname)
