@@ -137,9 +137,9 @@ If supported `U8G2_R2` is identical to `u8g2::setFlipMode(1)`.
 U8g2 is configured for 8 Bit mode by default. For any device with a pixel width
 of 256 or higher, you mus uncomment (remove the `//`) from the following line in `u8g2.h`
 
-{{{
+```
 //#define U8G2_16BIT
-}}}
+```
 
 # Constructor Reference
 
