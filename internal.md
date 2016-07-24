@@ -195,3 +195,9 @@ A library, which has been installed via local zip file, is located in the
     * 6: avr6 (ATMega with > 128KB)
 
     for mcu=avr2, avr25, avr3, avr31, avr35, avr4, avr5, avr51, avr6, 
+
+# Upload to Arduino Due on Linux
+Often the following code seems to be required (enter on terminal):
+```
+stty -F /dev/ttyACM0 speed 1200 cs8 -cstopb -parenb
+```
