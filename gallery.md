@@ -15,7 +15,7 @@
 
 ![img/a2printer.jpg](img/a2printer.jpg)
 
-Today I finished the port of the A2 Micro Panel Thermal Printer (RS232 serial interface). Printing is optimized for low peak power consumption and includes a dynamic timing depending on the black level of the content and simulates a 384x240 display.
+Today I finished the port of the A2 Micro Panel Thermal Printer (RS232 serial interface). Printing is optimized for low peak power consumption, it includes dynamic timing depending on the black level of the content and simulates a 384x240 display.
 The setup differs a little bit from the other displays.
 ```
 class U8G2 u8g2;
