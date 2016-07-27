@@ -16,6 +16,7 @@
     * [GCC](#gcc)
     * [`F_CPU`](#`f_cpu`)
     * [Identify Environment](#identify-environment)
+  * [Upload to Arduino Due on Linux](#upload-to-arduino-due-on-linux)
 
 [tocend]: # (toc end)
 

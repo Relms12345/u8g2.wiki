@@ -1,10 +1,11 @@
 
 [tocstart]: # (toc start)
 
-  * [16 Jul 2016: T6963 240x128 LCD](#16-jul-2015-t6963-240x128-lcd)
-  * [25 Jun 2016: ST7920 128x64 LCD](#25-jun-2015-st7920-128x64-lcd)
-  * [23 Jun 2016: LD7032 60x32 OLED](#23-jun-2015-ld7032-60x32-oled)
-  * [23 Jun 2016: Arduboy (SSD1306 controller)](#23-jun-2015-arduboy-ssd1306-controller)
+  * [27 Jul 2016: A2 Micro Panel Thermal Printer](#27-jul-2016-a2-micro-panel-thermal-printer)
+  * [16 Jul 2016: T6963 240x128 LCD](#16-jul-2016-t6963-240x128-lcd)
+  * [25 Jun 2016: ST7920 128x64 LCD](#25-jun-2016-st7920-128x64-lcd)
+  * [23 Jun 2016: LD7032 60x32 OLED](#23-jun-2016-ld7032-60x32-oled)
+  * [23 Jun 2016: Arduboy (SSD1306 controller)](#23-jun-2016-arduboy-ssd1306-controller)
   * [3 Dec 2015: DOGS102 (UC1701 controller)](#3-dec-2015-dogs102-uc1701-controller)
   * [3 Dec 2015: SSD1306 Test board](#3-dec-2015-ssd1306-test-board)
 

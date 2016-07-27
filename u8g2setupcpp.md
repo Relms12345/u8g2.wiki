@@ -29,6 +29,7 @@
     * [T6963 256X64](#t6963-256x64)
     * [T6963 128X64](#t6963-128x64)
     * [SSD1322 256X64](#ssd1322-256x64)
+    * [A2PRINTER 384X240](#a2printer-384x240)
   * [Links](#links)
 
 [tocend]: # (toc end)
