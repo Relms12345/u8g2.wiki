@@ -252,6 +252,10 @@
 | u8g2_Setup_ssd1322_256x64_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 512 bytes |
 | u8g2_Setup_ssd1322_256x64_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 2048 bytes |
 
+## A2PRINTER 384X240
+| Controller "a2printer", Display "384x240" | Descirption |
+|---|---|
+
 # Links
  * [U8g2 C Setup](u8g2setupc)
  * [U8g2 C++ Setup](u8g2setupcpp)
