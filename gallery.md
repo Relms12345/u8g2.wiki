@@ -10,6 +10,29 @@
 
 [tocend]: # (toc end)
 
+# 27 Jul 2016: A2 Micro Panel Thermal Printer
+
+![img/a2printer.jpg](img/a2printer.jpg)
+
+Today I finished the port of the A2 Micro Panel Thermal Printer (RS232 serial interface). Printing is optimized for low peak power consumption and includes a dynamic timing depending on the black level of the content and simulates a 384x240 display.
+The setup differs a little bit from the other displays.
+```
+class U8G2 u8g2;
+void setup(void) {
+
+  u8g2_Setup_a2printer_384x240_1(		/* several different a2 printer procs exist... */
+    u8g2.getU8g2(), 						/* this is a c call, so use the u8g2 struct instead of the class */
+    U8G2_R0, 							/* this defines the usual rotation of the bitmap */
+    u8x8_byte_arduino_serial, 				/* this is the new procedure from above */
+    u8x8_gpio_and_delay_arduino);			/* standard arduino low level proc, used only for delay */
+  u8g2.beginSimple();				/* Do not clear the display, wake is not required */  
+}
+```
+Additionally the function `u8x8_byte_arduino_serial` has to be implemented (see the A2 Printer example).
+Also remember to activate U8g2 16 Bit mode (`U8G2_16BIT`) in `u8g2.h`.
+
+
+
 # 16 Jul 2016: T6963 240x128 LCD
 
 ![img/t6963.jpg](img/t6963.jpg)
