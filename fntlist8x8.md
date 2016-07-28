@@ -83,3 +83,27 @@
 
 ![fntpic/u8x8_font_pcsenior_u_short.png](fntpic/u8x8_font_pcsenior_u_short.png) u8x8_font_pcsenior_u  [Codeman38](fntgrpcodeman38)
 
+![fntpic/u8x8_font_pxplusibmcgathin_f_short.png](fntpic/u8x8_font_pxplusibmcgathin_f_short.png) u8x8_font_pxplusibmcgathin_f  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8x8_font_pxplusibmcgathin_r_short.png](fntpic/u8x8_font_pxplusibmcgathin_r_short.png) u8x8_font_pxplusibmcgathin_r  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8x8_font_pxplusibmcgathin_n_short.png](fntpic/u8x8_font_pxplusibmcgathin_n_short.png) u8x8_font_pxplusibmcgathin_n  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8x8_font_pxplusibmcgathin_u_short.png](fntpic/u8x8_font_pxplusibmcgathin_u_short.png) u8x8_font_pxplusibmcgathin_u  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8x8_font_pxplusibmcga_f_short.png](fntpic/u8x8_font_pxplusibmcga_f_short.png) u8x8_font_pxplusibmcga_f  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8x8_font_pxplusibmcga_r_short.png](fntpic/u8x8_font_pxplusibmcga_r_short.png) u8x8_font_pxplusibmcga_r  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8x8_font_pxplusibmcga_n_short.png](fntpic/u8x8_font_pxplusibmcga_n_short.png) u8x8_font_pxplusibmcga_n  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8x8_font_pxplusibmcga_u_short.png](fntpic/u8x8_font_pxplusibmcga_u_short.png) u8x8_font_pxplusibmcga_u  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8x8_font_pxplustandynewtv_f_short.png](fntpic/u8x8_font_pxplustandynewtv_f_short.png) u8x8_font_pxplustandynewtv_f  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8x8_font_pxplustandynewtv_r_short.png](fntpic/u8x8_font_pxplustandynewtv_r_short.png) u8x8_font_pxplustandynewtv_r  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8x8_font_pxplustandynewtv_n_short.png](fntpic/u8x8_font_pxplustandynewtv_n_short.png) u8x8_font_pxplustandynewtv_n  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8x8_font_pxplustandynewtv_u_short.png](fntpic/u8x8_font_pxplustandynewtv_u_short.png) u8x8_font_pxplustandynewtv_u  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
