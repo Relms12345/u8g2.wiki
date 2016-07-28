@@ -202,3 +202,9 @@ Often the following code seems to be required (enter on terminal):
 ```
 stty -F /dev/ttyACM0 speed 1200 cs8 -cstopb -parenb
 ```
+
+# TTF to BDF
+Usually, the following options should be used:
+```
+otf2bdf -r 72 -p 8 <ttf-file> -o <bdf-file>
+```
