@@ -21,6 +21,8 @@
 
 [Logisoso](fntgrplogisoso)
 
+[Old School PC Fonts (v2.1.x)](fntgrpoldschoolpcfonts)
+
 [Old Standard](fntgrpoldstandard)
 
 [Open Game Art](fntgrpopengameart)
