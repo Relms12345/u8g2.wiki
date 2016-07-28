@@ -204,7 +204,14 @@ stty -F /dev/ttyACM0 speed 1200 cs8 -cstopb -parenb
 ```
 
 # TTF to BDF
-Usually, the following options should be used:
+Usually, the following options should be used
+
+8x8 Fonts:
 ```
 otf2bdf -r 72 -p 8 <ttf-file> -o <bdf-file>
+```
+
+16x16 Fonts:
+```
+otf2bdf -r 72 -p 16 <ttf-file> -o <bdf-file>
 ```
