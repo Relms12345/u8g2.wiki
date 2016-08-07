@@ -36,6 +36,8 @@ GNU Font Embedding Exception: http://www.gnu.org/licenses/gpl-faq.html#FontExcep
 
 ![fntpic/u8g2_font_unifont_t_cyrillic.png](fntpic/u8g2_font_unifont_t_cyrillic.png)
 
+![fntpic/u8g2_font_unifont_t_arabic.png](fntpic/u8g2_font_unifont_t_arabic.png)
+
 ![fntpic/u8g2_font_unifont_t_chinese1.png](fntpic/u8g2_font_unifont_t_chinese1.png)
 
 ![fntpic/u8g2_font_unifont_t_chinese2.png](fntpic/u8g2_font_unifont_t_chinese2.png)

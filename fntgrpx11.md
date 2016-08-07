@@ -262,3 +262,9 @@ Copyright string from the font file: "Public domain font.  Share and enjoy." or 
 ![fntpic/u8g2_font_10x20_mf.png](fntpic/u8g2_font_10x20_mf.png)
 ![fntpic/u8g2_font_10x20_mr.png](fntpic/u8g2_font_10x20_mr.png)
 ![fntpic/u8g2_font_10x20_mn.png](fntpic/u8g2_font_10x20_mn.png)
+
+![fntpic/u8g2_font_10x20_t_greek.png](fntpic/u8g2_font_10x20_t_greek.png)
+
+![fntpic/u8g2_font_10x20_t_cyrillic.png](fntpic/u8g2_font_10x20_t_cyrillic.png)
+
+![fntpic/u8g2_font_10x20_t_arabic.png](fntpic/u8g2_font_10x20_t_arabic.png)

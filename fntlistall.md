@@ -557,6 +557,8 @@
 
 ![fntpic/u8g2_font_unifont_t_cyrillic_short.png](fntpic/u8g2_font_unifont_t_cyrillic_short.png) u8g2_font_unifont_t_cyrillic  [Unifont](fntgrpunifont)
 
+![fntpic/u8g2_font_unifont_t_arabic_short.png](fntpic/u8g2_font_unifont_t_arabic_short.png) u8g2_font_unifont_t_arabic  [Unifont](fntgrpunifont)
+
 ![fntpic/u8g2_font_unifont_t_chinese1_short.png](fntpic/u8g2_font_unifont_t_chinese1_short.png) u8g2_font_unifont_t_chinese1  [Unifont](fntgrpunifont)
 
 ![fntpic/u8g2_font_unifont_t_chinese2_short.png](fntpic/u8g2_font_unifont_t_chinese2_short.png) u8g2_font_unifont_t_chinese2  [Unifont](fntgrpunifont)
@@ -697,6 +699,12 @@
 ![fntpic/u8g2_font_cu12_mn_short.png](fntpic/u8g2_font_cu12_mn_short.png) u8g2_font_cu12_mn  [cu12](fntgrpcu12)
 
 ![fntpic/u8g2_font_cu12_t_symbols_short.png](fntpic/u8g2_font_cu12_t_symbols_short.png) u8g2_font_cu12_t_symbols  [cu12](fntgrpcu12)
+
+![fntpic/u8g2_font_cu12_t_greek_short.png](fntpic/u8g2_font_cu12_t_greek_short.png) u8g2_font_cu12_t_greek  [cu12](fntgrpcu12)
+
+![fntpic/u8g2_font_cu12_t_cyrillic_short.png](fntpic/u8g2_font_cu12_t_cyrillic_short.png) u8g2_font_cu12_t_cyrillic  [cu12](fntgrpcu12)
+
+![fntpic/u8g2_font_cu12_t_arabic_short.png](fntpic/u8g2_font_cu12_t_arabic_short.png) u8g2_font_cu12_t_arabic  [cu12](fntgrpcu12)
 
 ![fntpic/u8g2_font_courB14_tf_short.png](fntpic/u8g2_font_courB14_tf_short.png) u8g2_font_courB14_tf  [Adobe X11](fntgrpadobex11)
 
@@ -839,6 +847,12 @@
 ![fntpic/u8g2_font_10x20_mf_short.png](fntpic/u8g2_font_10x20_mf_short.png) u8g2_font_10x20_mf  [X11](fntgrpx11)
 
 ![fntpic/u8g2_font_10x20_mr_short.png](fntpic/u8g2_font_10x20_mr_short.png) u8g2_font_10x20_mr  [X11](fntgrpx11)
+
+![fntpic/u8g2_font_10x20_t_greek_short.png](fntpic/u8g2_font_10x20_t_greek_short.png) u8g2_font_10x20_t_greek  [X11](fntgrpx11)
+
+![fntpic/u8g2_font_10x20_t_cyrillic_short.png](fntpic/u8g2_font_10x20_t_cyrillic_short.png) u8g2_font_10x20_t_cyrillic  [X11](fntgrpx11)
+
+![fntpic/u8g2_font_10x20_t_arabic_short.png](fntpic/u8g2_font_10x20_t_arabic_short.png) u8g2_font_10x20_t_arabic  [X11](fntgrpx11)
 
 ![fntpic/u8g2_font_gb24st_t_1_short.png](fntpic/u8g2_font_gb24st_t_1_short.png) u8g2_font_gb24st_t_1  [Academia Sinica](fntgrpacademiasinica)
 
