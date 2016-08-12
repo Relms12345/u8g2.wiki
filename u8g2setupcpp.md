@@ -29,6 +29,7 @@
     * [T6963 256X64](#t6963-256x64)
     * [T6963 128X64](#t6963-128x64)
     * [SSD1322 256X64](#ssd1322-256x64)
+    * [SED1330 240X128](#sed1330-240x128)
     * [A2PRINTER 384X240](#a2printer-384x240)
   * [Links](#links)
 
@@ -392,6 +393,16 @@ of 256 or higher, you mus uncomment (remove the `//`) from the following line in
 | U8G2_SSD1322_256X64_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 256 bytes |
 | U8G2_SSD1322_256X64_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 512 bytes |
 | U8G2_SSD1322_256X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 2048 bytes |
+
+## SED1330 240X128
+| Controller "sed1330", Display "240x128" | Descirption |
+|---|---|
+| U8G2_SED1330_240X128_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 240 bytes |
+| U8G2_SED1330_240X128_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 480 bytes |
+| U8G2_SED1330_240X128_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 3840 bytes |
+| U8G2_SED1330_240X128_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 240 bytes |
+| U8G2_SED1330_240X128_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 480 bytes |
+| U8G2_SED1330_240X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 3840 bytes |
 
 ## A2PRINTER 384X240
 | Controller "a2printer", Display "384x240" | Descirption |
