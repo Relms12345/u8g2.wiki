@@ -111,16 +111,19 @@ also called from [begin](u8x8reference#begin).
   * **C++ Prototype:**
 ```
 void U8X8::drawGlyph(uint8_t x, uint8_t y, uint8_t encoding)
+void U8X8::draw2x2Glyph(uint8_t x, uint8_t y, uint8_t encoding)
 ```
   * **C Prototype:**
 ```
 void u8x8_DrawGlyph(u8x8_t *u8x8, uint8_t x, uint8_t y, uint8_t encoding);
+void u8x8_Draw2x2Glyph(u8x8_t *u8x8, uint8_t x, uint8_t y, uint8_t encoding);
 ```
   * **Description:** Draw a single character. 
 The character is placed in column `x` and row `y`.
 A graphics display with 128x64 pixel has 16 colums and 8 rows. For such a display suitable
 values for `x` are 0 to 15. In u8x8 a font may contain up to
 255 characters.
+The `2x2` variant draws double sized glyphs.
   * **Arguments:**
     * `u8x8`: A pointer to the u8x8 structure.
     * `x`, `y`: Column/row position of the character on the display.
@@ -140,10 +143,12 @@ u8x8.drawGlyph(u8x8.getCols()-1, u8x8.getRows()-1, 'B');
   * **C++ Prototype:**
 ```
 void U8X8::drawString(uint8_t x, uint8_t y, const char *s)    
+void U8X8::draw2x2String(uint8_t x, uint8_t y, const char *s)    
 ```
   * **C Prototype:**
 ```
 void u8x8_DrawString(u8x8_t *u8x8, uint8_t x, uint8_t y, const char *s);
+void u8x8_Draw2x2String(u8x8_t *u8x8, uint8_t x, uint8_t y, const char *s);
 ```
   * **Description:** Draw a string. The first character is placed in column `x` and row `y`.
 A graphics display with 128x64 pixel has 16 colums and 8 rows. For such a display suitable
@@ -152,6 +157,7 @@ Use [setFont](u8x8reference#setFont) to assign a font before
 drawing a string on the display.
 To draw a character with a code greater than 127, use the C/C++ escape sequence "\xab" (hex value ab) or
 "\xyz" (octal value xyz). Another option to access glyphs with code values above 127, would be to use [drawUTF8](u8x8reference#drawutf8).
+The `2x2` variant draws double sized glyphs.
   * **Arguments:**
     * `u8x8`: A pointer to the u8x8 structure.
     * `x`, `y`: Column/row position of the first character.
@@ -178,10 +184,12 @@ This is the character map of the font. The hex code can be derived from this cha
   * **C++ Prototype:**
 ```
 void U8X8::drawUTF8(uint8_t x, uint8_t y, const char *s)    
+void U8X8::draw2x2UTF8(uint8_t x, uint8_t y, const char *s)    
 ```
   * **C Prototype:**
 ```
 void u8x8_DrawUTF8(u8x8_t *u8x8, uint8_t x, uint8_t y, const char *s);
+void u8x8_Draw2x2UTF8(u8x8_t *u8x8, uint8_t x, uint8_t y, const char *s);
 ```
   * **Description:** Draw a string which is encoded as UTF-8. There are two
 preconditions for the use of this function: (A) the C/C++ compiler must support
@@ -198,6 +206,7 @@ A graphics display with 128x64 pixel has 16 colums and 8 rows. For such a displa
 values for `x` are 0 to 15. 
 Use [setFont](u8x8reference#setFont) to assign a font before 
 drawing a string on the display.
+The `2x2` variant draws double sized glyphs.
   * **Arguments:**
     * `u8x8`: A pointer to the u8x8 structure.
     * `x`, `y`: Column/row position of the first character.
