@@ -17,6 +17,7 @@
     * [ST7920 128X64](#st7920-128x64)
     * [LS013B7DH03 128X128](#ls013b7dh03-128x128)
     * [UC1701 EA_DOGS102](#uc1701-ea_dogs102)
+    * [UC1701 MINI12864](#uc1701-mini12864)
     * [ST7565 EA_DOGM128](#st7565-ea_dogm128)
     * [ST7565 NHD_C12832](#st7565-nhd_c12832)
     * [T6963 240X128](#t6963-240x128)
@@ -184,6 +185,22 @@
 | u8g2_Setup_uc1701_ea_dogs102_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 104 bytes |
 | u8g2_Setup_uc1701_ea_dogs102_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 208 bytes |
 | u8g2_Setup_uc1701_ea_dogs102_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 832 bytes |
+
+## UC1701 MINI12864
+| Controller "uc1701", Display "mini12864" | Descirption |
+|---|---|
+| u8g2_Setup_uc1701_mini12864_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_uc1701_mini12864_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_uc1701_mini12864_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 1024 bytes |
+| u8g2_Setup_uc1701_mini12864_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_uc1701_mini12864_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_uc1701_mini12864_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 1024 bytes |
+| u8g2_Setup_uc1701_mini12864_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_uc1701_mini12864_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_uc1701_mini12864_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | full framebuffer, size = 1024 bytes |
+| u8g2_Setup_uc1701_mini12864_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_uc1701_mini12864_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_uc1701_mini12864_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 1024 bytes |
 
 ## ST7565 EA_DOGM128
 | Controller "st7565", Display "ea_dogm128" | Descirption |

@@ -13,6 +13,7 @@
     * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
     * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
     * [UC1701 EA_DOGS102](#uc1701-ea_dogs102)
+    * [UC1701 MINI12864](#uc1701-mini12864)
     * [ST7565 EA_DOGM128](#st7565-ea_dogm128)
     * [ST7565 NHD_C12832](#st7565-nhd_c12832)
   * [Links ](#links-)
@@ -149,6 +150,15 @@ The following communication protocolls are supported:
 | U8X8_UC1701_EA_DOGS102_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_UC1701_EA_DOGS102_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_UC1701_EA_DOGS102_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## UC1701 MINI12864
+| Controller "uc1701", Display "mini12864" |
+|---|
+| U8X8_UC1701_MINI12864_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_UC1701_MINI12864_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1701_MINI12864_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_UC1701_MINI12864_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_UC1701_MINI12864_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
 ## ST7565 EA_DOGM128
 | Controller "st7565", Display "ea_dogm128" |
