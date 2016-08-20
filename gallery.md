@@ -1,6 +1,7 @@
 
 [tocstart]: # (toc start)
 
+  * [20 Aug 2016: SH1106 display](#20-aug-2016-sh1106-display)
   * [27 Jul 2016: A2 Micro Panel Thermal Printer](#27-jul-2016-a2-micro-panel-thermal-printer)
   * [16 Jul 2016: T6963 240x128 LCD](#16-jul-2016-t6963-240x128-lcd)
   * [25 Jun 2016: ST7920 128x64 LCD](#25-jun-2016-st7920-128x64-lcd)
@@ -10,6 +11,16 @@
   * [3 Dec 2015: SSD1306 Test board](#3-dec-2015-ssd1306-test-board)
 
 [tocend]: # (toc end)
+
+# 20 Aug 2016: SH1106 display
+
+![img/sh1106_and_due.jpg](img/sh1106_and_due.jpg)
+
+SH1106 display tested with HW SPI and an Arduino Due board.
+
+```
+U8G2_SH1106_128X64_NONAME_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
+```
 
 # 27 Jul 2016: A2 Micro Panel Thermal Printer
 
