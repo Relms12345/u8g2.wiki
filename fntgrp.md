@@ -11,6 +11,8 @@
 
 [Codeman38](fntgrpcodeman38)
 
+[Crox](fntgrpcrox)
+
 [cu12](fntgrpcu12)
 
 [Fontstruct](fntgrpfontstruct)
