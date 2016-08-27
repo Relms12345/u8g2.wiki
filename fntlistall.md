@@ -474,6 +474,38 @@
 
 ![fntpic/u8g2_font_profont15_mn_short.png](fntpic/u8g2_font_profont15_mn_short.png) u8g2_font_profont15_mn  [Profont](fntgrpprofont)
 
+![fntpic/u8g2_font_crox1cb_tf_short.png](fntpic/u8g2_font_crox1cb_tf_short.png) u8g2_font_crox1cb_tf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox1cb_tr_short.png](fntpic/u8g2_font_crox1cb_tr_short.png) u8g2_font_crox1cb_tr  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox1cb_mf_short.png](fntpic/u8g2_font_crox1cb_mf_short.png) u8g2_font_crox1cb_mf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox1cb_mr_short.png](fntpic/u8g2_font_crox1cb_mr_short.png) u8g2_font_crox1cb_mr  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox1c_tf_short.png](fntpic/u8g2_font_crox1c_tf_short.png) u8g2_font_crox1c_tf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox1c_tr_short.png](fntpic/u8g2_font_crox1c_tr_short.png) u8g2_font_crox1c_tr  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox1c_mf_short.png](fntpic/u8g2_font_crox1c_mf_short.png) u8g2_font_crox1c_mf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox1c_mr_short.png](fntpic/u8g2_font_crox1c_mr_short.png) u8g2_font_crox1c_mr  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox1hb_tf_short.png](fntpic/u8g2_font_crox1hb_tf_short.png) u8g2_font_crox1hb_tf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox1hb_tr_short.png](fntpic/u8g2_font_crox1hb_tr_short.png) u8g2_font_crox1hb_tr  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox1h_tf_short.png](fntpic/u8g2_font_crox1h_tf_short.png) u8g2_font_crox1h_tf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox1h_tr_short.png](fntpic/u8g2_font_crox1h_tr_short.png) u8g2_font_crox1h_tr  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox1tb_tf_short.png](fntpic/u8g2_font_crox1tb_tf_short.png) u8g2_font_crox1tb_tf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox1tb_tr_short.png](fntpic/u8g2_font_crox1tb_tr_short.png) u8g2_font_crox1tb_tr  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox1t_tf_short.png](fntpic/u8g2_font_crox1t_tf_short.png) u8g2_font_crox1t_tf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox1t_tr_short.png](fntpic/u8g2_font_crox1t_tr_short.png) u8g2_font_crox1t_tr  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
 ![fntpic/u8g2_font_courB10_tf_short.png](fntpic/u8g2_font_courB10_tf_short.png) u8g2_font_courB10_tf  [Adobe X11](fntgrpadobex11)
 
 ![fntpic/u8g2_font_courB10_tr_short.png](fntpic/u8g2_font_courB10_tr_short.png) u8g2_font_courB10_tr  [Adobe X11](fntgrpadobex11)
@@ -550,6 +582,38 @@
 ![fntpic/u8g2_font_9x18B_mf_short.png](fntpic/u8g2_font_9x18B_mf_short.png) u8g2_font_9x18B_mf  [X11](fntgrpx11)
 
 ![fntpic/u8g2_font_9x18B_mr_short.png](fntpic/u8g2_font_9x18B_mr_short.png) u8g2_font_9x18B_mr  [X11](fntgrpx11)
+
+![fntpic/u8g2_font_crox2cb_tf_short.png](fntpic/u8g2_font_crox2cb_tf_short.png) u8g2_font_crox2cb_tf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox2cb_tr_short.png](fntpic/u8g2_font_crox2cb_tr_short.png) u8g2_font_crox2cb_tr  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox2cb_mf_short.png](fntpic/u8g2_font_crox2cb_mf_short.png) u8g2_font_crox2cb_mf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox2cb_mr_short.png](fntpic/u8g2_font_crox2cb_mr_short.png) u8g2_font_crox2cb_mr  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox2c_tf_short.png](fntpic/u8g2_font_crox2c_tf_short.png) u8g2_font_crox2c_tf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox2c_tr_short.png](fntpic/u8g2_font_crox2c_tr_short.png) u8g2_font_crox2c_tr  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox2c_mf_short.png](fntpic/u8g2_font_crox2c_mf_short.png) u8g2_font_crox2c_mf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox2c_mr_short.png](fntpic/u8g2_font_crox2c_mr_short.png) u8g2_font_crox2c_mr  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox2hb_tf_short.png](fntpic/u8g2_font_crox2hb_tf_short.png) u8g2_font_crox2hb_tf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox2hb_tr_short.png](fntpic/u8g2_font_crox2hb_tr_short.png) u8g2_font_crox2hb_tr  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox2h_tf_short.png](fntpic/u8g2_font_crox2h_tf_short.png) u8g2_font_crox2h_tf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox2h_tr_short.png](fntpic/u8g2_font_crox2h_tr_short.png) u8g2_font_crox2h_tr  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox2tb_tf_short.png](fntpic/u8g2_font_crox2tb_tf_short.png) u8g2_font_crox2tb_tf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox2tb_tr_short.png](fntpic/u8g2_font_crox2tb_tr_short.png) u8g2_font_crox2tb_tr  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox2t_tf_short.png](fntpic/u8g2_font_crox2t_tf_short.png) u8g2_font_crox2t_tf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox2t_tr_short.png](fntpic/u8g2_font_crox2t_tr_short.png) u8g2_font_crox2t_tr  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
 
 ![fntpic/u8g2_font_unifont_t_latin_short.png](fntpic/u8g2_font_unifont_t_latin_short.png) u8g2_font_unifont_t_latin  [Unifont](fntgrpunifont)
 
@@ -679,6 +743,30 @@
 ![fntpic/u8g2_font_profont17_mr_short.png](fntpic/u8g2_font_profont17_mr_short.png) u8g2_font_profont17_mr  [Profont](fntgrpprofont)
 
 ![fntpic/u8g2_font_profont17_mn_short.png](fntpic/u8g2_font_profont17_mn_short.png) u8g2_font_profont17_mn  [Profont](fntgrpprofont)
+
+![fntpic/u8g2_font_crox1cb_tn_short.png](fntpic/u8g2_font_crox1cb_tn_short.png) u8g2_font_crox1cb_tn  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox1cb_mn_short.png](fntpic/u8g2_font_crox1cb_mn_short.png) u8g2_font_crox1cb_mn  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox1c_tn_short.png](fntpic/u8g2_font_crox1c_tn_short.png) u8g2_font_crox1c_tn  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox1c_mn_short.png](fntpic/u8g2_font_crox1c_mn_short.png) u8g2_font_crox1c_mn  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox1hb_tn_short.png](fntpic/u8g2_font_crox1hb_tn_short.png) u8g2_font_crox1hb_tn  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox1h_tn_short.png](fntpic/u8g2_font_crox1h_tn_short.png) u8g2_font_crox1h_tn  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox1tb_tn_short.png](fntpic/u8g2_font_crox1tb_tn_short.png) u8g2_font_crox1tb_tn  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox1t_tn_short.png](fntpic/u8g2_font_crox1t_tn_short.png) u8g2_font_crox1t_tn  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox3tb_tf_short.png](fntpic/u8g2_font_crox3tb_tf_short.png) u8g2_font_crox3tb_tf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox3tb_tr_short.png](fntpic/u8g2_font_crox3tb_tr_short.png) u8g2_font_crox3tb_tr  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox3t_tf_short.png](fntpic/u8g2_font_crox3t_tf_short.png) u8g2_font_crox3t_tf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox3t_tr_short.png](fntpic/u8g2_font_crox3t_tr_short.png) u8g2_font_crox3t_tr  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
 
 ![fntpic/u8g2_font_cu12_tf_short.png](fntpic/u8g2_font_cu12_tf_short.png) u8g2_font_cu12_tf  [cu12](fntgrpcu12)
 
@@ -813,6 +901,30 @@
 
 ![fntpic/u8g2_font_9x15B_mn_short.png](fntpic/u8g2_font_9x15B_mn_short.png) u8g2_font_9x15B_mn  [X11](fntgrpx11)
 
+![fntpic/u8g2_font_crox3cb_tf_short.png](fntpic/u8g2_font_crox3cb_tf_short.png) u8g2_font_crox3cb_tf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox3cb_tr_short.png](fntpic/u8g2_font_crox3cb_tr_short.png) u8g2_font_crox3cb_tr  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox3cb_mf_short.png](fntpic/u8g2_font_crox3cb_mf_short.png) u8g2_font_crox3cb_mf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox3cb_mr_short.png](fntpic/u8g2_font_crox3cb_mr_short.png) u8g2_font_crox3cb_mr  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox3c_tf_short.png](fntpic/u8g2_font_crox3c_tf_short.png) u8g2_font_crox3c_tf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox3c_tr_short.png](fntpic/u8g2_font_crox3c_tr_short.png) u8g2_font_crox3c_tr  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox3c_mf_short.png](fntpic/u8g2_font_crox3c_mf_short.png) u8g2_font_crox3c_mf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox3c_mr_short.png](fntpic/u8g2_font_crox3c_mr_short.png) u8g2_font_crox3c_mr  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox3hb_tf_short.png](fntpic/u8g2_font_crox3hb_tf_short.png) u8g2_font_crox3hb_tf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox3hb_tr_short.png](fntpic/u8g2_font_crox3hb_tr_short.png) u8g2_font_crox3hb_tr  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox3h_tf_short.png](fntpic/u8g2_font_crox3h_tf_short.png) u8g2_font_crox3h_tf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox3h_tr_short.png](fntpic/u8g2_font_crox3h_tr_short.png) u8g2_font_crox3h_tr  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
 ![fntpic/u8g2_font_helvB12_tf_short.png](fntpic/u8g2_font_helvB12_tf_short.png) u8g2_font_helvB12_tf  [Adobe X11](fntgrpadobex11)
 
 ![fntpic/u8g2_font_helvB12_tr_short.png](fntpic/u8g2_font_helvB12_tr_short.png) u8g2_font_helvB12_tr  [Adobe X11](fntgrpadobex11)
@@ -854,6 +966,30 @@
 
 ![fntpic/u8g2_font_10x20_t_arabic_short.png](fntpic/u8g2_font_10x20_t_arabic_short.png) u8g2_font_10x20_t_arabic  [X11](fntgrpx11)
 
+![fntpic/u8g2_font_crox2cb_tn_short.png](fntpic/u8g2_font_crox2cb_tn_short.png) u8g2_font_crox2cb_tn  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox2cb_mn_short.png](fntpic/u8g2_font_crox2cb_mn_short.png) u8g2_font_crox2cb_mn  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox2c_tn_short.png](fntpic/u8g2_font_crox2c_tn_short.png) u8g2_font_crox2c_tn  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox2c_mn_short.png](fntpic/u8g2_font_crox2c_mn_short.png) u8g2_font_crox2c_mn  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox2hb_tn_short.png](fntpic/u8g2_font_crox2hb_tn_short.png) u8g2_font_crox2hb_tn  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox2h_tn_short.png](fntpic/u8g2_font_crox2h_tn_short.png) u8g2_font_crox2h_tn  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox2tb_tn_short.png](fntpic/u8g2_font_crox2tb_tn_short.png) u8g2_font_crox2tb_tn  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox2t_tn_short.png](fntpic/u8g2_font_crox2t_tn_short.png) u8g2_font_crox2t_tn  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox4tb_tf_short.png](fntpic/u8g2_font_crox4tb_tf_short.png) u8g2_font_crox4tb_tf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox4tb_tr_short.png](fntpic/u8g2_font_crox4tb_tr_short.png) u8g2_font_crox4tb_tr  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox4t_tf_short.png](fntpic/u8g2_font_crox4t_tf_short.png) u8g2_font_crox4t_tf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox4t_tr_short.png](fntpic/u8g2_font_crox4t_tr_short.png) u8g2_font_crox4t_tr  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
 ![fntpic/u8g2_font_gb24st_t_1_short.png](fntpic/u8g2_font_gb24st_t_1_short.png) u8g2_font_gb24st_t_1  [Academia Sinica](fntgrpacademiasinica)
 
 ![fntpic/u8g2_font_gb24st_t_2_short.png](fntpic/u8g2_font_gb24st_t_2_short.png) u8g2_font_gb24st_t_2  [Academia Sinica](fntgrpacademiasinica)
@@ -894,6 +1030,14 @@
 ![fntpic/u8g2_font_profont22_mr_short.png](fntpic/u8g2_font_profont22_mr_short.png) u8g2_font_profont22_mr  [Profont](fntgrpprofont)
 
 ![fntpic/u8g2_font_profont22_mn_short.png](fntpic/u8g2_font_profont22_mn_short.png) u8g2_font_profont22_mn  [Profont](fntgrpprofont)
+
+![fntpic/u8g2_font_crox4hb_tf_short.png](fntpic/u8g2_font_crox4hb_tf_short.png) u8g2_font_crox4hb_tf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox4hb_tr_short.png](fntpic/u8g2_font_crox4hb_tr_short.png) u8g2_font_crox4hb_tr  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox4h_tf_short.png](fntpic/u8g2_font_crox4h_tf_short.png) u8g2_font_crox4h_tf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox4h_tr_short.png](fntpic/u8g2_font_crox4h_tr_short.png) u8g2_font_crox4h_tr  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
 
 ![fntpic/u8g2_font_courR18_tf_short.png](fntpic/u8g2_font_courR18_tf_short.png) u8g2_font_courR18_tf  [Adobe X11](fntgrpadobex11)
 
@@ -940,6 +1084,10 @@
 
 ## 15 Pixel Height
 
+![fntpic/u8g2_font_crox3tb_tn_short.png](fntpic/u8g2_font_crox3tb_tn_short.png) u8g2_font_crox3tb_tn  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox3t_tn_short.png](fntpic/u8g2_font_crox3t_tn_short.png) u8g2_font_crox3t_tn  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
 ![fntpic/u8g2_font_courB18_tf_short.png](fntpic/u8g2_font_courB18_tf_short.png) u8g2_font_courB18_tf  [Adobe X11](fntgrpadobex11)
 
 ![fntpic/u8g2_font_courB18_tr_short.png](fntpic/u8g2_font_courB18_tr_short.png) u8g2_font_courB18_tr  [Adobe X11](fntgrpadobex11)
@@ -952,6 +1100,30 @@
 ![fntpic/u8g2_font_10x20_tn_short.png](fntpic/u8g2_font_10x20_tn_short.png) u8g2_font_10x20_tn  [X11](fntgrpx11)
 
 ![fntpic/u8g2_font_10x20_mn_short.png](fntpic/u8g2_font_10x20_mn_short.png) u8g2_font_10x20_mn  [X11](fntgrpx11)
+
+![fntpic/u8g2_font_crox3cb_tn_short.png](fntpic/u8g2_font_crox3cb_tn_short.png) u8g2_font_crox3cb_tn  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox3cb_mn_short.png](fntpic/u8g2_font_crox3cb_mn_short.png) u8g2_font_crox3cb_mn  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox3c_tn_short.png](fntpic/u8g2_font_crox3c_tn_short.png) u8g2_font_crox3c_tn  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox3c_mn_short.png](fntpic/u8g2_font_crox3c_mn_short.png) u8g2_font_crox3c_mn  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox3hb_tn_short.png](fntpic/u8g2_font_crox3hb_tn_short.png) u8g2_font_crox3hb_tn  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox3h_tn_short.png](fntpic/u8g2_font_crox3h_tn_short.png) u8g2_font_crox3h_tn  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox4tb_tn_short.png](fntpic/u8g2_font_crox4tb_tn_short.png) u8g2_font_crox4tb_tn  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox4t_tn_short.png](fntpic/u8g2_font_crox4t_tn_short.png) u8g2_font_crox4t_tn  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox5tb_tf_short.png](fntpic/u8g2_font_crox5tb_tf_short.png) u8g2_font_crox5tb_tf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox5tb_tr_short.png](fntpic/u8g2_font_crox5tb_tr_short.png) u8g2_font_crox5tb_tr  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox5t_tf_short.png](fntpic/u8g2_font_crox5t_tf_short.png) u8g2_font_crox5t_tf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox5t_tr_short.png](fntpic/u8g2_font_crox5t_tr_short.png) u8g2_font_crox5t_tr  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
 
 ![fntpic/u8g2_font_inr16_mf_short.png](fntpic/u8g2_font_inr16_mf_short.png) u8g2_font_inr16_mf  [Inconsolata](fntgrpinconsolata)
 
@@ -973,6 +1145,14 @@
 
 
 ## 17 Pixel Height
+
+![fntpic/u8g2_font_crox5hb_tf_short.png](fntpic/u8g2_font_crox5hb_tf_short.png) u8g2_font_crox5hb_tf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox5hb_tr_short.png](fntpic/u8g2_font_crox5hb_tr_short.png) u8g2_font_crox5hb_tr  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox5h_tf_short.png](fntpic/u8g2_font_crox5h_tf_short.png) u8g2_font_crox5h_tf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox5h_tr_short.png](fntpic/u8g2_font_crox5h_tr_short.png) u8g2_font_crox5h_tr  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
 
 ![fntpic/u8g2_font_timB18_tf_short.png](fntpic/u8g2_font_timB18_tf_short.png) u8g2_font_timB18_tf  [Adobe X11](fntgrpadobex11)
 
@@ -1046,6 +1226,10 @@
 
 ![fntpic/u8g2_font_profont29_mn_short.png](fntpic/u8g2_font_profont29_mn_short.png) u8g2_font_profont29_mn  [Profont](fntgrpprofont)
 
+![fntpic/u8g2_font_crox4hb_tn_short.png](fntpic/u8g2_font_crox4hb_tn_short.png) u8g2_font_crox4hb_tn  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox4h_tn_short.png](fntpic/u8g2_font_crox4h_tn_short.png) u8g2_font_crox4h_tn  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
 ![fntpic/u8g2_font_courR24_tf_short.png](fntpic/u8g2_font_courR24_tf_short.png) u8g2_font_courR24_tf  [Adobe X11](fntgrpadobex11)
 
 ![fntpic/u8g2_font_courR24_tr_short.png](fntpic/u8g2_font_courR24_tr_short.png) u8g2_font_courR24_tr  [Adobe X11](fntgrpadobex11)
@@ -1106,6 +1290,10 @@
 
 ## 21 Pixel Height
 
+![fntpic/u8g2_font_crox5tb_tn_short.png](fntpic/u8g2_font_crox5tb_tn_short.png) u8g2_font_crox5tb_tn  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox5t_tn_short.png](fntpic/u8g2_font_crox5t_tn_short.png) u8g2_font_crox5t_tn  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
 ![fntpic/u8g2_font_osr21_tf_short.png](fntpic/u8g2_font_osr21_tf_short.png) u8g2_font_osr21_tf  [Old Standard](fntgrpoldstandard)
 
 ![fntpic/u8g2_font_osr21_tr_short.png](fntpic/u8g2_font_osr21_tr_short.png) u8g2_font_osr21_tr  [Old Standard](fntgrpoldstandard)
@@ -1141,6 +1329,10 @@
 
 
 ## 23 Pixel Height
+
+![fntpic/u8g2_font_crox5hb_tn_short.png](fntpic/u8g2_font_crox5hb_tn_short.png) u8g2_font_crox5hb_tn  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_crox5h_tn_short.png](fntpic/u8g2_font_crox5h_tn_short.png) u8g2_font_crox5h_tn  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
 
 ![fntpic/u8g2_font_timB24_tf_short.png](fntpic/u8g2_font_timB24_tf_short.png) u8g2_font_timB24_tf  [Adobe X11](fntgrpadobex11)
 
