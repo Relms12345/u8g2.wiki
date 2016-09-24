@@ -13,7 +13,7 @@
 [tocend]: # (toc end)
 
 
-# 24 Sep 2016: RA8835 240x128 display
+# 24 Sep 2016: RA8835 240x128 NHD Display
 
 ![img/ra8835.jpg](img/ra8835.jpg)
 
