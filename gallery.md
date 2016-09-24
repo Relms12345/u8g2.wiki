@@ -12,6 +12,18 @@
 
 [tocend]: # (toc end)
 
+
+# 24 Sep 2016: RA8835 240x128 display
+
+![img/ra8835.jpg](img/ra8835.jpg)
+
+I recently ordered this NHD display from [Luna Displays](http://www.luna-displays.de/Graphic/240x128-Pixels/LCD-Graphic-Display-240-x-128-Pixels-93-0-x-65-0-mm-display.html)
+
+```
+U8G2_RA8835_NHD_240X128_1_6800 u8g2(U8G2_R0, 8, 9, 10, 11, 4, 5, 6, 7,  /*enable=*/ 17, /*cs=*/ 14, /*dc=*/ 15, /*reset=*/ 16); // A0 is dc pin, /WR = RW = GND, enable is /RD = E
+```
+
+
 # 20 Aug 2016: SH1106 display
 
 ![img/sh1106_and_due.jpg](img/sh1106_and_due.jpg)
