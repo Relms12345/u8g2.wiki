@@ -113,6 +113,22 @@
 | u8g2_Setup_ssd1306_i2c_128x32_univision_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 256 bytes |
 | u8g2_Setup_ssd1306_i2c_128x32_univision_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 512 bytes |
 
+## SSD1325 NHD_128X64
+| Controller "ssd1325", Display "nhd_128x64" | Descirption |
+|---|---|
+| u8g2_Setup_ssd1325_nhd_128x64_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1325_nhd_128x64_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1325_nhd_128x64_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 1024 bytes |
+| u8g2_Setup_ssd1325_nhd_128x64_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1325_nhd_128x64_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1325_nhd_128x64_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 1024 bytes |
+| u8g2_Setup_ssd1325_nhd_128x64_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1325_nhd_128x64_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1325_nhd_128x64_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | full framebuffer, size = 1024 bytes |
+| u8g2_Setup_ssd1325_nhd_128x64_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1325_nhd_128x64_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1325_nhd_128x64_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 1024 bytes |
+
 ## LD7032 60X32
 | Controller "ld7032", Display "60x32" | Descirption |
 |---|---|
@@ -256,21 +272,21 @@
 | u8g2_Setup_t6963_128x64_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 256 bytes |
 | u8g2_Setup_t6963_128x64_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 1024 bytes |
 
-## SSD1322 256X64
-| Controller "ssd1322", Display "256x64" | Descirption |
+## SSD1322 NHD_256X64
+| Controller "ssd1322", Display "nhd_256x64" | Descirption |
 |---|---|
-| u8g2_Setup_ssd1322_256x64_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 256 bytes |
-| u8g2_Setup_ssd1322_256x64_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 512 bytes |
-| u8g2_Setup_ssd1322_256x64_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 2048 bytes |
-| u8g2_Setup_ssd1322_256x64_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 256 bytes |
-| u8g2_Setup_ssd1322_256x64_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 512 bytes |
-| u8g2_Setup_ssd1322_256x64_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 2048 bytes |
-| u8g2_Setup_ssd1322_256x64_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 256 bytes |
-| u8g2_Setup_ssd1322_256x64_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 512 bytes |
-| u8g2_Setup_ssd1322_256x64_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | full framebuffer, size = 2048 bytes |
-| u8g2_Setup_ssd1322_256x64_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 256 bytes |
-| u8g2_Setup_ssd1322_256x64_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 512 bytes |
-| u8g2_Setup_ssd1322_256x64_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 2048 bytes |
+| u8g2_Setup_ssd1322_nhd_256x64_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1322_nhd_256x64_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 512 bytes |
+| u8g2_Setup_ssd1322_nhd_256x64_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 2048 bytes |
+| u8g2_Setup_ssd1322_nhd_256x64_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1322_nhd_256x64_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 512 bytes |
+| u8g2_Setup_ssd1322_nhd_256x64_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 2048 bytes |
+| u8g2_Setup_ssd1322_nhd_256x64_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1322_nhd_256x64_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 512 bytes |
+| u8g2_Setup_ssd1322_nhd_256x64_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | full framebuffer, size = 2048 bytes |
+| u8g2_Setup_ssd1322_nhd_256x64_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1322_nhd_256x64_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 512 bytes |
+| u8g2_Setup_ssd1322_nhd_256x64_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 2048 bytes |
 
 ## SED1330 240X128
 | Controller "sed1330", Display "240x128" | Descirption |
