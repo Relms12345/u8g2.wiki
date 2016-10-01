@@ -37,4 +37,6 @@
 
 [X11](fntgrpx11)
 
+[Japanese efont](fntgrpefont)
+
 [Academia Sinica](fntgrpacademiasinica)
