@@ -159,9 +159,9 @@
 ## ST7920 192X32
 | Controller "st7920", Display "192x32" | Descirption |
 |---|---|
-| u8g2_Setup_st7920_p_192x32_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 192 bytes |
-| u8g2_Setup_st7920_p_192x32_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 384 bytes |
-| u8g2_Setup_st7920_p_192x32_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | full framebuffer, size = 768 bytes |
+| u8g2_Setup_st7920_192x32_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 192 bytes |
+| u8g2_Setup_st7920_192x32_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 384 bytes |
+| u8g2_Setup_st7920_192x32_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | full framebuffer, size = 768 bytes |
 
 ## ST7920 192X32
 | Controller "st7920", Display "192x32" | Descirption |
