@@ -9,10 +9,13 @@
     * [SH1106 128X64_NONAME](#sh1106-128x64_noname)
     * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
     * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
+    * [SSD1325 NHD_128X64](#ssd1325-nhd_128x64)
     * [LD7032 60X32](#ld7032-60x32)
     * [LD7032 60X32](#ld7032-60x32)
     * [ST7920 192X32](#st7920-192x32)
     * [ST7920 192X32](#st7920-192x32)
+    * [ST7920 192X32](#st7920-192x32)
+    * [ST7920 128X64](#st7920-128x64)
     * [ST7920 128X64](#st7920-128x64)
     * [ST7920 128X64](#st7920-128x64)
     * [LS013B7DH03 128X128](#ls013b7dh03-128x128)
@@ -23,7 +26,7 @@
     * [T6963 240X128](#t6963-240x128)
     * [T6963 256X64](#t6963-256x64)
     * [T6963 128X64](#t6963-128x64)
-    * [SSD1322 256X64](#ssd1322-256x64)
+    * [SSD1322 NHD_256X64](#ssd1322-nhd_256x64)
     * [SED1330 240X128](#sed1330-240x128)
     * [RA8835 NHD_240X128](#ra8835-nhd_240x128)
     * [A2PRINTER 384X240](#a2printer-384x240)
@@ -156,6 +159,13 @@
 ## ST7920 192X32
 | Controller "st7920", Display "192x32" | Descirption |
 |---|---|
+| u8g2_Setup_st7920_p_192x32_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 192 bytes |
+| u8g2_Setup_st7920_p_192x32_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 384 bytes |
+| u8g2_Setup_st7920_p_192x32_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | full framebuffer, size = 768 bytes |
+
+## ST7920 192X32
+| Controller "st7920", Display "192x32" | Descirption |
+|---|---|
 | u8g2_Setup_st7920_s_192x32_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 192 bytes |
 | u8g2_Setup_st7920_s_192x32_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 384 bytes |
 | u8g2_Setup_st7920_s_192x32_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 768 bytes |
@@ -169,6 +179,13 @@
 | u8g2_Setup_st7920_p_128x64_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 128 bytes |
 | u8g2_Setup_st7920_p_128x64_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 256 bytes |
 | u8g2_Setup_st7920_p_128x64_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 1024 bytes |
+
+## ST7920 128X64
+| Controller "st7920", Display "128x64" | Descirption |
+|---|---|
+| u8g2_Setup_st7920_128x64_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_st7920_128x64_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_st7920_128x64_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | full framebuffer, size = 1024 bytes |
 
 ## ST7920 128X64
 | Controller "st7920", Display "128x64" | Descirption |

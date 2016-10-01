@@ -9,10 +9,12 @@
     * [SH1106 128X64_NONAME](#sh1106-128x64_noname)
     * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
     * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
+    * [SSD1325 NHD_128X64](#ssd1325-nhd_128x64)
     * [UC1701 EA_DOGS102](#uc1701-ea_dogs102)
     * [UC1701 MINI12864](#uc1701-mini12864)
     * [ST7565 EA_DOGM128](#st7565-ea_dogm128)
     * [ST7565 NHD_C12832](#st7565-nhd_c12832)
+    * [SSD1322 NHD_256X64](#ssd1322-nhd_256x64)
   * [Links](#links)
 
 [tocend]: # (toc end)
