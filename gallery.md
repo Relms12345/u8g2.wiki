@@ -1,6 +1,8 @@
 
 [tocstart]: # (toc start)
 
+  * [2 Oct 2016: SSD1322 256x64 NHD Display](#2-oct-2016-ssd1322-256x64-nhd-display)
+  * [2 Oct 2016: SSD1325 128x64 NHD Display](#2-oct-2016-ssd1325-128x64-nhd-display)
   * [24 Sep 2016: RA8835 240x128 NHD Display](#24-sep-2016-ra8835-240x128-nhd-display)
   * [20 Aug 2016: SH1106 display](#20-aug-2016-sh1106-display)
   * [27 Jul 2016: A2 Micro Panel Thermal Printer](#27-jul-2016-a2-micro-panel-thermal-printer)
@@ -12,7 +14,6 @@
   * [3 Dec 2015: SSD1306 Test board](#3-dec-2015-ssd1306-test-board)
 
 [tocend]: # (toc end)
-
 
 # 2 Oct 2016: SSD1322 256x64 NHD Display
 
