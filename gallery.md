@@ -13,9 +13,36 @@
 
 [tocend]: # (toc end)
 
+
+# 2 Oct 2016: SSD1322 256x64 NHD Display
+
+![img/ssd1322_uno_test_board.jpg](img/ssd1322_uno_test_board.jpg)
+
+There was never a test board for the SSD1322 controller, but now I found some
+time to create a proper test board. Display is a 256x64 blue OLED from NHD.
+Please turn on 16 bit mode for u8g2 by uncommenting U8G2_16BIT in u8g2.h. 
+Because of the width of this display, 8 bit mode will not be sufficient.
+
+```
+U8G2_SSD1322_NHD_256X64_1_4W_SW_SPI u8g2(U8G2_R0, /* clock=*/ 13, /* data=*/ 11, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);	
+```
+
+# 2 Oct 2016: SSD1325 128x64 NHD Display
+
+![img/ssd1325_uno_test_board.jpg](img/ssd1325_uno_test_board.jpg)
+
+SSD1325 support has been ported to u8g2. This picture shows the existing old test board 
+for U8glib.
+
+```
+U8G2_SSD1325_NHD_128X64_1_4W_SW_SPI u8g2(U8G2_R0, /* clock=*/ 13, /* data=*/ 11, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
+```
+
+
+
 # 24 Sep 2016: RA8835 240x128 NHD Display
 
-![img/ra8835.jpg](img/ra8835.jpg)
+![img/ra8835_uno_test_board.jpg](img/ra8835_uno_test_board.jpg)
 
 I recently ordered this NHD display from [Luna Displays](http://www.luna-displays.de/Graphic/240x128-Pixels/LCD-Graphic-Display-240-x-128-Pixels-93-0-x-65-0-mm-display.html).
 The actual contrast is much better than on the picture. Some small flicker
