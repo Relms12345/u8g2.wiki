@@ -1,4 +1,4 @@
-This list includes some boards which had been tested. Many other boards may also work.
+U8g2 is much more portable than U8glib. It is expected, that U8g2 will work with almost all current and upcoming boards. The following table is my personal experience with boards tested by this project. Many other boards may also work.
 
 | Board | 4W SW SPI | SPI.h/4W HW SPI | 3W SW SPI | 3W HW SPI | SW I2C | Wire.h/HW I2C | 6800 | 8080 |
 |---|---|---|---|---|---|---|---|---|
