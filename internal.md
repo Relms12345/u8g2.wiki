@@ -161,7 +161,7 @@ A library, which has been installed via local zip file, is located in the
 
 # Images
  * LED light, white background
- * ISO 200, Cloud, 1/60 (A)
+ * ISO 200, Cloud, 1/60 (A), +3/10 EV, S-Prog
 
 # Defines
 
