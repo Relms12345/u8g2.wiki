@@ -19,8 +19,10 @@
 
 ![img/ssd1322_uno_test_board.jpg](img/ssd1322_uno_test_board.jpg)
 
-There was never a test board for the SSD1322 controller, but now I found some
-time to create a proper test board. Display is a 256x64 blue OLED from NHD.
+There was never a test board for the SSD1322 controller and u8glib v1.
+Finally, I found some
+time to create a proper test board for u8g2.  
+Display is a 256x64 blue OLED from NHD.
 Please turn on 16 bit mode for u8g2 by uncommenting U8G2_16BIT in u8g2.h. 
 Because of the width of this display, 8 bit mode will not be sufficient.
 
