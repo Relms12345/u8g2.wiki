@@ -216,3 +216,7 @@ otf2bdf -r 72 -p 8 <ttf-file> -o <bdf-file>
 ```
 otf2bdf -r 72 -p 16 <ttf-file> -o <bdf-file>
 ```
+# External Lib Refs
+ * http://platformio.org/lib/show/942/U8g2/
+ * http://www.arduinolibraries.info/libraries/u8g2
+
