@@ -20,7 +20,7 @@
 
 ![img/u8g2_uc1610.jpg](img/u8g2_uc1610.jpg)
 
-This is my old DOGXL160 test environment. I almost rewrote the
+This is my old DOGXL160 test environment. I rewrote the
 old u8glib code to support U8x8 and flip modes. 
 Graylevels are not supported (U8g2 only knows black and white).
 
