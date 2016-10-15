@@ -1,6 +1,7 @@
 
 [tocstart]: # (toc start)
 
+  * [15 Oct 2016: UC1610 160x104 DOGXL160](#15-oct-2016-uc1610-160x104-dogxl160)
   * [2 Oct 2016: SSD1322 256x64 NHD Display](#2-oct-2016-ssd1322-256x64-nhd-display)
   * [2 Oct 2016: SSD1325 128x64 NHD Display](#2-oct-2016-ssd1325-128x64-nhd-display)
   * [24 Sep 2016: RA8835 240x128 NHD Display](#24-sep-2016-ra8835-240x128-nhd-display)
@@ -14,6 +15,20 @@
   * [3 Dec 2015: SSD1306 Test board](#3-dec-2015-ssd1306-test-board)
 
 [tocend]: # (toc end)
+
+# 15 Oct 2016: UC1610 160x104 DOGXL160
+
+![img/u8g2_uc1610.jpg](img/u8g2_uc1610.jpg)
+
+This is my old DOGXL160 test environment. I almost rewrote the
+old u8glib code to support U8x8 and flip modes. 
+Graylevels are not supported (U8g2 only knows black and white).
+
+```
+U8G2_UC1610_EA_DOGXL160_1_4W_SW_SPI u8g2(U8G2_R0, /* clock=*/ 13, /* data=*/ 11, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/  U8X8_PIN_NONE);
+
+```
+
 
 # 2 Oct 2016: SSD1322 256x64 NHD Display
 

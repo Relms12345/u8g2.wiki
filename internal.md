@@ -18,6 +18,7 @@
     * [Identify Environment](#identify-environment)
   * [Upload to Arduino Due on Linux](#upload-to-arduino-due-on-linux)
   * [TTF to BDF](#ttf-to-bdf)
+  * [External Lib Refs](#external-lib-refs)
 
 [tocend]: # (toc end)
 

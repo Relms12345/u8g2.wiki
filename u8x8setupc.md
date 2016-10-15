@@ -12,6 +12,7 @@
     * [SSD1325 NHD_128X64](#ssd1325-nhd_128x64)
     * [UC1701 EA_DOGS102](#uc1701-ea_dogs102)
     * [UC1701 MINI12864](#uc1701-mini12864)
+    * [UC1610 EA_DOGXL160](#uc1610-ea_dogxl160)
     * [ST7565 EA_DOGM128](#st7565-ea_dogm128)
     * [ST7565 NHD_C12832](#st7565-nhd_c12832)
     * [SSD1322 NHD_256X64](#ssd1322-nhd_256x64)
@@ -88,6 +89,12 @@
 | u8x8_Setup(u8x8_d_uc1701_mini12864, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
 | u8x8_Setup(u8x8_d_uc1701_mini12864, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8_d_uc1701_mini12864, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
+## UC1610 EA_DOGXL160
+| Controller "uc1610", Display "ea_dogxl160" |
+|---|
+| u8x8_Setup(u8x8_d_uc1610_ea_dogxl160, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_uc1610_ea_dogxl160, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
 
 ## ST7565 EA_DOGM128
 | Controller "st7565", Display "ea_dogm128" |

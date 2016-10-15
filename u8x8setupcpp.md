@@ -15,6 +15,7 @@
     * [SSD1325 NHD_128X64](#ssd1325-nhd_128x64)
     * [UC1701 EA_DOGS102](#uc1701-ea_dogs102)
     * [UC1701 MINI12864](#uc1701-mini12864)
+    * [UC1610 EA_DOGXL160](#uc1610-ea_dogxl160)
     * [ST7565 EA_DOGM128](#st7565-ea_dogm128)
     * [ST7565 NHD_C12832](#st7565-nhd_c12832)
     * [SSD1322 NHD_256X64](#ssd1322-nhd_256x64)
@@ -170,6 +171,13 @@ The following communication protocolls are supported:
 | U8X8_UC1701_MINI12864_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_UC1701_MINI12864_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_UC1701_MINI12864_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## UC1610 EA_DOGXL160
+| Controller "uc1610", Display "ea_dogxl160" |
+|---|
+| U8X8_UC1610_EA_DOGXL160_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_UC1610_EA_DOGXL160_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1610_EA_DOGXL160_3W_SW_SPI(clock, data, cs [, reset]) |
 
 ## ST7565 EA_DOGM128
 | Controller "st7565", Display "ea_dogm128" |
