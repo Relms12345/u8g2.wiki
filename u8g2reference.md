@@ -83,7 +83,20 @@ void loop(void) {
 
 ```
 
-All available constructors are listed in the [setup guide](u8g2setupcpp).
+The first argument of the constructor assignes the basic layout for the display:
+
+| Layout | Description  |
+|---|---|
+| `U8G2_R0` | No rotation, landscape |
+| `U8G2_R1` | 90 degree clockwise rotation |
+| `U8G2_R2` | 180 degree clockwise rotation |
+| `U8G2_R3` | 270 degree clockwise rotation |
+| `U8G2_MIRROR` | No rotation, landscape, display content is mirrored (v2.6.x) |
+
+All other arguments descibe the wiring of the display.
+
+
+Available constructors are listed in the [setup guide](u8g2setupcpp).
 
 
 # Reference
