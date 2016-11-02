@@ -25,6 +25,7 @@
     * [ST7565 EA_DOGM128](#st7565-ea_dogm128)
     * [ST7565 NHD_C12832](#st7565-nhd_c12832)
     * [T6963 240X128](#t6963-240x128)
+    * [T6963 240X64](#t6963-240x64)
     * [T6963 256X64](#t6963-256x64)
     * [T6963 128X64](#t6963-128x64)
     * [SSD1322 NHD_256X64](#ssd1322-nhd_256x64)
@@ -286,12 +287,19 @@
 | u8g2_Setup_t6963_240x128_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 480 bytes |
 | u8g2_Setup_t6963_240x128_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 3840 bytes |
 
+## T6963 240X64
+| Controller "t6963", Display "240x64" | Descirption |
+|---|---|
+| u8g2_Setup_t6963_240x64_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 240 bytes |
+| u8g2_Setup_t6963_240x64_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 480 bytes |
+| u8g2_Setup_t6963_240x64_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 1920 bytes |
+
 ## T6963 256X64
 | Controller "t6963", Display "256x64" | Descirption |
 |---|---|
-| u8g2_Setup_t6963_256x64_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 240 bytes |
-| u8g2_Setup_t6963_256x64_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 480 bytes |
-| u8g2_Setup_t6963_256x64_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 3840 bytes |
+| u8g2_Setup_t6963_256x64_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_t6963_256x64_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 512 bytes |
+| u8g2_Setup_t6963_256x64_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 2048 bytes |
 
 ## T6963 128X64
 | Controller "t6963", Display "128x64" | Descirption |
