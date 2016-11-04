@@ -52,6 +52,7 @@
     * [setFontRefHeightAll](#setfontrefheightall)
     * [setFontRefHeightExtendedText](#setfontrefheightextendedtext)
     * [setFontRefHeightText](#setfontrefheighttext)
+    * [setI2CAddress](#seti2caddress)
     * [setPowerSave](#setpowersave)
     * [userInterfaceInputValue](#userinterfaceinputvalue)
     * [userInterfaceMessage](#userinterfacemessage)
@@ -1235,6 +1236,25 @@ Default is `setFontRefHeightText()`.
   * **See also:** [getAscent](u8g2reference#getAscent) [getDescent](u8g2reference#getDescent) 
 
 
+## setI2CAddress
+  * **C++/Arduino Prototype:**
+```
+void U8G2::setI2CAddress(uint8_t adr)
+```
+  * **C Prototype:**
+```
+void u8g2_SetI2CAddress(u8g2_t *u8g2, uint8_t adr)
+```
+  * **Description:** By default, U8g2 assumes the lowest possible I2C address of 
+the display. This procedure will assign the I2C address to u8g2, if the display is configured
+to a different address. Call this procedure before [begin()](u8g2reference#begin).
+  * **Arguments:**
+    * `u8g2`: A pointer to the u8g2 structure.
+    * `adr`: I2C address multiplied with 2 (the lowest bit must be zero)
+  * **Returns:** -
+  * **See also:** [begin](u8g2reference#begin) 
+  * **Note:** This procedure is available with U8g2 v2.6.x
+
 ## setPowerSave
   * **C++/Arduino Prototype:**
 ```
@@ -1242,7 +1262,7 @@ void U8G2::setPowerSave(uint8_t is_enable)
 ```
   * **C Prototype:**
 ```
-void u8g2_SetPowerSave(u8g2_t *u8g2, uint8_t is_enable);
+void u8g2_SetPowerSave(u8g2_t *u8g2, uint8_t is_enable)
 ```
   * **Description:** Activates (`is_enable = 1`) or disables (`is_enable = 0`) the power save mode
 of the display. With activated power save mode, nothing will be visible on the display.
@@ -1253,6 +1273,7 @@ This procedure is also called from [begin](u8g2reference#begin).
     * `is_enable`: Enable (1) or disable (0) power save mode for the display.
   * **Returns:** -
   * **See also:** [begin](u8g2reference#begin) 
+
 
 ## userInterfaceInputValue
   * **C++/Arduino Prototype:**

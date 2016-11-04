@@ -19,6 +19,7 @@
     * [setCursor](#setcursor)
     * [setFlipMode](#setflipmode)
     * [setFont](#setfont)
+    * [setI2CAddress](#seti2caddress)
     * [setInverseFont](#setinversefont)
     * [setPowerSave](#setpowersave)
 
@@ -397,6 +398,25 @@ The last character of the font name denotes the character set in the font:
     * `font_8x8`: Point to a u8x8 font. A list of available fonts is [here](fntlist8x8).
   * **Returns:** -
   * **See also:** [drawUTF8](u8x8reference#drawutf8) [drawString](u8x8reference#drawstring) [drawGlyph](u8x8reference#drawglyph) [List of u8x8 fonts](fntlist8x8)
+
+## setI2CAddress
+  * **C++/Arduino Prototype:**
+```
+void U8X8::setI2CAddress(uint8_t adr)
+```
+  * **C Prototype:**
+```
+void u8x8_SetI2CAddress(u8x8_t *u8x8, uint8_t adr)
+```
+  * **Description:** By default, U8x8 assumes the lowest possible I2C address of 
+the display. This procedure will assign the I2C address to u8x8, if the display is configured
+to a different address. Call this procedure before [begin()](u8x8reference#begin).
+  * **Arguments:**
+    * `u8x8`: A pointer to the u8x8 structure.
+    * `adr`: I2C address multiplied with 2 (the lowest bit must be zero)
+  * **Returns:** -
+  * **See also:** [begin](u8x8reference#begin) 
+  * **Note:** This procedure is available with U8g2 v2.6.x
 
 ## setInverseFont
   * **C++ Prototype:**
