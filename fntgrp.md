@@ -39,4 +39,6 @@
 
 [Japanese efont](fntgrpefont)
 
+[Thai Fonts](fntgrptlwg)
+
 [Academia Sinica](fntgrpacademiasinica)
