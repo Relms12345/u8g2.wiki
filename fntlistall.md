@@ -492,6 +492,8 @@
 
 ![fntpic/u8g2_font_profont15_mn_short.png](fntpic/u8g2_font_profont15_mn_short.png) u8g2_font_profont15_mn  [Profont](fntgrpprofont)
 
+![fntpic/u8g2_font_etl14thai_t_short.png](fntpic/u8g2_font_etl14thai_t_short.png) u8g2_font_etl14thai_t  [Tlwg (Thai-Fonts)](fntgrptlwg)
+
 ![fntpic/u8g2_font_crox1cb_tf_short.png](fntpic/u8g2_font_crox1cb_tf_short.png) u8g2_font_crox1cb_tf  [crox](fntgrpcrox)
 
 ![fntpic/u8g2_font_crox1cb_tr_short.png](fntpic/u8g2_font_crox1cb_tr_short.png) u8g2_font_crox1cb_tr  [crox](fntgrpcrox)
@@ -600,6 +602,8 @@
 ![fntpic/u8g2_font_9x18B_mf_short.png](fntpic/u8g2_font_9x18B_mf_short.png) u8g2_font_9x18B_mf  [X11](fntgrpx11)
 
 ![fntpic/u8g2_font_9x18B_mr_short.png](fntpic/u8g2_font_9x18B_mr_short.png) u8g2_font_9x18B_mr  [X11](fntgrpx11)
+
+![fntpic/u8g2_font_etl16thai_t_short.png](fntpic/u8g2_font_etl16thai_t_short.png) u8g2_font_etl16thai_t  [Tlwg (Thai-Fonts)](fntgrptlwg)
 
 ![fntpic/u8g2_font_crox2cb_tf_short.png](fntpic/u8g2_font_crox2cb_tf_short.png) u8g2_font_crox2cb_tf  [crox](fntgrpcrox)
 
@@ -1060,6 +1064,8 @@
 ![fntpic/u8g2_font_profont22_mr_short.png](fntpic/u8g2_font_profont22_mr_short.png) u8g2_font_profont22_mr  [Profont](fntgrpprofont)
 
 ![fntpic/u8g2_font_profont22_mn_short.png](fntpic/u8g2_font_profont22_mn_short.png) u8g2_font_profont22_mn  [Profont](fntgrpprofont)
+
+![fntpic/u8g2_font_etl24thai_t_short.png](fntpic/u8g2_font_etl24thai_t_short.png) u8g2_font_etl24thai_t  [Tlwg (Thai-Fonts)](fntgrptlwg)
 
 ![fntpic/u8g2_font_crox4hb_tf_short.png](fntpic/u8g2_font_crox4hb_tf_short.png) u8g2_font_crox4hb_tf  [crox](fntgrpcrox)
 
