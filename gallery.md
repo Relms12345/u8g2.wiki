@@ -16,6 +16,18 @@
 
 [tocend]: # (toc end)
 
+# 6 Nov 2016: SSD1306 Mirror Option
+
+![img/ssd1306_mirror.jpg](img/ssd1306_mirror.jpg)
+
+Version 2.6.x will have a mirror option (u8g2 library only). Instead of the rotation, apply U8G2_MIRROR as first option to the constructor (see below). 
+Rotation by 180 degree is still possible with the hardware flip function.
+
+```
+U8G2_SSD1306_128X64_NONAME_1_4W_SW_SPI u8g2(U8G2_MIRROR, /* clock=*/ 13, /* data=*/ 11, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
+
+```
+
 # 15 Oct 2016: UC1610 160x104 DOGXL160
 
 ![img/u8g2_uc1610.jpg](img/u8g2_uc1610.jpg)

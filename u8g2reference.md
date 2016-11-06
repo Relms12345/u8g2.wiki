@@ -99,6 +99,8 @@ All other arguments descibe the wiring of the display.
 
 Available constructors are listed in the [setup guide](u8g2setupcpp).
 
+Note: U8G2_MIRROR works together with [setFlipMode](u8g2reference#setflipmode).
+
 
 # Reference
 
