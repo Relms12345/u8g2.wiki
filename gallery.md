@@ -1,6 +1,7 @@
 
 [tocstart]: # (toc start)
 
+  * [13 Nov 2016: UC1611 (EA DOGXL240 Display)](#13-nov-2016-uc1611-ea-dogxl240-display)
   * [6 Nov 2016: SSD1306 Mirror Option](#6-nov-2016-ssd1306-mirror-option)
   * [15 Oct 2016: UC1610 160x104 DOGXL160](#15-oct-2016-uc1610-160x104-dogxl160)
   * [2 Oct 2016: SSD1322 256x64 NHD Display](#2-oct-2016-ssd1322-256x64-nhd-display)
