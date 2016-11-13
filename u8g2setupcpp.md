@@ -28,6 +28,11 @@
     * [UC1701 EA_DOGS102](#uc1701-ea_dogs102)
     * [UC1701 MINI12864](#uc1701-mini12864)
     * [UC1610 EA_DOGXL160](#uc1610-ea_dogxl160)
+    * [UC1610 EA_DOGXL160](#uc1610-ea_dogxl160)
+    * [UC1611 EA_DOGM240](#uc1611-ea_dogm240)
+    * [UC1611 EA_DOGM240](#uc1611-ea_dogm240)
+    * [UC1611 EA_DOGXL240](#uc1611-ea_dogxl240)
+    * [UC1611 EA_DOGXL240](#uc1611-ea_dogxl240)
     * [ST7565 EA_DOGM128](#st7565-ea_dogm128)
     * [ST7565 NHD_C12832](#st7565-nhd_c12832)
     * [T6963 240X128](#t6963-240x128)
@@ -388,6 +393,62 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_UC1610_EA_DOGXL160_1_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 160 bytes |
 | U8G2_UC1610_EA_DOGXL160_2_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 320 bytes |
 | U8G2_UC1610_EA_DOGXL160_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) | full framebuffer, size = 2080 bytes |
+
+## UC1610 EA_DOGXL160
+| Controller "uc1610", Display "ea_dogxl160" | Descirption |
+|---|---|
+| U8G2_UC1610_EA_DOGXL160_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 160 bytes |
+| U8G2_UC1610_EA_DOGXL160_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 320 bytes |
+| U8G2_UC1610_EA_DOGXL160_F_SW_I2C(rotation, clock,  data [,  reset]) | full framebuffer, size = 2080 bytes |
+| U8G2_UC1610_EA_DOGXL160_1_HW_I2C(rotation, [reset]) | page buffer, size = 160 bytes |
+| U8G2_UC1610_EA_DOGXL160_2_HW_I2C(rotation, [reset]) | page buffer, size = 320 bytes |
+| U8G2_UC1610_EA_DOGXL160_F_HW_I2C(rotation, [reset]) | full framebuffer, size = 2080 bytes |
+
+## UC1611 EA_DOGM240
+| Controller "uc1611", Display "ea_dogm240" | Descirption |
+|---|---|
+| U8G2_UC1611_EA_DOGM240_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 240 bytes |
+| U8G2_UC1611_EA_DOGM240_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 480 bytes |
+| U8G2_UC1611_EA_DOGM240_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | full framebuffer, size = 1920 bytes |
+| U8G2_UC1611_EA_DOGM240_1_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 240 bytes |
+| U8G2_UC1611_EA_DOGM240_2_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 480 bytes |
+| U8G2_UC1611_EA_DOGM240_F_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 1920 bytes |
+| U8G2_UC1611_EA_DOGM240_1_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 240 bytes |
+| U8G2_UC1611_EA_DOGM240_2_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 480 bytes |
+| U8G2_UC1611_EA_DOGM240_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) | full framebuffer, size = 1920 bytes |
+
+## UC1611 EA_DOGM240
+| Controller "uc1611", Display "ea_dogm240" | Descirption |
+|---|---|
+| U8G2_UC1611_EA_DOGM240_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 240 bytes |
+| U8G2_UC1611_EA_DOGM240_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 480 bytes |
+| U8G2_UC1611_EA_DOGM240_F_SW_I2C(rotation, clock,  data [,  reset]) | full framebuffer, size = 1920 bytes |
+| U8G2_UC1611_EA_DOGM240_1_HW_I2C(rotation, [reset]) | page buffer, size = 240 bytes |
+| U8G2_UC1611_EA_DOGM240_2_HW_I2C(rotation, [reset]) | page buffer, size = 480 bytes |
+| U8G2_UC1611_EA_DOGM240_F_HW_I2C(rotation, [reset]) | full framebuffer, size = 1920 bytes |
+
+## UC1611 EA_DOGXL240
+| Controller "uc1611", Display "ea_dogxl240" | Descirption |
+|---|---|
+| U8G2_UC1611_EA_DOGXL240_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 240 bytes |
+| U8G2_UC1611_EA_DOGXL240_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 480 bytes |
+| U8G2_UC1611_EA_DOGXL240_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | full framebuffer, size = 3840 bytes |
+| U8G2_UC1611_EA_DOGXL240_1_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 240 bytes |
+| U8G2_UC1611_EA_DOGXL240_2_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 480 bytes |
+| U8G2_UC1611_EA_DOGXL240_F_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 3840 bytes |
+| U8G2_UC1611_EA_DOGXL240_1_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 240 bytes |
+| U8G2_UC1611_EA_DOGXL240_2_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 480 bytes |
+| U8G2_UC1611_EA_DOGXL240_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) | full framebuffer, size = 3840 bytes |
+
+## UC1611 EA_DOGXL240
+| Controller "uc1611", Display "ea_dogxl240" | Descirption |
+|---|---|
+| U8G2_UC1611_EA_DOGXL240_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 240 bytes |
+| U8G2_UC1611_EA_DOGXL240_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 480 bytes |
+| U8G2_UC1611_EA_DOGXL240_F_SW_I2C(rotation, clock,  data [,  reset]) | full framebuffer, size = 3840 bytes |
+| U8G2_UC1611_EA_DOGXL240_1_HW_I2C(rotation, [reset]) | page buffer, size = 240 bytes |
+| U8G2_UC1611_EA_DOGXL240_2_HW_I2C(rotation, [reset]) | page buffer, size = 480 bytes |
+| U8G2_UC1611_EA_DOGXL240_F_HW_I2C(rotation, [reset]) | full framebuffer, size = 3840 bytes |
 
 ## ST7565 EA_DOGM128
 | Controller "st7565", Display "ea_dogm128" | Descirption |

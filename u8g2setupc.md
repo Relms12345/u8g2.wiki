@@ -22,6 +22,11 @@
     * [UC1701 EA_DOGS102](#uc1701-ea_dogs102)
     * [UC1701 MINI12864](#uc1701-mini12864)
     * [UC1610 EA_DOGXL160](#uc1610-ea_dogxl160)
+    * [UC1610 EA_DOGXL160](#uc1610-ea_dogxl160)
+    * [UC1611 EA_DOGM240](#uc1611-ea_dogm240)
+    * [UC1611 EA_DOGM240](#uc1611-ea_dogm240)
+    * [UC1611 EA_DOGXL240](#uc1611-ea_dogxl240)
+    * [UC1611 EA_DOGXL240](#uc1611-ea_dogxl240)
     * [ST7565 EA_DOGM128](#st7565-ea_dogm128)
     * [ST7565 NHD_C12832](#st7565-nhd_c12832)
     * [T6963 240X128](#t6963-240x128)
@@ -247,6 +252,56 @@
 | u8g2_Setup_uc1610_ea_dogxl160_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 160 bytes |
 | u8g2_Setup_uc1610_ea_dogxl160_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 320 bytes |
 | u8g2_Setup_uc1610_ea_dogxl160_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 2080 bytes |
+
+## UC1610 EA_DOGXL160
+| Controller "uc1610", Display "ea_dogxl160" | Descirption |
+|---|---|
+| u8g2_Setup_uc1610_i2c_ea_dogxl160_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 160 bytes |
+| u8g2_Setup_uc1610_i2c_ea_dogxl160_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 320 bytes |
+| u8g2_Setup_uc1610_i2c_ea_dogxl160_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | full framebuffer, size = 2080 bytes |
+| u8g2_Setup_uc1610_i2c_ea_dogxl160_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 160 bytes |
+| u8g2_Setup_uc1610_i2c_ea_dogxl160_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 320 bytes |
+| u8g2_Setup_uc1610_i2c_ea_dogxl160_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 2080 bytes |
+
+## UC1611 EA_DOGM240
+| Controller "uc1611", Display "ea_dogm240" | Descirption |
+|---|---|
+| u8g2_Setup_uc1611_ea_dogm240_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 240 bytes |
+| u8g2_Setup_uc1611_ea_dogm240_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 480 bytes |
+| u8g2_Setup_uc1611_ea_dogm240_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 1920 bytes |
+| u8g2_Setup_uc1611_ea_dogm240_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 240 bytes |
+| u8g2_Setup_uc1611_ea_dogm240_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 480 bytes |
+| u8g2_Setup_uc1611_ea_dogm240_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 1920 bytes |
+
+## UC1611 EA_DOGM240
+| Controller "uc1611", Display "ea_dogm240" | Descirption |
+|---|---|
+| u8g2_Setup_uc1611_i2c_ea_dogm240_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 240 bytes |
+| u8g2_Setup_uc1611_i2c_ea_dogm240_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 480 bytes |
+| u8g2_Setup_uc1611_i2c_ea_dogm240_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | full framebuffer, size = 1920 bytes |
+| u8g2_Setup_uc1611_i2c_ea_dogm240_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 240 bytes |
+| u8g2_Setup_uc1611_i2c_ea_dogm240_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 480 bytes |
+| u8g2_Setup_uc1611_i2c_ea_dogm240_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 1920 bytes |
+
+## UC1611 EA_DOGXL240
+| Controller "uc1611", Display "ea_dogxl240" | Descirption |
+|---|---|
+| u8g2_Setup_uc1611_ea_dogxl240_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 240 bytes |
+| u8g2_Setup_uc1611_ea_dogxl240_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 480 bytes |
+| u8g2_Setup_uc1611_ea_dogxl240_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 3840 bytes |
+| u8g2_Setup_uc1611_ea_dogxl240_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 240 bytes |
+| u8g2_Setup_uc1611_ea_dogxl240_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 480 bytes |
+| u8g2_Setup_uc1611_ea_dogxl240_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 3840 bytes |
+
+## UC1611 EA_DOGXL240
+| Controller "uc1611", Display "ea_dogxl240" | Descirption |
+|---|---|
+| u8g2_Setup_uc1611_i2c_ea_dogxl240_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 240 bytes |
+| u8g2_Setup_uc1611_i2c_ea_dogxl240_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 480 bytes |
+| u8g2_Setup_uc1611_i2c_ea_dogxl240_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | full framebuffer, size = 3840 bytes |
+| u8g2_Setup_uc1611_i2c_ea_dogxl240_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 240 bytes |
+| u8g2_Setup_uc1611_i2c_ea_dogxl240_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 480 bytes |
+| u8g2_Setup_uc1611_i2c_ea_dogxl240_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 3840 bytes |
 
 ## ST7565 EA_DOGM128
 | Controller "st7565", Display "ea_dogm128" | Descirption |

@@ -13,6 +13,11 @@
     * [UC1701 EA_DOGS102](#uc1701-ea_dogs102)
     * [UC1701 MINI12864](#uc1701-mini12864)
     * [UC1610 EA_DOGXL160](#uc1610-ea_dogxl160)
+    * [UC1610 EA_DOGXL160](#uc1610-ea_dogxl160)
+    * [UC1611 EA_DOGM240](#uc1611-ea_dogm240)
+    * [UC1611 EA_DOGM240](#uc1611-ea_dogm240)
+    * [UC1611 EA_DOGXL240](#uc1611-ea_dogxl240)
+    * [UC1611 EA_DOGXL240](#uc1611-ea_dogxl240)
     * [ST7565 EA_DOGM128](#st7565-ea_dogm128)
     * [ST7565 NHD_C12832](#st7565-nhd_c12832)
     * [SSD1322 NHD_256X64](#ssd1322-nhd_256x64)
@@ -95,6 +100,36 @@
 |---|
 | u8x8_Setup(u8x8_d_uc1610_ea_dogxl160, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
 | u8x8_Setup(u8x8_d_uc1610_ea_dogxl160, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+
+## UC1610 EA_DOGXL160
+| Controller "uc1610", Display "ea_dogxl160" |
+|---|
+| u8x8_Setup(u8x8_d_uc1610_ea_dogxl160, u8x8_cad_uc16xx_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_uc1610_ea_dogxl160, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
+
+## UC1611 EA_DOGM240
+| Controller "uc1611", Display "ea_dogm240" |
+|---|
+| u8x8_Setup(u8x8_d_uc1611_ea_dogm240, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_uc1611_ea_dogm240, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+
+## UC1611 EA_DOGM240
+| Controller "uc1611", Display "ea_dogm240" |
+|---|
+| u8x8_Setup(u8x8_d_uc1611_ea_dogm240, u8x8_cad_uc16xx_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_uc1611_ea_dogm240, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
+
+## UC1611 EA_DOGXL240
+| Controller "uc1611", Display "ea_dogxl240" |
+|---|
+| u8x8_Setup(u8x8_d_uc1611_ea_dogxl240, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_uc1611_ea_dogxl240, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+
+## UC1611 EA_DOGXL240
+| Controller "uc1611", Display "ea_dogxl240" |
+|---|
+| u8x8_Setup(u8x8_d_uc1611_ea_dogxl240, u8x8_cad_uc16xx_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_uc1611_ea_dogxl240, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
 
 ## ST7565 EA_DOGM128
 | Controller "st7565", Display "ea_dogm128" |
