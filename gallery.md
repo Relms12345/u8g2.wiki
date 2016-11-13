@@ -17,6 +17,11 @@
 
 [tocend]: # (toc end)
 
+# 13 Nov 2016: DOGXL240
+
+![img/dogxl240_due.jpg](img/dogxl240_due.jpg)
+
+
 # 6 Nov 2016: SSD1306 Mirror Option
 
 ![img/ssd1306_mirror.jpg](img/ssd1306_mirror.jpg)
