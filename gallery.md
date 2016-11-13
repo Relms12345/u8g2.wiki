@@ -21,7 +21,7 @@
 
 ![img/dogxl240_due.jpg](img/dogxl240_due.jpg)
 
-Today I finished code for UC1611 controller and tested everything with a 240x128 display. Thanks to ![Electronic Assembly](http://www.lcd-module.com/) for supporting this project. Constructor is this:
+Today I finished code for UC1611 controller and tested everything with a 240x128 display. Thanks to [Electronic Assembly](http://www.lcd-module.com/) for supporting this project. Constructor is this:
 ```
 U8G2_UC1611_EA_DOGXL240_1_4W_SW_SPI u8g2(U8G2_R0, /* clock=*/ 13, /* data=*/ 11, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
 
