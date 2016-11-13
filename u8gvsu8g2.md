@@ -57,7 +57,7 @@ exist in U8g2. Use `setDrawColor()` instead.
  * Cursor functions are not available. This includes:
 `setCursorFont()`, `setCursorStyle()`, `setCursorPos()`, `setCursorColor()`,
 `enableCursor()`, `disableCursor()`, `drawCursor()`
-* Virtual screen handling is not supported:
+ * Virtual screen handling is not supported:
 `setVirtualScreenDimension()`, `addToVirtualScreen()`
 	
 ### Minor Changes (Code update might be required)
