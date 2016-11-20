@@ -18,6 +18,15 @@
 
 [tocend]: # (toc end)
 
+# 20 Nov 2016: SSD1306 64x48 OLED (EastRising 0.66")
+
+![img/uno_ssd1306_64x48.jpg](img/uno_ssd1306_64x48.jpg)
+
+This is the port of the 64x48 0.66" OLED from U8glib.
+```
+U8G2_SSD1306_64X48_ER_1_HW_I2C u8g2(U8G2_R0, /* reset=*/ U8X8_PIN_NONE);
+```
+
 # 13 Nov 2016: UC1611 (EA DOGXL240 Display)
 
 ![img/dogxl240_due.jpg](img/dogxl240_due.jpg)
