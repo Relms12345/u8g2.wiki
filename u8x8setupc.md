@@ -9,6 +9,8 @@
     * [SH1106 128X64_NONAME](#sh1106-128x64_noname)
     * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
     * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
+    * [SSD1306 64X48_ER](#ssd1306-64x48_er)
+    * [SSD1306 64X48_ER](#ssd1306-64x48_er)
     * [SSD1325 NHD_128X64](#ssd1325-nhd_128x64)
     * [UC1701 EA_DOGS102](#uc1701-ea_dogs102)
     * [UC1701 MINI12864](#uc1701-mini12864)
@@ -70,6 +72,20 @@
 |---|
 | u8x8_Setup(u8x8_d_ssd1306_128x32_univision, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
 | u8x8_Setup(u8x8_d_ssd1306_128x32_univision, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+
+## SSD1306 64X48_ER
+| Controller "ssd1306", Display "64x48_er" |
+|---|
+| u8x8_Setup(u8x8_d_ssd1306_64x48_er, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1306_64x48_er, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1306_64x48_er, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1306_64x48_er, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
+## SSD1306 64X48_ER
+| Controller "ssd1306", Display "64x48_er" |
+|---|
+| u8x8_Setup(u8x8_d_ssd1306_64x48_er, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1306_64x48_er, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 
 ## SSD1325 NHD_128X64
 | Controller "ssd1325", Display "nhd_128x64" |

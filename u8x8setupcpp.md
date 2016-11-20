@@ -12,6 +12,8 @@
     * [SH1106 128X64_NONAME](#sh1106-128x64_noname)
     * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
     * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
+    * [SSD1306 64X48_ER](#ssd1306-64x48_er)
+    * [SSD1306 64X48_ER](#ssd1306-64x48_er)
     * [SSD1325 NHD_128X64](#ssd1325-nhd_128x64)
     * [UC1701 EA_DOGS102](#uc1701-ea_dogs102)
     * [UC1701 MINI12864](#uc1701-mini12864)
@@ -149,6 +151,21 @@ The following communication protocolls are supported:
 |---|
 | U8X8_SSD1306_128X32_UNIVISION_SW_I2C(clock,  data [,  reset]) |
 | U8X8_SSD1306_128X32_UNIVISION_HW_I2C([reset]) |
+
+## SSD1306 64X48_ER
+| Controller "ssd1306", Display "64x48_er" |
+|---|
+| U8X8_SSD1306_64X48_ER_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1306_64X48_ER_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1306_64X48_ER_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1306_64X48_ER_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1306_64X48_ER_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SSD1306 64X48_ER
+| Controller "ssd1306", Display "64x48_er" |
+|---|
+| U8X8_SSD1306_64X48_ER_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SSD1306_64X48_ER_HW_I2C([reset]) |
 
 ## SSD1325 NHD_128X64
 | Controller "ssd1325", Display "nhd_128x64" |
