@@ -18,7 +18,7 @@
 
 [tocend]: # (toc end)
 
-# 22 Nov 2016: SSD1306 64x48 OLED (EastRising 0.66")
+# 22 Nov 2016: UC1608 240x64 LCD
 
 ![img/due_uc1608_erc24064.jpg](img/due_uc1608_erc24064.jpg)
 
