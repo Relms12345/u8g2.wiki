@@ -194,6 +194,19 @@ The following communication protocolls are supported:
 | U8X8_UC1701_MINI12864_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_UC1701_MINI12864_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
+## UC1608 ERC24064
+| Controller "uc1608", Display "erc24064" |
+|---|
+| U8X8_UC1608_ERC24064_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_UC1608_ERC24064_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1608_ERC24064_3W_SW_SPI(clock, data, cs [, reset]) |
+
+## UC1608 ERC24064
+| Controller "uc1608", Display "erc24064" |
+|---|
+| U8X8_UC1608_ERC24064_SW_I2C(clock,  data [,  reset]) |
+| U8X8_UC1608_ERC24064_HW_I2C([reset]) |
+
 ## UC1610 EA_DOGXL160
 | Controller "uc1610", Display "ea_dogxl160" |
 |---|

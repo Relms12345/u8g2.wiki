@@ -414,6 +414,29 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_UC1701_MINI12864_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 256 bytes |
 | U8G2_UC1701_MINI12864_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
 
+## UC1608 ERC24064
+| Controller "uc1608", Display "erc24064" | Descirption |
+|---|---|
+| U8G2_UC1608_ERC24064_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 240 bytes |
+| U8G2_UC1608_ERC24064_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 480 bytes |
+| U8G2_UC1608_ERC24064_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | full framebuffer, size = 1920 bytes |
+| U8G2_UC1608_ERC24064_1_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 240 bytes |
+| U8G2_UC1608_ERC24064_2_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 480 bytes |
+| U8G2_UC1608_ERC24064_F_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 1920 bytes |
+| U8G2_UC1608_ERC24064_1_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 240 bytes |
+| U8G2_UC1608_ERC24064_2_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 480 bytes |
+| U8G2_UC1608_ERC24064_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) | full framebuffer, size = 1920 bytes |
+
+## UC1608 ERC24064
+| Controller "uc1608", Display "erc24064" | Descirption |
+|---|---|
+| U8G2_UC1608_ERC24064_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 240 bytes |
+| U8G2_UC1608_ERC24064_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 480 bytes |
+| U8G2_UC1608_ERC24064_F_SW_I2C(rotation, clock,  data [,  reset]) | full framebuffer, size = 1920 bytes |
+| U8G2_UC1608_ERC24064_1_HW_I2C(rotation, [reset]) | page buffer, size = 240 bytes |
+| U8G2_UC1608_ERC24064_2_HW_I2C(rotation, [reset]) | page buffer, size = 480 bytes |
+| U8G2_UC1608_ERC24064_F_HW_I2C(rotation, [reset]) | full framebuffer, size = 1920 bytes |
+
 ## UC1610 EA_DOGXL160
 | Controller "uc1610", Display "ea_dogxl160" | Descirption |
 |---|---|

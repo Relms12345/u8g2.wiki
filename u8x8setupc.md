@@ -111,6 +111,18 @@
 | u8x8_Setup(u8x8_d_uc1701_mini12864, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8_d_uc1701_mini12864, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
 
+## UC1608 ERC24064
+| Controller "uc1608", Display "erc24064" |
+|---|
+| u8x8_Setup(u8x8_d_uc1608_erc24064, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_uc1608_erc24064, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+
+## UC1608 ERC24064
+| Controller "uc1608", Display "erc24064" |
+|---|
+| u8x8_Setup(u8x8_d_uc1608_erc24064, u8x8_cad_uc16xx_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_uc1608_erc24064, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
+
 ## UC1610 EA_DOGXL160
 | Controller "uc1610", Display "ea_dogxl160" |
 |---|

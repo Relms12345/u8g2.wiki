@@ -18,11 +18,20 @@
 
 [tocend]: # (toc end)
 
+# 22 Nov 2016: SSD1306 64x48 OLED (EastRising 0.66")
+
+![img/due_uc1608_erc24064.jpg](img/due_uc1608_erc24064.jpg)
+
+U8g2 (v2.7.1): This is my old ERC24064 (UC1608) test setup. Also ported to u8g2.
+```
+U8G2_UC1608_ERC24064_1_4W_SW_SPI u8g2(U8G2_R0, /* clock=*/ 13, /* data=*/ 11, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);  // SW SPI, Due ERC24064-1 Test Setup
+```
+
 # 20 Nov 2016: SSD1306 64x48 OLED (EastRising 0.66")
 
 ![img/uno_ssd1306_64x48.jpg](img/uno_ssd1306_64x48.jpg)
 
-This is the port of the 64x48 0.66" OLED from U8glib.
+U8g2 (v2.7.0): This is the port of the 64x48 0.66" OLED from U8glib.
 ```
 U8G2_SSD1306_64X48_ER_1_HW_I2C u8g2(U8G2_R0, /* reset=*/ U8X8_PIN_NONE);
 ```
