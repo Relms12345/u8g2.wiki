@@ -195,7 +195,7 @@ exactly 8 bytes. The memory layout of the tile depends on the memory
 architecture of the target display.
 The character is placed in column `x` and row `y`.
 
-For most modern display controller (SSD13xx, UC1xxx, etc), the 
+For most modern display controller (SSD13xx, UC1xxx, ST7565, SH1106, etc), the 
 memory layout for one tile will look like this:
 
 | Byte 0 | Byte 1 | Byte 2 | Byte 3 | Byte 4 | Byte 5 | Byte 6 | Byte 7 |
