@@ -181,6 +181,50 @@ This is the character map of the font. The hex code can be derived from this cha
 
 ![fntpic/u8x8_font_amstrad_cpc_extended_f.png](fntpic/u8x8_font_amstrad_cpc_extended_f.png)
 
+## drawTile
+  * **C++ Prototype:**
+```
+void U8X8::drawTile(uint8_t x, uint8_t y, uint8_t cnt, uint8_t *tile_ptr)
+```
+  * **C Prototype:**
+```
+void u8x8_DrawTile(u8x8_t *u8x8, uint8_t x, uint8_t y, uint8_t cnt, uint8_t *tile_ptr);
+```
+  * **Description:** Draw one or more tiles. A tile is a 8x8 pixel bitmap. A tile has 
+exactly 8 bytes. The memory layout of the tile depends on the memory 
+architecture of the target display.
+The character is placed in column `x` and row `y`.
+
+For most modern display controller (SSD13xx, UC1xxx, etc), the 
+memory layout for one tile will look like this:
+
+ | Byte 0 | Byte 1 | Byte 2 | Byte 3 | Byte 4 | Byte 5 | Byte 6 | Byte 7 |
+ |----|----|----|----|----|----|----|----|
+ | Bit 0 | Bit 0 | Bit 0 | Bit 0 | Bit 0 | Bit 0 | Bit 0 | Bit 0 | 
+ | Bit 1 | Bit 1 | Bit 1 | Bit 1 | Bit 1 | Bit 1 | Bit 1 | Bit 1 | 
+ | Bit 2 | Bit 2 | Bit 2 | Bit 2 | Bit 2 | Bit 2 | Bit 2 | Bit 2 | 
+ | Bit 3 | Bit 3 | Bit 3 | Bit 3 | Bit 3 | Bit 3 | Bit 3 | Bit 3 | 
+ | Bit 4 | Bit 4 | Bit 4 | Bit 4 | Bit 4 | Bit 4 | Bit 4 | Bit 4 | 
+ | Bit 5 | Bit 5 | Bit 5 | Bit 5 | Bit 5 | Bit 5 | Bit 5 | Bit 5 | 
+ | Bit 6 | Bit 6 | Bit 6 | Bit 6 | Bit 6 | Bit 6 | Bit 6 | Bit 6 | 
+ | Bit 7 | Bit 7 | Bit 7 | Bit 7 | Bit 7 | Bit 7 | Bit 7 | Bit 7 | 
+
+  * **Arguments:**
+    * `u8x8`: A pointer to the u8x8 structure.
+    * `x`, `y`: Column/row position of the character on the display.
+    * `cnt`:  Number of tiles
+    * `tile_ptr`:  A pointer to the first tile. Total memory area are cnt*8 bytes.
+  * **Returns:** -
+  * **See also:** [setFont](u8x8reference#setfont) 
+  * **Example:**
+```
+u8x8.setFont(u8x8_font_amstrad_cpc_extended_r);
+u8x8.drawGlyph(0, 0, 'A');
+u8x8.drawGlyph(u8x8.getCols()-1, u8x8.getRows()-1, 'B');
+```
+![ref/u8x8_tile_size.png](ref/u8x8_tile_size.png)
+
+
 ## drawUTF8
   * **C++ Prototype:**
 ```
