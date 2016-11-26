@@ -18,6 +18,27 @@
 
 [tocend]: # (toc end)
 
+# 26 Nov 2016: ST7920 128x64 LCD in 8080 parallel mode
+
+![img/st7920_8080.jpg](img/st7920_8080.jpg)
+
+I did some more testing and speed improvements for the ST7920. 
+ * If configured as parallel mode (PSB pin set to high), then the ST7920 will 
+only work in u8g2 8080 mode. 
+ * It is required to connect 
+the "RW (SID)" to ground: U8g2 will only write, but not read from the ST7920 
+display. 
+ * There is not "chip select" in parallel mode of the ST7920, so the corresponding 
+pin has to be configured as `U8X8_PIN_NONE` in U8g2.
+ * The DC (data command) pin is called RS (register select) in the documentation of the ST7920.
+
+
+```
+U8G2_ST7920_128X64_1_8080 u8g2(U8G2_R0, 8, 9, 10, 11, 4, 5, 6, 7, /*enable=*/ 18 /* A4 */, /*cs=*/ U8X8_PIN_NONE, /*dc/rs=*/ 17 /* A3 */, /*reset=*/ 15 /* A1 */);	// Remember to set R/W to 0 
+```
+
+
+
 # 22 Nov 2016: UC1608 240x64 LCD
 
 ![img/due_uc1608_erc24064.jpg](img/due_uc1608_erc24064.jpg)
