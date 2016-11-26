@@ -8,6 +8,7 @@
     * [clearDisplay](#cleardisplay)
     * [drawGlyph](#drawglyph)
     * [drawString](#drawstring)
+    * [drawTile](#drawtile)
     * [drawUTF8](#drawutf8)
     * [getCols](#getcols)
     * [getRows](#getrows)

@@ -1,6 +1,9 @@
 
 [tocstart]: # (toc start)
 
+  * [26 Nov 2016: ST7920 128x64 LCD in 8080 parallel mode](#26-nov-2016-st7920-128x64-lcd-in-8080-parallel-mode)
+  * [22 Nov 2016: UC1608 240x64 LCD](#22-nov-2016-uc1608-240x64-lcd)
+  * [20 Nov 2016: SSD1306 64x48 OLED (EastRising 0.66")](#20-nov-2016-ssd1306-64x48-oled-eastrising-066)
   * [13 Nov 2016: UC1611 (EA DOGXL240 Display)](#13-nov-2016-uc1611-ea-dogxl240-display)
   * [6 Nov 2016: SSD1306 Mirror Option](#6-nov-2016-ssd1306-mirror-option)
   * [15 Oct 2016: UC1610 160x104 DOGXL160](#15-oct-2016-uc1610-160x104-dogxl160)
