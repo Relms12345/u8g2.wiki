@@ -28,9 +28,9 @@ only work in u8g2 8080 mode.
  * It is required to connect 
 the "RW (SID)" to ground: U8g2 will only write, but not read from the ST7920 
 display. 
- * There is not "chip select" in parallel mode of the ST7920, so the corresponding 
+ * There is no "chip select" in parallel mode of the ST7920, so the corresponding 
 pin has to be configured as `U8X8_PIN_NONE` in U8g2.
- * The DC (data command) pin is called RS (register select) in the documentation of the ST7920.
+ * The DC (data command) pin is called RS (register select) in the documentation for the ST7920.
 
 
 ```
