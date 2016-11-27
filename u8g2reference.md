@@ -1399,6 +1399,8 @@ u8g2.userInterfaceSelectionList("Title", 1, "abcdef\nghijkl\nmnopqr");
 
 # Direct Access Buffer API
 
+This API is available with U8g2 version 2.7.x.
+
 The section includes commands for direct access to the internal buffer. 
 This direct access to the internal pixel memory is usually not required.
 
@@ -1501,12 +1503,29 @@ uint8_t u8g2_GetPageCurrTileRow(u8g2_t *u8g2)
 on the target display. If it is assumed, that the buffer will be placed at the
 top of the display, then this value is zero. This value is modified by [firstPage](u8g2reference#firstpage)/[nextPage](u8g2reference#nextpage)
 and used by [sendBuffer](u8g2reference#sendbuffer) to place the content of the
-pixel buffer at the correct position.
+pixel buffer at the target position.
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
   * **Returns:** The current page position in tiles (one tile has a height of 8 pixel)
   * **See also:** [getBufferPtr](u8g2reference#getbufferptr).
 
+
+## setPageCurrTileRow
+  * **C++/Arduino Prototype:**
+```
+void U8G2::setPageCurrTileRow(uint8_t  row)
+```
+  * **C Prototype:**
+```
+void u8g2_SetPageCurrTileRow(u8g2_t *u8g2, uint8_t  row)
+```
+  * **Description:** Set the position of the pixel buffer for the [sendBuffer](u8g2reference#sendbuffer) command.
+  * **Arguments:**
+    * `u8g2`: A pointer to the u8g2 structure.
+    * `row`: Location for the pixel buffer on the display. `row` is the "tile" position and must be multiplied with 8 to get the pixel position.
+  * **Returns:** -
+  * **Note:** Never use this command inside of the [firstPage](u8g2reference#firstpage)/[nextPage](u8g2reference#nextpage) loop. It may cause an infinite loop if the current position is modified.
+  * **See also:** [getBufferPtr](u8g2reference#getbufferptr), [sendBuffer](u8g2reference#sendbuffer).
 
 
 
