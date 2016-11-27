@@ -38,6 +38,7 @@
     * [nextPage](#nextpage)
     * [print](#print)
     * [sendBuffer](#sendbuffer)
+    * [setAutoPageClear](#setautopageclear)
     * [setContrast](#setcontrast)
     * [setCursor](#setcursor)
     * [setDrawColor](#setdrawcolor)
@@ -57,6 +58,12 @@
     * [userInterfaceInputValue](#userinterfaceinputvalue)
     * [userInterfaceMessage](#userinterfacemessage)
     * [userInterfaceSelectionList](#userinterfaceselectionlist)
+  * [Direct Access Buffer API](#direct-access-buffer-api)
+    * [Memory structure for controller with U8x8 support](#memory-structure-for-controller-with-u8x8-support)
+    * [getBufferPtr](#getbufferptr)
+    * [getBufferTileHeight](#getbuffertileheight)
+    * [getBufferTileWidth](#getbuffertilewidth)
+    * [getPageCurrTileRow](#getpagecurrtilerow)
 
 [tocend]: # (toc end)
 
