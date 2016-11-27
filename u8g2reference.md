@@ -38,7 +38,6 @@
     * [nextPage](#nextpage)
     * [print](#print)
     * [sendBuffer](#sendbuffer)
-    * [setAutoPageClear](#setautopageclear)
     * [setContrast](#setcontrast)
     * [setCursor](#setcursor)
     * [setDrawColor](#setdrawcolor)
@@ -58,12 +57,6 @@
     * [userInterfaceInputValue](#userinterfaceinputvalue)
     * [userInterfaceMessage](#userinterfacemessage)
     * [userInterfaceSelectionList](#userinterfaceselectionlist)
-  * [Direct Access Buffer API](#direct-access-buffer-api)
-    * [Memory structure for controller with U8x8 support](#memory-structure-for-controller-with-u8x8-support)
-    * [getBufferPtr](#getbufferptr)
-    * [getBufferTileHeight](#getbuffertileheight)
-    * [getBufferTileWidth](#getbuffertilewidth)
-    * [getPageCurrTileRow](#getpagecurrtilerow)
 
 [tocend]: # (toc end)
 
@@ -919,7 +912,7 @@ The advantage is lesser RAM consumption compared to a full frame buffer in RAM, 
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
   * **Returns:** 0, once the loop is completed (all data transfered to the display).
-  * **Note:** This procedure adds the [height](u8g2reference#getBufferTileHeight) (in tile rows) of the 
+  * **Note:** This procedure adds the [height](u8g2reference#getbuffertileheight) (in tile rows) of the 
   current buffer to the [current page position](u8g2reference#getPageCurrTileRow).
   * **See also:** [firstpage](u8g2reference#firstpage)
   * **Example:**
@@ -970,7 +963,7 @@ microcontroller (Constructor with buffer option "f", see [here](u8g2setupcpp#buf
     * `u8g2`: A pointer to the u8g2 structure.
   * **Returns:** -
   * **Note:** Actually this procedure will sent the current page to the display. 
-This means, the content of the [internal pixel buffer](u8g2reference#getBufferPtr)
+This means, the content of the [internal pixel buffer](u8g2reference#getbufferptr)
 will be placed in the tile row given by the [current page position](u8g2reference#getPageCurrTileRow).
   * **See also:** [clearBuffer](u8g2reference#clearbuffer)
   * **Example:**
@@ -992,7 +985,7 @@ uint8_t U8G2::setAutoPageClear(uint8_t mode)
 uint8_t u8g2_SetAutoPageClear(u8g2_t *u8g2, uint8_t mode)
 ```
   * **Description:** Enables (mode=1) or disables (mode=0) automatic clearing of 
-the pixel buffer by the [firstPage](u8g2reference#firstPage) and [nextPage](u8g2reference#nextPage) procedures.
+the pixel buffer by the [firstPage](u8g2reference#firstpage) and [nextPage](u8g2reference#nextpage) procedures.
 By default this is enabled and in most situation it is not required to disable this.
 If disabled, the user is responsible to set ALL pixel of the current pixel buffer
 to some suitable state.
@@ -1005,7 +998,7 @@ DirectAccess.ino example).
     * `u8g2`: A pointer to the u8g2 structure.
     * `mode`: 0, to turn off automatic clearing of the internal pixel buffer. Default value is 1.
   * **Returns:** The width of the buffer in tiles.
-  * **See also:** [getBufferPtr](u8g2reference#getBufferPtr) 
+  * **See also:** [getBufferPtr](u8g2reference#getbufferptr) 
 
 
 ## setContrast
@@ -1449,12 +1442,12 @@ uint8_t *u8g2_GetBufferPtr(u8g2_t *u8g2)
 This is a also the address of the leftmost tile of the current page (Byte 0 in the above
 memory structure).
 The total memory size of the buffer 
-is 8 * [u8g2.getBufferTileHeight()](u8g2reference#getBufferTileHeight) * [u8g2.getBufferTileWidth()](u8g2reference#getBufferTileWidth).
+is 8 * [u8g2.getBufferTileHeight()](u8g2reference#getbuffertileheight) * [u8g2.getBufferTileWidth()](u8g2reference#getbuffertilewidth).
 The buffer can be erased with [u8g2.clearBuffer()](u8g2reference#clearBuffer).
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
   * **Returns:** Address of the internal page buffer.
-  * **See also:** [getBufferTileHeight](u8g2reference#getBufferTileHeight), [getBufferTileWidth](u8g2reference#getBufferTileWidth), [clearBuffer](u8g2reference#clearBuffer) 
+  * **See also:** [getBufferTileHeight](u8g2reference#getbuffertileheight), [getBufferTileWidth](u8g2reference#getbuffertilewidth), [clearBuffer](u8g2reference#clearBuffer) 
 
 ## getBufferTileHeight
   * **C++/Arduino Prototype:**
@@ -1469,7 +1462,7 @@ uint8_t u8g2_GetBufferTileHeight(u8g2_t *u8g2)
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
   * **Returns:** The height of the buffer in tiles.
-  * **See also:** [getBufferPtr](u8g2reference#getBufferPtr), [getBufferTileWidth](u8g2reference#getBufferTileWidth)
+  * **See also:** [getBufferPtr](u8g2reference#getbufferptr), [getBufferTileWidth](u8g2reference#getbuffertilewidth)
 
 
 ## getBufferTileWidth
@@ -1485,7 +1478,7 @@ uint8_t u8g2_GetBufferTileWidth(u8g2_t *u8g2)
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
   * **Returns:** The width of the buffer in tiles.
-  * **See also:** [getBufferPtr](u8g2reference#getBufferPtr), [getBufferTileHeight](u8g2reference#getBufferTileHeight)
+  * **See also:** [getBufferPtr](u8g2reference#getbufferptr), [getBufferTileHeight](u8g2reference#getbuffertileheight)
 
 ## getPageCurrTileRow
   * **C++/Arduino Prototype:**
@@ -1498,13 +1491,13 @@ uint8_t u8g2_GetPageCurrTileRow(u8g2_t *u8g2)
 ```
   * **Description:** Return the intended position for the content of the pixel buffer  (page)
 on the target display. If it is assumed, that the buffer will be placed at the
-top of the display, then this value is zero. This value is modified by [firstPage](u8g2reference#firstPage)/[nextPage](u8g2reference#nextPage)
-and used by [sendBuffer](u8g2reference#sendBuffer) to place the content of the
+top of the display, then this value is zero. This value is modified by [firstPage](u8g2reference#firstpage)/[nextPage](u8g2reference#nextpage)
+and used by [sendBuffer](u8g2reference#sendbuffer) to place the content of the
 pixel buffer at the correct position.
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
   * **Returns:** The current page position in tiles (one tile has a height of 8 pixel)
-  * **See also:** [getBufferPtr](u8g2reference#getBufferPtr).
+  * **See also:** [getBufferPtr](u8g2reference#getbufferptr).
 
 
 
