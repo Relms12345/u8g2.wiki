@@ -1357,6 +1357,33 @@ u8g2.userInterfaceSelectionList("Title", 1, "abcdef\nghijkl\nmnopqr");
  ![ref/u8g2_pos_center.png](ref/u8g2_selection_list.png)
 
 
+# Direct Access Buffer API
 
+The section includes commands for direct access to the internal buffer. 
+This is placed in an extra section because it will be usefull only in special cases.
+Usually you want to use the normal draw procedures from above.
+
+ * The following function provide direct access to the internal pixel buffer.
+ * The internal pixel buffer has the same structure as the target display. Any
+modification of the internal pixel buffer will not be portable.
+ * Arduino example: "DirectAccess.ino" from the page buffer example section.
+
+## Memory structure for controller with U8x8 support
+
+All display controller with support for the [U8x8 interface](u8x8setupcpp) 
+share the  same memory structure. These displays use the following structure:
+
+
+| Tile 0 | Tile 0 | Tile 0 | Tile 0 | Tile 0 | Tile 0 | Tile 0 | Tile 0 |  Tile 1 | Tile 1 | ... | 
+| Byte 0 | Byte 1 | Byte 2 | Byte 3 | Byte 4 | Byte 5 | Byte 6 | Byte 7 | Byte 8 | Byte 9 | ... |
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+| Bit 0 | Bit 0 | Bit 0 | Bit 0 | Bit 0 | Bit 0 | Bit 0 | Bit 0 | Bit 0 | Bit 0 | ... | 
+| Bit 1 | Bit 1 | Bit 1 | Bit 1 | Bit 1 | Bit 1 | Bit 1 | Bit 1 | ... |  |  |
+| Bit 2 | Bit 2 | Bit 2 | Bit 2 | Bit 2 | Bit 2 | Bit 2 | Bit 2 | ... |  |  | 
+| Bit 3 | Bit 3 | Bit 3 | Bit 3 | Bit 3 | Bit 3 | Bit 3 | Bit 3 |  ... |  |  |
+| Bit 4 | Bit 4 | Bit 4 | Bit 4 | Bit 4 | Bit 4 | Bit 4 | Bit 4 |  ... |  |  |
+| Bit 5 | Bit 5 | Bit 5 | Bit 5 | Bit 5 | Bit 5 | Bit 5 | Bit 5 |  ... |  |  |
+| Bit 6 | Bit 6 | Bit 6 | Bit 6 | Bit 6 | Bit 6 | Bit 6 | Bit 6 |  ... |  |  |
+| Bit 7 | Bit 7 | Bit 7 | Bit 7 | Bit 7 | Bit 7 | Bit 7 | Bit 7 |  ... |  |  |
 
 
