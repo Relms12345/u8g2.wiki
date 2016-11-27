@@ -178,6 +178,7 @@ microcontroller (Constructor with buffer option "f", see [here](u8g2setupcpp#buf
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
   * **Returns:** -
+  * **Note:** This procedure will write the content of the buffer at the [current page position](u8g2reference#getpagecurrtilerow) of the display.
   * **See also:** [sendBuffer](u8g2reference#sendbuffer)
   * **Example:**
 ```
