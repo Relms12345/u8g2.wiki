@@ -38,6 +38,7 @@
     * [nextPage](#nextpage)
     * [print](#print)
     * [sendBuffer](#sendbuffer)
+    * [setAutoPageClear](#setautopageclear)
     * [setContrast](#setcontrast)
     * [setCursor](#setcursor)
     * [setDrawColor](#setdrawcolor)
@@ -57,6 +58,12 @@
     * [userInterfaceInputValue](#userinterfaceinputvalue)
     * [userInterfaceMessage](#userinterfacemessage)
     * [userInterfaceSelectionList](#userinterfaceselectionlist)
+  * [Direct Access Buffer API](#direct-access-buffer-api)
+    * [Memory structure for controller with U8x8 support](#memory-structure-for-controller-with-u8x8-support)
+    * [getBufferPtr](#getbufferptr)
+    * [getBufferTileHeight](#getbuffertileheight)
+    * [getBufferTileWidth](#getbuffertilewidth)
+    * [getPageCurrTileRow](#getpagecurrtilerow)
 
 [tocend]: # (toc end)
 
@@ -758,6 +765,7 @@ The advantage is lesser RAM consumption compared to a full frame buffer in RAM, 
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
   * **Returns:** -
+  * **Note:** This procedure sets the [current page position](u8g2reference#getPageCurrTileRow) to zero.
   * **See also:** [nextPage](u8g2reference#nextpage)
   * **Example:**
 ```  
@@ -911,6 +919,8 @@ The advantage is lesser RAM consumption compared to a full frame buffer in RAM, 
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
   * **Returns:** 0, once the loop is completed (all data transfered to the display).
+  * **Note:** This procedure adds the [height](u8g2reference#getBufferTileHeight) (in tile rows) of the 
+  current buffer to the [current page position](u8g2reference#getPageCurrTileRow).
   * **See also:** [firstpage](u8g2reference#firstpage)
   * **Example:**
 ```  
@@ -959,6 +969,9 @@ microcontroller (Constructor with buffer option "f", see [here](u8g2setupcpp#buf
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
   * **Returns:** -
+  * **Note:** Actually this procedure will sent the current page to the display. 
+This means, the content of the [internal pixel buffer](u8g2reference#getBufferPtr)
+will be placed in the tile row given by the [current page position](u8g2reference#getPageCurrTileRow).
   * **See also:** [clearBuffer](u8g2reference#clearbuffer)
   * **Example:**
 ```
@@ -968,6 +981,32 @@ void loop(void) {
   u8g2.sendBuffer();
   delay(1000);
 ```
+
+## setAutoPageClear
+  * **C++/Arduino Prototype:**
+```
+uint8_t U8G2::setAutoPageClear(uint8_t mode)
+```
+  * **C Prototype:**
+```
+uint8_t u8g2_SetAutoPageClear(u8g2_t *u8g2, uint8_t mode)
+```
+  * **Description:** Enables (mode=1) or disables (mode=0) automatic clearing of 
+the pixel buffer by the [firstPage](u8g2reference#firstPage) and [nextPage](u8g2reference#nextPage) procedures.
+By default this is enabled and in most situation it is not required to disable this.
+If disabled, the user is responsible to set ALL pixel of the current pixel buffer
+to some suitable state.
+The buffer can be erased manually with the [clearBuffer](u8g2reference#clearBuffer)
+procedure.
+One application for using this function are situation where the background 
+is rendered manually through a direct manipulation of the pixel buffer (see
+DirectAccess.ino example). 
+  * **Arguments:**
+    * `u8g2`: A pointer to the u8g2 structure.
+    * `mode`: 0, to turn off automatic clearing of the internal pixel buffer. Default value is 1.
+  * **Returns:** The width of the buffer in tiles.
+  * **See also:** [getBufferPtr](u8g2reference#getBufferPtr) 
+
 
 ## setContrast
   * **C++/Arduino Prototype:**
@@ -1360,18 +1399,18 @@ u8g2.userInterfaceSelectionList("Title", 1, "abcdef\nghijkl\nmnopqr");
 # Direct Access Buffer API
 
 The section includes commands for direct access to the internal buffer. 
-This is placed in an extra section because it will be usefull only in special cases.
-Usually you want to use the normal draw procedures from above.
+This direct access to the internal pixel memory is usually not required.
 
- * The following function provide direct access to the internal pixel buffer.
+ * The following functions provide direct access to the internal pixel buffer.
  * The internal pixel buffer has the same structure as the target display. Any
-modification of the internal pixel buffer will not be portable.
+modification of the internal pixel buffer will not be portable (however
+all controller with support for the U8x8 interface have the same memory structore).
  * Arduino example: "DirectAccess.ino" from the page buffer example section.
 
 ## Memory structure for controller with U8x8 support
 
 All display controller with support for the [U8x8 interface](u8x8setupcpp) 
-share the  same memory structure. These displays share the following structure:
+share the  same memory structure:
 
 
 | Tile 0 | Tile 0 | Tile 0 | Tile 0 | Tile 0 | Tile 0 | Tile 0 | Tile 0 |  Tile 1 | Tile 1 | ... | 
@@ -1386,14 +1425,15 @@ share the  same memory structure. These displays share the following structure:
 | Bit 6 | Bit 6 | Bit 6 | Bit 6 | Bit 6 | Bit 6 | Bit 6 | Bit 6 |  ... |  |  |
 | Bit 7 | Bit 7 | Bit 7 | Bit 7 | Bit 7 | Bit 7 | Bit 7 | Bit 7 |  ... |  |  |
 
-The memory structure for these display is organized as tiles:
+The memory structure for these displays is organized as tiles:
  * One tile contains 8x8 = 64 pixel. These are 8 Bytes.
- * One page is exactly one row of tiles.
- * A constructor with `_1_` in its name, has a buffer which contains one page (one row of tiles).
- * A constructor with `_2_` in its name, has a buffer which contains two pages (two rows of tiles).
+ * A constructor with `_1_` in its name, has a buffer which contains one row of tiles.
+ * A constructor with `_2_` in its name, has a buffer which contains two rows of tiles.
  * For the above memory structure, the pixel position and the tile row/column can be calculated
 by multiplying the tile row and tile column with 8 to get the x and y position.
  * In the above memory structure the pixel at x=2 and y=1 is marked *italic*.
+ * A "page" is a memory buffer which corresponds to a specific tile row on the display.
+ * A "page" has a current top row position.
 
 
 ## getBufferPtr
@@ -1446,6 +1486,25 @@ uint8_t u8g2_GetBufferTileWidth(u8g2_t *u8g2)
     * `u8g2`: A pointer to the u8g2 structure.
   * **Returns:** The width of the buffer in tiles.
   * **See also:** [getBufferPtr](u8g2reference#getBufferPtr), [getBufferTileHeight](u8g2reference#getBufferTileHeight)
+
+## getPageCurrTileRow
+  * **C++/Arduino Prototype:**
+```
+uint8_t U8G2::getPageCurrTileRow(void)
+```
+  * **C Prototype:**
+```
+uint8_t u8g2_GetPageCurrTileRow(u8g2_t *u8g2)
+```
+  * **Description:** Return the intended position for the content of the pixel buffer  (page)
+on the target display. If it is assumed, that the buffer will be placed at the
+top of the display, then this value is zero. This value is modified by [firstPage](u8g2reference#firstPage)/[nextPage](u8g2reference#nextPage)
+and used by [sendBuffer](u8g2reference#sendBuffer) to place the content of the
+pixel buffer at the correct position.
+  * **Arguments:**
+    * `u8g2`: A pointer to the u8g2 structure.
+  * **Returns:** The current page position in tiles (one tile has a height of 8 pixel)
+  * **See also:** [getBufferPtr](u8g2reference#getBufferPtr).
 
 
 
