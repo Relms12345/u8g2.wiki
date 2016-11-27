@@ -1378,7 +1378,7 @@ share the  same memory structure. These displays use the following structure:
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 | Byte 0 | Byte 1 | Byte 2 | Byte 3 | Byte 4 | Byte 5 | Byte 6 | Byte 7 | Byte 8 | Byte 9 | ... |
 | Bit 0 | Bit 0 | Bit 0 | Bit 0 | Bit 0 | Bit 0 | Bit 0 | Bit 0 | Bit 0 | Bit 0 | ... | 
-| Bit 1 | Bit 1 | Bit 1 | Bit 1 | Bit 1 | Bit 1 | Bit 1 | Bit 1 | ... |  |  |
+| Bit 1 | Bit 1 | *Bit 1* | Bit 1 | Bit 1 | Bit 1 | Bit 1 | Bit 1 | Bit 1 | ... |  |
 | Bit 2 | Bit 2 | Bit 2 | Bit 2 | Bit 2 | Bit 2 | Bit 2 | Bit 2 | ... |  |  | 
 | Bit 3 | Bit 3 | Bit 3 | Bit 3 | Bit 3 | Bit 3 | Bit 3 | Bit 3 |  ... |  |  |
 | Bit 4 | Bit 4 | Bit 4 | Bit 4 | Bit 4 | Bit 4 | Bit 4 | Bit 4 |  ... |  |  |
@@ -1386,4 +1386,11 @@ share the  same memory structure. These displays use the following structure:
 | Bit 6 | Bit 6 | Bit 6 | Bit 6 | Bit 6 | Bit 6 | Bit 6 | Bit 6 |  ... |  |  |
 | Bit 7 | Bit 7 | Bit 7 | Bit 7 | Bit 7 | Bit 7 | Bit 7 | Bit 7 |  ... |  |  |
 
-
+The memory structure for these display is organized as tiles:
+ * One tile contains 8x8 = 64 pixel. These are 8 Bytes.
+ * One page is exactly one row of tiles.
+ * A constructor with `_1_` in its name, has a buffer which contains one page (one row of tiles).
+ * A constructor with `_2_` in its name, has a buffer which contains two pages (two rows of tiles).
+ * For the above memory structure, the pixel position and the tile row/column can be calculated
+by multiplying the tile row and tile column with three to get the x and y position.
+ * In the above memory structure the pixel at x=2 and y=1 is marked *bold*.
