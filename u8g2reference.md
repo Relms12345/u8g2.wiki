@@ -1393,4 +1393,4 @@ The memory structure for these display is organized as tiles:
  * A constructor with `_2_` in its name, has a buffer which contains two pages (two rows of tiles).
  * For the above memory structure, the pixel position and the tile row/column can be calculated
 by multiplying the tile row and tile column with three to get the x and y position.
- * In the above memory structure the pixel at x=2 and y=1 is marked *bold*.
+ * In the above memory structure the pixel at x=2 and y=1 is marked *italic*.
