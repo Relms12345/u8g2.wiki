@@ -1396,7 +1396,7 @@ by multiplying the tile row and tile column with 8 to get the x and y position.
  * In the above memory structure the pixel at x=2 and y=1 is marked *italic*.
 
 
-## userInterfaceSelectionList
+## getBufferPtr
   * **C++/Arduino Prototype:**
 ```
 uint8_t *U8G2::getBufferPtr(void)
@@ -1415,4 +1415,38 @@ The buffer can be erased with [u8g2.clearBuffer()](u8g2reference#clearBuffer).
     * `u8g2`: A pointer to the u8g2 structure.
   * **Returns:** Address of the internal page buffer.
   * **See also:** [getBufferTileHeight](u8g2reference#getBufferTileHeight), [getBufferTileWidth](u8g2reference#getBufferTileWidth), [clearBuffer](u8g2reference#clearBuffer) 
+
+## getBufferTileHeight
+  * **C++/Arduino Prototype:**
+```
+uint8_t *U8G2::getBufferTileHeight(void)
+```
+  * **C Prototype:**
+```
+uint8_t u8g2_GetBufferTileHeight(u8g2_t *u8g2)
+```
+  * **Description:** Return the height of the page buffer in tiles. The height of one tile is 8 pixel.
+  * **Arguments:**
+    * `u8g2`: A pointer to the u8g2 structure.
+  * **Returns:** The height of the buffer in tiles.
+  * **See also:** [getBufferPtr](u8g2reference#getBufferPtr), [getBufferTileWidth](u8g2reference#getBufferTileWidth)
+
+
+## getBufferTileWidth
+  * **C++/Arduino Prototype:**
+```
+uint8_t *U8G2::getBufferTileWidth(void)
+```
+  * **C Prototype:**
+```
+uint8_t u8g2_GetBufferTileWidth(u8g2_t *u8g2)
+```
+  * **Description:** Return the width of the page buffer in tiles (One tile has a width of 8 pixel).
+  * **Arguments:**
+    * `u8g2`: A pointer to the u8g2 structure.
+  * **Returns:** The width of the buffer in tiles.
+  * **See also:** [getBufferPtr](u8g2reference#getBufferPtr), [getBufferTileHeight](u8g2reference#getBufferTileHeight)
+
+
+
 
