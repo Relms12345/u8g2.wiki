@@ -1403,7 +1403,7 @@ uint8_t *U8G2::getBufferPtr(void)
 ```
   * **C Prototype:**
 ```
-uint8_t u8g2_GetBufferPtr(u8g2_t *u8g2)
+uint8_t *u8g2_GetBufferPtr(u8g2_t *u8g2)
 ```
   * **Description:** Return the address of the start of the buffer.
 This is a also the address of the leftmost tile of the current page (Byte 0 in the above
@@ -1419,7 +1419,7 @@ The buffer can be erased with [u8g2.clearBuffer()](u8g2reference#clearBuffer).
 ## getBufferTileHeight
   * **C++/Arduino Prototype:**
 ```
-uint8_t *U8G2::getBufferTileHeight(void)
+uint8_t U8G2::getBufferTileHeight(void)
 ```
   * **C Prototype:**
 ```
@@ -1435,7 +1435,7 @@ uint8_t u8g2_GetBufferTileHeight(u8g2_t *u8g2)
 ## getBufferTileWidth
   * **C++/Arduino Prototype:**
 ```
-uint8_t *U8G2::getBufferTileWidth(void)
+uint8_t U8G2::getBufferTileWidth(void)
 ```
   * **C Prototype:**
 ```
