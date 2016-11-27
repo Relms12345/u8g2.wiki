@@ -1409,10 +1409,10 @@ uint8_t u8g2_GetBufferPtr(u8g2_t *u8g2)
 This is a also the address of the leftmost tile of the current page (Byte 0 in the above
 memory structure).
 The total memory size of the buffer 
-is 8 * [u8g2.getBufferTileHeight()](u8g2reference#getBufferTileHeight) * [u8g2.getBufferTileWidth()](u8g2reference#getBufferTileWidth)
+is 8 * [u8g2.getBufferTileHeight()](u8g2reference#getBufferTileHeight) * [u8g2.getBufferTileWidth()](u8g2reference#getBufferTileWidth).
 The buffer can be erased with [u8g2.clearBuffer()](u8g2reference#clearBuffer).
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
   * **Returns:** Address of the internal page buffer.
-  * **See also:** [getBufferTileHeight]((u8g2reference#getBufferTileHeight), [getBufferTileWidth]((u8g2reference#getBufferTileWidth), [clearBuffer](u8g2reference#clearBuffer) 
+  * **See also:** [getBufferTileHeight](u8g2reference#getBufferTileHeight), [getBufferTileWidth](u8g2reference#getBufferTileWidth), [clearBuffer](u8g2reference#clearBuffer) 
 
