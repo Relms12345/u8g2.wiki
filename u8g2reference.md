@@ -1371,7 +1371,7 @@ modification of the internal pixel buffer will not be portable.
 ## Memory structure for controller with U8x8 support
 
 All display controller with support for the [U8x8 interface](u8x8setupcpp) 
-share the  same memory structure. These displays use the following structure:
+share the  same memory structure. These displays share the following structure:
 
 
 | Tile 0 | Tile 0 | Tile 0 | Tile 0 | Tile 0 | Tile 0 | Tile 0 | Tile 0 |  Tile 1 | Tile 1 | ... | 
@@ -1392,5 +1392,27 @@ The memory structure for these display is organized as tiles:
  * A constructor with `_1_` in its name, has a buffer which contains one page (one row of tiles).
  * A constructor with `_2_` in its name, has a buffer which contains two pages (two rows of tiles).
  * For the above memory structure, the pixel position and the tile row/column can be calculated
-by multiplying the tile row and tile column with three to get the x and y position.
+by multiplying the tile row and tile column with 8 to get the x and y position.
  * In the above memory structure the pixel at x=2 and y=1 is marked *italic*.
+
+
+## userInterfaceSelectionList
+  * **C++/Arduino Prototype:**
+```
+uint8_t *U8G2::getBufferPtr(void)
+```
+  * **C Prototype:**
+```
+uint8_t u8g2_GetBufferPtr(u8g2_t *u8g2)
+```
+  * **Description:** Return the address of the start of the buffer.
+This is a also the address of the leftmost tile of the current page (Byte 0 in the above
+memory structure).
+The total memory size of the buffer 
+is 8 * [u8g2.getBufferTileHeight()](u8g2reference#getBufferTileHeight) * [u8g2.getBufferTileWidth()](u8g2reference#getBufferTileWidth)
+The buffer can be erased with [u8g2.clearBuffer()](u8g2reference#clearBuffer).
+  * **Arguments:**
+    * `u8g2`: A pointer to the u8g2 structure.
+  * **Returns:** Address of the internal page buffer.
+  * **See also:** [getBufferTileHeight]((u8g2reference#getBufferTileHeight), [getBufferTileWidth]((u8g2reference#getBufferTileWidth), [clearBuffer](u8g2reference#clearBuffer) 
+
