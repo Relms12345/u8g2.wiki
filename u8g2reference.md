@@ -997,7 +997,7 @@ the pixel buffer by the [firstPage](u8g2reference#firstpage) and [nextPage](u8g2
 By default this is enabled and in most situation it is not required to disable this.
 If disabled, the user is responsible to set ALL pixel of the current pixel buffer
 to some suitable state.
-The buffer can be erased manually with the [clearBuffer](u8g2reference#clearBuffer)
+The buffer can be erased manually with the [clearBuffer](u8g2reference#clearbuffer)
 procedure.
 One application for using this function are situation where the background 
 is rendered manually through a direct manipulation of the pixel buffer (see
@@ -1060,7 +1060,7 @@ All drawing function will change the display memory to this bit value. Default v
 For example the [drawBox](u8g2reference#drawBox) procedure will set all
 pixels for the defined area to the bit value, provided here.
 Exceptions:
-    * [clear](u8g2reference#clear), [clearBuffer](u8g2reference#clearBuffer): Both 
+    * [clear](u8g2reference#clear), [clearBuffer](u8g2reference#clearbuffer): Both 
     functions will always set the buffer to the pixel value 0. The `color` argument
     of this function is ignored
     * [drawGlyph](u8g2reference#drawGlyph): All font drawing procedures 
@@ -1451,11 +1451,11 @@ This is a also the address of the leftmost tile of the current page (Byte 0 in t
 memory structure).
 The total memory size of the buffer 
 is 8 * [u8g2.getBufferTileHeight()](u8g2reference#getbuffertileheight) * [u8g2.getBufferTileWidth()](u8g2reference#getbuffertilewidth).
-The buffer can be erased with [u8g2.clearBuffer()](u8g2reference#clearBuffer).
+The buffer can be erased with [u8g2.clearBuffer()](u8g2reference#clearbuffer).
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
   * **Returns:** Address of the internal page buffer.
-  * **See also:** [getBufferTileHeight](u8g2reference#getbuffertileheight), [getBufferTileWidth](u8g2reference#getbuffertilewidth), [clearBuffer](u8g2reference#clearBuffer) 
+  * **See also:** [getBufferTileHeight](u8g2reference#getbuffertileheight), [getBufferTileWidth](u8g2reference#getbuffertilewidth), [clearBuffer](u8g2reference#clearbuffer) 
 
 ## getBufferTileHeight
   * **C++/Arduino Prototype:**
