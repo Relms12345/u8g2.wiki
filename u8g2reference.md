@@ -765,7 +765,7 @@ The advantage is lesser RAM consumption compared to a full frame buffer in RAM, 
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
   * **Returns:** -
-  * **Note:** This procedure sets the [current page position](u8g2reference#getPageCurrTileRow) to zero.
+  * **Note:** This procedure sets the [current page position](u8g2reference#getpagecurrtilerow) to zero.
   * **See also:** [nextPage](u8g2reference#nextpage)
   * **Example:**
 ```  
@@ -920,7 +920,7 @@ The advantage is lesser RAM consumption compared to a full frame buffer in RAM, 
     * `u8g2`: A pointer to the u8g2 structure.
   * **Returns:** 0, once the loop is completed (all data transfered to the display).
   * **Note:** This procedure adds the [height](u8g2reference#getbuffertileheight) (in tile rows) of the 
-  current buffer to the [current page position](u8g2reference#getPageCurrTileRow).
+  current buffer to the [current page position](u8g2reference#getpagecurrtilerow).
   * **See also:** [firstpage](u8g2reference#firstpage)
   * **Example:**
 ```  
@@ -971,7 +971,7 @@ microcontroller (Constructor with buffer option "f", see [here](u8g2setupcpp#buf
   * **Returns:** -
   * **Note:** Actually this procedure will sent the current page to the display. 
 This means, the content of the [internal pixel buffer](u8g2reference#getbufferptr)
-will be placed in the tile row given by the [current page position](u8g2reference#getPageCurrTileRow).
+will be placed in the tile row given by the [current page position](u8g2reference#getpagecurrtilerow).
   * **See also:** [clearBuffer](u8g2reference#clearbuffer)
   * **Example:**
 ```
