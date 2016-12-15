@@ -17,8 +17,11 @@
     * [SSD1325 NHD_128X64](#ssd1325-nhd_128x64)
     * [UC1701 EA_DOGS102](#uc1701-ea_dogs102)
     * [UC1701 MINI12864](#uc1701-mini12864)
+    * [PCD8544 84X48](#pcd8544-84x48)
     * [UC1608 ERC24064](#uc1608-erc24064)
     * [UC1608 ERC24064](#uc1608-erc24064)
+    * [UC1608 240X128](#uc1608-240x128)
+    * [UC1608 240X128](#uc1608-240x128)
     * [UC1610 EA_DOGXL160](#uc1610-ea_dogxl160)
     * [UC1610 EA_DOGXL160](#uc1610-ea_dogxl160)
     * [UC1611 EA_DOGM240](#uc1611-ea_dogm240)
@@ -27,6 +30,8 @@
     * [UC1611 EA_DOGXL240](#uc1611-ea_dogxl240)
     * [ST7565 EA_DOGM128](#st7565-ea_dogm128)
     * [ST7565 NHD_C12832](#st7565-nhd_c12832)
+    * [KS0108 128X64](#ks0108-128x64)
+    * [KS0108 ERM19264](#ks0108-erm19264)
     * [SSD1322 NHD_256X64](#ssd1322-nhd_256x64)
   * [Links ](#links-)
 
@@ -196,6 +201,12 @@ The following communication protocolls are supported:
 | U8X8_UC1701_MINI12864_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_UC1701_MINI12864_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
+## PCD8544 84X48
+| Controller "pcd8544", Display "84x48" |
+|---|
+| U8X8_PCD8544_84X48_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_PCD8544_84X48_4W_HW_SPI(cs, dc [, reset]) |
+
 ## UC1608 ERC24064
 | Controller "uc1608", Display "erc24064" |
 |---|
@@ -208,6 +219,19 @@ The following communication protocolls are supported:
 |---|
 | U8X8_UC1608_ERC24064_SW_I2C(clock,  data [,  reset]) |
 | U8X8_UC1608_ERC24064_HW_I2C([reset]) |
+
+## UC1608 240X128
+| Controller "uc1608", Display "240x128" |
+|---|
+| U8X8_UC1608_240X128_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_UC1608_240X128_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1608_240X128_3W_SW_SPI(clock, data, cs [, reset]) |
+
+## UC1608 240X128
+| Controller "uc1608", Display "240x128" |
+|---|
+| U8X8_UC1608_240X128_SW_I2C(clock,  data [,  reset]) |
+| U8X8_UC1608_240X128_HW_I2C([reset]) |
 
 ## UC1610 EA_DOGXL160
 | Controller "uc1610", Display "ea_dogxl160" |
@@ -265,6 +289,16 @@ The following communication protocolls are supported:
 | U8X8_ST7565_NHD_C12832_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_ST7565_NHD_C12832_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7565_NHD_C12832_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## KS0108 128X64
+| Controller "ks0108", Display "128x64" |
+|---|
+| U8X8_KS0108_128X64(d0, d1, d2, d3, d4, d5, d6, d7, enable, dc, cs0, cs1, cs2 [, reset]) |
+
+## KS0108 ERM19264
+| Controller "ks0108", Display "erm19264" |
+|---|
+| U8X8_KS0108_ERM19264(d0, d1, d2, d3, d4, d5, d6, d7, enable, dc, cs0, cs1, cs2 [, reset]) |
 
 ## SSD1322 NHD_256X64
 | Controller "ssd1322", Display "nhd_256x64" |

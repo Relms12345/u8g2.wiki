@@ -1,6 +1,8 @@
 
 [tocstart]: # (toc start)
 
+  * [15 Dec 2016: PCD8544 84x48 (Nokia 5110) LCD](#15-dec-2016-pcd8544-84x48-nokia-5110-lcd)
+  * [15 Dec 2016: KS0107 128x64 LCD ](#15-dec-2016-ks0107-128x64-lcd-)
   * [26 Nov 2016: ST7920 128x64 LCD in 8080 parallel mode](#26-nov-2016-st7920-128x64-lcd-in-8080-parallel-mode)
   * [22 Nov 2016: UC1608 240x64 LCD](#22-nov-2016-uc1608-240x64-lcd)
   * [20 Nov 2016: SSD1306 64x48 OLED (EastRising 0.66")](#20-nov-2016-ssd1306-64x48-oled-eastrising-066)
@@ -20,6 +22,30 @@
   * [3 Dec 2015: SSD1306 Test board](#3-dec-2015-ssd1306-test-board)
 
 [tocend]: # (toc end)
+
+# 15 Dec 2016: PCD8544 84x48 (Nokia 5110) LCD
+
+![img/pcd8544_84x48_nokia5110.jpg](img/pcd8544_84x48_nokia5110.jpg)
+
+Reliable and simple... the classic PCD8544 84x48 (Nokia) display.
+I have not enabled the backlight for this picture.
+
+```
+U8G2_PCD8544_84X48_1_4W_SW_SPI u8g2(U8G2_R0, /* clock=*/ 13, /* data=*/ 11, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);	// Nokia 5110 Display
+```
+
+
+# 15 Dec 2016: KS0107 128x64 LCD 
+
+![img/ks0108_128x64.jpg](img/ks0108_128x64.jpg)
+
+There are more faster Arduino libs for KS0108 LCDs, but due to some user requests I also
+ported the KS0108 driver from U8glib.
+
+```
+U8G2_KS0108_128X64_1 u8g2(U8G2_R0, 8, 9, 10, 11, 4, 5, 6, 7, /*enable=*/ 18, /*dc=*/ 17, /*cs0=*/ 14, /*cs1=*/ 15, /*cs2=*/ U8X8_PIN_NONE, /* reset=*/  U8X8_PIN_NONE); 	// Set R/W to low!
+```
+
 
 # 26 Nov 2016: ST7920 128x64 LCD in 8080 parallel mode
 

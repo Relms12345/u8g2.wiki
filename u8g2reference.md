@@ -64,6 +64,7 @@
     * [getBufferTileHeight](#getbuffertileheight)
     * [getBufferTileWidth](#getbuffertilewidth)
     * [getPageCurrTileRow](#getpagecurrtilerow)
+    * [setPageCurrTileRow](#setpagecurrtilerow)
 
 [tocend]: # (toc end)
 

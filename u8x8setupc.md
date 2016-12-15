@@ -14,8 +14,11 @@
     * [SSD1325 NHD_128X64](#ssd1325-nhd_128x64)
     * [UC1701 EA_DOGS102](#uc1701-ea_dogs102)
     * [UC1701 MINI12864](#uc1701-mini12864)
+    * [PCD8544 84X48](#pcd8544-84x48)
     * [UC1608 ERC24064](#uc1608-erc24064)
     * [UC1608 ERC24064](#uc1608-erc24064)
+    * [UC1608 240X128](#uc1608-240x128)
+    * [UC1608 240X128](#uc1608-240x128)
     * [UC1610 EA_DOGXL160](#uc1610-ea_dogxl160)
     * [UC1610 EA_DOGXL160](#uc1610-ea_dogxl160)
     * [UC1611 EA_DOGM240](#uc1611-ea_dogm240)
@@ -24,6 +27,8 @@
     * [UC1611 EA_DOGXL240](#uc1611-ea_dogxl240)
     * [ST7565 EA_DOGM128](#st7565-ea_dogm128)
     * [ST7565 NHD_C12832](#st7565-nhd_c12832)
+    * [KS0108 128X64](#ks0108-128x64)
+    * [KS0108 ERM19264](#ks0108-erm19264)
     * [SSD1322 NHD_256X64](#ssd1322-nhd_256x64)
   * [Links](#links)
 
@@ -113,6 +118,11 @@
 | u8x8_Setup(u8x8_d_uc1701_mini12864, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8_d_uc1701_mini12864, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
 
+## PCD8544 84X48
+| Controller "pcd8544", Display "84x48" |
+|---|
+| u8x8_Setup(u8x8_d_pcd8544_84x48, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+
 ## UC1608 ERC24064
 | Controller "uc1608", Display "erc24064" |
 |---|
@@ -124,6 +134,18 @@
 |---|
 | u8x8_Setup(u8x8_d_uc1608_erc24064, u8x8_cad_uc16xx_i2c, u8x8_byte_sw_i2c, uC specific) |
 | u8x8_Setup(u8x8_d_uc1608_erc24064, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
+
+## UC1608 240X128
+| Controller "uc1608", Display "240x128" |
+|---|
+| u8x8_Setup(u8x8_d_uc1608_240x128, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_uc1608_240x128, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+
+## UC1608 240X128
+| Controller "uc1608", Display "240x128" |
+|---|
+| u8x8_Setup(u8x8_d_uc1608_240x128, u8x8_cad_uc16xx_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_uc1608_240x128, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
 
 ## UC1610 EA_DOGXL160
 | Controller "uc1610", Display "ea_dogxl160" |
@@ -176,6 +198,16 @@
 | u8x8_Setup(u8x8_d_st7565_nhd_c12832, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
 | u8x8_Setup(u8x8_d_st7565_nhd_c12832, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8_d_st7565_nhd_c12832, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
+## KS0108 128X64
+| Controller "ks0108", Display "128x64" |
+|---|
+| u8x8_Setup(u8x8_d_ks0108_128x64, u8x8_cad_001, u8x8_byte_ks0108, uC specific) |
+
+## KS0108 ERM19264
+| Controller "ks0108", Display "erm19264" |
+|---|
+| u8x8_Setup(u8x8_d_ks0108_erm19264, u8x8_cad_001, u8x8_byte_ks0108, uC specific) |
 
 ## SSD1322 NHD_256X64
 | Controller "ssd1322", Display "nhd_256x64" |
