@@ -27,7 +27,7 @@
 
 ![img/pcd8544_84x48_nokia5110.jpg](img/pcd8544_84x48_nokia5110.jpg)
 
-Reliable and simple... the classic PCD8544 84x48 (Nokia) display.
+... the classic PCD8544 84x48 (Nokia) display.
 I have not enabled the LCD backlight..
 
 ```
