@@ -28,7 +28,7 @@
 ![img/pcd8544_84x48_nokia5110.jpg](img/pcd8544_84x48_nokia5110.jpg)
 
 Reliable and simple... the classic PCD8544 84x48 (Nokia) display.
-I have not enabled the backlight for this picture.
+I have not enabled the LCD backlight for this picture.
 
 ```
 U8G2_PCD8544_84X48_1_4W_SW_SPI u8g2(U8G2_R0, /* clock=*/ 13, /* data=*/ 11, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);	// Nokia 5110 Display
@@ -39,7 +39,7 @@ U8G2_PCD8544_84X48_1_4W_SW_SPI u8g2(U8G2_R0, /* clock=*/ 13, /* data=*/ 11, /* c
 
 ![img/ks0108_128x64.jpg](img/ks0108_128x64.jpg)
 
-There are more faster Arduino libs for KS0108 LCDs, but due to some user requests I also
+There are more faster Arduino libs for KS0108 LCDs, but due to some user requests, I also
 ported the KS0108 driver from U8glib.
 
 ```
