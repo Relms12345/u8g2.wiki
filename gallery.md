@@ -28,7 +28,7 @@
 ![img/pcd8544_84x48_nokia5110.jpg](img/pcd8544_84x48_nokia5110.jpg)
 
 Reliable and simple... the classic PCD8544 84x48 (Nokia) display.
-I have not enabled the LCD backlight for this picture.
+I have not enabled the LCD backlight..
 
 ```
 U8G2_PCD8544_84X48_1_4W_SW_SPI u8g2(U8G2_R0, /* clock=*/ 13, /* data=*/ 11, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);	// Nokia 5110 Display
