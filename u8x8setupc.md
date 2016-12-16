@@ -26,6 +26,7 @@
     * [UC1611 EA_DOGXL240](#uc1611-ea_dogxl240)
     * [UC1611 EA_DOGXL240](#uc1611-ea_dogxl240)
     * [ST7565 EA_DOGM128](#st7565-ea_dogm128)
+    * [ST7565 ZOLEN_128X64](#st7565-zolen_128x64)
     * [ST7565 NHD_C12832](#st7565-nhd_c12832)
     * [KS0108 128X64](#ks0108-128x64)
     * [KS0108 ERM19264](#ks0108-erm19264)

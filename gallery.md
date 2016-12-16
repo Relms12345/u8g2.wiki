@@ -1,8 +1,9 @@
 
 [tocstart]: # (toc start)
 
+  * [16 Dec 2016: ST7565 128x64 LCD](#16-dec-2016-st7565-128x64-lcd)
   * [15 Dec 2016: PCD8544 84x48 (Nokia 5110) LCD](#15-dec-2016-pcd8544-84x48-nokia-5110-lcd)
-  * [15 Dec 2016: KS0108 128x64 LCD ](#15-dec-2016-KS0108-128x64-lcd-)
+  * [15 Dec 2016: KS0108 128x64 LCD ](#15-dec-2016-ks0108-128x64-lcd-)
   * [26 Nov 2016: ST7920 128x64 LCD in 8080 parallel mode](#26-nov-2016-st7920-128x64-lcd-in-8080-parallel-mode)
   * [22 Nov 2016: UC1608 240x64 LCD](#22-nov-2016-uc1608-240x64-lcd)
   * [20 Nov 2016: SSD1306 64x48 OLED (EastRising 0.66")](#20-nov-2016-ssd1306-64x48-oled-eastrising-066)
@@ -22,6 +23,18 @@
   * [3 Dec 2015: SSD1306 Test board](#3-dec-2015-ssd1306-test-board)
 
 [tocend]: # (toc end)
+
+# 16 Dec 2016: ST7565 128x64 LCD
+
+![img/st7565_zolen_128x64.jpg](img/st7565_zolen_128x64.jpg)
+
+Long time back I ordered this 128x64 LCD from somewhere in the internet. I think it is from zolentech.com.
+The protection foil is still on top of the LCD, which causes some artefacts on the picture above. Also pixel are 
+not square, so that the U8g2 logo appears a little bit taller. However u8x8 will look very nice with this LCD.
+
+```
+U8G2_ST7565_ZOLEN_128X64_1_4W_SW_SPI u8g2(U8G2_R0, /* clock=*/ 13, /* data=*/ 11, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
+```
 
 # 15 Dec 2016: PCD8544 84x48 (Nokia 5110) LCD
 
