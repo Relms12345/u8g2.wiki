@@ -53,7 +53,8 @@ U8G2_PCD8544_84X48_1_4W_SW_SPI u8g2(U8G2_R0, /* clock=*/ 13, /* data=*/ 11, /* c
 ![img/ks0108_128x64.jpg](img/ks0108_128x64.jpg)
 
 There are more faster Arduino libs for KS0108 LCDs, but due to some user requests, I also
-ported the KS0108 driver from U8glib.
+ported the KS0108 driver from U8glib. When porting from U8glib, please note that the U8g2 constructur does not include the R/W pin 
+any more. Connect the R/W pin to ground either directly or via digitalWrite().
 
 ```
 U8G2_KS0108_128X64_1 u8g2(U8G2_R0, 8, 9, 10, 11, 4, 5, 6, 7, /*enable=*/ 18, /*dc=*/ 17, /*cs0=*/ 14, /*cs1=*/ 15, /*cs2=*/ U8X8_PIN_NONE, /* reset=*/  U8X8_PIN_NONE); 	// Set R/W to low!
