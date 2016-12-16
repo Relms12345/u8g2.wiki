@@ -191,6 +191,14 @@
 | u8x8_Setup(u8x8_d_st7565_ea_dogm128, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8_d_st7565_ea_dogm128, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
 
+## ST7565 ZOLEN_128X64
+| Controller "st7565", Display "zolen_128x64" |
+|---|
+| u8x8_Setup(u8x8_d_st7565_zolen_128x64, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st7565_zolen_128x64, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st7565_zolen_128x64, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_st7565_zolen_128x64, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
 ## ST7565 NHD_C12832
 | Controller "st7565", Display "nhd_c12832" |
 |---|
