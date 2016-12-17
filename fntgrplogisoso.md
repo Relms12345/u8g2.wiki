@@ -21,6 +21,8 @@
     * [logisoso54](#logisoso54)
     * [logisoso58](#logisoso58)
     * [logisoso62](#logisoso62)
+    * [logisoso78](#logisoso78)
+    * [logisoso92](#logisoso92)
 
 [tocend]: # (toc end)
 
@@ -129,3 +131,9 @@ As a special exception, if you create a document which uses this font, and embed
 
 ## logisoso62
 ![fntpic/u8g2_font_logisoso62_tn.png](fntpic/u8g2_font_logisoso62_tn.png)
+
+## logisoso78
+![fntpic/u8g2_font_logisoso78_tn.png](fntpic/u8g2_font_logisoso78_tn.png)
+
+## logisoso92
+![fntpic/u8g2_font_logisoso92_tn.png](fntpic/u8g2_font_logisoso92_tn.png)

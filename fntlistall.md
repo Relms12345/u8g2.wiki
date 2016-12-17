@@ -49,6 +49,8 @@
     * [61 Pixel Height](#61-pixel-height)
     * [62 Pixel Height](#62-pixel-height)
     * [63 Pixel Height](#63-pixel-height)
+    * [78 Pixel Height](#78-pixel-height)
+    * [92 Pixel Height](#92-pixel-height)
 
 [tocend]: # (toc end)
 
@@ -1777,4 +1779,14 @@
 ## 63 Pixel Height
 
 ![fntpic/u8g2_font_inb63_mn_short.png](fntpic/u8g2_font_inb63_mn_short.png) u8g2_font_inb63_mn  [Inconsolata](fntgrpinconsolata)
+
+
+## 78 Pixel Height
+
+![fntpic/u8g2_font_logisoso78_tn_short.png](fntpic/u8g2_font_logisoso78_tn_short.png) u8g2_font_logisoso78_tn  [Logisoso](fntgrplogisoso)
+
+
+## 92 Pixel Height
+
+![fntpic/u8g2_font_logisoso92_tn_short.png](fntpic/u8g2_font_logisoso92_tn_short.png) u8g2_font_logisoso92_tn  [Logisoso](fntgrplogisoso)
 
