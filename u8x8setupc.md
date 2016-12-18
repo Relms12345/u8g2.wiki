@@ -15,6 +15,8 @@
     * [UC1701 EA_DOGS102](#uc1701-ea_dogs102)
     * [UC1701 MINI12864](#uc1701-mini12864)
     * [PCD8544 84X48](#pcd8544-84x48)
+    * [UC1604 JLX19264](#uc1604-jlx19264)
+    * [UC1604 JLX19264](#uc1604-jlx19264)
     * [UC1608 ERC24064](#uc1608-erc24064)
     * [UC1608 ERC24064](#uc1608-erc24064)
     * [UC1608 240X128](#uc1608-240x128)
@@ -123,6 +125,20 @@
 | Controller "pcd8544", Display "84x48" |
 |---|
 | u8x8_Setup(u8x8_d_pcd8544_84x48, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+
+## UC1604 JLX19264
+| Controller "uc1604", Display "jlx19264" |
+|---|
+| u8x8_Setup(u8x8_d_uc1604_jlx19264, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_uc1604_jlx19264, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_uc1604_jlx19264, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_uc1604_jlx19264, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
+## UC1604 JLX19264
+| Controller "uc1604", Display "jlx19264" |
+|---|
+| u8x8_Setup(u8x8_d_uc1604_jlx19264, u8x8_cad_uc16xx_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_uc1604_jlx19264, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
 
 ## UC1608 ERC24064
 | Controller "uc1608", Display "erc24064" |

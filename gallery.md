@@ -1,6 +1,7 @@
 
 [tocstart]: # (toc start)
 
+  * [18 Dec 2016: UC1604 JLX19264](#18-dec-2016-uc1604-jlx19264)
   * [16 Dec 2016: ST7565 128x64 LCD](#16-dec-2016-st7565-128x64-lcd)
   * [15 Dec 2016: PCD8544 84x48 (Nokia 5110) LCD](#15-dec-2016-pcd8544-84x48-nokia-5110-lcd)
   * [15 Dec 2016: KS0108 128x64 LCD ](#15-dec-2016-ks0108-128x64-lcd-)
@@ -23,6 +24,17 @@
   * [3 Dec 2015: SSD1306 Test board](#3-dec-2015-ssd1306-test-board)
 
 [tocend]: # (toc end)
+
+# 18 Dec 2016: UC1604 JLX19264
+
+![img/uc1604_jlx19264.jpg](img/uc1604_jlx19264.jpg)
+
+Another LCD which I received recently: JLX19264G-333. Support for the UC1604 
+controller will be there with v2.9.x
+
+```
+U8G2_UC1604_JLX19264_1_4W_SW_SPI u8g2(U8G2_R0, /* clock=*/ 13, /* data=*/ 11, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8); 
+```
 
 # 16 Dec 2016: ST7565 128x64 LCD
 

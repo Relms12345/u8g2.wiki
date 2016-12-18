@@ -18,6 +18,8 @@
     * [UC1701 EA_DOGS102](#uc1701-ea_dogs102)
     * [UC1701 MINI12864](#uc1701-mini12864)
     * [PCD8544 84X48](#pcd8544-84x48)
+    * [UC1604 JLX19264](#uc1604-jlx19264)
+    * [UC1604 JLX19264](#uc1604-jlx19264)
     * [UC1608 ERC24064](#uc1608-erc24064)
     * [UC1608 ERC24064](#uc1608-erc24064)
     * [UC1608 240X128](#uc1608-240x128)
@@ -207,6 +209,21 @@ The following communication protocolls are supported:
 |---|
 | U8X8_PCD8544_84X48_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_PCD8544_84X48_4W_HW_SPI(cs, dc [, reset]) |
+
+## UC1604 JLX19264
+| Controller "uc1604", Display "jlx19264" |
+|---|
+| U8X8_UC1604_JLX19264_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_UC1604_JLX19264_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1604_JLX19264_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_UC1604_JLX19264_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_UC1604_JLX19264_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## UC1604 JLX19264
+| Controller "uc1604", Display "jlx19264" |
+|---|
+| U8X8_UC1604_JLX19264_SW_I2C(clock,  data [,  reset]) |
+| U8X8_UC1604_JLX19264_HW_I2C([reset]) |
 
 ## UC1608 ERC24064
 | Controller "uc1608", Display "erc24064" |

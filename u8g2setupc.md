@@ -24,6 +24,8 @@
     * [UC1701 EA_DOGS102](#uc1701-ea_dogs102)
     * [UC1701 MINI12864](#uc1701-mini12864)
     * [PCD8544 84X48](#pcd8544-84x48)
+    * [UC1604 JLX19264](#uc1604-jlx19264)
+    * [UC1604 JLX19264](#uc1604-jlx19264)
     * [UC1608 ERC24064](#uc1608-erc24064)
     * [UC1608 ERC24064](#uc1608-erc24064)
     * [UC1608 240X128](#uc1608-240x128)
@@ -285,6 +287,32 @@
 | u8g2_Setup_pcd8544_84x48_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 88 bytes |
 | u8g2_Setup_pcd8544_84x48_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 176 bytes |
 | u8g2_Setup_pcd8544_84x48_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 528 bytes |
+
+## UC1604 JLX19264
+| Controller "uc1604", Display "jlx19264" | Descirption |
+|---|---|
+| u8g2_Setup_uc1604_jlx19264_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 192 bytes |
+| u8g2_Setup_uc1604_jlx19264_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 384 bytes |
+| u8g2_Setup_uc1604_jlx19264_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 1536 bytes |
+| u8g2_Setup_uc1604_jlx19264_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 192 bytes |
+| u8g2_Setup_uc1604_jlx19264_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 384 bytes |
+| u8g2_Setup_uc1604_jlx19264_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 1536 bytes |
+| u8g2_Setup_uc1604_jlx19264_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 192 bytes |
+| u8g2_Setup_uc1604_jlx19264_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 384 bytes |
+| u8g2_Setup_uc1604_jlx19264_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | full framebuffer, size = 1536 bytes |
+| u8g2_Setup_uc1604_jlx19264_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 192 bytes |
+| u8g2_Setup_uc1604_jlx19264_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 384 bytes |
+| u8g2_Setup_uc1604_jlx19264_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 1536 bytes |
+
+## UC1604 JLX19264
+| Controller "uc1604", Display "jlx19264" | Descirption |
+|---|---|
+| u8g2_Setup_uc1604_i2c_jlx19264_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 192 bytes |
+| u8g2_Setup_uc1604_i2c_jlx19264_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 384 bytes |
+| u8g2_Setup_uc1604_i2c_jlx19264_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | full framebuffer, size = 1536 bytes |
+| u8g2_Setup_uc1604_i2c_jlx19264_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 192 bytes |
+| u8g2_Setup_uc1604_i2c_jlx19264_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 384 bytes |
+| u8g2_Setup_uc1604_i2c_jlx19264_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 1536 bytes |
 
 ## UC1608 ERC24064
 | Controller "uc1608", Display "erc24064" | Descirption |
