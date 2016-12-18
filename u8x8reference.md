@@ -219,11 +219,10 @@ memory layout for one tile will look like this:
   * **See also:** [setFont](u8x8reference#setfont) 
   * **Example:**
 ```
-u8x8.setFont(u8x8_font_amstrad_cpc_extended_r);
-u8x8.drawGlyph(0, 0, 'A');
-u8x8.drawGlyph(u8x8.getCols()-1, u8x8.getRows()-1, 'B');
+uint8_t tiles[16] = { 0x0f,0x0f,0x0f,0x0f,0xf0,0xf0,0xf0,0xf0, 1, 3, 7, 15, 31, 63, 127, 255};
+u8x8.drawTile(1, 3, 2, tiles);
 ```
-![ref/u8x8_tile_size.png](ref/u8x8_tile_size.png)
+![ref/u8x8_draw_tile.png](ref/u8x8_draw_tile.png)
 
 
 ## drawUTF8
