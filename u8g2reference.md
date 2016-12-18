@@ -1393,7 +1393,7 @@ uint8_t u8g2_UserInterfaceSelectionList(u8g2_t *u8g2, const char *title, uint8_t
   * **See also:** [begin](u8g2reference#begin) 
   * **Example:**
 ``` 
-u8g2.userInterfaceSelectionList("Title", 1, "abcdef\nghijkl\nmnopqr");
+u8g2.userInterfaceSelectionList("Title", 2, "abcdef\nghijkl\nmnopqr");
 ```
  ![ref/u8g2_pos_center.png](ref/u8g2_selection_list.png)
 
