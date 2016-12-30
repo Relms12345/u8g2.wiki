@@ -4,9 +4,13 @@
   * [Introduction](#introduction)
   * [Setup Function Reference](#setup-function-reference)
     * [SSD1306 128X64_NONAME](#ssd1306-128x64_noname)
+    * [SSD1306 128X64_VCOMH0](#ssd1306-128x64_vcomh0)
     * [SSD1306 128X64_NONAME](#ssd1306-128x64_noname)
+    * [SSD1306 128X64_VCOMH0](#ssd1306-128x64_vcomh0)
     * [SH1106 128X64_NONAME](#sh1106-128x64_noname)
+    * [SH1106 128X64_VCOMH0](#sh1106-128x64_vcomh0)
     * [SH1106 128X64_NONAME](#sh1106-128x64_noname)
+    * [SH1106 128X64_VCOMH0](#sh1106-128x64_vcomh0)
     * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
     * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
     * [SSD1306 64X48_ER](#ssd1306-64x48_er)
@@ -38,6 +42,7 @@
     * [UC1611 EA_DOGXL240](#uc1611-ea_dogxl240)
     * [ST7565 EA_DOGM128](#st7565-ea_dogm128)
     * [ST7565 ZOLEN_128X64](#st7565-zolen_128x64)
+    * [ST7565 LM6059](#st7565-lm6059)
     * [ST7565 NHD_C12832](#st7565-nhd_c12832)
     * [KS0108 128X64](#ks0108-128x64)
     * [KS0108 ERM19264](#ks0108-erm19264)
@@ -46,6 +51,7 @@
     * [T6963 256X64](#t6963-256x64)
     * [T6963 128X64](#t6963-128x64)
     * [SSD1322 NHD_256X64](#ssd1322-nhd_256x64)
+    * [SSD1606 172X72](#ssd1606-172x72)
     * [SED1330 240X128](#sed1330-240x128)
     * [RA8835 NHD_240X128](#ra8835-nhd_240x128)
     * [A2PRINTER 384X240](#a2printer-384x240)
@@ -498,6 +504,22 @@
 | u8g2_Setup_st7565_zolen_128x64_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 256 bytes |
 | u8g2_Setup_st7565_zolen_128x64_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 1024 bytes |
 
+## ST7565 LM6059
+| Controller "st7565", Display "lm6059" | Descirption |
+|---|---|
+| u8g2_Setup_st7565_lm6059_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_st7565_lm6059_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_st7565_lm6059_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 1024 bytes |
+| u8g2_Setup_st7565_lm6059_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_st7565_lm6059_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_st7565_lm6059_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 1024 bytes |
+| u8g2_Setup_st7565_lm6059_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_st7565_lm6059_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_st7565_lm6059_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | full framebuffer, size = 1024 bytes |
+| u8g2_Setup_st7565_lm6059_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_st7565_lm6059_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_st7565_lm6059_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 1024 bytes |
+
 ## ST7565 NHD_C12832
 | Controller "st7565", Display "nhd_c12832" | Descirption |
 |---|---|
@@ -571,6 +593,16 @@
 | u8g2_Setup_ssd1322_nhd_256x64_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 256 bytes |
 | u8g2_Setup_ssd1322_nhd_256x64_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 512 bytes |
 | u8g2_Setup_ssd1322_nhd_256x64_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 2048 bytes |
+
+## SSD1606 172X72
+| Controller "ssd1606", Display "172x72" | Descirption |
+|---|---|
+| u8g2_Setup_ssd1606_172x72_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 176 bytes |
+| u8g2_Setup_ssd1606_172x72_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 352 bytes |
+| u8g2_Setup_ssd1606_172x72_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 1584 bytes |
+| u8g2_Setup_ssd1606_172x72_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 176 bytes |
+| u8g2_Setup_ssd1606_172x72_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 352 bytes |
+| u8g2_Setup_ssd1606_172x72_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 1584 bytes |
 
 ## SED1330 240X128
 | Controller "sed1330", Display "240x128" | Descirption |

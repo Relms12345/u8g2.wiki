@@ -4,9 +4,13 @@
   * [Introduction](#introduction)
   * [Setup Function Reference](#setup-function-reference)
     * [SSD1306 128X64_NONAME](#ssd1306-128x64_noname)
+    * [SSD1306 128X64_VCOMH0](#ssd1306-128x64_vcomh0)
     * [SSD1306 128X64_NONAME](#ssd1306-128x64_noname)
+    * [SSD1306 128X64_VCOMH0](#ssd1306-128x64_vcomh0)
     * [SH1106 128X64_NONAME](#sh1106-128x64_noname)
+    * [SH1106 128X64_VCOMH0](#sh1106-128x64_vcomh0)
     * [SH1106 128X64_NONAME](#sh1106-128x64_noname)
+    * [SH1106 128X64_VCOMH0](#sh1106-128x64_vcomh0)
     * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
     * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
     * [SSD1306 64X48_ER](#ssd1306-64x48_er)
@@ -29,10 +33,12 @@
     * [UC1611 EA_DOGXL240](#uc1611-ea_dogxl240)
     * [ST7565 EA_DOGM128](#st7565-ea_dogm128)
     * [ST7565 ZOLEN_128X64](#st7565-zolen_128x64)
+    * [ST7565 LM6059](#st7565-lm6059)
     * [ST7565 NHD_C12832](#st7565-nhd_c12832)
     * [KS0108 128X64](#ks0108-128x64)
     * [KS0108 ERM19264](#ks0108-erm19264)
     * [SSD1322 NHD_256X64](#ssd1322-nhd_256x64)
+    * [SSD1606 172X72](#ssd1606-172x72)
   * [Links](#links)
 
 [tocend]: # (toc end)
@@ -244,6 +250,14 @@
 | u8x8_Setup(u8x8_d_st7565_zolen_128x64, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8_d_st7565_zolen_128x64, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
 
+## ST7565 LM6059
+| Controller "st7565", Display "lm6059" |
+|---|
+| u8x8_Setup(u8x8_d_st7565_lm6059, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st7565_lm6059, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st7565_lm6059, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_st7565_lm6059, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
 ## ST7565 NHD_C12832
 | Controller "st7565", Display "nhd_c12832" |
 |---|
@@ -269,6 +283,12 @@
 | u8x8_Setup(u8x8_d_ssd1322_nhd_256x64, u8x8_cad_011, u8x8_byte_3wire_sw_spi, uC specific) |
 | u8x8_Setup(u8x8_d_ssd1322_nhd_256x64, u8x8_cad_011, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8_d_ssd1322_nhd_256x64, u8x8_cad_011, u8x8_byte_8bit_8080mode, uC specific) |
+
+## SSD1606 172X72
+| Controller "ssd1606", Display "172x72" |
+|---|
+| u8x8_Setup(u8x8_d_ssd1606_172x72, u8x8_cad_011, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1606_172x72, u8x8_cad_011, u8x8_byte_3wire_sw_spi, uC specific) |
 
 # Links
  * [U8g2 C Setup](u8g2setupc)

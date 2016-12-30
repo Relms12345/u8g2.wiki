@@ -7,9 +7,13 @@
     * [Wiring](#wiring)
   * [Constructor Reference](#constructor-reference)
     * [SSD1306 128X64_NONAME](#ssd1306-128x64_noname)
+    * [SSD1306 128X64_VCOMH0](#ssd1306-128x64_vcomh0)
     * [SSD1306 128X64_NONAME](#ssd1306-128x64_noname)
+    * [SSD1306 128X64_VCOMH0](#ssd1306-128x64_vcomh0)
     * [SH1106 128X64_NONAME](#sh1106-128x64_noname)
+    * [SH1106 128X64_VCOMH0](#sh1106-128x64_vcomh0)
     * [SH1106 128X64_NONAME](#sh1106-128x64_noname)
+    * [SH1106 128X64_VCOMH0](#sh1106-128x64_vcomh0)
     * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
     * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
     * [SSD1306 64X48_ER](#ssd1306-64x48_er)
@@ -32,10 +36,12 @@
     * [UC1611 EA_DOGXL240](#uc1611-ea_dogxl240)
     * [ST7565 EA_DOGM128](#st7565-ea_dogm128)
     * [ST7565 ZOLEN_128X64](#st7565-zolen_128x64)
+    * [ST7565 LM6059](#st7565-lm6059)
     * [ST7565 NHD_C12832](#st7565-nhd_c12832)
     * [KS0108 128X64](#ks0108-128x64)
     * [KS0108 ERM19264](#ks0108-erm19264)
     * [SSD1322 NHD_256X64](#ssd1322-nhd_256x64)
+    * [SSD1606 172X72](#ssd1606-172x72)
   * [Links ](#links-)
 
 [tocend]: # (toc end)
@@ -338,6 +344,15 @@ The following communication protocolls are supported:
 | U8X8_ST7565_ZOLEN_128X64_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7565_ZOLEN_128X64_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
+## ST7565 LM6059
+| Controller "st7565", Display "lm6059" |
+|---|
+| U8X8_ST7565_LM6059_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_ST7565_LM6059_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7565_LM6059_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST7565_LM6059_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_ST7565_LM6059_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
 ## ST7565 NHD_C12832
 | Controller "st7565", Display "nhd_c12832" |
 |---|
@@ -365,6 +380,13 @@ The following communication protocolls are supported:
 | U8X8_SSD1322_NHD_256X64_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_SSD1322_NHD_256X64_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1322_NHD_256X64_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SSD1606 172X72
+| Controller "ssd1606", Display "172x72" |
+|---|
+| U8X8_SSD1606_172X72_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1606_172X72_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1606_172X72_3W_SW_SPI(clock, data, cs [, reset]) |
 
 # Links 
  * [U8g2 C Setup](u8g2setupc)
