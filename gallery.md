@@ -36,7 +36,7 @@ Notes:
   * A special refresh command is required to copy the content of the RAM cells to the display.
 This command is automatically executed in U8g2.
   * The SSD1606 has two RAM framebuffer areas for the display content. The framebuffer
-is switched after the execution of therefresh command. This buffer switch can
+is switched after the execution of the refresh command. This buffer switch can
 not be avoided (according to my current knowledge).
   * The refresh command and the automatic buffer switch makes U8x8 difficult to
 use. In U8x8 the refresh command (u8x8::refreshDisplay()) has to be called 
@@ -49,9 +49,13 @@ delays into U8g2.
   * U8g2 constrast setting is not available: There is no such command in the
 display controller (except for reprogramming the display LUT memory).
   * Hardware flip is not implemented: It seems that this is not supported by
-the SSD1606 controller.
+the SSD1606 controller. Use the U8g2 software rotation instead.
   * U8g2 power down/up function is not required. Instead the display
 is powered up and down by the refresh command sequence.
+
+Conclusion:
+
+U8g2 supports SSD1606 except for the hardware flip option. 
 
 
 ```
