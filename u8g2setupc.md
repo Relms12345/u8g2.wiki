@@ -104,6 +104,9 @@
 | u8g2_Setup_ssd1306_i2c_128x64_noname_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 128 bytes |
 | u8g2_Setup_ssd1306_i2c_128x64_noname_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 256 bytes |
 | u8g2_Setup_ssd1306_i2c_128x64_noname_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 1024 bytes |
+| u8g2_Setup_ssd1306_i2c_128x64_noname_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1306_i2c_128x64_noname_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1306_i2c_128x64_noname_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 1024 bytes |
 
 ## SSD1306 128X64_VCOMH0
 | Controller "ssd1306", Display "128x64_vcomh0" | Descirption |
@@ -111,6 +114,9 @@
 | u8g2_Setup_ssd1306_i2c_128x64_vcomh0_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 128 bytes |
 | u8g2_Setup_ssd1306_i2c_128x64_vcomh0_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 256 bytes |
 | u8g2_Setup_ssd1306_i2c_128x64_vcomh0_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | full framebuffer, size = 1024 bytes |
+| u8g2_Setup_ssd1306_i2c_128x64_vcomh0_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1306_i2c_128x64_vcomh0_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1306_i2c_128x64_vcomh0_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 1024 bytes |
 | u8g2_Setup_ssd1306_i2c_128x64_vcomh0_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 128 bytes |
 | u8g2_Setup_ssd1306_i2c_128x64_vcomh0_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 256 bytes |
 | u8g2_Setup_ssd1306_i2c_128x64_vcomh0_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 1024 bytes |
@@ -156,6 +162,9 @@
 | u8g2_Setup_sh1106_i2c_128x64_noname_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 128 bytes |
 | u8g2_Setup_sh1106_i2c_128x64_noname_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 256 bytes |
 | u8g2_Setup_sh1106_i2c_128x64_noname_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 1024 bytes |
+| u8g2_Setup_sh1106_i2c_128x64_noname_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_sh1106_i2c_128x64_noname_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_sh1106_i2c_128x64_noname_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 1024 bytes |
 
 ## SH1106 128X64_VCOMH0
 | Controller "sh1106", Display "128x64_vcomh0" | Descirption |
@@ -163,6 +172,9 @@
 | u8g2_Setup_sh1106_i2c_128x64_vcomh0_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 128 bytes |
 | u8g2_Setup_sh1106_i2c_128x64_vcomh0_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 256 bytes |
 | u8g2_Setup_sh1106_i2c_128x64_vcomh0_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | full framebuffer, size = 1024 bytes |
+| u8g2_Setup_sh1106_i2c_128x64_vcomh0_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_sh1106_i2c_128x64_vcomh0_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_sh1106_i2c_128x64_vcomh0_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 1024 bytes |
 | u8g2_Setup_sh1106_i2c_128x64_vcomh0_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 128 bytes |
 | u8g2_Setup_sh1106_i2c_128x64_vcomh0_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 256 bytes |
 | u8g2_Setup_sh1106_i2c_128x64_vcomh0_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 1024 bytes |
@@ -192,6 +204,9 @@
 | u8g2_Setup_ssd1306_i2c_128x32_univision_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 128 bytes |
 | u8g2_Setup_ssd1306_i2c_128x32_univision_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 256 bytes |
 | u8g2_Setup_ssd1306_i2c_128x32_univision_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 512 bytes |
+| u8g2_Setup_ssd1306_i2c_128x32_univision_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1306_i2c_128x32_univision_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1306_i2c_128x32_univision_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 512 bytes |
 
 ## SSD1306 64X48_ER
 | Controller "ssd1306", Display "64x48_er" | Descirption |
@@ -215,6 +230,9 @@
 | u8g2_Setup_ssd1306_i2c_64x48_er_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 64 bytes |
 | u8g2_Setup_ssd1306_i2c_64x48_er_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 128 bytes |
 | u8g2_Setup_ssd1306_i2c_64x48_er_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | full framebuffer, size = 384 bytes |
+| u8g2_Setup_ssd1306_i2c_64x48_er_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 64 bytes |
+| u8g2_Setup_ssd1306_i2c_64x48_er_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1306_i2c_64x48_er_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 384 bytes |
 | u8g2_Setup_ssd1306_i2c_64x48_er_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 64 bytes |
 | u8g2_Setup_ssd1306_i2c_64x48_er_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 128 bytes |
 | u8g2_Setup_ssd1306_i2c_64x48_er_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 384 bytes |
@@ -248,6 +266,9 @@
 | u8g2_Setup_ld7032_i2c_60x32_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 64 bytes |
 | u8g2_Setup_ld7032_i2c_60x32_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 128 bytes |
 | u8g2_Setup_ld7032_i2c_60x32_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | full framebuffer, size = 256 bytes |
+| u8g2_Setup_ld7032_i2c_60x32_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 64 bytes |
+| u8g2_Setup_ld7032_i2c_60x32_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ld7032_i2c_60x32_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 256 bytes |
 | u8g2_Setup_ld7032_i2c_60x32_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 64 bytes |
 | u8g2_Setup_ld7032_i2c_60x32_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 128 bytes |
 | u8g2_Setup_ld7032_i2c_60x32_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 256 bytes |
@@ -371,6 +392,9 @@
 | u8g2_Setup_uc1604_i2c_jlx19264_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 192 bytes |
 | u8g2_Setup_uc1604_i2c_jlx19264_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 384 bytes |
 | u8g2_Setup_uc1604_i2c_jlx19264_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 1536 bytes |
+| u8g2_Setup_uc1604_i2c_jlx19264_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 192 bytes |
+| u8g2_Setup_uc1604_i2c_jlx19264_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 384 bytes |
+| u8g2_Setup_uc1604_i2c_jlx19264_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 1536 bytes |
 
 ## UC1608 ERC24064
 | Controller "uc1608", Display "erc24064" | Descirption |
@@ -388,6 +412,9 @@
 | u8g2_Setup_uc1608_i2c_erc24064_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 240 bytes |
 | u8g2_Setup_uc1608_i2c_erc24064_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 480 bytes |
 | u8g2_Setup_uc1608_i2c_erc24064_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | full framebuffer, size = 1920 bytes |
+| u8g2_Setup_uc1608_i2c_erc24064_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 240 bytes |
+| u8g2_Setup_uc1608_i2c_erc24064_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 480 bytes |
+| u8g2_Setup_uc1608_i2c_erc24064_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 1920 bytes |
 | u8g2_Setup_uc1608_i2c_erc24064_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 240 bytes |
 | u8g2_Setup_uc1608_i2c_erc24064_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 480 bytes |
 | u8g2_Setup_uc1608_i2c_erc24064_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 1920 bytes |
@@ -411,6 +438,9 @@
 | u8g2_Setup_uc1608_i2c_240x128_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 240 bytes |
 | u8g2_Setup_uc1608_i2c_240x128_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 480 bytes |
 | u8g2_Setup_uc1608_i2c_240x128_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 3840 bytes |
+| u8g2_Setup_uc1608_i2c_240x128_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 240 bytes |
+| u8g2_Setup_uc1608_i2c_240x128_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 480 bytes |
+| u8g2_Setup_uc1608_i2c_240x128_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 3840 bytes |
 
 ## UC1610 EA_DOGXL160
 | Controller "uc1610", Display "ea_dogxl160" | Descirption |
@@ -428,6 +458,9 @@
 | u8g2_Setup_uc1610_i2c_ea_dogxl160_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 160 bytes |
 | u8g2_Setup_uc1610_i2c_ea_dogxl160_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 320 bytes |
 | u8g2_Setup_uc1610_i2c_ea_dogxl160_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | full framebuffer, size = 2080 bytes |
+| u8g2_Setup_uc1610_i2c_ea_dogxl160_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 160 bytes |
+| u8g2_Setup_uc1610_i2c_ea_dogxl160_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 320 bytes |
+| u8g2_Setup_uc1610_i2c_ea_dogxl160_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 2080 bytes |
 | u8g2_Setup_uc1610_i2c_ea_dogxl160_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 160 bytes |
 | u8g2_Setup_uc1610_i2c_ea_dogxl160_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 320 bytes |
 | u8g2_Setup_uc1610_i2c_ea_dogxl160_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 2080 bytes |
@@ -451,6 +484,9 @@
 | u8g2_Setup_uc1611_i2c_ea_dogm240_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 240 bytes |
 | u8g2_Setup_uc1611_i2c_ea_dogm240_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 480 bytes |
 | u8g2_Setup_uc1611_i2c_ea_dogm240_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 1920 bytes |
+| u8g2_Setup_uc1611_i2c_ea_dogm240_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 240 bytes |
+| u8g2_Setup_uc1611_i2c_ea_dogm240_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 480 bytes |
+| u8g2_Setup_uc1611_i2c_ea_dogm240_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 1920 bytes |
 
 ## UC1611 EA_DOGXL240
 | Controller "uc1611", Display "ea_dogxl240" | Descirption |
@@ -468,6 +504,9 @@
 | u8g2_Setup_uc1611_i2c_ea_dogxl240_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 240 bytes |
 | u8g2_Setup_uc1611_i2c_ea_dogxl240_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 480 bytes |
 | u8g2_Setup_uc1611_i2c_ea_dogxl240_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | full framebuffer, size = 3840 bytes |
+| u8g2_Setup_uc1611_i2c_ea_dogxl240_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 240 bytes |
+| u8g2_Setup_uc1611_i2c_ea_dogxl240_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 480 bytes |
+| u8g2_Setup_uc1611_i2c_ea_dogxl240_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 3840 bytes |
 | u8g2_Setup_uc1611_i2c_ea_dogxl240_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 240 bytes |
 | u8g2_Setup_uc1611_i2c_ea_dogxl240_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 480 bytes |
 | u8g2_Setup_uc1611_i2c_ea_dogxl240_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 3840 bytes |

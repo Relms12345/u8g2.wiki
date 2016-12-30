@@ -226,6 +226,9 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1306_128X64_NONAME_1_HW_I2C(rotation, [reset]) | page buffer, size = 128 bytes |
 | U8G2_SSD1306_128X64_NONAME_2_HW_I2C(rotation, [reset]) | page buffer, size = 256 bytes |
 | U8G2_SSD1306_128X64_NONAME_F_HW_I2C(rotation, [reset]) | full framebuffer, size = 1024 bytes |
+| U8G2_SSD1306_128X64_NONAME_1_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 128 bytes |
+| U8G2_SSD1306_128X64_NONAME_2_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 256 bytes |
+| U8G2_SSD1306_128X64_NONAME_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 1024 bytes |
 
 ## SSD1306 128X64_VCOMH0
 | Controller "ssd1306", Display "128x64_vcomh0" | Descirption |
@@ -236,6 +239,9 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1306_128X64_VCOMH0_1_HW_I2C(rotation, [reset]) | page buffer, size = 128 bytes |
 | U8G2_SSD1306_128X64_VCOMH0_2_HW_I2C(rotation, [reset]) | page buffer, size = 256 bytes |
 | U8G2_SSD1306_128X64_VCOMH0_F_HW_I2C(rotation, [reset]) | full framebuffer, size = 1024 bytes |
+| U8G2_SSD1306_128X64_VCOMH0_1_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 128 bytes |
+| U8G2_SSD1306_128X64_VCOMH0_2_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 256 bytes |
+| U8G2_SSD1306_128X64_VCOMH0_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 1024 bytes |
 
 ## SH1106 128X64_NONAME
 | Controller "sh1106", Display "128x64_noname" | Descirption |
@@ -284,6 +290,9 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SH1106_128X64_NONAME_1_HW_I2C(rotation, [reset]) | page buffer, size = 128 bytes |
 | U8G2_SH1106_128X64_NONAME_2_HW_I2C(rotation, [reset]) | page buffer, size = 256 bytes |
 | U8G2_SH1106_128X64_NONAME_F_HW_I2C(rotation, [reset]) | full framebuffer, size = 1024 bytes |
+| U8G2_SH1106_128X64_NONAME_1_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 128 bytes |
+| U8G2_SH1106_128X64_NONAME_2_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 256 bytes |
+| U8G2_SH1106_128X64_NONAME_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 1024 bytes |
 
 ## SH1106 128X64_VCOMH0
 | Controller "sh1106", Display "128x64_vcomh0" | Descirption |
@@ -294,6 +303,9 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SH1106_128X64_VCOMH0_1_HW_I2C(rotation, [reset]) | page buffer, size = 128 bytes |
 | U8G2_SH1106_128X64_VCOMH0_2_HW_I2C(rotation, [reset]) | page buffer, size = 256 bytes |
 | U8G2_SH1106_128X64_VCOMH0_F_HW_I2C(rotation, [reset]) | full framebuffer, size = 1024 bytes |
+| U8G2_SH1106_128X64_VCOMH0_1_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 128 bytes |
+| U8G2_SH1106_128X64_VCOMH0_2_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 256 bytes |
+| U8G2_SH1106_128X64_VCOMH0_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 1024 bytes |
 
 ## SSD1306 128X32_UNIVISION
 | Controller "ssd1306", Display "128x32_univision" | Descirption |
@@ -323,6 +335,9 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1306_128X32_UNIVISION_1_HW_I2C(rotation, [reset]) | page buffer, size = 128 bytes |
 | U8G2_SSD1306_128X32_UNIVISION_2_HW_I2C(rotation, [reset]) | page buffer, size = 256 bytes |
 | U8G2_SSD1306_128X32_UNIVISION_F_HW_I2C(rotation, [reset]) | full framebuffer, size = 512 bytes |
+| U8G2_SSD1306_128X32_UNIVISION_1_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 128 bytes |
+| U8G2_SSD1306_128X32_UNIVISION_2_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 256 bytes |
+| U8G2_SSD1306_128X32_UNIVISION_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 512 bytes |
 
 ## SSD1306 64X48_ER
 | Controller "ssd1306", Display "64x48_er" | Descirption |
@@ -352,6 +367,9 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1306_64X48_ER_1_HW_I2C(rotation, [reset]) | page buffer, size = 64 bytes |
 | U8G2_SSD1306_64X48_ER_2_HW_I2C(rotation, [reset]) | page buffer, size = 128 bytes |
 | U8G2_SSD1306_64X48_ER_F_HW_I2C(rotation, [reset]) | full framebuffer, size = 384 bytes |
+| U8G2_SSD1306_64X48_ER_1_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 64 bytes |
+| U8G2_SSD1306_64X48_ER_2_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 128 bytes |
+| U8G2_SSD1306_64X48_ER_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 384 bytes |
 
 ## SSD1325 NHD_128X64
 | Controller "ssd1325", Display "nhd_128x64" | Descirption |
@@ -391,6 +409,9 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_LD7032_60X32_1_HW_I2C(rotation, [reset]) | page buffer, size = 64 bytes |
 | U8G2_LD7032_60X32_2_HW_I2C(rotation, [reset]) | page buffer, size = 128 bytes |
 | U8G2_LD7032_60X32_F_HW_I2C(rotation, [reset]) | full framebuffer, size = 256 bytes |
+| U8G2_LD7032_60X32_1_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 64 bytes |
+| U8G2_LD7032_60X32_2_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 128 bytes |
+| U8G2_LD7032_60X32_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 256 bytes |
 
 ## ST7920 192X32
 | Controller "st7920", Display "192x32" | Descirption |
@@ -526,6 +547,9 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_UC1604_JLX19264_1_HW_I2C(rotation, [reset]) | page buffer, size = 192 bytes |
 | U8G2_UC1604_JLX19264_2_HW_I2C(rotation, [reset]) | page buffer, size = 384 bytes |
 | U8G2_UC1604_JLX19264_F_HW_I2C(rotation, [reset]) | full framebuffer, size = 1536 bytes |
+| U8G2_UC1604_JLX19264_1_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 192 bytes |
+| U8G2_UC1604_JLX19264_2_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 384 bytes |
+| U8G2_UC1604_JLX19264_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 1536 bytes |
 
 ## UC1608 ERC24064
 | Controller "uc1608", Display "erc24064" | Descirption |
@@ -549,6 +573,9 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_UC1608_ERC24064_1_HW_I2C(rotation, [reset]) | page buffer, size = 240 bytes |
 | U8G2_UC1608_ERC24064_2_HW_I2C(rotation, [reset]) | page buffer, size = 480 bytes |
 | U8G2_UC1608_ERC24064_F_HW_I2C(rotation, [reset]) | full framebuffer, size = 1920 bytes |
+| U8G2_UC1608_ERC24064_1_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 240 bytes |
+| U8G2_UC1608_ERC24064_2_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 480 bytes |
+| U8G2_UC1608_ERC24064_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 1920 bytes |
 
 ## UC1608 240X128
 | Controller "uc1608", Display "240x128" | Descirption |
@@ -572,6 +599,9 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_UC1608_240X128_1_HW_I2C(rotation, [reset]) | page buffer, size = 240 bytes |
 | U8G2_UC1608_240X128_2_HW_I2C(rotation, [reset]) | page buffer, size = 480 bytes |
 | U8G2_UC1608_240X128_F_HW_I2C(rotation, [reset]) | full framebuffer, size = 3840 bytes |
+| U8G2_UC1608_240X128_1_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 240 bytes |
+| U8G2_UC1608_240X128_2_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 480 bytes |
+| U8G2_UC1608_240X128_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 3840 bytes |
 
 ## UC1610 EA_DOGXL160
 | Controller "uc1610", Display "ea_dogxl160" | Descirption |
@@ -595,6 +625,9 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_UC1610_EA_DOGXL160_1_HW_I2C(rotation, [reset]) | page buffer, size = 160 bytes |
 | U8G2_UC1610_EA_DOGXL160_2_HW_I2C(rotation, [reset]) | page buffer, size = 320 bytes |
 | U8G2_UC1610_EA_DOGXL160_F_HW_I2C(rotation, [reset]) | full framebuffer, size = 2080 bytes |
+| U8G2_UC1610_EA_DOGXL160_1_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 160 bytes |
+| U8G2_UC1610_EA_DOGXL160_2_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 320 bytes |
+| U8G2_UC1610_EA_DOGXL160_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 2080 bytes |
 
 ## UC1611 EA_DOGM240
 | Controller "uc1611", Display "ea_dogm240" | Descirption |
@@ -618,6 +651,9 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_UC1611_EA_DOGM240_1_HW_I2C(rotation, [reset]) | page buffer, size = 240 bytes |
 | U8G2_UC1611_EA_DOGM240_2_HW_I2C(rotation, [reset]) | page buffer, size = 480 bytes |
 | U8G2_UC1611_EA_DOGM240_F_HW_I2C(rotation, [reset]) | full framebuffer, size = 1920 bytes |
+| U8G2_UC1611_EA_DOGM240_1_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 240 bytes |
+| U8G2_UC1611_EA_DOGM240_2_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 480 bytes |
+| U8G2_UC1611_EA_DOGM240_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 1920 bytes |
 
 ## UC1611 EA_DOGXL240
 | Controller "uc1611", Display "ea_dogxl240" | Descirption |
@@ -641,6 +677,9 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_UC1611_EA_DOGXL240_1_HW_I2C(rotation, [reset]) | page buffer, size = 240 bytes |
 | U8G2_UC1611_EA_DOGXL240_2_HW_I2C(rotation, [reset]) | page buffer, size = 480 bytes |
 | U8G2_UC1611_EA_DOGXL240_F_HW_I2C(rotation, [reset]) | full framebuffer, size = 3840 bytes |
+| U8G2_UC1611_EA_DOGXL240_1_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 240 bytes |
+| U8G2_UC1611_EA_DOGXL240_2_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 480 bytes |
+| U8G2_UC1611_EA_DOGXL240_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 3840 bytes |
 
 ## ST7565 EA_DOGM128
 | Controller "st7565", Display "ea_dogm128" | Descirption |

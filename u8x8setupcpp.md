@@ -146,12 +146,14 @@ The following communication protocolls are supported:
 |---|
 | U8X8_SSD1306_128X64_NONAME_SW_I2C(clock,  data [,  reset]) |
 | U8X8_SSD1306_128X64_NONAME_HW_I2C([reset]) |
+| U8X8_SSD1306_128X64_NONAME_2ND_HW_I2C([reset]) |
 
 ## SSD1306 128X64_VCOMH0
 | Controller "ssd1306", Display "128x64_vcomh0" |
 |---|
 | U8X8_SSD1306_128X64_VCOMH0_SW_I2C(clock,  data [,  reset]) |
 | U8X8_SSD1306_128X64_VCOMH0_HW_I2C([reset]) |
+| U8X8_SSD1306_128X64_VCOMH0_2ND_HW_I2C([reset]) |
 
 ## SH1106 128X64_NONAME
 | Controller "sh1106", Display "128x64_noname" |
@@ -176,12 +178,14 @@ The following communication protocolls are supported:
 |---|
 | U8X8_SH1106_128X64_NONAME_SW_I2C(clock,  data [,  reset]) |
 | U8X8_SH1106_128X64_NONAME_HW_I2C([reset]) |
+| U8X8_SH1106_128X64_NONAME_2ND_HW_I2C([reset]) |
 
 ## SH1106 128X64_VCOMH0
 | Controller "sh1106", Display "128x64_vcomh0" |
 |---|
 | U8X8_SH1106_128X64_VCOMH0_SW_I2C(clock,  data [,  reset]) |
 | U8X8_SH1106_128X64_VCOMH0_HW_I2C([reset]) |
+| U8X8_SH1106_128X64_VCOMH0_2ND_HW_I2C([reset]) |
 
 ## SSD1306 128X32_UNIVISION
 | Controller "ssd1306", Display "128x32_univision" |
@@ -197,6 +201,7 @@ The following communication protocolls are supported:
 |---|
 | U8X8_SSD1306_128X32_UNIVISION_SW_I2C(clock,  data [,  reset]) |
 | U8X8_SSD1306_128X32_UNIVISION_HW_I2C([reset]) |
+| U8X8_SSD1306_128X32_UNIVISION_2ND_HW_I2C([reset]) |
 
 ## SSD1306 64X48_ER
 | Controller "ssd1306", Display "64x48_er" |
@@ -212,6 +217,7 @@ The following communication protocolls are supported:
 |---|
 | U8X8_SSD1306_64X48_ER_SW_I2C(clock,  data [,  reset]) |
 | U8X8_SSD1306_64X48_ER_HW_I2C([reset]) |
+| U8X8_SSD1306_64X48_ER_2ND_HW_I2C([reset]) |
 
 ## SSD1325 NHD_128X64
 | Controller "ssd1325", Display "nhd_128x64" |
@@ -260,6 +266,7 @@ The following communication protocolls are supported:
 |---|
 | U8X8_UC1604_JLX19264_SW_I2C(clock,  data [,  reset]) |
 | U8X8_UC1604_JLX19264_HW_I2C([reset]) |
+| U8X8_UC1604_JLX19264_2ND_HW_I2C([reset]) |
 
 ## UC1608 ERC24064
 | Controller "uc1608", Display "erc24064" |
@@ -273,6 +280,7 @@ The following communication protocolls are supported:
 |---|
 | U8X8_UC1608_ERC24064_SW_I2C(clock,  data [,  reset]) |
 | U8X8_UC1608_ERC24064_HW_I2C([reset]) |
+| U8X8_UC1608_ERC24064_2ND_HW_I2C([reset]) |
 
 ## UC1608 240X128
 | Controller "uc1608", Display "240x128" |
@@ -286,6 +294,7 @@ The following communication protocolls are supported:
 |---|
 | U8X8_UC1608_240X128_SW_I2C(clock,  data [,  reset]) |
 | U8X8_UC1608_240X128_HW_I2C([reset]) |
+| U8X8_UC1608_240X128_2ND_HW_I2C([reset]) |
 
 ## UC1610 EA_DOGXL160
 | Controller "uc1610", Display "ea_dogxl160" |
@@ -299,6 +308,7 @@ The following communication protocolls are supported:
 |---|
 | U8X8_UC1610_EA_DOGXL160_SW_I2C(clock,  data [,  reset]) |
 | U8X8_UC1610_EA_DOGXL160_HW_I2C([reset]) |
+| U8X8_UC1610_EA_DOGXL160_2ND_HW_I2C([reset]) |
 
 ## UC1611 EA_DOGM240
 | Controller "uc1611", Display "ea_dogm240" |
@@ -312,6 +322,7 @@ The following communication protocolls are supported:
 |---|
 | U8X8_UC1611_EA_DOGM240_SW_I2C(clock,  data [,  reset]) |
 | U8X8_UC1611_EA_DOGM240_HW_I2C([reset]) |
+| U8X8_UC1611_EA_DOGM240_2ND_HW_I2C([reset]) |
 
 ## UC1611 EA_DOGXL240
 | Controller "uc1611", Display "ea_dogxl240" |
@@ -325,6 +336,7 @@ The following communication protocolls are supported:
 |---|
 | U8X8_UC1611_EA_DOGXL240_SW_I2C(clock,  data [,  reset]) |
 | U8X8_UC1611_EA_DOGXL240_HW_I2C([reset]) |
+| U8X8_UC1611_EA_DOGXL240_2ND_HW_I2C([reset]) |
 
 ## ST7565 EA_DOGM128
 | Controller "st7565", Display "ea_dogm128" |

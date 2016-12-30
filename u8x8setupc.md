@@ -68,11 +68,13 @@
 |---|
 | u8x8_Setup(u8x8_d_ssd1306_128x64_noname, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
 | u8x8_Setup(u8x8_d_ssd1306_128x64_noname, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1306_128x64_noname, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 
 ## SSD1306 128X64_VCOMH0
 | Controller "ssd1306", Display "128x64_vcomh0" |
 |---|
 | u8x8_Setup(u8x8_d_ssd1306_128x64_vcomh0, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1306_128x64_vcomh0, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8_d_ssd1306_128x64_vcomh0, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 
 ## SH1106 128X64_NONAME
@@ -96,11 +98,13 @@
 |---|
 | u8x8_Setup(u8x8_d_sh1106_128x64_noname, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
 | u8x8_Setup(u8x8_d_sh1106_128x64_noname, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_sh1106_128x64_noname, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 
 ## SH1106 128X64_VCOMH0
 | Controller "sh1106", Display "128x64_vcomh0" |
 |---|
 | u8x8_Setup(u8x8_d_sh1106_128x64_vcomh0, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_sh1106_128x64_vcomh0, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8_d_sh1106_128x64_vcomh0, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 
 ## SSD1306 128X32_UNIVISION
@@ -116,6 +120,7 @@
 |---|
 | u8x8_Setup(u8x8_d_ssd1306_128x32_univision, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
 | u8x8_Setup(u8x8_d_ssd1306_128x32_univision, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1306_128x32_univision, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 
 ## SSD1306 64X48_ER
 | Controller "ssd1306", Display "64x48_er" |
@@ -129,6 +134,7 @@
 | Controller "ssd1306", Display "64x48_er" |
 |---|
 | u8x8_Setup(u8x8_d_ssd1306_64x48_er, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1306_64x48_er, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8_d_ssd1306_64x48_er, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 
 ## SSD1325 NHD_128X64
@@ -173,6 +179,7 @@
 |---|
 | u8x8_Setup(u8x8_d_uc1604_jlx19264, u8x8_cad_uc16xx_i2c, u8x8_byte_sw_i2c, uC specific) |
 | u8x8_Setup(u8x8_d_uc1604_jlx19264, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_uc1604_jlx19264, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
 
 ## UC1608 ERC24064
 | Controller "uc1608", Display "erc24064" |
@@ -184,6 +191,7 @@
 | Controller "uc1608", Display "erc24064" |
 |---|
 | u8x8_Setup(u8x8_d_uc1608_erc24064, u8x8_cad_uc16xx_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_uc1608_erc24064, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8_d_uc1608_erc24064, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
 
 ## UC1608 240X128
@@ -197,6 +205,7 @@
 |---|
 | u8x8_Setup(u8x8_d_uc1608_240x128, u8x8_cad_uc16xx_i2c, u8x8_byte_sw_i2c, uC specific) |
 | u8x8_Setup(u8x8_d_uc1608_240x128, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_uc1608_240x128, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
 
 ## UC1610 EA_DOGXL160
 | Controller "uc1610", Display "ea_dogxl160" |
@@ -208,6 +217,7 @@
 | Controller "uc1610", Display "ea_dogxl160" |
 |---|
 | u8x8_Setup(u8x8_d_uc1610_ea_dogxl160, u8x8_cad_uc16xx_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_uc1610_ea_dogxl160, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8_d_uc1610_ea_dogxl160, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
 
 ## UC1611 EA_DOGM240
@@ -221,6 +231,7 @@
 |---|
 | u8x8_Setup(u8x8_d_uc1611_ea_dogm240, u8x8_cad_uc16xx_i2c, u8x8_byte_sw_i2c, uC specific) |
 | u8x8_Setup(u8x8_d_uc1611_ea_dogm240, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_uc1611_ea_dogm240, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
 
 ## UC1611 EA_DOGXL240
 | Controller "uc1611", Display "ea_dogxl240" |
@@ -232,6 +243,7 @@
 | Controller "uc1611", Display "ea_dogxl240" |
 |---|
 | u8x8_Setup(u8x8_d_uc1611_ea_dogxl240, u8x8_cad_uc16xx_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_uc1611_ea_dogxl240, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8_d_uc1611_ea_dogxl240, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
 
 ## ST7565 EA_DOGM128
