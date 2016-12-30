@@ -1047,6 +1047,35 @@ u8g2.print("Hello World!");
 ```
 ![ref/u8g2_hello_world.png](ref/u8g2_hello_world.png)
 
+
+## setDisplayRotation
+  * **C++/Arduino Prototype:**
+```
+void setDisplayRotation(const u8g2_cb_t *u8g2_cb)
+```
+  * **C Prototype:**
+```
+void u8g2_SetDisplayRotation(u8g2_t *u8g2, const u8g2_cb_t *u8g2_cb);
+```
+  * **Description:** Changes the display rotation. Usually the rotation is
+defined as part of the U8g2 constructor. The argment `u8g2_cb` can be one
+of the following values:
+
+| Rotation/Mirror | Description  |
+|---|---|
+| `U8G2_R0` | No rotation, landscape |
+| `U8G2_R1` | 90 degree clockwise rotation |
+| `U8G2_R2` | 180 degree clockwise rotation |
+| `U8G2_R3` | 270 degree clockwise rotation |
+| `U8G2_MIRROR` | No rotation, landscape, display content is mirrored (v2.6.x) |
+
+  * **Arguments:**
+    * `u8g2`: A pointer to the u8g2 structure.
+    * `u8g2_cb`: Display rotation argument.
+  * **Returns:** -
+  * **See also:** -
+
+
 ## setDrawColor
   * **C++/Arduino Prototype:**
 ```
@@ -1069,6 +1098,7 @@ Exceptions:
     In none-transparent mode ([setFontMode](u8g2reference#setFontMode)) the 
     complement of the color value will be the background color.
   * **Arguments:**
+    * `u8g2`: A pointer to the u8g2 structure.
     * `color`: 0 (clear pixel value in the display RAM) or 1 (set pixel value)
   * **Returns:** -
   * **See also:** [drawBox](u8g2reference#drawBox) [drawGlyph](u8g2reference#drawGlyph) [setFontMode](u8g2reference#setFontMode)
