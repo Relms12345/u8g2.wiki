@@ -56,7 +56,7 @@ is powered up and down by the refresh command sequence.
 
 Conclusion:
 
-U8g2 supports SSD1606 except for the hardware flip option. 
+U8g2 supports SSD1606 except for the hardware flip option in v2.10.x
 
 
 ```
