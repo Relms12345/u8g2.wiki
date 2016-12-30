@@ -1062,7 +1062,7 @@ void u8g2_SetDisplayRotation(u8g2_t *u8g2, const u8g2_cb_t *u8g2_cb);
 defined as part of the U8g2 constructor. The argment `u8g2_cb` can be one
 of the following values:
 
-| Rotation/Mirror | Description  |
+| `u8g2_cb` | Description  |
 |---|---|
 | `U8G2_R0` | No rotation, landscape |
 | `U8G2_R1` | 90 degree clockwise rotation |
