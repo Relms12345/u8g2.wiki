@@ -41,6 +41,7 @@
     * [setAutoPageClear](#setautopageclear)
     * [setContrast](#setcontrast)
     * [setCursor](#setcursor)
+    * [setDisplayRotation](#setdisplayrotation)
     * [setDrawColor](#setdrawcolor)
     * [setFlipMode](#setflipmode)
     * [setFont](#setfont)
