@@ -1,6 +1,7 @@
 
 [tocstart]: # (toc start)
 
+  * [30 Dec 2016: SSD1606 GDE021A1 172x72 eInk](#30-dec-2016-ssd1606-gde021a1-172x72-eink)
   * [18 Dec 2016: UC1604 JLX19264](#18-dec-2016-uc1604-jlx19264)
   * [16 Dec 2016: ST7565 128x64 LCD](#16-dec-2016-st7565-128x64-lcd)
   * [15 Dec 2016: PCD8544 84x48 (Nokia 5110) LCD](#15-dec-2016-pcd8544-84x48-nokia-5110-lcd)

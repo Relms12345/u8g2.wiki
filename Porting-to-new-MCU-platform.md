@@ -1,3 +1,12 @@
+
+[tocstart]: # (toc start)
+
+  * [Introduction](#introduction)
+    * [The "uC specific" GPIO and Delay callback](#the-uc-specific-gpio-and-delay-callback)
+    * [The Hardware interface (e.g. u8x8_byte_hw_i2c)](#the-hardware-interface-eg-u8x8_byte_hw_i2c)
+
+[tocend]: # (toc end)
+
 # Introduction
 In order to port the U8G2 library to another MCU platform you need to provide the functions to interface directly with the MCU hardware so that the U8G2 Hardware Abstraction Layer (HAL) can issue commands etc. to the display controller.  There are two interface points for the HAL.
 
