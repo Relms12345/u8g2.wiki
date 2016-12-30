@@ -25,6 +25,39 @@
 
 [tocend]: # (toc end)
 
+# 30 Dec 2016: SSD1606 GDE021A1 172x72 eInk
+
+![img/ssd1606_uno_test_board.jpg](img/ssd1606_uno_test_board.jpg)
+
+This is a GDE021A1 eInk/ePaper display mounted on a breakout board from "Smart-Prototyping".
+It has a very high contrast and keeps the display content without power supply.
+
+Notes:
+  * A special refresh command is required to copy the content of the RAM cells to the display.
+This command is automatically executed in U8g2.
+  * The SSD1606 has two RAM framebuffer areas for the display content. The framebuffer
+is switched after the execution of therefresh command. This buffer switch can
+not be avoided (according to my current knowledge).
+  * The refresh command and the automatic buffer switch makes U8x8 difficult to
+use. In U8x8 the refresh command (u8x8::refreshDisplay()) has to be called 
+manually. Additionally, after each such call, the screen has to be erased manually,
+because the last to last content is still inside the RAM.
+  * It requires a long time to change the color of a pixel. For this display, this is
+one second. Any kind of animation will be very slow.
+  * The busy line is not required. Instead I measured the timing and added 
+delays into U8g2. 
+  * U8g2 constrast setting is not available: There is no such command in the
+display controller (except for reprogramming the display LUT memory).
+  * Hardware flip is not implemented: It seems that this is not supported by
+the SSD1606 controller.
+  * U8g2 power down/up function is not required. Instead the display
+is powered up and down by the refresh command sequence.
+
+
+```
+U8G2_SSD1606_172X72_1_4W_SW_SPI u8g2(U8G2_R0, /* clock=*/ 13, /* data=*/ 11, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);		// eInk/ePaper Display
+```
+
 # 18 Dec 2016: UC1604 JLX19264
 
 ![img/uc1604_jlx19264.jpg](img/uc1604_jlx19264.jpg)
