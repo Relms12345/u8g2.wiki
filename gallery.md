@@ -36,6 +36,7 @@ I did not spent much time on performance, but it is working as expected.
 
  * The RW input of the display must be connected to GND.
  * U8x8, contrast and hardware flip are not supported.
+ * Support for this display will be included into U8g2 v2.11.x
 
 ```
 U8G2_LC7981_160X80_1_6800 u8g2(U8G2_R0, 8, 9, 10, 11, 4, 5, 6, 7, /*enable=*/ 18, /*cs=*/ 14, /*dc=*/ 15, /*reset=*/ 16); 
