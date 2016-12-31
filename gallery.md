@@ -1,6 +1,7 @@
 
 [tocstart]: # (toc start)
 
+  * [31 Dec 2016: LC7981 160x80](#31-dec-2016-lc7981-160x80)
   * [30 Dec 2016: SSD1606 GDE021A1 172x72 eInk](#30-dec-2016-ssd1606-gde021a1-172x72-eink)
   * [18 Dec 2016: UC1604 JLX19264](#18-dec-2016-uc1604-jlx19264)
   * [16 Dec 2016: ST7565 128x64 LCD](#16-dec-2016-st7565-128x64-lcd)
@@ -25,6 +26,21 @@
   * [3 Dec 2015: SSD1306 Test board](#3-dec-2015-ssd1306-test-board)
 
 [tocend]: # (toc end)
+
+# 31 Dec 2016: LC7981 160x80
+
+![img/lc7981_160x80.jpg](img/lc7981_160x80.jpg)
+
+This is a quick port of the LC7981 code from u8glib to u8g2. 
+I did not spent much time on performance, but it is working as expected.
+
+ * The RW input of the display must be connected to GND.
+ * U8x8, contrast and hardware flip are not supported.
+
+```
+U8G2_LC7981_160X80_1_6800 u8g2(U8G2_R0, 8, 9, 10, 11, 4, 5, 6, 7, /*enable=*/ 18, /*cs=*/ 14, /*dc=*/ 15, /*reset=*/ 16); 
+```
+
 
 # 30 Dec 2016: SSD1606 GDE021A1 172x72 eInk
 

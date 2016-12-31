@@ -46,6 +46,7 @@
     * [ST7565 NHD_C12832](#st7565-nhd_c12832)
     * [KS0108 128X64](#ks0108-128x64)
     * [KS0108 ERM19264](#ks0108-erm19264)
+    * [LC7981 160X80](#lc7981-160x80)
     * [T6963 240X128](#t6963-240x128)
     * [T6963 240X64](#t6963-240x64)
     * [T6963 256X64](#t6963-256x64)
@@ -588,6 +589,13 @@
 | u8g2_Setup_ks0108_erm19264_1(u8g2, rotation, u8x8_byte_ks0108, uC specific) | page buffer, size = 192 bytes |
 | u8g2_Setup_ks0108_erm19264_2(u8g2, rotation, u8x8_byte_ks0108, uC specific) | page buffer, size = 384 bytes |
 | u8g2_Setup_ks0108_erm19264_f(u8g2, rotation, u8x8_byte_ks0108, uC specific) | full framebuffer, size = 1536 bytes |
+
+## LC7981 160X80
+| Controller "lc7981", Display "160x80" | Descirption |
+|---|---|
+| u8g2_Setup_lc7981_160x80_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 160 bytes |
+| u8g2_Setup_lc7981_160x80_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 320 bytes |
+| u8g2_Setup_lc7981_160x80_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | full framebuffer, size = 1600 bytes |
 
 ## T6963 240X128
 | Controller "t6963", Display "240x128" | Descirption |
