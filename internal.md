@@ -175,7 +175,7 @@ A library, which has been installed via local zip file, is located in the
 
 ## Identify Environment
 
-  * `ARDUINO`: Version number of the Arduino Environment. 100 for 1.00, 10600 for 1.6.0, 10600 for 1.8.0
+  * `ARDUINO`: Version number of the Arduino Environment. 100 for 1.00, 10600 for 1.6.0, 10800 for 1.8.0
   * `__AVR__`: Atmel AVR
   * `__18CXX`: MPLAB C18 (PIC)
   * `__PIC32MX`: PIC32
