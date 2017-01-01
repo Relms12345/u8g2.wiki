@@ -32,7 +32,7 @@
 ![img/lc7981_160x80.jpg](img/lc7981_160x80.jpg)
 
 This is a quick port of the LC7981 code from u8glib to u8g2. 
-I did not spent much time on performance, but it is working as expected.
+I did not spent much time on performance, but it works as expected.
 
  * The RW input of the display must be connected to GND.
  * U8x8, contrast and hardware flip are not supported.
