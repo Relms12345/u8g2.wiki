@@ -1,6 +1,7 @@
 
 [tocstart]: # (toc start)
 
+  * [2 Jan 2017: ST7567 132x64](#2-jan-2017-st7567-132x64)
   * [31 Dec 2016: LC7981 160x80](#31-dec-2016-lc7981-160x80)
   * [30 Dec 2016: SSD1606 GDE021A1 172x72 eInk](#30-dec-2016-ssd1606-gde021a1-172x72-eink)
   * [18 Dec 2016: UC1604 JLX19264](#18-dec-2016-uc1604-jlx19264)
