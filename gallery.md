@@ -33,10 +33,10 @@
 
 Today morning I received a nice GLCD shield from Pax Instruments.
 It includes a 132x64 GLCD (ST7567), six buttons and a micro SD card slot.
-Support for this controller will be ther with v2.11.x.
+Support for this controller will be there with v2.11.x.
 
-The backlight is not controlled by u8g2 and has to be activated manually with
-`digitalWrite(6, 0)`. 
+The white backlight is not controlled by u8g2 and has to be activated manually with
+`digitalWrite(6, LOW)`. 
 
 I took the picture above with activated flip mode (`u8g2.setFlipMode(1)`).
 
