@@ -27,6 +27,25 @@
 
 [tocend]: # (toc end)
 
+# 2 Jan 2017: ST7567 132x64
+
+![img/st7567_pax_instruments.jpg](img/st7567_pax_instruments.jpg)
+
+Today morning I received a nice GLCD shield from Pax Instruments.
+It includes a 132x64 GLCD (ST7567), six buttons and a micro SD card slot.
+Support for this controller will be ther with v2.11.x.
+
+The backlight is not controlled by u8g2 and has to be activated manually with
+`digitalWrite(6, 0)`. 
+
+I took the picture above with activated flip mode (`u8g2.setFlipMode(1)`).
+
+```
+U8G2_ST7567_PI_132X64_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 7, /* dc=*/ 9, /* reset=*/ 8); 
+```
+
+
+
 # 31 Dec 2016: LC7981 160x80
 
 ![img/lc7981_160x80.jpg](img/lc7981_160x80.jpg)

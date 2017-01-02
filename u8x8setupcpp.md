@@ -252,6 +252,12 @@ The following communication protocolls are supported:
 | U8X8_PCD8544_84X48_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_PCD8544_84X48_4W_HW_SPI(cs, dc [, reset]) |
 
+## PCF8812 96X65
+| Controller "pcf8812", Display "96x65" |
+|---|
+| U8X8_PCF8812_96X65_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_PCF8812_96X65_4W_HW_SPI(cs, dc [, reset]) |
+
 ## UC1604 JLX19264
 | Controller "uc1604", Display "jlx19264" |
 |---|
@@ -373,6 +379,14 @@ The following communication protocolls are supported:
 | U8X8_ST7565_NHD_C12832_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_ST7565_NHD_C12832_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7565_NHD_C12832_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## ST7567 PI_132X64
+| Controller "st7567", Display "pi_132x64" |
+|---|
+| U8X8_ST7567_PI_132X64_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_ST7567_PI_132X64_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7567_PI_132X64_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_ST7567_PI_132X64_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
 ## KS0108 128X64
 | Controller "ks0108", Display "128x64" |

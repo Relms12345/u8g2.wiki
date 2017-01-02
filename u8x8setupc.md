@@ -166,6 +166,11 @@
 |---|
 | u8x8_Setup(u8x8_d_pcd8544_84x48, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
 
+## PCF8812 96X65
+| Controller "pcf8812", Display "96x65" |
+|---|
+| u8x8_Setup(u8x8_d_pcf8812_96x65, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+
 ## UC1604 JLX19264
 | Controller "uc1604", Display "jlx19264" |
 |---|
@@ -277,6 +282,13 @@
 | u8x8_Setup(u8x8_d_st7565_nhd_c12832, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
 | u8x8_Setup(u8x8_d_st7565_nhd_c12832, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8_d_st7565_nhd_c12832, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
+## ST7567 PI_132X64
+| Controller "st7567", Display "pi_132x64" |
+|---|
+| u8x8_Setup(u8x8_d_st7567_pi_132x64, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st7567_pi_132x64, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_st7567_pi_132x64, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
 
 ## KS0108 128X64
 | Controller "ks0108", Display "128x64" |
