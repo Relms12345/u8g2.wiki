@@ -390,6 +390,14 @@ The following communication protocolls are supported:
 | U8X8_ST7567_PI_132X64_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7567_PI_132X64_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
+## NT7534 TG12864R
+| Controller "nt7534", Display "tg12864r" |
+|---|
+| U8X8_NT7534_TG12864R_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_NT7534_TG12864R_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_NT7534_TG12864R_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_NT7534_TG12864R_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
 ## KS0108 128X64
 | Controller "ks0108", Display "128x64" |
 |---|

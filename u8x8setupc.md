@@ -292,6 +292,13 @@
 | u8x8_Setup(u8x8_d_st7567_pi_132x64, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8_d_st7567_pi_132x64, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
 
+## NT7534 TG12864R
+| Controller "nt7534", Display "tg12864r" |
+|---|
+| u8x8_Setup(u8x8_d_nt7534_tg12864r, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_nt7534_tg12864r, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_nt7534_tg12864r, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
 ## KS0108 128X64
 | Controller "ks0108", Display "128x64" |
 |---|
