@@ -1,6 +1,7 @@
 
 [tocstart]: # (toc start)
 
+  * [4 Jan 2017: NT7534 TG12864R](#4-jan-2017-nt7534-tg12864r)
   * [2 Jan 2017: ST7567 132x64](#2-jan-2017-st7567-132x64)
   * [31 Dec 2016: LC7981 160x80](#31-dec-2016-lc7981-160x80)
   * [30 Dec 2016: SSD1606 GDE021A1 172x72 eInk](#30-dec-2016-ssd1606-gde021a1-172x72-eink)
@@ -27,6 +28,26 @@
   * [3 Dec 2015: SSD1306 Test board](#3-dec-2015-ssd1306-test-board)
 
 [tocend]: # (toc end)
+
+# 4 Jan 2017: NT7534 TG12864R
+
+![img/nt7534_tg12864r.jpg](img/nt7534_tg12864r.jpg)
+
+This 128x64 display (TG12864R) looks like a COB (chip on board) display similar to 
+ST7920/KS0108 boards, however it is a NT7534 based COG (chip on glass) 
+display (like the UC16xx family of displays). 
+ 
+  * The TG12864R requires a 5V power supply and 5V logic levels (although the  
+NT7534 is a 3.3V chip).
+  * The backlight LED does not require any resistor: It must be connected directly
+to the 5V power supply.
+  * The NT7534 is almost identical to the ST7565, it shares the same fast SPI 
+interface (at least compared to the ST7920).
+  * Support will be added with v2.11.x
+ 
+```
+U8G2_NT7534_TG12864R_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);  
+```
 
 # 2 Jan 2017: ST7567 132x64
 
