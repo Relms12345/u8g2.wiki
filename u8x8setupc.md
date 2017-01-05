@@ -16,6 +16,9 @@
     * [SSD1306 64X48_ER](#ssd1306-64x48_er)
     * [SSD1306 64X48_ER](#ssd1306-64x48_er)
     * [SSD1325 NHD_128X64](#ssd1325-nhd_128x64)
+    * [SSD1325 NHD_128X64](#ssd1325-nhd_128x64)
+    * [SSD1327 SEEED_96X96](#ssd1327-seeed_96x96)
+    * [SSD1327 SEEED_96X96](#ssd1327-seeed_96x96)
     * [UC1701 EA_DOGS102](#uc1701-ea_dogs102)
     * [UC1701 MINI12864](#uc1701-mini12864)
     * [PCD8544 84X48](#pcd8544-84x48)
@@ -147,6 +150,28 @@
 | u8x8_Setup(u8x8_d_ssd1325_nhd_128x64, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
 | u8x8_Setup(u8x8_d_ssd1325_nhd_128x64, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8_d_ssd1325_nhd_128x64, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
+## SSD1325 NHD_128X64
+| Controller "ssd1325", Display "nhd_128x64" |
+|---|
+| u8x8_Setup(u8x8_d_ssd1325_nhd_128x64, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1325_nhd_128x64, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1325_nhd_128x64, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+
+## SSD1327 SEEED_96X96
+| Controller "ssd1327", Display "seeed_96x96" |
+|---|
+| u8x8_Setup(u8x8_d_ssd1327_seeed_96x96, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1327_seeed_96x96, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1327_seeed_96x96, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1327_seeed_96x96, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
+## SSD1327 SEEED_96X96
+| Controller "ssd1327", Display "seeed_96x96" |
+|---|
+| u8x8_Setup(u8x8_d_ssd1327_seeed_96x96, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1327_seeed_96x96, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1327_seeed_96x96, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 
 ## UC1701 EA_DOGS102
 | Controller "uc1701", Display "ea_dogs102" |

@@ -19,6 +19,9 @@
     * [SSD1306 64X48_ER](#ssd1306-64x48_er)
     * [SSD1306 64X48_ER](#ssd1306-64x48_er)
     * [SSD1325 NHD_128X64](#ssd1325-nhd_128x64)
+    * [SSD1325 NHD_128X64](#ssd1325-nhd_128x64)
+    * [SSD1327 SEEED_96X96](#ssd1327-seeed_96x96)
+    * [SSD1327 SEEED_96X96](#ssd1327-seeed_96x96)
     * [UC1701 EA_DOGS102](#uc1701-ea_dogs102)
     * [UC1701 MINI12864](#uc1701-mini12864)
     * [PCD8544 84X48](#pcd8544-84x48)
@@ -230,6 +233,29 @@ The following communication protocolls are supported:
 | U8X8_SSD1325_NHD_128X64_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_SSD1325_NHD_128X64_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1325_NHD_128X64_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SSD1325 NHD_128X64
+| Controller "ssd1325", Display "nhd_128x64" |
+|---|
+| U8X8_SSD1325_NHD_128X64_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SSD1325_NHD_128X64_HW_I2C([reset]) |
+| U8X8_SSD1325_NHD_128X64_2ND_HW_I2C([reset]) |
+
+## SSD1327 SEEED_96X96
+| Controller "ssd1327", Display "seeed_96x96" |
+|---|
+| U8X8_SSD1327_SEEED_96X96_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1327_SEEED_96X96_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1327_SEEED_96X96_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1327_SEEED_96X96_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1327_SEEED_96X96_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SSD1327 SEEED_96X96
+| Controller "ssd1327", Display "seeed_96x96" |
+|---|
+| U8X8_SSD1327_SEEED_96X96_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SSD1327_SEEED_96X96_HW_I2C([reset]) |
+| U8X8_SSD1327_SEEED_96X96_2ND_HW_I2C([reset]) |
 
 ## UC1701 EA_DOGS102
 | Controller "uc1701", Display "ea_dogs102" |

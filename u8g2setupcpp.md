@@ -22,6 +22,9 @@
     * [SSD1306 64X48_ER](#ssd1306-64x48_er)
     * [SSD1306 64X48_ER](#ssd1306-64x48_er)
     * [SSD1325 NHD_128X64](#ssd1325-nhd_128x64)
+    * [SSD1325 NHD_128X64](#ssd1325-nhd_128x64)
+    * [SSD1327 SEEED_96X96](#ssd1327-seeed_96x96)
+    * [SSD1327 SEEED_96X96](#ssd1327-seeed_96x96)
     * [LD7032 60X32](#ld7032-60x32)
     * [LD7032 60X32](#ld7032-60x32)
     * [ST7920 192X32](#st7920-192x32)
@@ -395,6 +398,51 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1325_NHD_128X64_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 128 bytes |
 | U8G2_SSD1325_NHD_128X64_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 256 bytes |
 | U8G2_SSD1325_NHD_128X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
+
+## SSD1325 NHD_128X64
+| Controller "ssd1325", Display "nhd_128x64" | Descirption |
+|---|---|
+| U8G2_SSD1325_NHD_128X64_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 128 bytes |
+| U8G2_SSD1325_NHD_128X64_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 256 bytes |
+| U8G2_SSD1325_NHD_128X64_F_SW_I2C(rotation, clock,  data [,  reset]) | full framebuffer, size = 1024 bytes |
+| U8G2_SSD1325_NHD_128X64_1_HW_I2C(rotation, [reset]) | page buffer, size = 128 bytes |
+| U8G2_SSD1325_NHD_128X64_2_HW_I2C(rotation, [reset]) | page buffer, size = 256 bytes |
+| U8G2_SSD1325_NHD_128X64_F_HW_I2C(rotation, [reset]) | full framebuffer, size = 1024 bytes |
+| U8G2_SSD1325_NHD_128X64_1_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 128 bytes |
+| U8G2_SSD1325_NHD_128X64_2_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 256 bytes |
+| U8G2_SSD1325_NHD_128X64_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 1024 bytes |
+
+## SSD1327 SEEED_96X96
+| Controller "ssd1327", Display "seeed_96x96" | Descirption |
+|---|---|
+| U8G2_SSD1327_SEEED_96X96_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 96 bytes |
+| U8G2_SSD1327_SEEED_96X96_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 192 bytes |
+| U8G2_SSD1327_SEEED_96X96_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | full framebuffer, size = 1152 bytes |
+| U8G2_SSD1327_SEEED_96X96_1_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 96 bytes |
+| U8G2_SSD1327_SEEED_96X96_2_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 192 bytes |
+| U8G2_SSD1327_SEEED_96X96_F_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 1152 bytes |
+| U8G2_SSD1327_SEEED_96X96_1_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 96 bytes |
+| U8G2_SSD1327_SEEED_96X96_2_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 192 bytes |
+| U8G2_SSD1327_SEEED_96X96_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) | full framebuffer, size = 1152 bytes |
+| U8G2_SSD1327_SEEED_96X96_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 96 bytes |
+| U8G2_SSD1327_SEEED_96X96_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 192 bytes |
+| U8G2_SSD1327_SEEED_96X96_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1152 bytes |
+| U8G2_SSD1327_SEEED_96X96_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 96 bytes |
+| U8G2_SSD1327_SEEED_96X96_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 192 bytes |
+| U8G2_SSD1327_SEEED_96X96_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1152 bytes |
+
+## SSD1327 SEEED_96X96
+| Controller "ssd1327", Display "seeed_96x96" | Descirption |
+|---|---|
+| U8G2_SSD1327_SEEED_96X96_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 96 bytes |
+| U8G2_SSD1327_SEEED_96X96_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 192 bytes |
+| U8G2_SSD1327_SEEED_96X96_F_SW_I2C(rotation, clock,  data [,  reset]) | full framebuffer, size = 1152 bytes |
+| U8G2_SSD1327_SEEED_96X96_1_HW_I2C(rotation, [reset]) | page buffer, size = 96 bytes |
+| U8G2_SSD1327_SEEED_96X96_2_HW_I2C(rotation, [reset]) | page buffer, size = 192 bytes |
+| U8G2_SSD1327_SEEED_96X96_F_HW_I2C(rotation, [reset]) | full framebuffer, size = 1152 bytes |
+| U8G2_SSD1327_SEEED_96X96_1_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 96 bytes |
+| U8G2_SSD1327_SEEED_96X96_2_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 192 bytes |
+| U8G2_SSD1327_SEEED_96X96_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 1152 bytes |
 
 ## LD7032 60X32
 | Controller "ld7032", Display "60x32" | Descirption |

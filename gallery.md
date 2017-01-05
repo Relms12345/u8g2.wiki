@@ -1,6 +1,7 @@
 
 [tocstart]: # (toc start)
 
+  * [5 Jan 2017: SSD1327 96x96](#5-jan-2017-ssd1327-96x96)
   * [4 Jan 2017: NT7534 TG12864R](#4-jan-2017-nt7534-tg12864r)
   * [2 Jan 2017: ST7567 132x64](#2-jan-2017-st7567-132x64)
   * [31 Dec 2016: LC7981 160x80](#31-dec-2016-lc7981-160x80)
@@ -29,6 +30,17 @@
 
 [tocend]: # (toc end)
 
+# 5 Jan 2017: SSD1327 96x96
+
+![img/ssd1327_seeed_96x96.jpg](img/ssd1327_seeed_96x96.jpg)
+
+96x96 OLED from "seeedstudio.com". It accepts 5V input, but is a little bit
+slow compared to SSD1306 OLEDs. Support will be added with v2.11.x.
+
+```
+U8G2_SSD1327_SEEED_96X96_1_HW_I2C u8g2(U8G2_R0, /* reset=*/ U8X8_PIN_NONE);
+```
+
 # 4 Jan 2017: NT7534 TG12864R
 
 ![img/nt7534_tg12864r.jpg](img/nt7534_tg12864r.jpg)
@@ -43,7 +55,7 @@ NT7534 is a 3.3V chip).
 to the 5V power supply.
   * The NT7534 is almost identical to the ST7565, it shares the same fast SPI 
 interface (at least compared to the ST7920).
-  * Support will be added with v2.11.x
+  * Support will be added with v2.11.x.
  
 ```
 U8G2_NT7534_TG12864R_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);  
