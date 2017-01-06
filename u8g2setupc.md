@@ -70,6 +70,32 @@
 
 # Setup Function Reference
 
+## SSD1305 128X32_NONAME
+| Controller "ssd1305", Display "128x32_noname" | Descirption |
+|---|---|
+| u8g2_Setup_ssd1305_128x32_noname_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1305_128x32_noname_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1305_128x32_noname_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 512 bytes |
+| u8g2_Setup_ssd1305_128x32_noname_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1305_128x32_noname_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1305_128x32_noname_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | full framebuffer, size = 512 bytes |
+| u8g2_Setup_ssd1305_128x32_noname_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1305_128x32_noname_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1305_128x32_noname_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 512 bytes |
+
+## SSD1305 128X32_NONAME
+| Controller "ssd1305", Display "128x32_noname" | Descirption |
+|---|---|
+| u8g2_Setup_ssd1305_i2c_128x32_noname_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1305_i2c_128x32_noname_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1305_i2c_128x32_noname_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | full framebuffer, size = 512 bytes |
+| u8g2_Setup_ssd1305_i2c_128x32_noname_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1305_i2c_128x32_noname_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1305_i2c_128x32_noname_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 512 bytes |
+| u8g2_Setup_ssd1305_i2c_128x32_noname_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1305_i2c_128x32_noname_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1305_i2c_128x32_noname_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 512 bytes |
+
 ## SSD1306 128X64_NONAME
 | Controller "ssd1306", Display "128x64_noname" | Descirption |
 |---|---|

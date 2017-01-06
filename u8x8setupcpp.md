@@ -129,6 +129,21 @@ The following communication protocolls are supported:
 
 # Constructor Reference
 
+## SSD1305 128X32_NONAME
+| Controller "ssd1305", Display "128x32_noname" |
+|---|
+| U8X8_SSD1305_128X32_NONAME_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1305_128X32_NONAME_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1305_128X32_NONAME_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1305_128X32_NONAME_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SSD1305 128X32_NONAME
+| Controller "ssd1305", Display "128x32_noname" |
+|---|
+| U8X8_SSD1305_128X32_NONAME_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SSD1305_128X32_NONAME_HW_I2C([reset]) |
+| U8X8_SSD1305_128X32_NONAME_2ND_HW_I2C([reset]) |
+
 ## SSD1306 128X64_NONAME
 | Controller "ssd1306", Display "128x64_noname" |
 |---|
