@@ -1,6 +1,7 @@
 
 [tocstart]: # (toc start)
 
+  * [6 Jan 2017: SSD1305 128x32](#6-jan-2017-ssd1305-128x32)
   * [5 Jan 2017: SSD1327 96x96](#5-jan-2017-ssd1327-96x96)
   * [4 Jan 2017: NT7534 TG12864R](#4-jan-2017-nt7534-tg12864r)
   * [2 Jan 2017: ST7567 132x64](#2-jan-2017-st7567-132x64)
@@ -39,7 +40,7 @@ a SSD1305: I have not encountered any difference to the SSD1306.
   * There is no chip select input, but it still works.
   * The interface was preconfigured as I2C. The DC input is the lowest bit of the
   I2C client address. However, there is a solder bridge on the back for the selection
-  of I2C and SPI.
+  of I2C and SPI (see below).
   * Support will be added with v2.11.x.  
 
 ```
@@ -47,7 +48,7 @@ U8G2_SSD1305_128X32_NONAME_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 10, /* dc=*/ 9, /*
 ```
 
 ![img/ssd1305_128x32_back.jpg](img/ssd1305_128x32_back.jpg)
-Solder bridge at S1:
+Solder bridge at S1 at the back side of the SSD1305 128x32 OLED:
  * 0: SPI
  * 1: I2C
 

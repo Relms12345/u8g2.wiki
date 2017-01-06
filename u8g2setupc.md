@@ -3,6 +3,8 @@
 
   * [Introduction](#introduction)
   * [Setup Function Reference](#setup-function-reference)
+    * [SSD1305 128X32_NONAME](#ssd1305-128x32_noname)
+    * [SSD1305 128X32_NONAME](#ssd1305-128x32_noname)
     * [SSD1306 128X64_NONAME](#ssd1306-128x64_noname)
     * [SSD1306 128X64_VCOMH0](#ssd1306-128x64_vcomh0)
     * [SSD1306 128X64_NONAME](#ssd1306-128x64_noname)
