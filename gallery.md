@@ -30,6 +30,27 @@
 
 [tocend]: # (toc end)
 
+# 6 Jan 2017: SSD1305 128x32
+
+![img/ssd1305_128x32.jpg](img/ssd1305_128x32.jpg)
+
+This is a very small SSD1305 128x32 OLED. I am not sure whether this is really
+a SSD1305: I have not encountered any difference to the SSD1306.
+  * There is no chip select input, but it still works.
+  * The interface was preconfigured as I2C. The DC input is the lowest bit of the
+  I2C client address. However, there is a solder bridge on the back for the selection
+  of I2C and SPI.
+  * Support will be added with v2.11.x.  
+
+```
+U8G2_SSD1305_128X32_NONAME_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
+```
+
+![img/ssd1305_128x32_back.jpg](img/ssd1305_128x32_back.jpg)
+Solder bridge at S1:
+ * 0: SPI
+ * 1: I2C
+
 # 5 Jan 2017: SSD1327 96x96
 
 ![img/ssd1327_seeed_96x96.jpg](img/ssd1327_seeed_96x96.jpg)
