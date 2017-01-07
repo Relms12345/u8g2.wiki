@@ -50,6 +50,7 @@
     * [ST7565 ZOLEN_128X64](#st7565-zolen_128x64)
     * [ST7565 LM6059](#st7565-lm6059)
     * [ST7565 NHD_C12832](#st7565-nhd_c12832)
+    * [ST7565 EA_DOGM132](#st7565-ea_dogm132)
     * [ST7567 PI_132X64](#st7567-pi_132x64)
     * [NT7534 TG12864R](#nt7534-tg12864r)
     * [KS0108 128X64](#ks0108-128x64)
@@ -658,6 +659,22 @@
 | u8g2_Setup_st7565_nhd_c12832_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 128 bytes |
 | u8g2_Setup_st7565_nhd_c12832_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 256 bytes |
 | u8g2_Setup_st7565_nhd_c12832_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 512 bytes |
+
+## ST7565 EA_DOGM132
+| Controller "st7565", Display "ea_dogm132" | Descirption |
+|---|---|
+| u8g2_Setup_st7565_ea_dogm132_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 136 bytes |
+| u8g2_Setup_st7565_ea_dogm132_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 272 bytes |
+| u8g2_Setup_st7565_ea_dogm132_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 544 bytes |
+| u8g2_Setup_st7565_ea_dogm132_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 136 bytes |
+| u8g2_Setup_st7565_ea_dogm132_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 272 bytes |
+| u8g2_Setup_st7565_ea_dogm132_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 544 bytes |
+| u8g2_Setup_st7565_ea_dogm132_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 136 bytes |
+| u8g2_Setup_st7565_ea_dogm132_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 272 bytes |
+| u8g2_Setup_st7565_ea_dogm132_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | full framebuffer, size = 544 bytes |
+| u8g2_Setup_st7565_ea_dogm132_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 136 bytes |
+| u8g2_Setup_st7565_ea_dogm132_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 272 bytes |
+| u8g2_Setup_st7565_ea_dogm132_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 544 bytes |
 
 ## ST7567 PI_132X64
 | Controller "st7567", Display "pi_132x64" | Descirption |

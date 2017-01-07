@@ -44,6 +44,7 @@
     * [ST7565 ZOLEN_128X64](#st7565-zolen_128x64)
     * [ST7565 LM6059](#st7565-lm6059)
     * [ST7565 NHD_C12832](#st7565-nhd_c12832)
+    * [ST7565 EA_DOGM132](#st7565-ea_dogm132)
     * [ST7567 PI_132X64](#st7567-pi_132x64)
     * [NT7534 TG12864R](#nt7534-tg12864r)
     * [KS0108 128X64](#ks0108-128x64)
@@ -425,6 +426,15 @@ The following communication protocolls are supported:
 | U8X8_ST7565_NHD_C12832_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_ST7565_NHD_C12832_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7565_NHD_C12832_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## ST7565 EA_DOGM132
+| Controller "st7565", Display "ea_dogm132" |
+|---|
+| U8X8_ST7565_EA_DOGM132_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_ST7565_EA_DOGM132_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7565_EA_DOGM132_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST7565_EA_DOGM132_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_ST7565_EA_DOGM132_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
 ## ST7567 PI_132X64
 | Controller "st7567", Display "pi_132x64" |

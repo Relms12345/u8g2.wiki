@@ -1,6 +1,7 @@
 
 [tocstart]: # (toc start)
 
+  * [7 Jan 2017: ST7565 DOGM132](#7-jan-2017-st7565-dogm132)
   * [6 Jan 2017: SSD1305 128x32](#6-jan-2017-ssd1305-128x32)
   * [5 Jan 2017: SSD1327 96x96](#5-jan-2017-ssd1327-96x96)
   * [4 Jan 2017: NT7534 TG12864R](#4-jan-2017-nt7534-tg12864r)
@@ -30,6 +31,17 @@
   * [3 Dec 2015: SSD1306 Test board](#3-dec-2015-ssd1306-test-board)
 
 [tocend]: # (toc end)
+
+# 7 Jan 2017: ST7565 DOGM132
+
+![img/st7565_dogm132.jpg](img/st7565_dogm132.jpg)
+
+The EA DOGM132 has 132x32 pixel. Support will be added with v2.11.x.
+
+```
+U8G2_ST7565_EA_DOGM132_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ U8X8_PIN_NONE);
+```
+
 
 # 6 Jan 2017: SSD1305 128x32
 

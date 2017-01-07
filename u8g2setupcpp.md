@@ -56,6 +56,7 @@
     * [ST7565 ZOLEN_128X64](#st7565-zolen_128x64)
     * [ST7565 LM6059](#st7565-lm6059)
     * [ST7565 NHD_C12832](#st7565-nhd_c12832)
+    * [ST7565 EA_DOGM132](#st7565-ea_dogm132)
     * [ST7567 PI_132X64](#st7567-pi_132x64)
     * [NT7534 TG12864R](#nt7534-tg12864r)
     * [KS0108 128X64](#ks0108-128x64)
@@ -851,6 +852,25 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_ST7565_NHD_C12832_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 128 bytes |
 | U8G2_ST7565_NHD_C12832_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 256 bytes |
 | U8G2_ST7565_NHD_C12832_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 512 bytes |
+
+## ST7565 EA_DOGM132
+| Controller "st7565", Display "ea_dogm132" | Descirption |
+|---|---|
+| U8G2_ST7565_EA_DOGM132_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 136 bytes |
+| U8G2_ST7565_EA_DOGM132_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 272 bytes |
+| U8G2_ST7565_EA_DOGM132_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | full framebuffer, size = 544 bytes |
+| U8G2_ST7565_EA_DOGM132_1_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 136 bytes |
+| U8G2_ST7565_EA_DOGM132_2_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 272 bytes |
+| U8G2_ST7565_EA_DOGM132_F_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 544 bytes |
+| U8G2_ST7565_EA_DOGM132_1_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 136 bytes |
+| U8G2_ST7565_EA_DOGM132_2_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 272 bytes |
+| U8G2_ST7565_EA_DOGM132_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) | full framebuffer, size = 544 bytes |
+| U8G2_ST7565_EA_DOGM132_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 136 bytes |
+| U8G2_ST7565_EA_DOGM132_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 272 bytes |
+| U8G2_ST7565_EA_DOGM132_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 544 bytes |
+| U8G2_ST7565_EA_DOGM132_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 136 bytes |
+| U8G2_ST7565_EA_DOGM132_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 272 bytes |
+| U8G2_ST7565_EA_DOGM132_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 544 bytes |
 
 ## ST7567 PI_132X64
 | Controller "st7567", Display "pi_132x64" | Descirption |
