@@ -1,5 +1,5 @@
-### [Home](https://github.com/olikraus/u8g2/wiki)
-### [Gallery](gallery)
+#### [Home](https://github.com/olikraus/u8g2/wiki)
+#### [Gallery](gallery)
 ### [U8g2 C++/Arduino Setup](u8g2setupcpp)
 ### [U8g2 C Setup](u8g2setupc)
 ### [U8x8 C++/Arduino Setup](u8x8setupcpp)
