@@ -250,7 +250,7 @@ void U8G2::drawBox(u8g2_uint_t x, u8g2_uint_t y, u8g2_uint_t w, u8g2_uint_t h)
 void u8g2_DrawBox(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, u8g2_uint_t w, u8g2_uint_t h)
 ```
   * **Description:** Draw a box (filled frame), starting at x/y position (upper left edge). The box has width `w` and height `h`. Parts of the box can be outside of the display boundaries.
-This procedure will use the current color ([setDrawColor](u8g2reference#setDrawColor)) 
+This procedure will use the current color ([setDrawColor](u8g2reference#setdrawcolor)) 
 to draw the box. 
 For a monochrome display, the color index 0 will clear a pixel and 
 the color index 1 will set a pixel.
@@ -261,7 +261,7 @@ the color index 1 will set a pixel.
     * `w`:  Width of the box.
     * `h`:  Height of the box.
   * **Returns:**
-  * **See also:** [drawFrame](u8g2reference#drawFrame) [setDrawColor](u8g2reference#setDrawColor) 
+  * **See also:** [drawFrame](u8g2reference#drawframe) [setDrawColor](u8g2reference#setdrawcolor) 
   * **Example:**
 ```
 u8g.drawBox(3,7,25,15);
@@ -284,7 +284,7 @@ Possible values for `opt` are:`U8G2_DRAW_UPPER_RIGHT`,
 `U8G2_DRAW_UPPER_LEFT`, `U8G2_DRAW_LOWER_LEFT`, 
 `U8G2_DRAW_LOWER_RIGHT`, `U8G2_DRAW_ALL`.
 These values can be combined with the `|` operator.
-This procedure will use the current color ([setDrawColor](u8g2reference#setDrawColor)) 
+This procedure will use the current color ([setDrawColor](u8g2reference#setdrawcolor)) 
 for drawing.
   * **Arguments:**
     * `u8g2` : Pointer to the `u8g2` structure (C interface only).
@@ -297,7 +297,7 @@ for drawing.
       * `U8G2_DRAW_LOWER_RIGHT`
       * `U8G2_DRAW_ALL`
   * **Returns:**
-  * **See also:** [drawDisc](u8g2reference#drawDisc) [setDrawColor](u8g2reference#setDrawColor) 
+  * **See also:** [drawDisc](u8g2reference#drawdisc) [setDrawColor](u8g2reference#setdrawcolor) 
   * **Example:**
 ```
   u8g2.drawCircle(20, 25, 10, U8G2_DRAW_ALL);
@@ -320,7 +320,7 @@ Possible values for `opt` are:`U8G2_DRAW_UPPER_RIGHT`,
 `U8G2_DRAW_UPPER_LEFT`, `U8G2_DRAW_LOWER_LEFT`, 
 `U8G2_DRAW_LOWER_RIGHT`, `U8G2_DRAW_ALL`.
 These values can be combined with the `|` operator.
-This procedure will use the current color ([setDrawColor](u8g2reference#setDrawColor)) 
+This procedure will use the current color ([setDrawColor](u8g2reference#setdrawcolor)) 
 for drawing.
   * **Arguments:**
     * `u8g2` : Pointer to the `u8g2` structure (C interface only).
@@ -333,8 +333,8 @@ for drawing.
       * `U8G2_DRAW_LOWER_RIGHT`
       * `U8G2_DRAW_ALL`
   * **Returns:**
-  * **See also:** [drawCircle](u8g2reference#drawCircle) [setDrawColor](u8g2reference#setDrawColor) 
-  * **Example:** See [drawCircle](u8g2reference#drawCircle)
+  * **See also:** [drawCircle](u8g2reference#drawcircle) [setDrawColor](u8g2reference#setdrawcolor) 
+  * **Example:** See [drawCircle](u8g2reference#drawcircle)
 
 
 ## drawEllipse
@@ -406,7 +406,7 @@ void u8g2_DrawFrame(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, u8g2_uint_t w, u
 ```
   * **Description:** Draw a frame (empty box), starting at x/y position (upper left edge). The box has width `w` and height `h`. 
 Parts of the frame can be outside of the display boundaries.
-This procedure will use the current color ([setDrawColor](u8g2reference#setDrawColor)) 
+This procedure will use the current color ([setDrawColor](u8g2reference#setdrawcolor)) 
 to draw the box. 
 For a monochrome display, the color index 0 will clear a pixel and 
 the color index 1 will set a pixel.
@@ -417,7 +417,7 @@ the color index 1 will set a pixel.
     * `w`:  Width of the frame.
     * `h`:  Height of the frame.
   * **Returns:**
-  * **See also:** [drawBox](u8g2reference#drawBox) [setDrawColor](u8g2reference#setDrawColor) 
+  * **See also:** [drawBox](u8g2reference#drawbox) [setDrawColor](u8g2reference#setdrawcolor) 
   * **Example:**
 ```
 u8g.drawFrame(3,7,25,15);
@@ -443,6 +443,7 @@ The glyph can be drawn only, if the encoding exists in the active font.
     * `x`, `y`: Position of the character on the display.
     * `encoding`:  Unicode value of the character.
   * **Returns:** -
+  * **Note:** This drawing function depends on the current [font mode](u8g2reference#setfontmode) and [drawing color](u8g2reference#setdrawcolor).
   * **See also:** [setFont](u8g2reference#setfont) 
   * **Example:** The "snowman" glyph is part of the unicode weather symbols and
 has the unicode 9731 (dezimal) / 2603 (hex): "☃".
@@ -487,7 +488,7 @@ void U8G2::drawLine(u8g2_uint_t x0, u8g2_uint_t y0, u8g2_uint_t x1, u8g2_uint_t 
 void u8g2_DrawLine(u8g2_t *u8g2, u8g2_uint_t x0, u8g2_uint_t y0, u8g2_uint_t x1, u8g2_uint_t y1)
 ```
   * **Description:** Draw a line between two points.
-This procedure will use the current color ([setDrawColor](u8g2reference#setDrawColor)). 
+This procedure will use the current color ([setDrawColor](u8g2reference#setdrawcolor)). 
   * **Arguments:**
     * `u8g2` : Pointer to the `u8g2` structure (C interface only).
     * `x0`:  X-position of the first point.
@@ -495,7 +496,7 @@ This procedure will use the current color ([setDrawColor](u8g2reference#setDrawC
     * `x1`:  X-position of the second point.
     * `y1`:  Y-position of the second point.
   * **Returns:**
-  * **See also:** [drawPixel](u8g2reference#drawPixel) [setDrawColor](u8g2reference#setDrawColor) 
+  * **See also:** [drawPixel](u8g2reference#drawpixel) [setDrawColor](u8g2reference#setdrawcolor) 
   * **Example:**
 ```
 u8g.drawLine(20, 5, 5, 32);
@@ -577,7 +578,7 @@ greater or equal to 256.
     * `x`, `y`: Position of the first character on the display.
     * `s`:  Text.
   * **Returns:** `x` plus the width of the string. 
-  * **Note 1:** This drawing function depends on the current [font mode](u8g2reference#setfontmode) and [drawing color](u8g2reference#setdrawcolor)
+  * **Note 1:** This drawing function depends on the current [font mode](u8g2reference#setfontmode) and [drawing color](u8g2reference#setdrawcolor).
   * **Note 2:** Use the [print](u8g2reference#print) function to print the value of a numeric variable.
   * **See also:** [setFont](u8g2reference#setfont) [drawUTF8](u8g2reference#drawutf8) [drawGlyph](u8g2reference#drawglyph) [print](u8g2reference#print)
   * **Example:**
@@ -644,7 +645,8 @@ and the `strlen` function will not return the number of visible characters. Use
     * `x`, `y`: Position of the first character on the display.
     * `s`:  UTF-8 encoded text.
   * **Returns:** `x` plus the width of the string. 
-  * **Note:** Use the [print](u8g2reference#print) function to print the value of a numeric variable.
+  * **Note 1:** This drawing function depends on the current [font mode](u8g2reference#setfontmode) and [drawing color](u8g2reference#setdrawcolor).
+  * **Note 2:** Use the [print](u8g2reference#print) function to print the value of a numeric variable.
   * **See also:** [setFont](u8g2reference#setfont) [drawStr](u8g2reference#drawstr) [print](u8g2reference#print)
   * **Example:**
 ```
@@ -949,6 +951,7 @@ This procedure will write the text to the current cursor position with the curre
 Support for UTF-8 can be enabled with [enableUTF8Print](u8g2reference#enableUTF8Print). 
   * **Arguments:** See link.
   * **Returns:** -
+  * **Note:** This function depends on the current [font mode](u8g2reference#setfontmode) and [drawing color](u8g2reference#setdrawcolor).
   * **See also:** [print (U8x8)](u8x8reference#print), [enableUTF8Print](u8g2reference#enableUTF8Print), [setCursor](u8g2reference#setcursor), [setFont](u8g2reference#setfont)
   * **Example:**
 ```
@@ -1116,7 +1119,9 @@ Exceptions:
     * `u8g2`: A pointer to the u8g2 structure.
     * `color`: 0 (clear pixel value in the display RAM) or 1 (set pixel value)
   * **Returns:** -
-  * **See also:** [drawBox](u8g2reference#drawBox) [drawGlyph](u8g2reference#drawGlyph) [setFontMode](u8g2reference#setFontMode)
+  * **Note:** Not all graphics procedures will support XOR mode. Especially XOR mode is not supported 
+by [drawCircle](u8g2reference#drawcircle), [drawDisc](u8g2reference#drawdisc), [drawEllipse](u8g2reference#drawellipse) and  [drawFilledEllipse](u8g2reference#drawfilledellipse).
+  * **See also:** [drawBox](u8g2reference#drawbox) [drawGlyph](u8g2reference#drawglyph) [setFontMode](u8g2reference#setfontmode)
   * **Example:** String on background pattern with color values 0 and 1 in transparent mode:
   
 ![ref/u8g2_color.png](ref/u8g2_color.png)
@@ -1218,7 +1223,7 @@ void u8g2_SetFontDirection(uint8_t dir)
     * `u8g2` : Pointer to the `u8g2` structure (C interface only).
     * `dir`:  Writing direction/string rotation.
   * **Returns:**
-  * **See also:** [drawStr](u8g2reference#drawStr)
+  * **See also:** [drawStr](u8g2reference#drawstr)
   * **Example:**
 ```
 u8g2.setFont(u8g2_font_ncenB14_tf);
@@ -1256,9 +1261,9 @@ Default mode is 1 (background color of the characters is not changed).
 | u8g2_xxx_hx | Glyphs with variable width and common height |`is_transparent = 0` |
 | u8g2_xxx_8x | Monospace/fixed width glyphs in a 8x8 box |`is_transparent = 0` |
   
-  * **See also:** [setDrawColor](u8g2reference#setDrawColor) [setFont](u8g2reference#setFont)
+  * **See also:** [setDrawColor](u8g2reference#setdrawcolor) [setFont](u8g2reference#setfont)
   * **Example:** This example shows all four combinations with 
-the color value ([setDrawColor](u8g2reference#setDrawColor)). 
+the color value ([setDrawColor](u8g2reference#setdrawcolor)). 
   
 ```
 /* write background pattern, then: */
@@ -1335,7 +1340,7 @@ Default is `setFontRefHeightText()`.
   * **Arguments:**
     * `u8g2` : Pointer to the `u8g2` structure (C interface only).
   * **Returns:**
-  * **See also:** [getAscent](u8g2reference#getAscent) [getDescent](u8g2reference#getDescent) 
+  * **See also:** [getAscent](u8g2reference#getascent) [getDescent](u8g2reference#getdescent) 
 
 
 ## setI2CAddress
