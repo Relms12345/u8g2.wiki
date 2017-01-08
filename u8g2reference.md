@@ -1114,8 +1114,8 @@ Exceptions:
 | 0: solid | 1 | 1 | 0 |
 | 0: solid | 2 | XOR | 0 |
 | 1: transparent | 0 | 0 | - |
-| 1: transparent | 0 | 1 | - |
-| 1: transparent | 0 | XOR | - |
+| 1: transparent | 1 | 1 | - |
+| 1: transparent | 2 | XOR | - |
 
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
