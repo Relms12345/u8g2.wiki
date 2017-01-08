@@ -6,9 +6,6 @@
 
 ![https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/uc1701_dogs102_uno_board_640.jpg](https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/uc1701_dogs102_uno_board_640.jpg) 
 
-![https://raw.githubusercontent.com/wiki/olikraus/u8g2/ref/u8g2_logo_transparent_orange.png](https://raw.githubusercontent.com/wiki/olikraus/u8g2/ref/u8g2_logo_transparent_orange.png) 
-
-![img/uc1701_dogs102_uno_board_640.jpg](img/uc1701_dogs102_uno_board_640.jpg)
 
 U8g2 is a monochrome graphics library for embedded devices. 
  * Supported Display Controller: SSD1306, SSD1322, SSD1325, SSD1606, SH1106, T6963, RA8835, PCD8544, UC1604, UC1608, UC1610, UC1611, UC1701, ST7565, ST7920, LD7032, KS0108 (see [here](u8g2setupcpp) for a full list)
