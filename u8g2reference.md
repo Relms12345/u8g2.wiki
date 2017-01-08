@@ -734,7 +734,7 @@ void setup(void) {
 ```
   * **Arguments:** -
   * **Returns:** -
-  * **See also:** [print](u8g2reference#print), [disableUTF8Print](u8g2reference#disableUTF8Print)
+  * **See also:** [print](u8g2reference#print), [disableUTF8Print](u8g2reference#disableutf8print)
   * **Example:**
 ```  
 void setup(void) {
@@ -1091,15 +1091,27 @@ void u8g2_SetDrawColor(u8g2_t *u8g2, uint8_t color);
   * **Description:** Defines the bit value (color index) for all drawing functions.
 All drawing function will change the display memory to this bit value. Default value is 0. 
 For example the [drawBox](u8g2reference#drawBox) procedure will set all
-pixels for the defined area to the bit value, provided here.
+pixels for the defined area to the bit value, provided here. In v2.11 the new color
+value 2 will activate the XOR mode. 
 Exceptions:
     * [clear](u8g2reference#clear), [clearBuffer](u8g2reference#clearbuffer): Both 
-    functions will always set the buffer to the pixel value 0. The `color` argument
+    functions will always set the buffer to the pixel value 1. The `color` argument
     of this function is ignored
     * [drawGlyph](u8g2reference#drawGlyph): All font drawing procedures 
     will use this `color` argument as foreground color. 
-    In none-transparent mode ([setFontMode](u8g2reference#setFontMode)) the 
-    complement of the color value will be the background color.
+    In none-transparent mode ([setFontMode](u8g2reference#setfontmode)) the 
+    complement of the color value will be the background color and set to 0 for color value 2:
+
+| Font Mode | Draw Color | Foreground | Background |
+|------|------|------|------|
+| 0: solid | 0 | 0 | 1 |
+| 0: solid | 1 | 1 | 0 |
+| 0: solid | 2 | XOR | 0 |
+| 1: transparent | 0 | - |
+| 1: transparent | 1 | - |
+| 1: transparent | XOR | - |
+
+
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
     * `color`: 0 (clear pixel value in the display RAM) or 1 (set pixel value)
@@ -1108,6 +1120,8 @@ Exceptions:
   * **Example:** String on background pattern with color values 0 and 1 in transparent mode:
   
 ![ref/u8g2_color.png](ref/u8g2_color.png)
+
+![ref/u8g2_xor.png](ref/u8g2_xor.png)
 
 ## setFlipMode
   * **C++/Arduino Prototype:**
