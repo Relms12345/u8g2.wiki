@@ -1129,8 +1129,9 @@ by [drawCircle](u8g2reference#drawcircle), [drawDisc](u8g2reference#drawdisc), [
 ![ref/u8g2_color.png](ref/u8g2_color.png)
 
 ```
-u8g2.setFontMode(1);
-u8g2.setDrawColor(1);
+/* transparent font mode with different color values */
+u8g2.setFontMode(1);  /* activate transparent font mode */
+u8g2.setDrawColor(1); /* color 1 for the box */
 u8g2.drawBox(22, 2, 35, 50);
 u8g2.setFont(u8g2.font_ncenB14_tf);
 u8g2.setDrawColor(0);
