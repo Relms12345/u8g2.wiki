@@ -1105,8 +1105,8 @@ Exceptions:
     of this function is ignored
     * [drawGlyph](u8g2reference#drawGlyph): All font drawing procedures 
     will use this `color` argument as foreground color. 
-    In none-transparent mode ([setFontMode](u8g2reference#setfontmode)) the 
-    complement of the color value will be the background color and set to 0 for color value 2:
+    In none-transparent (solid) mode ([setFontMode](u8g2reference#setfontmode)) the 
+    complement of the color value will be the background color and set to 0 for color value 2 (However, suggestion is *not* to use solid and XOR mode together):
 
 | Font Mode | Draw Color | Glyph Foreground Color | Glyph Background Color |
 |------|------|------|------|
@@ -1124,12 +1124,12 @@ Exceptions:
   * **Note:** Not all graphics procedures will support XOR mode. Especially XOR mode is not supported 
 by [drawCircle](u8g2reference#drawcircle), [drawDisc](u8g2reference#drawdisc), [drawEllipse](u8g2reference#drawellipse) and  [drawFilledEllipse](u8g2reference#drawfilledellipse).
   * **See also:** [drawBox](u8g2reference#drawbox) [drawGlyph](u8g2reference#drawglyph) [setFontMode](u8g2reference#setfontmode)
-  * **Example:** String on background pattern with color values 0 and 1 in transparent mode:
+  * **Example 1:** String on background pattern with color values 0 and 1 in transparent mode:
   
 ![ref/u8g2_color.png](ref/u8g2_color.png)
 
+  * **Example 2:** Transparent font mode with different color values:
 ```
-/* transparent font mode with different color values */
 u8g2.setFontMode(1);  /* activate transparent font mode */
 u8g2.setDrawColor(1); /* color 1 for the box */
 u8g2.drawBox(22, 2, 35, 50);
