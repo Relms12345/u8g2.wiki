@@ -297,6 +297,7 @@ for drawing.
       * `U8G2_DRAW_LOWER_RIGHT`
       * `U8G2_DRAW_ALL`
   * **Returns:**
+  * **Note:** [Draw color](u8g2reference#setdrawcolor) 2 (XOR Mode) is not supported.
   * **See also:** [drawDisc](u8g2reference#drawdisc) [setDrawColor](u8g2reference#setdrawcolor) 
   * **Example:**
 ```
@@ -333,6 +334,7 @@ for drawing.
       * `U8G2_DRAW_LOWER_RIGHT`
       * `U8G2_DRAW_ALL`
   * **Returns:**
+  * **Note:** [Draw color](u8g2reference#setdrawcolor) 2 (XOR Mode) is not supported.
   * **See also:** [drawCircle](u8g2reference#drawcircle) [setDrawColor](u8g2reference#setdrawcolor) 
   * **Example:** See [drawCircle](u8g2reference#drawcircle)
 
@@ -361,7 +363,7 @@ These values can be combined with the `|` operator. The diameter is twice the ra
       * `U8G2_DRAW_LOWER_RIGHT`
       * `U8G2_DRAW_ALL`
   * **Returns:**
-  * **Use:** Inside picture loop.
+  * **Note:** [Draw color](u8g2reference#setdrawcolor) 2 (XOR Mode) is not supported.
   * **See also:** [drawCircle](u8g2reference#drawcircle)
   * **Example:**
 ```
@@ -389,7 +391,7 @@ void u8g_DrawFilledEllipse(u8g2_t *u8g2, u8g2_uint_t x0, u8g2_uint_t y0, u8g2_ui
       * `U8G2_DRAW_LOWER_RIGHT`
       * `U8G2_DRAW_ALL`
   * **Returns:**
-  * **Use:** Inside picture loop.
+  * **Note:** [Draw color](u8g2reference#setdrawcolor) 2 (XOR Mode) is not supported.
   * **See also:** [drawCircle](u8g2reference#drawcircle)
   * **Example:** [drawEllipse](u8g2reference#drawellipse)
 
@@ -1106,7 +1108,7 @@ Exceptions:
     In none-transparent mode ([setFontMode](u8g2reference#setfontmode)) the 
     complement of the color value will be the background color and set to 0 for color value 2:
 
-| Font Mode | Draw Color | Foreground Color | Background Color |
+| Font Mode | Draw Color | Glyph Foreground Color | Glyph Background Color |
 |------|------|------|------|
 | 0: solid | 0 | 0 | 1 |
 | 0: solid | 1 | 1 | 0 |
@@ -1245,8 +1247,8 @@ void U8G2::setFontMode(uint8_t is_transparent)
 void u8g2_SetFontMode(u8g2_t *u8g2, uint8_t is_transparent);
 ```
   * **Description:** Defines, whether the glyph and string drawing functions will
-write the background color (mode 0, `is_transparent = 0`) or 
-not (mode 1, `is_transparent = 1`). 
+write the background color (mode 0/solid, `is_transparent = 0`) or 
+not (mode 1/transparent, `is_transparent = 1`). 
 Default mode is 1 (background color of the characters is not changed).
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
@@ -1256,7 +1258,7 @@ Default mode is 1 (background color of the characters is not changed).
   
 | Font Name  | Font Type | Suitable for... |
 |-------------|-----------|--------|
-| u8g2_xxx_tx| Transparent gylphs with variable width | `is_transparent = 1` |
+| u8g2_xxx_tx| Transparent gylphs with variable width | `is_transparent = 1`, XOR Mode |
 | u8g2_xxx_mx | Monospace/fixed width glyphs  | `is_transparent = 0` |
 | u8g2_xxx_hx | Glyphs with variable width and common height |`is_transparent = 0` |
 | u8g2_xxx_8x | Monospace/fixed width glyphs in a 8x8 box |`is_transparent = 0` |
