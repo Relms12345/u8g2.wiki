@@ -577,7 +577,8 @@ greater or equal to 256.
     * `x`, `y`: Position of the first character on the display.
     * `s`:  Text.
   * **Returns:** `x` plus the width of the string. 
-  * **Note:** Use the [print](u8g2reference#print) function to print the value of a numeric variable.
+  * **Note 1:** This drawing function depends on the current [font mode](u8g2reference#setfontmode) and [drawing color](u8g2reference#setdrawcolor)
+  * **Note 2:** Use the [print](u8g2reference#print) function to print the value of a numeric variable.
   * **See also:** [setFont](u8g2reference#setfont) [drawUTF8](u8g2reference#drawutf8) [drawGlyph](u8g2reference#drawglyph) [print](u8g2reference#print)
   * **Example:**
 ```
@@ -1102,15 +1103,14 @@ Exceptions:
     In none-transparent mode ([setFontMode](u8g2reference#setfontmode)) the 
     complement of the color value will be the background color and set to 0 for color value 2:
 
-| Font Mode | Draw Color | Foreground | Background |
+| Font Mode | Draw Color | Foreground Color | Background Color |
 |------|------|------|------|
 | 0: solid | 0 | 0 | 1 |
 | 0: solid | 1 | 1 | 0 |
 | 0: solid | 2 | XOR | 0 |
-| 1: transparent | 0 | - |
-| 1: transparent | 1 | - |
-| 1: transparent | XOR | - |
-
+| 1: transparent | 0 | 0 | - |
+| 1: transparent | 0 | 1 | - |
+| 1: transparent | 0 | XOR | - |
 
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
@@ -1121,6 +1121,18 @@ Exceptions:
   
 ![ref/u8g2_color.png](ref/u8g2_color.png)
 
+```
+u8g2.setFontMode(1);
+u8g2.setDrawColor(1);
+u8g2.drawBox(22, 2, 35, 50);
+u8g2.setFont(u8g2.font_ncenB14_tf);
+u8g2.setDrawColor(0);
+u8g2.drawStr(5, 18, "abcd");
+u8g2.setDrawColor(1);
+u8g2.drawStr(5, 33, "abcd");
+u8g2.setDrawColor(2);
+u8g2.drawStr(5, 48, "abcd");
+```
 ![ref/u8g2_xor.png](ref/u8g2_xor.png)
 
 ## setFlipMode
@@ -1176,7 +1188,7 @@ The last two characters of the font name define the type and character set for t
     * `u8g2`: A pointer to the u8g2 structure.
     * `font`: Point to a u8g2 font. A list of available fonts is [here](fntlistall).
   * **Returns:** -
-  * **See also:** [drawUTF8](u8g2reference#drawutf8) [drawString](u8g2reference#drawstring) [drawGlyph](u8g2reference#drawglyph) [List of u8g2 fonts](fntlistall)
+  * **See also:** [drawUTF8](u8g2reference#drawutf8) [drawStr](u8g2reference#drawstr) [drawGlyph](u8g2reference#drawglyph) [List of u8g2 fonts](fntlistall)
   * **Example:** Fonts `u8g2_font_5x7_tr` and `u8g2_font_pressstart2p_8u`
     
 ![fntpic/u8g2_font_5x7_tr.png](fntpic/u8g2_font_5x7_tr.png)
@@ -1286,7 +1298,7 @@ functions. By default the reference position is "Baseline".
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
   * **Returns:** -
-  * **See also:** [drawUTF8](u8g2reference#drawutf8) [drawString](u8g2reference#drawstring) [drawGlyph](u8g2reference#drawglyph)
+  * **See also:** [drawUTF8](u8g2reference#drawutf8) [drawStr](u8g2reference#drawstr) [drawGlyph](u8g2reference#drawglyph)
   * **Example:**
 ```
 u8g2.setFont(u8g2_font_ncenB18_tf);  // change ref pos to vertical center of the font
