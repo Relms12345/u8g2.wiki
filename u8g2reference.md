@@ -217,7 +217,7 @@ void U8G2::disableUTF8Print(void)
   This is also the default setting.
   * **Arguments:** -
   * **Returns:** -
-  * **See also:** [print](u8g2reference#print), [enableUTF8Print](u8g2reference#enableUTF8Print)
+  * **See also:** [print](u8g2reference#print), [enableUTF8Print](u8g2reference#enableutf8print)
 
 
 ## drawBitmap
@@ -237,6 +237,8 @@ void u8g2_DrawBitmap(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, u8g2_uint_t cnt
     * `cnt`: Number of bytes of the bitmap in horizontal direction. The width of the bitmap is `cnt*8`.
     * `h`: Height of the bitmap.
   * **Returns:**-
+  * **Note:** This function should not be used any more, please use [drawXBM](u8g2reference#drawxbm) instead. 
+  * **See also:** [drawXBM](u8g2reference#drawxbm)
 
 ## drawBox
   * **C++/Arduino:**
