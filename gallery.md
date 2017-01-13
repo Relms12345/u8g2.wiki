@@ -1,6 +1,7 @@
 
 [tocstart]: # (toc start)
 
+  * [13 Jan 2017: SSD1309 128x64](#13-jan-2017-ssd1309-128x64)
   * [7 Jan 2017: ST7565 DOGM132](#7-jan-2017-st7565-dogm132)
   * [6 Jan 2017: SSD1305 128x32](#6-jan-2017-ssd1305-128x32)
   * [5 Jan 2017: SSD1327 96x96](#5-jan-2017-ssd1327-96x96)
@@ -31,6 +32,18 @@
   * [3 Dec 2015: SSD1306 Test board](#3-dec-2015-ssd1306-test-board)
 
 [tocend]: # (toc end)
+
+# 13 Jan 2017: SSD1309 128x64
+
+![img/ssd1309_128x64.jpg](img/ssd1309_128x64.jpg)
+
+A 2.42" SSD1309 OLED. I had to reduce bightness a little bit, otherwise it might
+be too much for the 3.3V power pin of the Arduino Uno.
+
+```
+U8G2_SSD1309_128X64_NONAME_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8)
+```
+
 
 # 7 Jan 2017: ST7565 DOGM132
 

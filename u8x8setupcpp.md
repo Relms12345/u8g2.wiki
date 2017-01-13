@@ -20,6 +20,8 @@
     * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
     * [SSD1306 64X48_ER](#ssd1306-64x48_er)
     * [SSD1306 64X48_ER](#ssd1306-64x48_er)
+    * [SSD1309 128X64_NONAME](#ssd1309-128x64_noname)
+    * [SSD1309 128X64_NONAME](#ssd1309-128x64_noname)
     * [SSD1325 NHD_128X64](#ssd1325-nhd_128x64)
     * [SSD1325 NHD_128X64](#ssd1325-nhd_128x64)
     * [SSD1327 SEEED_96X96](#ssd1327-seeed_96x96)
@@ -47,6 +49,7 @@
     * [ST7565 EA_DOGM132](#st7565-ea_dogm132)
     * [ST7567 PI_132X64](#st7567-pi_132x64)
     * [NT7534 TG12864R](#nt7534-tg12864r)
+    * [IST3020 ERC19264](#ist3020-erc19264)
     * [KS0108 128X64](#ks0108-128x64)
     * [KS0108 ERM19264](#ks0108-erm19264)
     * [SSD1322 NHD_256X64](#ssd1322-nhd_256x64)
@@ -242,6 +245,21 @@ The following communication protocolls are supported:
 | U8X8_SSD1306_64X48_ER_SW_I2C(clock,  data [,  reset]) |
 | U8X8_SSD1306_64X48_ER_HW_I2C([reset]) |
 | U8X8_SSD1306_64X48_ER_2ND_HW_I2C([reset]) |
+
+## SSD1309 128X64_NONAME
+| Controller "ssd1309", Display "128x64_noname" |
+|---|
+| U8X8_SSD1309_128X64_NONAME_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1309_128X64_NONAME_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1309_128X64_NONAME_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1309_128X64_NONAME_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SSD1309 128X64_NONAME
+| Controller "ssd1309", Display "128x64_noname" |
+|---|
+| U8X8_SSD1309_128X64_NONAME_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SSD1309_128X64_NONAME_HW_I2C([reset]) |
+| U8X8_SSD1309_128X64_NONAME_2ND_HW_I2C([reset]) |
 
 ## SSD1325 NHD_128X64
 | Controller "ssd1325", Display "nhd_128x64" |
@@ -451,6 +469,14 @@ The following communication protocolls are supported:
 | U8X8_NT7534_TG12864R_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_NT7534_TG12864R_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_NT7534_TG12864R_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## IST3020 ERC19264
+| Controller "ist3020", Display "erc19264" |
+|---|
+| U8X8_IST3020_ERC19264_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_IST3020_ERC19264_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_IST3020_ERC19264_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_IST3020_ERC19264_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
 ## KS0108 128X64
 | Controller "ks0108", Display "128x64" |
