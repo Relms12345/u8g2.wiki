@@ -38,7 +38,9 @@
 ![img/ssd1309_128x64.jpg](img/ssd1309_128x64.jpg)
 
 A 2.42" SSD1309 OLED. I had to reduce bightness a little bit, otherwise it might
-be too much for the 3.3V power pin of the Arduino Uno.
+be too much current consumption for the 3.3V power pin of the Arduino Uno.
+Support will be there with U8g2 v2.12
+
 
 ```
 U8G2_SSD1309_128X64_NONAME_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8)
