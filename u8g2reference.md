@@ -1120,7 +1120,7 @@ Exceptions:
 
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
-    * `color`: 0 (clear pixel value in the display RAM) or 1 (set pixel value)
+    * `color`: 0 (clear pixel value in the display RAM), 1 (set pixel value) or 2 (XOR mode)
   * **Returns:** -
   * **Note:** Not all graphics procedures will support XOR mode. Especially XOR mode is not supported 
 by [drawCircle](u8g2reference#drawcircle), [drawDisc](u8g2reference#drawdisc), [drawEllipse](u8g2reference#drawellipse) and  [drawFilledEllipse](u8g2reference#drawfilledellipse).
