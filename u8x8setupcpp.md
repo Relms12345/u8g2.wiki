@@ -462,6 +462,22 @@ The following communication protocolls are supported:
 | U8X8_ST7567_PI_132X64_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7567_PI_132X64_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
+## ST7588 JLX12864
+| Controller "st7588", Display "jlx12864" |
+|---|
+| U8X8_ST7588_JLX12864_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_ST7588_JLX12864_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7588_JLX12864_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST7588_JLX12864_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_ST7588_JLX12864_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## ST7588 JLX12864
+| Controller "st7588", Display "jlx12864" |
+|---|
+| U8X8_ST7588_JLX12864_SW_I2C(clock,  data [,  reset]) |
+| U8X8_ST7588_JLX12864_HW_I2C([reset]) |
+| U8X8_ST7588_JLX12864_2ND_HW_I2C([reset]) |
+
 ## NT7534 TG12864R
 | Controller "nt7534", Display "tg12864r" |
 |---|
