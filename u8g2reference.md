@@ -1476,7 +1476,7 @@ This direct access to the internal pixel memory is usually not required.
  * The following functions provide direct access to the internal pixel buffer.
  * The internal pixel buffer has the same structure as the target display. Any
 modification of the internal pixel buffer will not be portable (however
-all controller with support for the U8x8 interface have the same memory structore).
+all controller with support for the U8x8 interface have the same memory structure).
  * Arduino example: "DirectAccess.ino" from the page buffer example section.
 
 ## Memory structure for controller with U8x8 support
