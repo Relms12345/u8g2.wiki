@@ -1266,8 +1266,8 @@ Default mode is 1 (background color of the characters is not changed).
 | u8g2_xxx_8x | Monospace/fixed width glyphs in a 8x8 box |`is_transparent = 0` |
   
   * **See also:** [setDrawColor](u8g2reference#setdrawcolor) [setFont](u8g2reference#setfont)
-  * **Example:** This example shows all four combinations with 
-the color value ([setDrawColor](u8g2reference#setdrawcolor)). 
+  * **Example:** This example shows four combinations with 
+the color value 0 and 1 ([setDrawColor](u8g2reference#setdrawcolor)). 
   
 ```
 /* write background pattern, then: */
