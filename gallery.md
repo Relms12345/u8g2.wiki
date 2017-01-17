@@ -1,6 +1,7 @@
 
 [tocstart]: # (toc start)
 
+  * [17 Jan 2017: ST7588 JLX12864](#17-jan-2017-st7588-jlx12864)
   * [13 Jan 2017: SSD1309 128x64](#13-jan-2017-ssd1309-128x64)
   * [7 Jan 2017: ST7565 DOGM132](#7-jan-2017-st7565-dogm132)
   * [6 Jan 2017: SSD1305 128x32](#6-jan-2017-ssd1305-128x32)
@@ -32,6 +33,23 @@
   * [3 Dec 2015: SSD1306 Test board](#3-dec-2015-ssd1306-test-board)
 
 [tocend]: # (toc end)
+
+# 17 Jan 2017: ST7588 JLX12864
+
+![img/st7588_jlx12864.jpg](img/st7588_jlx12864.jpg)
+
+The JLX12864 comes with a white backlight and has a I2C interface
+ * ST7588 display controller.
+ * Driven by a "feather 32u4 basic" to avoid level shifter for I2C interface.
+ * SW I2C will work without resistors, but HW I2C will require 10K pullups.
+ * The backlight can be connected to the 3.3V power source without resistor.
+
+Because of the I2C 5V to 3.3V level shift problem, this display is a little bit
+less suitable for 5V Arduino boards.
+
+```
+U8G2_ST7588_JLX12864_1_HW_I2C u8g2(U8G2_R0, /* reset=*/ 5);
+```
 
 # 13 Jan 2017: SSD1309 128x64
 
