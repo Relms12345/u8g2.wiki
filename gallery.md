@@ -1,7 +1,6 @@
 
 [tocstart]: # (toc start)
 
-  * [17 Jan 2017: ST7588 JLX12864](#17-jan-2017-st7588-jlx12864)
   * [13 Jan 2017: SSD1309 128x64](#13-jan-2017-ssd1309-128x64)
   * [7 Jan 2017: ST7565 DOGM132](#7-jan-2017-st7565-dogm132)
   * [6 Jan 2017: SSD1305 128x32](#6-jan-2017-ssd1305-128x32)
@@ -43,6 +42,7 @@ The JLX12864 comes with a white backlight and has a I2C interface
  * Driven by a "feather 32u4 basic" to avoid level shifter for I2C interface.
  * SW I2C will work without resistors, but HW I2C will require 10K pullups.
  * The backlight can be connected to the 3.3V power source without resistor.
+ * Support will be added with U8g2 2.13.x
 
 Because of the I2C 5V to 3.3V level shift problem, this display is a little bit
 less suitable for 5V Arduino boards.
