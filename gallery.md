@@ -41,7 +41,7 @@
 
 The JLX12864 comes with a white backlight and has a I2C interface.
  * ST7588 display controller.
- * Driven by a "feather 32u4 basic" to avoid level shifter for I2C interface.
+ * Driven by a "feather 32u4 basic" to avoid level shifter for the I2C interface.
  * SW I2C will work without resistors, but HW I2C will require 10K pullups.
  * The backlight can be connected to the 3.3V power source without resistor.
  * Support will be added with U8g2 2.13.x
