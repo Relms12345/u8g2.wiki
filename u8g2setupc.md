@@ -95,7 +95,7 @@ procedure requires four arguments:
  
  For the second argument, the following constants are available:
  
- | Rotation/Mirror | Description  |
+| Rotation/Mirror | Description  |
 |---|---|
 | `U8G2_R0` | No rotation, landscape |
 | `U8G2_R1` | 90 degree clockwise rotation |
@@ -105,7 +105,7 @@ procedure requires four arguments:
 
 For the third argument, several "bitbanging" procedures are available:
 
- | byte Procedure | Description  |
+| Byte Procedure | Description  |
 |---|---|
 | u8x8_byte_4wire_sw_spi | Standard 8-bit SPI communication with "four pins" (SCK, MOSI, DC, CS) | 
 | u8x8_byte_3wire_sw_spi | 9-bit communication with "three pins" (SCK, MOSI, CS) | 
