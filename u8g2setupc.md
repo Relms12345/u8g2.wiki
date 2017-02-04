@@ -88,12 +88,12 @@ u8g2_SetPowerSave(&u8g2, 0); // wake up display
 All available setup procedure are listed in the rest of the document. Each setup 
 procedure requires four arguments:
 
- 1. u8g2: Pointer to an empty u8g2 structure (see the example above)
- 2. rotation: Rotation procedure, see below
- 3. byte communication procedure: Either one of the existing procedures or a custom procedure for the target controller.
- 4. lowlevel delay and GPIO procedure: This must be a custom procedure.
+ 1. U8g2: Pointer to an empty u8g2 structure (see the example above)
+ 2. Rotation: Rotation procedure, see below
+ 3. Byte communication procedure: Either one of the existing procedures or a custom procedure for the target controller.
+ 4. Lowlevel delay and GPIO procedure: This must be a custom procedure.
  
- For the second argument, the following constants are available:
+For the second argument, the following constants are available:
  
 | Rotation/Mirror | Description  |
 |---|---|
