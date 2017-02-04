@@ -438,6 +438,15 @@ The following communication protocolls are supported:
 | U8X8_ST7565_LM6059_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7565_LM6059_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
+## ST7565 ERC12864
+| Controller "st7565", Display "erc12864" |
+|---|
+| U8X8_ST7565_ERC12864_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_ST7565_ERC12864_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7565_ERC12864_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST7565_ERC12864_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_ST7565_ERC12864_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
 ## ST7565 NHD_C12832
 | Controller "st7565", Display "nhd_c12832" |
 |---|
@@ -521,6 +530,13 @@ The following communication protocolls are supported:
 | U8X8_SSD1606_172X72_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_SSD1606_172X72_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1606_172X72_3W_SW_SPI(clock, data, cs [, reset]) |
+
+## SSD1607 200X200
+| Controller "ssd1607", Display "200x200" |
+|---|
+| U8X8_SSD1607_200X200_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1607_200X200_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1607_200X200_3W_SW_SPI(clock, data, cs [, reset]) |
 
 # Links 
  * [U8g2 C Setup](u8g2setupc)

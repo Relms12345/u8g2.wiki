@@ -339,6 +339,14 @@
 | u8x8_Setup(u8x8_d_st7565_lm6059, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8_d_st7565_lm6059, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
 
+## ST7565 ERC12864
+| Controller "st7565", Display "erc12864" |
+|---|
+| u8x8_Setup(u8x8_d_st7565_erc12864, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st7565_erc12864, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st7565_erc12864, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_st7565_erc12864, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
 ## ST7565 NHD_C12832
 | Controller "st7565", Display "nhd_c12832" |
 |---|
@@ -414,6 +422,12 @@
 |---|
 | u8x8_Setup(u8x8_d_ssd1606_172x72, u8x8_cad_011, u8x8_byte_4wire_sw_spi, uC specific) |
 | u8x8_Setup(u8x8_d_ssd1606_172x72, u8x8_cad_011, u8x8_byte_3wire_sw_spi, uC specific) |
+
+## SSD1607 200X200
+| Controller "ssd1607", Display "200x200" |
+|---|
+| u8x8_Setup(u8x8_d_ssd1607_200x200, u8x8_cad_011, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1607_200x200, u8x8_cad_011, u8x8_byte_3wire_sw_spi, uC specific) |
 
 # Links
  * [U8g2 C Setup](u8g2setupc)

@@ -76,6 +76,50 @@
 
 # Introduction
 
+U8g2 can be used as C-library with any microcontroller. The setup sequence usually looks like this:
+
+```
+u8g2_t u8g2; // a structure which will contain all the data for one display
+...
+u8g2_Setup_ssd1306_i2c_128x64_noname_2(&u8g2, U8G2_R0, u8x8_byte_sw_i2c, u8x8_gpio_and_delay_lpc11u3x);  // init u8g2 structure
+u8g2_InitDisplay(&u8g2); // send init sequence to the display, display is in sleep mode after this,
+u8g2_SetPowerSave(&u8g2, 0); // wake up display
+```
+All available setup procedure are listed in the rest of the document. Each setup 
+procedure requires four arguments:
+
+ # u8g2: Pointer to an empty u8g2 structure (see the example above)
+ # rotation: Rotation procedure, see below
+ # byte communication procedure: Either one of the existing procedures or a custom procedure for the target controller.
+ # lowlevel delay and GPIO procedure: This must be a custom procedure.
+ 
+ For the second argument, the following constants are available:
+ 
+ | Rotation/Mirror | Description  |
+|---|---|
+| `U8G2_R0` | No rotation, landscape |
+| `U8G2_R1` | 90 degree clockwise rotation |
+| `U8G2_R2` | 180 degree clockwise rotation |
+| `U8G2_R3` | 270 degree clockwise rotation |
+| `U8G2_MIRROR` | No rotation, landscape, display content is mirrored (v2.6.x) |
+
+For the third argument, several "bitbanging" procedures are available:
+
+ | byte Procedure | Description  |
+|---|---|
+| u8x8_byte_4wire_sw_spi | Standard 8-bit SPI communication with "four pins" (SCK, MOSI, DC, CS) | 
+| u8x8_byte_3wire_sw_spi | 9-bit communication with "three pins" (SCK, MOSI, CS) | 
+| u8x8_byte_8bit_6800mode | Parallel interface, 6800 format |  
+| u8x8_byte_8bit_8080mode | Parallel interface, 8080 format  | 
+| u8x8_byte_sw_i2c | Two wire, I2C communication | 
+| u8x8_byte_ks0108 | Special interface for KS0108 controller | 
+
+Of course the target display must support this interface, this means you can not use
+the SPI interface with a display which does not support SPI.
+
+The last argument is discussed here: [Porting-to-new-MCU-platform](Porting-to-new-MCU-platform)
+
+
 # Setup Function Reference
 
 ## SSD1305 128X32_NONAME
@@ -675,6 +719,22 @@
 | u8g2_Setup_st7565_lm6059_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 256 bytes |
 | u8g2_Setup_st7565_lm6059_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 1024 bytes |
 
+## ST7565 ERC12864
+| Controller "st7565", Display "erc12864" | Descirption |
+|---|---|
+| u8g2_Setup_st7565_erc12864_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_st7565_erc12864_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_st7565_erc12864_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 1024 bytes |
+| u8g2_Setup_st7565_erc12864_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_st7565_erc12864_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_st7565_erc12864_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 1024 bytes |
+| u8g2_Setup_st7565_erc12864_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_st7565_erc12864_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_st7565_erc12864_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | full framebuffer, size = 1024 bytes |
+| u8g2_Setup_st7565_erc12864_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_st7565_erc12864_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_st7565_erc12864_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 1024 bytes |
+
 ## ST7565 NHD_C12832
 | Controller "st7565", Display "nhd_c12832" | Descirption |
 |---|---|
@@ -849,6 +909,16 @@
 | u8g2_Setup_ssd1606_172x72_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 176 bytes |
 | u8g2_Setup_ssd1606_172x72_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 352 bytes |
 | u8g2_Setup_ssd1606_172x72_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 1584 bytes |
+
+## SSD1607 200X200
+| Controller "ssd1607", Display "200x200" | Descirption |
+|---|---|
+| u8g2_Setup_ssd1607_200x200_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 200 bytes |
+| u8g2_Setup_ssd1607_200x200_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 400 bytes |
+| u8g2_Setup_ssd1607_200x200_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 5000 bytes |
+| u8g2_Setup_ssd1607_200x200_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 200 bytes |
+| u8g2_Setup_ssd1607_200x200_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 400 bytes |
+| u8g2_Setup_ssd1607_200x200_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 5000 bytes |
 
 ## SED1330 240X128
 | Controller "sed1330", Display "240x128" | Descirption |
