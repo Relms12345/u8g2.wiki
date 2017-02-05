@@ -151,7 +151,7 @@ The following communication protocolls are supported:
 | Controller "ssd1305", Display "128x32_noname" |
 |---|
 | U8X8_SSD1305_128X32_NONAME_SW_I2C(clock,  data [,  reset]) |
-| U8X8_SSD1305_128X32_NONAME_HW_I2C([reset]) |
+| U8X8_SSD1305_128X32_NONAME_HW_I2C([reset [, clock, data]]) |
 | U8X8_SSD1305_128X32_NONAME_2ND_HW_I2C([reset]) |
 
 ## SSD1306 128X64_NONAME
@@ -176,14 +176,14 @@ The following communication protocolls are supported:
 | Controller "ssd1306", Display "128x64_noname" |
 |---|
 | U8X8_SSD1306_128X64_NONAME_SW_I2C(clock,  data [,  reset]) |
-| U8X8_SSD1306_128X64_NONAME_HW_I2C([reset]) |
+| U8X8_SSD1306_128X64_NONAME_HW_I2C([reset [, clock, data]]) |
 | U8X8_SSD1306_128X64_NONAME_2ND_HW_I2C([reset]) |
 
 ## SSD1306 128X64_VCOMH0
 | Controller "ssd1306", Display "128x64_vcomh0" |
 |---|
 | U8X8_SSD1306_128X64_VCOMH0_SW_I2C(clock,  data [,  reset]) |
-| U8X8_SSD1306_128X64_VCOMH0_HW_I2C([reset]) |
+| U8X8_SSD1306_128X64_VCOMH0_HW_I2C([reset [, clock, data]]) |
 | U8X8_SSD1306_128X64_VCOMH0_2ND_HW_I2C([reset]) |
 
 ## SH1106 128X64_NONAME
@@ -208,14 +208,14 @@ The following communication protocolls are supported:
 | Controller "sh1106", Display "128x64_noname" |
 |---|
 | U8X8_SH1106_128X64_NONAME_SW_I2C(clock,  data [,  reset]) |
-| U8X8_SH1106_128X64_NONAME_HW_I2C([reset]) |
+| U8X8_SH1106_128X64_NONAME_HW_I2C([reset [, clock, data]]) |
 | U8X8_SH1106_128X64_NONAME_2ND_HW_I2C([reset]) |
 
 ## SH1106 128X64_VCOMH0
 | Controller "sh1106", Display "128x64_vcomh0" |
 |---|
 | U8X8_SH1106_128X64_VCOMH0_SW_I2C(clock,  data [,  reset]) |
-| U8X8_SH1106_128X64_VCOMH0_HW_I2C([reset]) |
+| U8X8_SH1106_128X64_VCOMH0_HW_I2C([reset [, clock, data]]) |
 | U8X8_SH1106_128X64_VCOMH0_2ND_HW_I2C([reset]) |
 
 ## SSD1306 128X32_UNIVISION
@@ -231,7 +231,7 @@ The following communication protocolls are supported:
 | Controller "ssd1306", Display "128x32_univision" |
 |---|
 | U8X8_SSD1306_128X32_UNIVISION_SW_I2C(clock,  data [,  reset]) |
-| U8X8_SSD1306_128X32_UNIVISION_HW_I2C([reset]) |
+| U8X8_SSD1306_128X32_UNIVISION_HW_I2C([reset [, clock, data]]) |
 | U8X8_SSD1306_128X32_UNIVISION_2ND_HW_I2C([reset]) |
 
 ## SSD1306 64X48_ER
@@ -247,7 +247,7 @@ The following communication protocolls are supported:
 | Controller "ssd1306", Display "64x48_er" |
 |---|
 | U8X8_SSD1306_64X48_ER_SW_I2C(clock,  data [,  reset]) |
-| U8X8_SSD1306_64X48_ER_HW_I2C([reset]) |
+| U8X8_SSD1306_64X48_ER_HW_I2C([reset [, clock, data]]) |
 | U8X8_SSD1306_64X48_ER_2ND_HW_I2C([reset]) |
 
 ## SSD1309 128X64_NONAME
@@ -262,7 +262,7 @@ The following communication protocolls are supported:
 | Controller "ssd1309", Display "128x64_noname" |
 |---|
 | U8X8_SSD1309_128X64_NONAME_SW_I2C(clock,  data [,  reset]) |
-| U8X8_SSD1309_128X64_NONAME_HW_I2C([reset]) |
+| U8X8_SSD1309_128X64_NONAME_HW_I2C([reset [, clock, data]]) |
 | U8X8_SSD1309_128X64_NONAME_2ND_HW_I2C([reset]) |
 
 ## SSD1325 NHD_128X64
@@ -278,7 +278,7 @@ The following communication protocolls are supported:
 | Controller "ssd1325", Display "nhd_128x64" |
 |---|
 | U8X8_SSD1325_NHD_128X64_SW_I2C(clock,  data [,  reset]) |
-| U8X8_SSD1325_NHD_128X64_HW_I2C([reset]) |
+| U8X8_SSD1325_NHD_128X64_HW_I2C([reset [, clock, data]]) |
 | U8X8_SSD1325_NHD_128X64_2ND_HW_I2C([reset]) |
 
 ## SSD1327 SEEED_96X96
@@ -294,7 +294,7 @@ The following communication protocolls are supported:
 | Controller "ssd1327", Display "seeed_96x96" |
 |---|
 | U8X8_SSD1327_SEEED_96X96_SW_I2C(clock,  data [,  reset]) |
-| U8X8_SSD1327_SEEED_96X96_HW_I2C([reset]) |
+| U8X8_SSD1327_SEEED_96X96_HW_I2C([reset [, clock, data]]) |
 | U8X8_SSD1327_SEEED_96X96_2ND_HW_I2C([reset]) |
 
 ## UC1701 EA_DOGS102
@@ -340,7 +340,7 @@ The following communication protocolls are supported:
 | Controller "uc1604", Display "jlx19264" |
 |---|
 | U8X8_UC1604_JLX19264_SW_I2C(clock,  data [,  reset]) |
-| U8X8_UC1604_JLX19264_HW_I2C([reset]) |
+| U8X8_UC1604_JLX19264_HW_I2C([reset [, clock, data]]) |
 | U8X8_UC1604_JLX19264_2ND_HW_I2C([reset]) |
 
 ## UC1608 ERC24064
@@ -354,7 +354,7 @@ The following communication protocolls are supported:
 | Controller "uc1608", Display "erc24064" |
 |---|
 | U8X8_UC1608_ERC24064_SW_I2C(clock,  data [,  reset]) |
-| U8X8_UC1608_ERC24064_HW_I2C([reset]) |
+| U8X8_UC1608_ERC24064_HW_I2C([reset [, clock, data]]) |
 | U8X8_UC1608_ERC24064_2ND_HW_I2C([reset]) |
 
 ## UC1608 240X128
@@ -368,7 +368,7 @@ The following communication protocolls are supported:
 | Controller "uc1608", Display "240x128" |
 |---|
 | U8X8_UC1608_240X128_SW_I2C(clock,  data [,  reset]) |
-| U8X8_UC1608_240X128_HW_I2C([reset]) |
+| U8X8_UC1608_240X128_HW_I2C([reset [, clock, data]]) |
 | U8X8_UC1608_240X128_2ND_HW_I2C([reset]) |
 
 ## UC1610 EA_DOGXL160
@@ -382,7 +382,7 @@ The following communication protocolls are supported:
 | Controller "uc1610", Display "ea_dogxl160" |
 |---|
 | U8X8_UC1610_EA_DOGXL160_SW_I2C(clock,  data [,  reset]) |
-| U8X8_UC1610_EA_DOGXL160_HW_I2C([reset]) |
+| U8X8_UC1610_EA_DOGXL160_HW_I2C([reset [, clock, data]]) |
 | U8X8_UC1610_EA_DOGXL160_2ND_HW_I2C([reset]) |
 
 ## UC1611 EA_DOGM240
@@ -396,7 +396,7 @@ The following communication protocolls are supported:
 | Controller "uc1611", Display "ea_dogm240" |
 |---|
 | U8X8_UC1611_EA_DOGM240_SW_I2C(clock,  data [,  reset]) |
-| U8X8_UC1611_EA_DOGM240_HW_I2C([reset]) |
+| U8X8_UC1611_EA_DOGM240_HW_I2C([reset [, clock, data]]) |
 | U8X8_UC1611_EA_DOGM240_2ND_HW_I2C([reset]) |
 
 ## UC1611 EA_DOGXL240
@@ -410,7 +410,7 @@ The following communication protocolls are supported:
 | Controller "uc1611", Display "ea_dogxl240" |
 |---|
 | U8X8_UC1611_EA_DOGXL240_SW_I2C(clock,  data [,  reset]) |
-| U8X8_UC1611_EA_DOGXL240_HW_I2C([reset]) |
+| U8X8_UC1611_EA_DOGXL240_HW_I2C([reset [, clock, data]]) |
 | U8X8_UC1611_EA_DOGXL240_2ND_HW_I2C([reset]) |
 
 ## ST7565 EA_DOGM128
@@ -488,7 +488,7 @@ The following communication protocolls are supported:
 | Controller "st7588", Display "jlx12864" |
 |---|
 | U8X8_ST7588_JLX12864_SW_I2C(clock,  data [,  reset]) |
-| U8X8_ST7588_JLX12864_HW_I2C([reset]) |
+| U8X8_ST7588_JLX12864_HW_I2C([reset [, clock, data]]) |
 | U8X8_ST7588_JLX12864_2ND_HW_I2C([reset]) |
 
 ## NT7534 TG12864R
