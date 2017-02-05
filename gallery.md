@@ -39,13 +39,13 @@
 
 ![img/ssd1607_uno_test_board.jpg](img/ssd1607_uno_test_board.jpg)
 
-Several weeks back, I received this little 200x200 pixel e-paper device from electronic adventures.
+Several weeks back, I received this little 200x200 pixel e-paper device from embedded adventures.
 It includes a breakout board, which makes it very easy to connect the display
 to Arduino boards (of course 3.3V level shift is still required for 5V boards).
 The e-paper itself seems to be the CFAP200200A0-0154 display module 
 from Crystalfontz America, Inc.
 The code for U8g2 is mainly 
-based on the original library from electronic adventures.
+based on the original library from embedded adventures.
 
 The original library requires a lot of RAM. This restriction is not there for U8g2 (page mode or U8x8 API).
 
