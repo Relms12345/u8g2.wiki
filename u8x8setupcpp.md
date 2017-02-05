@@ -45,6 +45,7 @@
     * [ST7565 EA_DOGM128](#st7565-ea_dogm128)
     * [ST7565 ZOLEN_128X64](#st7565-zolen_128x64)
     * [ST7565 LM6059](#st7565-lm6059)
+    * [ST7565 ERC12864](#st7565-erc12864)
     * [ST7565 NHD_C12832](#st7565-nhd_c12832)
     * [ST7565 EA_DOGM132](#st7565-ea_dogm132)
     * [ST7567 PI_132X64](#st7567-pi_132x64)
@@ -56,6 +57,7 @@
     * [KS0108 ERM19264](#ks0108-erm19264)
     * [SSD1322 NHD_256X64](#ssd1322-nhd_256x64)
     * [SSD1606 172X72](#ssd1606-172x72)
+    * [SSD1607 200X200](#ssd1607-200x200)
   * [Links ](#links-)
 
 [tocend]: # (toc end)

@@ -1,6 +1,7 @@
 
 [tocstart]: # (toc start)
 
+  * [5 Feb 2016: SSD1607 200x200 eInk](#5-feb-2016-ssd1607-200x200-eink)
   * [17 Jan 2017: ST7588 JLX12864](#17-jan-2017-st7588-jlx12864)
   * [13 Jan 2017: SSD1309 128x64](#13-jan-2017-ssd1309-128x64)
   * [7 Jan 2017: ST7565 DOGM132](#7-jan-2017-st7565-dogm132)
@@ -34,6 +35,47 @@
 
 [tocend]: # (toc end)
 
+# 5 Feb 2016: SSD1607 200x200 eInk
+
+![img/ssd1607_uno_test_board.jpg](img/ssd1607_uno_test_board.jpg)
+
+Several weeks back, I received this little 200x200 pixel e-paper device from electronic adventures.
+It includes a breakout board, which makes it very easy to connect the display
+to Arduino boards.
+The e-paper itself seems to be the CFAP200200A0-0154 display module 
+from Crystalfontz America, Inc.
+The code for U8g2 is mainly 
+based on the original library from electronic adventures.
+
+The original library requires a lot of RAM. This restriction is not there for U8g2 (page mode or U8x8 API).
+
+
+Notes:
+  * A special refresh command is required to copy the content of the RAM cells to the display.
+This command is automatically executed in U8g2.
+  * The refresh command and the automatic buffer switch makes U8x8 difficult to
+use. In U8x8 the refresh command (u8x8::refreshDisplay()) has to be called 
+manually. Additionally, after each such call, the screen has to be erased manually,
+because the last to last content is still inside the RAM.
+  * There will be a black/white flicker for each refresh. This is intended and required for best contrast.
+  * It requires a long time to change the color of a pixel. For this display, this is
+more than one second. Any kind of animation will be very slow.
+  * The busy line is not required. Instead I measured the timing and added 
+delays into U8g2. 
+  * U8g2 constrast setting is not available: There is no such command in the
+display controller (except for reprogramming the display LUT memory).
+  * Hardware flip is not implemented. Use the U8g2 software rotation instead.
+  * U8g2 power down/up function is not required. Instead the display
+is powered up and down by the refresh command sequence.
+
+Conclusion:
+
+U8g2 supports SSD1607 except for the hardware flip option in v2.13.x
+
+
+```
+U8G2_SSD1607_200X200_1_4W_SW_SPI u8g2(U8G2_R0, /* clock=*/ 13, /* data=*/ 11, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);	// eInk/ePaper Display
+```
 
 # 17 Jan 2017: ST7588 JLX12864
 
