@@ -41,7 +41,7 @@
 
 Several weeks back, I received this little 200x200 pixel e-paper device from electronic adventures.
 It includes a breakout board, which makes it very easy to connect the display
-to Arduino boards.
+to Arduino boards (of course 3.3V level shift is required for 5V boards).
 The e-paper itself seems to be the CFAP200200A0-0154 display module 
 from Crystalfontz America, Inc.
 The code for U8g2 is mainly 
