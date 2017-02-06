@@ -22,7 +22,7 @@
 
 [tocend]: # (toc end)
 
-# Rebuild
+# Rebuild Fonts
 
 Rebuilding a all font c code, font pictures and all font related md (Github markdown) files:
 ```
