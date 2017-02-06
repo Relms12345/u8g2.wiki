@@ -1,7 +1,7 @@
 
 [tocstart]: # (toc start)
 
-  * [Rebuild](#rebuild)
+  * [Rebuild Fonts](#rebuild-fonts)
   * [New Displays](#new-displays)
     * [Display Procedure](#display-procedure)
     * [Update u8x8.h](#update-u8x8h)

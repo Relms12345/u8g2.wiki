@@ -1,4 +1,17 @@
 
+[tocstart]: # (toc start)
+
+  * [Reference](#reference)
+  * [Copyright](#copyright)
+  * [Font Details](#font-details)
+    * [u8glib_4](#u8glib_4)
+    * [m2icon_5](#m2icon_5)
+    * [m2icon_7](#m2icon_7)
+    * [m2icon_9](#m2icon_9)
+    * [freedoomr10](#freedoomr10)
+    * [freedoomr25](#freedoomr25)
+
+[tocend]: # (toc end)
 
 # Reference
 
