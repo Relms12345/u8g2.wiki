@@ -1,7 +1,4 @@
 
-
-
-
 # Reference
 
 This page contains fonts from [http://www.fontspace.com/total-fontgeek-dtf-ltd](http://www.fontspace.com/total-fontgeek-dtf-ltd).
@@ -9,67 +6,59 @@ Only fonts with "Creative Commons (by-sa) Attribution Share Alike" are included 
 All fonts are created by NATE547 (total-fontgeek).
 
 
-A request from NATE547:
-Once you install this font, find 2 ways to make the world, the country, your 
-home state/province/county, or your hometown better than it is. Even 
-if it's just recycling your newspaper instead of tossing it on the rubbish.
-Of course, you're not obligated by law to do this.... it's just a request from 
-a Sensible Human who wants our world to change.
-
-
-
 # Copyright
 
 
 Copyright from readme files:
 
-"fontname" is Creative Commons (by-sa) Attribution Share Alike. 
-That means it's free to download and use. You can also upload it to another website 
-but only as long as you give me credit for making it. 
-You can even make changes to it as long as you give me credit for making the 
-first version and license your new version as CC-BY-SA too.
-For more information, go to: [http://creativecommons.org/licenses/by-sa/3.0/](http://creativecommons.org/licenses/by-sa/3.0/)
+```
+LICENSE
+=======
+"fontname" is Creative Commons (by-sa) Attribution Share Alike. That means it's free to download and use. You can also upload it to another website but only as long as you give me credit for making it. You can even make changes to it as long as you give me credit for making the first version and license your new version as CC-BY-SA too.
+For more information, go to:
+http://creativecommons.org/licenses/by-sa/3.0/
+
+A REQUEST FROM NATE547
+======================
+Once you install this font, find 2 ways to make the world, the country, your home state/province/county, or your hometown better than it is. Even if it's just recycling your newspaper instead of tossing it on the rubbish.
+Of course, you're not obligated by law to do this.... it's just a request from a Sensible Human who wants our world to change.
+
+Duty now for the future.
+
+Nate547 (Total FontGeek)
+```
 
 "fontname" is one of the following fonts:
+
 http://www.fontspace.com/total-fontgeek-dtf-ltd/mozart-nbp
+
 http://www.fontspace.com/total-fontgeek-dtf-ltd/glasstown-nbp
+
 http://www.fontspace.com/total-fontgeek-dtf-ltd/shylock-nbp
+
 http://www.fontspace.com/total-fontgeek-dtf-ltd/roentgen-nbp 
+
 http://www.fontspace.com/total-fontgeek-dtf-ltd/calibration-gothic-nbp-latin 
+
 http://www.fontspace.com/total-fontgeek-dtf-ltd/smart-patrol-nbp
 
+http://www.fontspace.com/total-fontgeek-dtf-ltd/prospero-nbp
 
-# PC Senior
+http://www.fontspace.com/total-fontgeek-dtf-ltd/balthasar-regular-nbp
 
-## Reference
+http://www.fontspace.com/total-fontgeek-dtf-ltd/synchronizer-nbp
 
-http://zone38.net/font/
+http://www.fontspace.com/total-fontgeek-dtf-ltd/mercutio-nbp-basic
 
-## Copyright (from zip file)
+http://www.fontspace.com/total-fontgeek-dtf-ltd/miranda-nbp
 
-Thanks for downloading one of codeman38's retro video game fonts, as seen on Memepool, BoingBoing, and all around the blogosphere.
+http://www.fontspace.com/total-fontgeek-dtf-ltd/nine-by-five-nbp
 
-So, you're wondering what the license is for these fonts? Pretty simple; it's based upon that used for Bitstream's Vera font set <http://www.gno
-me.org/fonts/>.
+http://www.fontspace.com/total-fontgeek-dtf-ltd/rosencrantz-nbp
 
-Basically, here are the key points summarized, in as little legalese as possible; I hate reading license agreements as much as you probably do:
+http://www.fontspace.com/total-fontgeek-dtf-ltd/astragal-nbp
 
-With one specific exception, you have full permission to bundle these fonts in your own free or commercial projects-- and by projects, I'm refer
-ring to not just software but also electronic documents and print publications.
-
-So what's the exception? Simple: you can't re-sell these fonts in a commercial font collection. I've seen too many font CDs for sale in stores t
-hat are just a repackaging of thousands of freeware fonts found on the internet, and in my mind, that's quite a bit like highway robbery. Note t
-hat this *only* applies to products that are font collections in and of themselves; you may freely bundle these fonts with an operating system, 
-application program, or the like.
-
-Feel free to modify these fonts and even to release the modified versions, as long as you change the original font names (to ensure consistency 
-among people with the font installed) and as long as you give credit somewhere in the font file to codeman38 or zone38.net. I may even incorpora
-te these changes into a later version of my fonts if you wish to send me the modifed fonts via e-mail.
-
-Also, feel free to mirror these fonts on your own site, as long as you make it reasonably clear that these fonts are not your own work. I'm not 
-asking for much; linking to zone38.net or even just mentioning the nickname codeman38 should be enough.
-
-Well, that pretty much sums it up... so without further ado, install and enjoy these fonts from the golden age of video games.
+Note: "rosencrantz-nbp" includes "guildenstern-nbp".
 
 # Font Pictures
 
@@ -115,3 +104,68 @@ Well, that pretty much sums it up... so without further ado, install and enjoy t
 ![fntpic/u8g2_font_smart_patrol_nbp_tf.png](fntpic/u8g2_font_smart_patrol_nbp_tf.png)
 ![fntpic/u8g2_font_smart_patrol_nbp_tr.png](fntpic/u8g2_font_smart_patrol_nbp_tr.png)
 ![fntpic/u8g2_font_smart_patrol_nbp_tn.png](fntpic/u8g2_font_smart_patrol_nbp_tn.png)
+
+## prospero_bold_nbp
+![fntpic/u8g2_font_prospero_bold_nbp_tf.png](fntpic/u8g2_font_prospero_bold_nbp_tf.png)
+![fntpic/u8g2_font_prospero_bold_nbp_tr.png](fntpic/u8g2_font_prospero_bold_nbp_tr.png)
+![fntpic/u8g2_font_prospero_bold_nbp_tn.png](fntpic/u8g2_font_prospero_bold_nbp_tn.png)
+
+## prospero_nbp
+![fntpic/u8g2_font_prospero_nbp_tf.png](fntpic/u8g2_font_prospero_nbp_tf.png)
+![fntpic/u8g2_font_prospero_nbp_tr.png](fntpic/u8g2_font_prospero_nbp_tr.png)
+![fntpic/u8g2_font_prospero_nbp_tn.png](fntpic/u8g2_font_prospero_nbp_tn.png)
+
+## balthasar_regular_nbp
+![fntpic/u8g2_font_balthasar_regular_nbp_tf.png](fntpic/u8g2_font_balthasar_regular_nbp_tf.png)
+![fntpic/u8g2_font_balthasar_regular_nbp_tr.png](fntpic/u8g2_font_balthasar_regular_nbp_tr.png)
+![fntpic/u8g2_font_balthasar_regular_nbp_tn.png](fntpic/u8g2_font_balthasar_regular_nbp_tn.png)
+
+## balthasar_titling_nbp
+![fntpic/u8g2_font_balthasar_titling_nbp_tf.png](fntpic/u8g2_font_balthasar_titling_nbp_tf.png)
+![fntpic/u8g2_font_balthasar_titling_nbp_tr.png](fntpic/u8g2_font_balthasar_titling_nbp_tr.png)
+![fntpic/u8g2_font_balthasar_titling_nbp_tn.png](fntpic/u8g2_font_balthasar_titling_nbp_tn.png)
+
+## synchronizer_nbp
+![fntpic/u8g2_font_synchronizer_nbp_tf.png](fntpic/u8g2_font_synchronizer_nbp_tf.png)
+![fntpic/u8g2_font_synchronizer_nbp_tr.png](fntpic/u8g2_font_synchronizer_nbp_tr.png)
+![fntpic/u8g2_font_synchronizer_nbp_tn.png](fntpic/u8g2_font_synchronizer_nbp_tn.png)
+
+## mercutio_basic_nbp
+![fntpic/u8g2_font_mercutio_basic_nbp_tf.png](fntpic/u8g2_font_mercutio_basic_nbp_tf.png)
+![fntpic/u8g2_font_mercutio_basic_nbp_tr.png](fntpic/u8g2_font_mercutio_basic_nbp_tr.png)
+![fntpic/u8g2_font_mercutio_basic_nbp_tn.png](fntpic/u8g2_font_mercutio_basic_nbp_tn.png)
+
+![fntpic/u8g2_font_mercutio_basic_nbp_t_all.png](fntpic/u8g2_font_mercutio_basic_nbp_t_all.png)
+
+## mercutio_sc_nbp
+![fntpic/u8g2_font_mercutio_sc_nbp_tf.png](fntpic/u8g2_font_mercutio_sc_nbp_tf.png)
+![fntpic/u8g2_font_mercutio_sc_nbp_tr.png](fntpic/u8g2_font_mercutio_sc_nbp_tr.png)
+![fntpic/u8g2_font_mercutio_sc_nbp_tn.png](fntpic/u8g2_font_mercutio_sc_nbp_tn.png)
+
+![fntpic/u8g2_font_mercutio_sc_nbp_t_all.png](fntpic/u8g2_font_mercutio_sc_nbp_t_all.png)
+
+## miranda_nbp
+![fntpic/u8g2_font_miranda_nbp_tf.png](fntpic/u8g2_font_miranda_nbp_tf.png)
+![fntpic/u8g2_font_miranda_nbp_tr.png](fntpic/u8g2_font_miranda_nbp_tr.png)
+![fntpic/u8g2_font_miranda_nbp_tn.png](fntpic/u8g2_font_miranda_nbp_tn.png)
+
+## nine_by_five_nbp
+![fntpic/u8g2_font_nine_by_five_nbp_tf.png](fntpic/u8g2_font_nine_by_five_nbp_tf.png)
+![fntpic/u8g2_font_nine_by_five_nbp_tr.png](fntpic/u8g2_font_nine_by_five_nbp_tr.png)
+![fntpic/u8g2_font_nine_by_five_nbp_tn.png](fntpic/u8g2_font_nine_by_five_nbp_tn.png)
+
+![fntpic/u8g2_font_nine_by_five_nbp_t_all.png](fntpic/u8g2_font_nine_by_five_nbp_t_all.png)
+
+## rosencrantz_nbp
+![fntpic/u8g2_font_rosencrantz_nbp_tf.png](fntpic/u8g2_font_rosencrantz_nbp_tf.png)
+![fntpic/u8g2_font_rosencrantz_nbp_tr.png](fntpic/u8g2_font_rosencrantz_nbp_tr.png)
+![fntpic/u8g2_font_rosencrantz_nbp_tn.png](fntpic/u8g2_font_rosencrantz_nbp_tn.png)
+
+![fntpic/u8g2_font_rosencrantz_nbp_t_all.png](fntpic/u8g2_font_rosencrantz_nbp_t_all.png)
+
+## guildenstern_nbp
+![fntpic/u8g2_font_guildenstern_nbp_tf.png](fntpic/u8g2_font_guildenstern_nbp_tf.png)
+![fntpic/u8g2_font_guildenstern_nbp_tr.png](fntpic/u8g2_font_guildenstern_nbp_tr.png)
+![fntpic/u8g2_font_guildenstern_nbp_tn.png](fntpic/u8g2_font_guildenstern_nbp_tn.png)
+
+![fntpic/u8g2_font_guildenstern_nbp_t_all.png](fntpic/u8g2_font_guildenstern_nbp_t_all.png)
