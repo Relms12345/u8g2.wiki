@@ -17,6 +17,8 @@
 
 [Fontstruct](fntgrpfontstruct)
 
+[NBP](fntgrpnbp)
+
 [Free Universal](fntgrpfreeuniversal)
 
 [Inconsolata](fntgrpinconsolata)
