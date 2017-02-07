@@ -17,13 +17,13 @@
 
 [Fontstruct](fntgrpfontstruct)
 
-[NBP](fntgrpnbp)
-
 [Free Universal](fntgrpfreeuniversal)
 
 [Inconsolata](fntgrpinconsolata)
 
 [Logisoso](fntgrplogisoso)
+
+[NBP](fntgrpnbp)
 
 [Old School PC Fonts (v2.1.x)](fntgrpoldschoolpcfonts)
 
