@@ -25,6 +25,7 @@ U8g2 also includes U8x8 library. Features for U8g2 and U8x8 are:
 Overview
 
  * [Gallery](gallery)
+ * [How to install U8g2](u8g2install)
  * [Intoduction to U8g2](setup_tutorial)
  * [U8g vs. U8g2 (with code porting guide)](u8gvsu8g2)
  * [Supported Arduino Boards](boardlist)
