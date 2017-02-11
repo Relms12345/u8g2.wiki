@@ -117,6 +117,13 @@ uint8_t u8x8_gpio_and_delay_template(u8x8_t *u8x8, uint8_t msg, uint8_t arg_int,
 
 U8X8_MSG_GPIO_SPI_CLOCK is an alias for U8X8_MSG_GPIO_D0 and U8X8_MSG_GPIO_SPI_DATA is an alias for U8X8_MSG_GPIO_D1.
 
+Not all messages are required. If a pin is not connected to your hardware, then the message can be ignored (the case be removed in the code). 
+This is also true, if there is a special byte communication callback in which the GPIO is controlled by a uC communicaton subsystem (I2C, SPI).
+
+
+
+
+
 # Communication Callback (e.g. u8x8_byte_hw_i2c)
 In order to interface to the communication port of the display controller you need to have a byte orientated interface i.e. SPI, I2C, etc.  This interface may either be implemented as a bit-banged software interface or using the MCU specific hardware.  A software bit-banged interface is provided as part of the U8X8 library in u8x8_byte.c for
 
