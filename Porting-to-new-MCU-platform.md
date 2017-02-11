@@ -2,8 +2,10 @@
 [tocstart]: # (toc start)
 
   * [Introduction](#introduction)
-    * [The "uC specific" GPIO and Delay callback](#the-uc-specific-gpio-and-delay-callback)
-    * [The Hardware interface (e.g. u8x8_byte_hw_i2c)](#the-hardware-interface-eg-u8x8_byte_hw_i2c)
+  * [The "uC specific" GPIO and Delay callback](#the-uc-specific-gpio-and-delay-callback)
+    * [Template for the GPIO and Delay callback](#template-for-the-gpio-and-delay-callback)
+    * [Notes](#notes)
+  * [Communication Callback (e.g. u8x8_byte_hw_i2c)](#communication-callback-eg-u8x8_byte_hw_i2c)
 
 [tocend]: # (toc end)
 

@@ -46,6 +46,7 @@
     * [ST7565 ZOLEN_128X64](#st7565-zolen_128x64)
     * [ST7565 LM6059](#st7565-lm6059)
     * [ST7565 ERC12864](#st7565-erc12864)
+    * [ST7565 NHD_C12864](#st7565-nhd_c12864)
     * [ST7565 NHD_C12832](#st7565-nhd_c12832)
     * [ST7565 EA_DOGM132](#st7565-ea_dogm132)
     * [ST7567 PI_132X64](#st7567-pi_132x64)
