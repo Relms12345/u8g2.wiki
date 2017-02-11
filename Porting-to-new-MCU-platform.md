@@ -2,10 +2,8 @@
 [tocstart]: # (toc start)
 
   * [Introduction](#introduction)
-  * [The "uC specific" GPIO and Delay callback](#the-uc-specific-gpio-and-delay-callback)
-    * [Template for the GPIO and Delay callback](#template-for-the-gpio-and-delay-callback)
-    * [Notes](#notes)
-  * [Communication Callback (e.g. u8x8_byte_hw_i2c)](#communication-callback-eg-u8x8_byte_hw_i2c)
+    * [The "uC specific" GPIO and Delay callback](#the-uc-specific-gpio-and-delay-callback)
+    * [The Hardware interface (e.g. u8x8_byte_hw_i2c)](#the-hardware-interface-eg-u8x8_byte_hw_i2c)
 
 [tocend]: # (toc end)
 
@@ -46,7 +44,7 @@ For the example implementation I used the Cypress pin write functions which all 
 ## Template for the GPIO and Delay callback
 
 ```
-uint8_t u8x8_gpio_and_delay_lpc11u3x(u8x8_t *u8x8, uint8_t msg, uint8_t arg_int, void *arg_ptr)
+uint8_t u8x8_gpio_and_delay_template(u8x8_t *u8x8, uint8_t msg, uint8_t arg_int, void *arg_ptr)
 {
   switch(msg)
   {
@@ -120,7 +118,7 @@ uint8_t u8x8_gpio_and_delay_lpc11u3x(u8x8_t *u8x8, uint8_t msg, uint8_t arg_int,
 U8X8_MSG_GPIO_SPI_CLOCK is an alias for U8X8_MSG_GPIO_D0 and U8X8_MSG_GPIO_SPI_DATA is an alias for U8X8_MSG_GPIO_D1.
 
 # Communication Callback (e.g. u8x8_byte_hw_i2c)
-In order to interface to the communication port of the display controller you need to have a byte orientated interface i.e. SPI, I2C, etc.  This interface may either be implemented as a bit-banged software interface or using the MCU specific hardware.  A software bit-banged interface is provided as part of the U8X8 library in u8x8_byte.c:
+In order to interface to the communication port of the display controller you need to have a byte orientated interface i.e. SPI, I2C, etc.  This interface may either be implemented as a bit-banged software interface or using the MCU specific hardware.  A software bit-banged interface is provided as part of the U8X8 library in u8x8_byte.c for
 
 | Byte Procedure | Description  |
 |---|---|
