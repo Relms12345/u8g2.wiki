@@ -14,8 +14,20 @@ In order to port the U8G2 library to another MCU platform you need to provide th
 
 2. The u8x8 byte communication callback (the second to last argument of the setup function)
 
-These functions are both used as callbacks by the U8X8 library. They are setup when you call the first initialization function e.g.
+These functions are both used as callbacks by the U8G2/U8X8 library. They are setup when you call the first initialization function e.g.
 `u8x8_Setup(&u8x8, u8x8_d_ssd1306_128x64_noname, u8x8_cad_ssd13xx_i2c, u8x8_byte_hw_i2c, psoc_gpio_and_delay_cb);`
+
+Writing a u8x8 byte communication procedure is required, if you want to use exisitung uC communication interfaces (I2C, SPI, etc). However several "bitbanging" procedures are already available:
+
+| Byte Procedure | Description  |
+|---|---|
+| u8x8_byte_4wire_sw_spi | Standard 8-bit SPI communication with "four pins" (SCK, MOSI, DC, CS) | 
+| u8x8_byte_3wire_sw_spi | 9-bit communication with "three pins" (SCK, MOSI, CS) | 
+| u8x8_byte_8bit_6800mode | Parallel interface, 6800 format |  
+| u8x8_byte_8bit_8080mode | Parallel interface, 8080 format  | 
+| u8x8_byte_sw_i2c | Two wire, I2C communication | 
+| u8x8_byte_ks0108 | Special interface for KS0108 controller | 
+
 
 ## The "uC specific" GPIO and Delay callback
 The "uC specific" GPIO and Delay callback function (in fact all of the HAL function) function must conform with the function prototype:
