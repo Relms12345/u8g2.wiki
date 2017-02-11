@@ -34,7 +34,7 @@ There are two classes of messages sent by the HAL.
 2. **GPIO messages** of the form "U8X*_MSG_GPIO".  These messages are used to write 1s and 0s to the GPIOs which are being used to interface to the device. i.e. the SCL/SDA or Reset or CS etc.  For the example implementation I used the Cypress pin write functions which all take the form of "pinname_Write()".
  
 # Communication Callback (e.g. u8x8_byte_hw_i2c)
-In order to interface to the communication port of the display controller you need to have a byte orientated interface i.e. SPI, I2C, etc.  This interface may either be implemented as a bit-banged software interface or using the MCU specific hardware.  A software bit-banged interface is provided as part of the U8X8 library in u8x8_byte.c for
+In order to interface to the communication port of the display controller you need to have a byte orientated interface i.e. SPI, I2C, etc.  This interface may either be implemented as a bit-banged software interface or using the MCU specific hardware.  A software bit-banged interface is provided as part of the U8X8 library in u8x8_byte.c:
 
 | Byte Procedure | Description  |
 |---|---|
