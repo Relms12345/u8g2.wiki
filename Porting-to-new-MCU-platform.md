@@ -123,7 +123,8 @@ Not all messages are required. If a pin is not connected to your hardware, then 
 This is also true, if there is a special byte communication callback in which the GPIO is controlled by a uC communicaton subsystem (I2C, SPI).
 
 Most message just require an action without return value. For the menu messages, the level of the input pin has to be provided via the `u8x8_SetGPIOResult` function. 
-The second argument should the level at the input pin.
+The second argument should be the level at the input pin.
+The I2C message also do not poll any state from their pins: The build-in I2C procedures ignore the ACK signal from the I2C device.
 
 
 
