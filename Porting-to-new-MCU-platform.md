@@ -17,19 +17,10 @@ In order to port the U8G2 library to another MCU platform you need to provide th
 These functions are both used as callbacks by the U8G2/U8X8 library. They are setup when you call the first initialization function e.g.
 `u8x8_Setup(&u8x8, u8x8_d_ssd1306_128x64_noname, u8x8_cad_ssd13xx_i2c, u8x8_byte_hw_i2c, psoc_gpio_and_delay_cb);`
 
-Writing a u8x8 byte communication callback is only required, if you want to use exisitung uC communication interfaces (I2C, SPI, etc). Several "bitbanging" communication callback procedures are already available:
-
-| Byte Procedure | Description  |
-|---|---|
-| u8x8_byte_4wire_sw_spi | Standard 8-bit SPI communication with "four pins" (SCK, MOSI, DC, CS) | 
-| u8x8_byte_3wire_sw_spi | 9-bit communication with "three pins" (SCK, MOSI, CS) | 
-| u8x8_byte_8bit_6800mode | Parallel interface, 6800 format |  
-| u8x8_byte_8bit_8080mode | Parallel interface, 8080 format  | 
-| u8x8_byte_sw_i2c | Two wire, I2C communication | 
-| u8x8_byte_ks0108 | Special interface for KS0108 controller | 
+Writing a u8x8 byte communication callback is only required, if you want to use exisitung uC communication interfaces (I2C, SPI, etc). Several "bitbanging" communication callback procedures are already available (see below).
 
 
-## The "uC specific" GPIO and Delay callback
+# The "uC specific" GPIO and Delay callback
 The "uC specific" GPIO and Delay callback function (in fact all of the HAL function) function must conform with the function prototype:
 
 `typedef uint8_t (*u8x8_msg_cb)(u8x8_t *u8x8, uint8_t msg, uint8_t arg_int, void *arg_ptr);`
@@ -42,18 +33,18 @@ There are two classes of messages sent by the HAL.
 
 2. **GPIO messages** of the form "U8X*_MSG_GPIO".  These messages are used to write 1s and 0s to the GPIOs which are being used to interface to the device. i.e. the SCL/SDA or Reset or CS etc.  For the example implementation I used the Cypress pin write functions which all take the form of "pinname_Write()".
  
-## The Hardware interface (e.g. u8x8_byte_hw_i2c)
+# Communication Callback (e.g. u8x8_byte_hw_i2c)
 In order to interface to the communication port of the display controller you need to have a byte orientated interface i.e. SPI, I2C, etc.  This interface may either be implemented as a bit-banged software interface or using the MCU specific hardware.  A software bit-banged interface is provided as part of the U8X8 library in u8x8_byte.c for
 
-1. I2C (u8x8_byte_sw_i2c)
+| Byte Procedure | Description  |
+|---|---|
+| u8x8_byte_4wire_sw_spi | Standard 8-bit SPI communication with "four pins" (SCK, MOSI, DC, CS) | 
+| u8x8_byte_3wire_sw_spi | 9-bit communication with "three pins" (SCK, MOSI, CS) | 
+| u8x8_byte_8bit_6800mode | Parallel interface, 6800 format |  
+| u8x8_byte_8bit_8080mode | Parallel interface, 8080 format  | 
+| u8x8_byte_sw_i2c | Two wire, I2C communication | 
+| u8x8_byte_ks0108 | Special interface for KS0108 controller | 
 
-2. 4-Wire SPI (u8x8_byte_4wire_sw_spi)
-
-3. 3-Wire SPI (u8x8_byte_3wire_sw_spi)
-
-4. 6800 (u8x8_byte_8bit_6800mode)
-
-5. 8080 (u8x8_byte_8bit_8080mode)
 
 The above functions use the uC specific gpio and delay functions defined by you.
 
