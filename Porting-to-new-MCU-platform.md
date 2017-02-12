@@ -119,7 +119,8 @@ The return value of the GPIO and Delay callback should be 1 (true) for successfu
 
 U8X8_MSG_GPIO_SPI_CLOCK is an alias for U8X8_MSG_GPIO_D0 and U8X8_MSG_GPIO_SPI_DATA is an alias for U8X8_MSG_GPIO_D1.
 
-Not all messages are required. If a pin is not connected to your hardware, then the message can be ignored (the case be removed in the code). 
+Not all messages are required. If a pin is not connected to your hardware, then the message can be ignored (the case 
+can be removed from the code). 
 This is also true, if there is a special byte communication callback in which the GPIO is controlled by a uC communicaton subsystem (I2C, SPI).
 
 Most message just require an action without return value. For the menu messages, the level of the input pin has to be provided via the `u8x8_SetGPIOResult` function. 
