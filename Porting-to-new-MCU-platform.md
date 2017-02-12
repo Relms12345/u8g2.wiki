@@ -132,7 +132,7 @@ The I2C message also do not poll any state from their pins: The build-in I2C pro
 
 
 # Communication Callback (e.g. u8x8_byte_hw_i2c)
-In order to interface to the communication port of the display controller you need to have a byte orientated interface i.e. SPI, I2C, etc.  This interface may either be implemented as a bit-banged software interface or using the MCU specific hardware.  A software bit-banged interface is provided as part of the U8X8 library in u8x8_byte.c for
+In order to interface to the communication port of the display controller you need to have a byte orientated interface i.e. SPI, I2C, etc.  This interface may either be implemented as a bit-banged software interface or using the MCU specific hardware.  Several software bit-banged interface are provided as part of the U8X8 library in u8x8_byte.c:
 
 | Byte Procedure | Description  |
 |---|---|
@@ -159,3 +159,22 @@ The HW interface function needs to handle message from the rest of the system. T
 3. U8X8_MSG_BYTE_END_TRANSFER
 
 4. U8X8_MSG_BYTE_START_TRANSFER
+
+# System specific U8g2 ports
+
+The following section links/notes to target specific ports. It is not guaranteed that the information below 
+is complete, but you may find some additional hints.
+
+## Atmel SAM
+
+Discussion: https://github.com/olikraus/u8g2/issues/117
+
+## STM32
+
+Discussion: https://github.com/olikraus/u8g2/issues/179
+
+## ESP32 ESP-IDF
+
+Discussion: https://github.com/olikraus/u8g2/issues/187
+
+
