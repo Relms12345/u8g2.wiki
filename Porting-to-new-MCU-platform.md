@@ -10,6 +10,7 @@
     * [Atmel SAM](#atmel-sam)
     * [STM32](#stm32)
     * [ESP32 ESP-IDF](#esp32-espidf)
+    * [PSoC4200M/CY8CKIT-044](#psoc4200mcy8ckit044)
 
 [tocend]: # (toc end)
 
