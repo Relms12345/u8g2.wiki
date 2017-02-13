@@ -192,6 +192,10 @@ Discussion: https://github.com/olikraus/u8g2/issues/179
 
 Discussion: https://github.com/olikraus/u8g2/issues/187
 
+Code: https://github.com/nkolban/esp32-snippets/tree/master/hardware/displays/U8G2
+
+Video: https://www.youtube.com/watch?v=MipOGBStBbI
+
 ## PSoC4200M/CY8CKIT-044
 
 External link: [https://iotexpert.com/2017/02/01/pinball-driving-oled-using-u8g2-library/](https://iotexpert.com/2017/02/01/pinball-driving-oled-using-u8g2-library/)
