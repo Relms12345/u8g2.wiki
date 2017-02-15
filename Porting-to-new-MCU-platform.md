@@ -160,13 +160,62 @@ If you want to use the MCU specific hardware for these communication interfaces 
 
 The HW interface function needs to handle message from the rest of the system. The messages that you need to implement are:
 
-1. U8X8_MSG_BYTE_SEND
+| Message | Description  |
+|---|---|
+| U8X8_MSG_BYTE_INIT | Send once during the init phase of the display.   |
+| U8X8_MSG_BYTE_SET_DC | Set the level of the data/command pin. `arg_int` contains the expected output level. Use `u8x8_gpio_SetDC(u8x8, arg_int)` to send a message to the GPIO procedure. |
+| U8X8_MSG_BYTE_START_TRANSFER | Set the chip select line here.  `u8x8->display_info->chip_enable_level` contains the expected level. Use `u8x8_gpio_SetCS(u8x8, u8x8->display_info->chip_enable_level)` to call the GPIO procedure. |
+| U8X8_MSG_BYTE_SEND | Send one or more bytes, located at `arg_ptr`, `arg_int` contains the number of bytes.   |
+| U8X8_MSG_BYTE_END_TRANSFER |  Unselect the device. Use the CS level from here: `u8x8->display_info->chip_disable_level`. |
 
-2. U8X8_MSG_BYTE_INIT
+The following code lists a typical SPI implementation. The messages are translated
+to calls to the Arduino SPI library.
 
-3. U8X8_MSG_BYTE_END_TRANSFER
+```
+extern "C" uint8_t u8x8_byte_arduino_hw_spi(u8x8_t *u8x8, uint8_t msg, uint8_t arg_int, void *arg_ptr) {
+  uint8_t *data;
+  uint8_t internal_spi_mode; 
+  switch(msg) {
+    case U8X8_MSG_BYTE_SEND:
+      data = (uint8_t *)arg_ptr;
+      while( arg_int > 0 ) {
+	SPI.transfer((uint8_t)*data);
+	data++;
+	arg_int--;
+      }  
+      break;
+    case U8X8_MSG_BYTE_INIT:
+      u8x8_gpio_SetCS(u8x8, u8x8->display_info->chip_disable_level);
+      SPI.begin();
+      break;
+    case U8X8_MSG_BYTE_SET_DC:
+      u8x8_gpio_SetDC(u8x8, arg_int);
+      break;
+    case U8X8_MSG_BYTE_START_TRANSFER:
+      /* SPI mode has to be mapped to the mode of the current controller, at least Uno, Due, 101 have different SPI_MODEx values */
+      internal_spi_mode =  0;
+      switch(u8x8->display_info->spi_mode) {
+	case 0: internal_spi_mode = SPI_MODE0; break;
+	case 1: internal_spi_mode = SPI_MODE1; break;
+	case 2: internal_spi_mode = SPI_MODE2; break;
+	case 3: internal_spi_mode = SPI_MODE3; break;
+      }
+      SPI.beginTransaction(SPISettings(u8x8->display_info->sck_clock_hz, MSBFIRST, internal_spi_mode));
+      u8x8_gpio_SetCS(u8x8, u8x8->display_info->chip_enable_level);  
+      u8x8->gpio_and_delay_cb(u8x8, U8X8_MSG_DELAY_NANO, u8x8->display_info->post_chip_enable_wait_ns, NULL);
+      break;
+    case U8X8_MSG_BYTE_END_TRANSFER:      
+      u8x8->gpio_and_delay_cb(u8x8, U8X8_MSG_DELAY_NANO, u8x8->display_info->pre_chip_disable_wait_ns, NULL);
+      u8x8_gpio_SetCS(u8x8, u8x8->display_info->chip_disable_level);
+      SPI.endTransaction();
+      break;
+    default:
+      return 0;
+  }  
+  return 1;
+}
 
-4. U8X8_MSG_BYTE_START_TRANSFER
+```
 
 
 # U8g2 Startup
