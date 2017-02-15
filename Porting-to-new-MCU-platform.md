@@ -179,9 +179,9 @@ extern "C" uint8_t u8x8_byte_arduino_hw_spi(u8x8_t *u8x8, uint8_t msg, uint8_t a
     case U8X8_MSG_BYTE_SEND:
       data = (uint8_t *)arg_ptr;
       while( arg_int > 0 ) {
-	SPI.transfer((uint8_t)*data);
-	data++;
-	arg_int--;
+        SPI.transfer((uint8_t)*data);
+        data++;
+        arg_int--;
       }  
       break;
     case U8X8_MSG_BYTE_INIT:
@@ -195,10 +195,10 @@ extern "C" uint8_t u8x8_byte_arduino_hw_spi(u8x8_t *u8x8, uint8_t msg, uint8_t a
       /* SPI mode has to be mapped to the mode of the current controller, at least Uno, Due, 101 have different SPI_MODEx values */
       internal_spi_mode =  0;
       switch(u8x8->display_info->spi_mode) {
-	case 0: internal_spi_mode = SPI_MODE0; break;
-	case 1: internal_spi_mode = SPI_MODE1; break;
-	case 2: internal_spi_mode = SPI_MODE2; break;
-	case 3: internal_spi_mode = SPI_MODE3; break;
+        case 0: internal_spi_mode = SPI_MODE0; break;
+        case 1: internal_spi_mode = SPI_MODE1; break;
+        case 2: internal_spi_mode = SPI_MODE2; break;
+        case 3: internal_spi_mode = SPI_MODE3; break;
       }
       SPI.beginTransaction(SPISettings(u8x8->display_info->sck_clock_hz, MSBFIRST, internal_spi_mode));
       u8x8_gpio_SetCS(u8x8, u8x8->display_info->chip_enable_level);  
