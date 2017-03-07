@@ -513,6 +513,22 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1327_SEEED_96X96_2_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 192 bytes |
 | U8G2_SSD1327_SEEED_96X96_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 1152 bytes |
 
+## SSD1329 128X96_NONAME
+| Controller "ssd1329", Display "128x96_noname" | Descirption |
+|---|---|
+| U8G2_SSD1329_128X96_NONAME_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
+| U8G2_SSD1329_128X96_NONAME_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_SSD1329_128X96_NONAME_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | full framebuffer, size = 1536 bytes |
+| U8G2_SSD1329_128X96_NONAME_1_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 128 bytes |
+| U8G2_SSD1329_128X96_NONAME_2_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_SSD1329_128X96_NONAME_F_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 1536 bytes |
+| U8G2_SSD1329_128X96_NONAME_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 128 bytes |
+| U8G2_SSD1329_128X96_NONAME_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_SSD1329_128X96_NONAME_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1536 bytes |
+| U8G2_SSD1329_128X96_NONAME_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 128 bytes |
+| U8G2_SSD1329_128X96_NONAME_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_SSD1329_128X96_NONAME_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1536 bytes |
+
 ## LD7032 60X32
 | Controller "ld7032", Display "60x32" | Descirption |
 |---|---|
