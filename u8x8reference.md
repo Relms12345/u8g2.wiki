@@ -109,6 +109,23 @@ also called from [begin](u8x8reference#begin).
   * **Returns:** -
   * **See also:** [begin](u8x8reference#begin) [clear](u8x8reference#clear)
 
+## clearLine
+  * **C++ Prototype:**
+```
+void U8X8::clearLine(uint8_t row)
+```
+  * **C Prototype:**
+```
+void u8x8_ClearLine(u8x8_t *u8x8, uint8_t row);
+```
+  * **Description:** Clears all pixel in one row.
+  * **Arguments:**
+    * `u8x8`: A pointer to the u8x8 structure.
+    * `row`: The row number which should be cleared.
+  * **Returns:** -
+  * **See also:** [clearDisplay](u8x8reference#cleardisplay)
+  * **Note:** This function will be available with v2.14.
+
 ## drawGlyph
   * **C++ Prototype:**
 ```
