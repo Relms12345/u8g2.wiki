@@ -705,10 +705,10 @@ static unsigned char u8g_logo_bits[] = {
 ```
  This could can be copied directly into your code. Use `drawXBM` to draw this bitmap at (0,0):
 ```
-u8g.drawXBM( 0, 0, u8g_logo_width, u8g_logo_height, u8g_logo_bits);
+u8g2.drawXBM( 0, 0, u8g_logo_width, u8g_logo_height, u8g_logo_bits);
 ```
   * **Arguments:**
-    * `u8g` : Pointer to the `u8g` structure (C interface only).
+    * `u8g2` : Pointer to the `u8g2` structure (C interface only).
     * `x`:  X-position.
     * `y`:  Y-position.
     * `w`:  Width of the bitmap.
