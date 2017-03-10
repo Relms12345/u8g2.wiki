@@ -231,7 +231,7 @@ void u8g2_DrawBitmap(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, u8g2_uint_t cnt
 ```
   * **Description:** Draw a bitmap at the specified x/y position (upper left corner of the bitmap). Parts of the bitmap may be outside the display boundaries.The bitmap is specified by the array `bitmap`. A cleared bit means: Do not draw a pixel. A set bit inside the array means: Write pixel with the current color index.For a monochrome display, the color index 0 will usually clear a pixel and the color index 1 will set a pixel.
   * **Arguments:**
-    * `u8g` : Pointer to the `u8g` structure (C interface only).
+    * `u8g2` : Pointer to the `u8g2` structure (C interface only).
     * `x`:  X-position (left position of the bitmap).
     * `y`:  Y-position (upper position of the bitmap).
     * `cnt`: Number of bytes of the bitmap in horizontal direction. The width of the bitmap is `cnt*8`.
