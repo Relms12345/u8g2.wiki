@@ -6,6 +6,7 @@
     * [begin](#begin)
     * [clear](#clear)
     * [clearDisplay](#cleardisplay)
+    * [clearLine](#clearline)
     * [drawGlyph](#drawglyph)
     * [drawString](#drawstring)
     * [drawTile](#drawtile)

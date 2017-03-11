@@ -26,6 +26,7 @@
     * [SSD1325 NHD_128X64](#ssd1325-nhd_128x64)
     * [SSD1327 SEEED_96X96](#ssd1327-seeed_96x96)
     * [SSD1327 SEEED_96X96](#ssd1327-seeed_96x96)
+    * [SSD1329 128X96_NONAME](#ssd1329-128x96_noname)
     * [UC1701 EA_DOGS102](#uc1701-ea_dogs102)
     * [UC1701 MINI12864](#uc1701-mini12864)
     * [PCD8544 84X48](#pcd8544-84x48)
