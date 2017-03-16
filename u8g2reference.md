@@ -1018,6 +1018,42 @@ DirectAccess.ino example).
   * **Returns:** The width of the buffer in tiles.
   * **See also:** [getBufferPtr](u8g2reference#getbufferptr) 
 
+## setBitmapMode
+  * **C++/Arduino Prototype:**
+```
+void U8G2::setBitmapMode(uint8_t is_transparent)
+```
+  * **C Prototype:**
+```
+void u8g2_SetBitmapMode(u8g2_t *u8g2, uint8_t is_transparent);
+```
+  * **Description:** Defines, whether the bitmap functions will
+write the background color (mode 0/solid, `is_transparent = 0`) or 
+not (mode 1/transparent, `is_transparent = 1`). 
+Default mode is 0 (solid mode).
+  * **Arguments:**
+    * `u8g2`: A pointer to the u8g2 structure.
+    * `is_transparent`: Enable (1) or disable (0) transparent mode.
+  * **Returns:** -
+  * **See also:** [drawBitmap](u8g2reference#drawBitmap) [drawXBM](u8g2reference#drawXBM) 
+  * **Note:** This function will be available with v2.15.x
+  * **Example:**
+```
+u8g2.setDrawColor(1);
+u8g2.setBitmapMode(0);
+u8g2.drawXBM(4,3, u8g2_logo_97x51_width, u8g2_logo_97x51_height,  u8g2_logo_97x51_bits);
+u8g2.drawXBM(12,11, u8g2_logo_97x51_width, u8g2_logo_97x51_height,  u8g2_logo_97x51_bits);
+```
+![ref/u8g2_hello_world.png](ref/u8g2_bitmap_solid.png)
+
+```
+u8g2.setDrawColor(1);
+u8g2.setBitmapMode(1);
+u8g2.drawXBM(4,3, u8g2_logo_97x51_width, u8g2_logo_97x51_height,  u8g2_logo_97x51_bits);
+u8g2.drawXBM(12,11, u8g2_logo_97x51_width, u8g2_logo_97x51_height,  u8g2_logo_97x51_bits);
+```
+![ref/u8g2_hello_world.png](ref/u8g2_bitmap_transparent.png)
+
 
 ## setContrast
   * **C++/Arduino Prototype:**
