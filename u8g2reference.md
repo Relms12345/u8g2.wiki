@@ -229,7 +229,7 @@ void U8G2::drawBitmap(u8g2_uint_t x, u8g2_uint_t y, u8g2_uint_t cnt, u8g2_uint_t
 ```
 void u8g2_DrawBitmap(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, u8g2_uint_t cnt, u8g2_uint_t h, const uint8_t *bitmap)
 ```
-  * **Description:** Draw a bitmap at the specified x/y position (upper left corner of the bitmap). Parts of the bitmap may be outside the display boundaries.The bitmap is specified by the array `bitmap`. A cleared bit means: Do not draw a pixel. A set bit inside the array means: Write pixel with the current color index.For a monochrome display, the color index 0 will usually clear a pixel and the color index 1 will set a pixel.
+  * **Description:** Draw a bitmap at the specified x/y position (upper left corner of the bitmap). Parts of the bitmap may be outside the display boundaries.The bitmap is specified by the array `bitmap`. A cleared bit means: Do not draw a pixel. A set bit inside the array means: Write pixel with the current color index.For a monochrome display, the color index 0 will clear a pixel (in solid mode) and the color index 1 will set a pixel.
   * **Arguments:**
     * `u8g2` : Pointer to the `u8g2` structure (C interface only).
     * `x`:  X-position (left position of the bitmap).
@@ -238,7 +238,7 @@ void u8g2_DrawBitmap(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, u8g2_uint_t cnt
     * `h`: Height of the bitmap.
   * **Returns:**-
   * **Note:** This function should not be used any more, please use [drawXBM](u8g2reference#drawxbm) instead. 
-  * **See also:** [drawXBM](u8g2reference#drawxbm)
+  * **See also:** [drawXBM](u8g2reference#drawxbm) [setBitmapMode](u8g2reference#setbitmapmode)
 
 ## drawBox
   * **C++/Arduino:**
@@ -690,8 +690,13 @@ void u8g2_DrawXBM(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, u8g2_uint_t w, u8g
 void u8g2_DrawXBMP(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, u8g2_uint_t w, u8g2_uint_t h, const uint8_t *bitmap)
 ```
   * **Description:** Draw a [XBM Bitmap](http://en.wikipedia.org/wiki/X_BitMap). Position (x,y) is the upper left corner of the bitmap. 
-  XBM contains monochrome, 1-bit bitmaps. This procedure only draws pixel values 1. 
-  The current color index is used for drawing (see [setColorIndex](userreference#setcolorindex)). 
+  XBM contains monochrome, 1-bit bitmaps.  
+  The current color index is used for drawing (see [setColorIndex](userreference#setcolorindex))
+  pixel values 1.
+  Version 2.15.x of U8g2 introduces a solid and a transparent mode for bitmaps.
+  By default, drawXBM will draw solid bitmaps. This differs from the previous
+  versions: Use setBitmapMode(1) to switch to the previous behavior. 
+  This procedure only draws pixel values 1.
   Pixel with value 0 are not drawn (transparent). 
   The XBMP version of this procedure expects the bitmap to be in PROGMEM area (AVR only).
   Many tools can save a bitmap as XBM. The result will look like this **Example:**
@@ -715,6 +720,7 @@ u8g2.drawXBM( 0, 0, u8g_logo_width, u8g_logo_height, u8g_logo_bits);
     * `h`:  Height of the bitmap.
     * `bitmap`:  Pointer to the start of the bitmap.
   * **Returns:**
+  * **See also:** [setBitmapMode](u8g2reference#setbitmapmode)
   * **Note:** The XBMP version requires, that the bitmap array is defined in this way:
 ```
 static const unsigned char u8g_logo_bits[] U8X8_PROGMEM = { ...
