@@ -1041,7 +1041,7 @@ Default mode is 0 (solid mode).
     * `u8g2`: A pointer to the u8g2 structure.
     * `is_transparent`: Enable (1) or disable (0) transparent mode.
   * **Returns:** -
-  * **See also:** [drawBitmap](u8g2reference#drawBitmap) [drawXBM](u8g2reference#drawXBM) 
+  * **See also:** [drawBitmap](u8g2reference#drawbitmap) [drawXBM](u8g2reference#drawxbm) 
   * **Note:** This function will be available with v2.15.x
   * **Example:**
 ```
@@ -1135,7 +1135,7 @@ void U8G2::setDrawColor(uint8_t color)
   * **C Prototype:**
 ```
 void u8g2_SetDrawColor(u8g2_t *u8g2, uint8_t color);
-```
+```-
   * **Description:** Defines the bit value (color index) for all drawing functions.
 All drawing function will change the display memory to this bit value. Default value is 1. 
 For example the [drawBox](u8g2reference#drawBox) procedure will set all
