@@ -696,8 +696,6 @@ void u8g2_DrawXBMP(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, u8g2_uint_t w, u8
   Version 2.15.x of U8g2 introduces a solid and a transparent mode for bitmaps.
   By default, drawXBM will draw solid bitmaps. This differs from the previous
   versions: Use setBitmapMode(1) to switch to the previous behavior. 
-  This procedure only draws pixel values 1.
-  Pixel with value 0 are not drawn (transparent). 
   The XBMP version of this procedure expects the bitmap to be in PROGMEM area (AVR only).
   Many tools can save a bitmap as XBM. The result will look like this **Example:**
 ```
