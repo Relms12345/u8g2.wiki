@@ -38,7 +38,7 @@
 
 # 24 Mar 2017: WEMOS OLED Shield
 
-![WEMOS OLED Shield](http://i.imgur.com/j26baNb.jpg)
+![WEMOS OLED Shield](http://i.imgur.com/9odTnW4.jpg)
 
 The [64x48 OLED Shield](https://www.wemos.cc/product/oled-shield.html) for the WEMOS ESP8266 boards. It features a SSD1306 driver and works with no special modification using the I2C bus (hardware or software):
 
