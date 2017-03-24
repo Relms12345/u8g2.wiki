@@ -1,6 +1,7 @@
 
 [tocstart]: # (toc start)
 
+  * [24 Mar 2017: WEMOS OLED Shield](#24-mar-2017-wemos-oled-shield)
   * [5 Feb 2017: SSD1607 200x200 eInk](#5-feb-2017-ssd1607-200x200-eink)
   * [17 Jan 2017: ST7588 JLX12864](#17-jan-2017-st7588-jlx12864)
   * [13 Jan 2017: SSD1309 128x64](#13-jan-2017-ssd1309-128x64)
@@ -34,6 +35,21 @@
   * [3 Dec 2015: SSD1306 Test board](#3-dec-2015-ssd1306-test-board)
 
 [tocend]: # (toc end)
+
+# 24 Mar 2017: WEMOS OLED Shield
+
+![WEMOS OLED Shield](https://www.wemos.cc/product/oled-shield.html)
+
+The [64x48 OLED Shield](https://www.wemos.cc/product/oled-shield.html) for the WEMOS ESP8266 boards. It features a SSD1306 driver and works with no special modification using the I2C bus (hardware or software):
+
+```
+U8G2_SSD1306_64X48_ER_F_HW_I2C u8g2(U8G2_R0); // hardware
+```
+
+```
+U8G2_SSD1306_64X48_ER_F_SW_I2C u8g2(U8G2_R0, D1, D2); // software
+```
+
 
 # 5 Feb 2017: SSD1607 200x200 eInk
 
