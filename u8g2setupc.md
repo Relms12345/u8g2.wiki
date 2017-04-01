@@ -890,6 +890,13 @@ The last argument is discussed here: [Porting-to-new-MCU-platform](Porting-to-ne
 | u8g2_Setup_lc7981_160x80_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 320 bytes |
 | u8g2_Setup_lc7981_160x80_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | full framebuffer, size = 1600 bytes |
 
+## LC7981 160X160
+| Controller "lc7981", Display "160x160" | Descirption |
+|---|---|
+| u8g2_Setup_lc7981_160x160_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 160 bytes |
+| u8g2_Setup_lc7981_160x160_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 320 bytes |
+| u8g2_Setup_lc7981_160x160_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | full framebuffer, size = 3200 bytes |
+
 ## LC7981 240X128
 | Controller "lc7981", Display "240x128" | Descirption |
 |---|---|

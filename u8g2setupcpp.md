@@ -1066,6 +1066,13 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_LC7981_160X80_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 320 bytes |
 | U8G2_LC7981_160X80_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1600 bytes |
 
+## LC7981 160X160
+| Controller "lc7981", Display "160x160" | Descirption |
+|---|---|
+| U8G2_LC7981_160X160_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 160 bytes |
+| U8G2_LC7981_160X160_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 320 bytes |
+| U8G2_LC7981_160X160_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 3200 bytes |
+
 ## LC7981 240X128
 | Controller "lc7981", Display "240x128" | Descirption |
 |---|---|

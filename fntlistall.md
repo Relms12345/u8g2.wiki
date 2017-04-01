@@ -59,7 +59,7 @@
 <prefix> '_' <name> '_' <purpose> <char set>
 
 | <purpose> | Description |
-|---------------------|---------------------|-----------------|
+|---------------------|---------------------|
 | `t` | Transparent font, Do not use a background color. |
 | `h` | All glyphs have common height. |
 | `m` | All glyphs have common height and width (monospace). |
