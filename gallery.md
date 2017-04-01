@@ -36,6 +36,12 @@
 
 [tocend]: # (toc end)
 
+# 01 Apr 2017: SSD1306 & LPC824
+
+![img/ssd1306_lpc824.jpg](img/ssd1306_lpc824.jpg)
+
+
+
 # 24 Mar 2017: WEMOS OLED Shield
 
 ![WEMOS OLED Shield](http://i.imgur.com/9odTnW4.jpg)
