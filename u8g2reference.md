@@ -39,6 +39,7 @@
     * [print](#print)
     * [sendBuffer](#sendbuffer)
     * [setAutoPageClear](#setautopageclear)
+    * [setBitmapMode](#setbitmapmode)
     * [setContrast](#setcontrast)
     * [setCursor](#setcursor)
     * [setDisplayRotation](#setdisplayrotation)

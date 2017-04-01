@@ -1,6 +1,7 @@
 
 [tocstart]: # (toc start)
 
+  * [01 Apr 2017: SSD1306 & LPC824](#01-apr-2017-ssd1306--lpc824)
   * [24 Mar 2017: WEMOS OLED Shield](#24-mar-2017-wemos-oled-shield)
   * [5 Feb 2017: SSD1607 200x200 eInk](#5-feb-2017-ssd1607-200x200-eink)
   * [17 Jan 2017: ST7588 JLX12864](#17-jan-2017-st7588-jlx12864)
@@ -39,6 +40,11 @@
 # 01 Apr 2017: SSD1306 & LPC824
 
 ![img/ssd1306_lpc824.jpg](img/ssd1306_lpc824.jpg)
+
+
+This is a port of u8g2 to the LPC824 controller. The complete project is located here:
+
+https://github.com/olikraus/u8g2/tree/master/sys/arm/lpc824
 
 
 
