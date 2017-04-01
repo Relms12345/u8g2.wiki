@@ -56,7 +56,9 @@
 
 # U8g2 Font names
 
+```
 <prefix> '_' <name> '_' <purpose> <char set>
+```
 
 | <purpose> | Description |
 |---------------------|---------------------|
