@@ -46,7 +46,7 @@ This is a port of u8g2 to the LPC824 controller. The complete project is located
 
 https://github.com/olikraus/u8g2/tree/master/sys/arm/lpc824
 
-
+The project also includes the upload tool for the LPC824 (hex2lpc). 
 
 # 24 Mar 2017: WEMOS OLED Shield
 
