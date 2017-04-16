@@ -252,20 +252,35 @@ The following communication protocolls are supported:
 | U8X8_SSD1306_64X48_ER_HW_I2C([reset [, clock, data]]) |
 | U8X8_SSD1306_64X48_ER_2ND_HW_I2C([reset]) |
 
-## SSD1309 128X64_NONAME
-| Controller "ssd1309", Display "128x64_noname" |
+## SSD1309 128X64_NONAME2
+| Controller "ssd1309", Display "128x64_noname2" |
 |---|
-| U8X8_SSD1309_128X64_NONAME_4W_SW_SPI(clock, data, cs, dc [, reset]) |
-| U8X8_SSD1309_128X64_NONAME_4W_HW_SPI(cs, dc [, reset]) |
-| U8X8_SSD1309_128X64_NONAME_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
-| U8X8_SSD1309_128X64_NONAME_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1309_128X64_NONAME2_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1309_128X64_NONAME2_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1309_128X64_NONAME2_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1309_128X64_NONAME2_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
-## SSD1309 128X64_NONAME
-| Controller "ssd1309", Display "128x64_noname" |
+## SSD1309 128X64_NONAME2
+| Controller "ssd1309", Display "128x64_noname2" |
 |---|
-| U8X8_SSD1309_128X64_NONAME_SW_I2C(clock,  data [,  reset]) |
-| U8X8_SSD1309_128X64_NONAME_HW_I2C([reset [, clock, data]]) |
-| U8X8_SSD1309_128X64_NONAME_2ND_HW_I2C([reset]) |
+| U8X8_SSD1309_128X64_NONAME2_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SSD1309_128X64_NONAME2_HW_I2C([reset [, clock, data]]) |
+| U8X8_SSD1309_128X64_NONAME2_2ND_HW_I2C([reset]) |
+
+## SSD1309 128X64_NONAME0
+| Controller "ssd1309", Display "128x64_noname0" |
+|---|
+| U8X8_SSD1309_128X64_NONAME0_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1309_128X64_NONAME0_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1309_128X64_NONAME0_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1309_128X64_NONAME0_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SSD1309 128X64_NONAME0
+| Controller "ssd1309", Display "128x64_noname0" |
+|---|
+| U8X8_SSD1309_128X64_NONAME0_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SSD1309_128X64_NONAME0_HW_I2C([reset [, clock, data]]) |
+| U8X8_SSD1309_128X64_NONAME0_2ND_HW_I2C([reset]) |
 
 ## SSD1325 NHD_128X64
 | Controller "ssd1325", Display "nhd_128x64" |
