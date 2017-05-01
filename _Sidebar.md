@@ -12,8 +12,8 @@
 
 **[U8x8 C Setup](u8x8setupc)**
 
-**[U8g2 Manual](u8g2reference)**
+**[U8g2 Reference Manual](u8g2reference)**
 
-**[U8x8 Manual](u8x8reference)**
+**[U8x8 Reference Manual](u8x8reference)**
 
 **[Font Groups](fntgrp)**
