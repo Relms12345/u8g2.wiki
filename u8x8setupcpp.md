@@ -108,14 +108,14 @@ The name of the Arduino C++ constructor has the following parts:
 | 4 | Communication | `4W_SW_SPI` |
 
 These parts are connect with `_`. The full construcor name for the example will be `U8X8_UC1701_DOGS102_4W_SW_SPI`.
-All available construcor names are listed in the [reference](#constructor-reference) section below.
+All available constructor names are listed in the [reference](#constructor-reference) section below.
 
 The main difference between U8x8 and U8g2 is the local memory. U8x8 directly writes to the display and does not require any additional buffer or RAM.
 
 ## Communication
 
 The communication protocol is part of the constructor name (see above).
-The following communication protocolls are supported:
+The following communication protocols are supported:
 
 | Communication | Description |
 |---|---|
@@ -123,6 +123,7 @@ The following communication protocolls are supported:
 | `4W_HW_SPI` | 4-wire (clock, data, cs and dc) hardware SPI (based on Arduino SPI library) |
 | `3W_SW_SPI` | 3-wire (clock, data and cs) software emulated SPI |
 | `SW_I2C` | Software emulated I2C/TWI  |
+| `HW_I2C` | Hardware I2C/TWI (based on the Arduino Wire lib) |
 | `6800` | 8-bit parallel interface, 6800 protocol |
 | `8080` | 8-bit parallel interface, 8080 protocol |
 
