@@ -127,6 +127,7 @@ The following communication protocols are supported:
 | `6800` | 8-bit parallel interface, 6800 protocol |
 | `8080` | 8-bit parallel interface, 8080 protocol |
 
+
 ## Wiring
 
 
