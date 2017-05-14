@@ -123,7 +123,7 @@ The following communication protocols are supported:
 | `4W_HW_SPI` | 4-wire (clock, data, cs and dc) hardware SPI (based on Arduino SPI library) |
 | `3W_SW_SPI` | 3-wire (clock, data and cs) software emulated SPI |
 | `SW_I2C` | Software emulated I2C/TWI, clock and data pins are required arguments  |
-| `HW_I2C` | Hardware I2C/TWI (based on the Arduino Wire lib), clock and data pins can be used for pin remapping of the hardware I2C pins (only supported by some boards) |
+| `HW_I2C` | Hardware I2C/TWI (based on the Arduino Wire lib), clock and data pins are optional and can be used for pin remapping of the hardware I2C pins (only supported by some boards) |
 | `6800` | 8-bit parallel interface, 6800 protocol |
 | `8080` | 8-bit parallel interface, 8080 protocol |
 
