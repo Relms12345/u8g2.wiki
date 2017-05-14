@@ -108,7 +108,7 @@ The name of the Arduino C++ constructor has the following parts:
 | 4 | Communication | `4W_SW_SPI` |
 
 These parts are connect with `_`. The full construcor name for the example will be `U8X8_UC1701_DOGS102_4W_SW_SPI`.
-All available construcor names are listed in the [reference](#reference) section below.
+All available construcor names are listed in the [reference](#constructor-reference) section below.
 
 The main difference between U8x8 and U8g2 is the local memory. U8x8 directly writes to the display and does not require any additional buffer or RAM.
 
