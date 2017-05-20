@@ -20,8 +20,10 @@
     * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
     * [SSD1306 64X48_ER](#ssd1306-64x48_er)
     * [SSD1306 64X48_ER](#ssd1306-64x48_er)
-    * [SSD1309 128X64_NONAME](#ssd1309-128x64_noname)
-    * [SSD1309 128X64_NONAME](#ssd1309-128x64_noname)
+    * [SSD1309 128X64_NONAME2](#ssd1309-128x64_noname2)
+    * [SSD1309 128X64_NONAME2](#ssd1309-128x64_noname2)
+    * [SSD1309 128X64_NONAME0](#ssd1309-128x64_noname0)
+    * [SSD1309 128X64_NONAME0](#ssd1309-128x64_noname0)
     * [SSD1325 NHD_128X64](#ssd1325-nhd_128x64)
     * [SSD1325 NHD_128X64](#ssd1325-nhd_128x64)
     * [SSD1327 SEEED_96X96](#ssd1327-seeed_96x96)
@@ -347,12 +349,14 @@ The following communication protocols are supported:
 |---|
 | U8X8_PCD8544_84X48_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_PCD8544_84X48_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_PCD8544_84X48_3W_SW_SPI(clock, data, cs [, reset]) |
 
 ## PCF8812 96X65
 | Controller "pcf8812", Display "96x65" |
 |---|
 | U8X8_PCF8812_96X65_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_PCF8812_96X65_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_PCF8812_96X65_3W_SW_SPI(clock, data, cs [, reset]) |
 
 ## UC1604 JLX19264
 | Controller "uc1604", Display "jlx19264" |

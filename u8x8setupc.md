@@ -17,8 +17,10 @@
     * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
     * [SSD1306 64X48_ER](#ssd1306-64x48_er)
     * [SSD1306 64X48_ER](#ssd1306-64x48_er)
-    * [SSD1309 128X64_NONAME](#ssd1309-128x64_noname)
-    * [SSD1309 128X64_NONAME](#ssd1309-128x64_noname)
+    * [SSD1309 128X64_NONAME2](#ssd1309-128x64_noname2)
+    * [SSD1309 128X64_NONAME2](#ssd1309-128x64_noname2)
+    * [SSD1309 128X64_NONAME0](#ssd1309-128x64_noname0)
+    * [SSD1309 128X64_NONAME0](#ssd1309-128x64_noname0)
     * [SSD1325 NHD_128X64](#ssd1325-nhd_128x64)
     * [SSD1325 NHD_128X64](#ssd1325-nhd_128x64)
     * [SSD1327 SEEED_96X96](#ssd1327-seeed_96x96)
@@ -254,11 +256,13 @@
 | Controller "pcd8544", Display "84x48" |
 |---|
 | u8x8_Setup(u8x8_d_pcd8544_84x48, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_pcd8544_84x48, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
 
 ## PCF8812 96X65
 | Controller "pcf8812", Display "96x65" |
 |---|
 | u8x8_Setup(u8x8_d_pcf8812_96x65, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_pcf8812_96x65, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
 
 ## UC1604 JLX19264
 | Controller "uc1604", Display "jlx19264" |

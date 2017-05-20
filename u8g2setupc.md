@@ -17,8 +17,10 @@
     * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
     * [SSD1306 64X48_ER](#ssd1306-64x48_er)
     * [SSD1306 64X48_ER](#ssd1306-64x48_er)
-    * [SSD1309 128X64_NONAME](#ssd1309-128x64_noname)
-    * [SSD1309 128X64_NONAME](#ssd1309-128x64_noname)
+    * [SSD1309 128X64_NONAME2](#ssd1309-128x64_noname2)
+    * [SSD1309 128X64_NONAME2](#ssd1309-128x64_noname2)
+    * [SSD1309 128X64_NONAME0](#ssd1309-128x64_noname0)
+    * [SSD1309 128X64_NONAME0](#ssd1309-128x64_noname0)
     * [SSD1325 NHD_128X64](#ssd1325-nhd_128x64)
     * [SSD1325 NHD_128X64](#ssd1325-nhd_128x64)
     * [SSD1327 SEEED_96X96](#ssd1327-seeed_96x96)
@@ -564,6 +566,9 @@ The last argument is discussed here: [Porting-to-new-MCU-platform](Porting-to-ne
 | u8g2_Setup_pcd8544_84x48_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 88 bytes |
 | u8g2_Setup_pcd8544_84x48_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 176 bytes |
 | u8g2_Setup_pcd8544_84x48_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 528 bytes |
+| u8g2_Setup_pcd8544_84x48_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 88 bytes |
+| u8g2_Setup_pcd8544_84x48_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 176 bytes |
+| u8g2_Setup_pcd8544_84x48_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 528 bytes |
 
 ## PCF8812 96X65
 | Controller "pcf8812", Display "96x65" | Descirption |
@@ -571,6 +576,9 @@ The last argument is discussed here: [Porting-to-new-MCU-platform](Porting-to-ne
 | u8g2_Setup_pcf8812_96x65_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 96 bytes |
 | u8g2_Setup_pcf8812_96x65_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 192 bytes |
 | u8g2_Setup_pcf8812_96x65_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 864 bytes |
+| u8g2_Setup_pcf8812_96x65_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 96 bytes |
+| u8g2_Setup_pcf8812_96x65_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 192 bytes |
+| u8g2_Setup_pcf8812_96x65_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 864 bytes |
 
 ## UC1604 JLX19264
 | Controller "uc1604", Display "jlx19264" | Descirption |

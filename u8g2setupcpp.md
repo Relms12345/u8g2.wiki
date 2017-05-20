@@ -23,8 +23,10 @@
     * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
     * [SSD1306 64X48_ER](#ssd1306-64x48_er)
     * [SSD1306 64X48_ER](#ssd1306-64x48_er)
-    * [SSD1309 128X64_NONAME](#ssd1309-128x64_noname)
-    * [SSD1309 128X64_NONAME](#ssd1309-128x64_noname)
+    * [SSD1309 128X64_NONAME2](#ssd1309-128x64_noname2)
+    * [SSD1309 128X64_NONAME2](#ssd1309-128x64_noname2)
+    * [SSD1309 128X64_NONAME0](#ssd1309-128x64_noname0)
+    * [SSD1309 128X64_NONAME0](#ssd1309-128x64_noname0)
     * [SSD1325 NHD_128X64](#ssd1325-nhd_128x64)
     * [SSD1325 NHD_128X64](#ssd1325-nhd_128x64)
     * [SSD1327 SEEED_96X96](#ssd1327-seeed_96x96)
@@ -689,6 +691,9 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_PCD8544_84X48_1_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 88 bytes |
 | U8G2_PCD8544_84X48_2_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 176 bytes |
 | U8G2_PCD8544_84X48_F_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 528 bytes |
+| U8G2_PCD8544_84X48_1_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 88 bytes |
+| U8G2_PCD8544_84X48_2_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 176 bytes |
+| U8G2_PCD8544_84X48_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) | full framebuffer, size = 528 bytes |
 
 ## PCF8812 96X65
 | Controller "pcf8812", Display "96x65" | Descirption |
@@ -699,6 +704,9 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_PCF8812_96X65_1_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 96 bytes |
 | U8G2_PCF8812_96X65_2_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 192 bytes |
 | U8G2_PCF8812_96X65_F_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 864 bytes |
+| U8G2_PCF8812_96X65_1_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 96 bytes |
+| U8G2_PCF8812_96X65_2_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 192 bytes |
+| U8G2_PCF8812_96X65_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) | full framebuffer, size = 864 bytes |
 
 ## UC1604 JLX19264
 | Controller "uc1604", Display "jlx19264" | Descirption |
