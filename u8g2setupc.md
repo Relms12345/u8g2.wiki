@@ -77,6 +77,7 @@
     * [SSD1607 200X200](#ssd1607-200x200)
     * [SED1330 240X128](#sed1330-240x128)
     * [RA8835 NHD_240X128](#ra8835-nhd_240x128)
+    * [RA8835 320X240](#ra8835-320x240)
     * [A2PRINTER 384X240](#a2printer-384x240)
   * [Links](#links)
 
@@ -1022,6 +1023,16 @@ The last argument is discussed here: [Porting-to-new-MCU-platform](Porting-to-ne
 | u8g2_Setup_ra8835_nhd_240x128_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 240 bytes |
 | u8g2_Setup_ra8835_nhd_240x128_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 480 bytes |
 | u8g2_Setup_ra8835_nhd_240x128_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 3840 bytes |
+
+## RA8835 320X240
+| Controller "ra8835", Display "320x240" | Descirption |
+|---|---|
+| u8g2_Setup_ra8835_320x240_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 320 bytes |
+| u8g2_Setup_ra8835_320x240_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 640 bytes |
+| u8g2_Setup_ra8835_320x240_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | full framebuffer, size = 9600 bytes |
+| u8g2_Setup_ra8835_320x240_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 320 bytes |
+| u8g2_Setup_ra8835_320x240_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 640 bytes |
+| u8g2_Setup_ra8835_320x240_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 9600 bytes |
 
 ## A2PRINTER 384X240
 | Controller "a2printer", Display "384x240" | Descirption |

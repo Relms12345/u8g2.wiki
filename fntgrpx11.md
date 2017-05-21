@@ -122,6 +122,8 @@ Copyright string from the font file: "Public domain font.  Share and enjoy." or 
 ![fntpic/u8g2_font_6x13_mr.png](fntpic/u8g2_font_6x13_mr.png)
 ![fntpic/u8g2_font_6x13_mn.png](fntpic/u8g2_font_6x13_mn.png)
 
+![fntpic/u8g2_font_6x13_t_hebrew.png](fntpic/u8g2_font_6x13_t_hebrew.png)
+
 ## 6x13B
 ![fntpic/u8g2_font_6x13B_tf.png](fntpic/u8g2_font_6x13B_tf.png)
 ![fntpic/u8g2_font_6x13B_tr.png](fntpic/u8g2_font_6x13B_tr.png)
@@ -130,6 +132,8 @@ Copyright string from the font file: "Public domain font.  Share and enjoy." or 
 ![fntpic/u8g2_font_6x13B_mf.png](fntpic/u8g2_font_6x13B_mf.png)
 ![fntpic/u8g2_font_6x13B_mr.png](fntpic/u8g2_font_6x13B_mr.png)
 ![fntpic/u8g2_font_6x13B_mn.png](fntpic/u8g2_font_6x13B_mn.png)
+
+![fntpic/u8g2_font_6x13B_t_hebrew.png](fntpic/u8g2_font_6x13B_t_hebrew.png)
 
 ## 6x13O
 ![fntpic/u8g2_font_6x13O_tf.png](fntpic/u8g2_font_6x13O_tf.png)

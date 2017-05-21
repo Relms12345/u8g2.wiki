@@ -75,7 +75,6 @@
 | `n` | Only numbers and extra glyphs for writing date and time strings are included in the font. |
 |  ... | Other custom character list.
 
-
 # All U8g2 Fonts, Capital A Height
 
 
@@ -446,6 +445,8 @@
 
 ![fntpic/u8g2_font_6x13_mr_short.png](fntpic/u8g2_font_6x13_mr_short.png) u8g2_font_6x13_mr  [X11](fntgrpx11)
 
+![fntpic/u8g2_font_6x13_t_hebrew_short.png](fntpic/u8g2_font_6x13_t_hebrew_short.png) u8g2_font_6x13_t_hebrew  [X11](fntgrpx11)
+
 ![fntpic/u8g2_font_6x13B_tf_short.png](fntpic/u8g2_font_6x13B_tf_short.png) u8g2_font_6x13B_tf  [X11](fntgrpx11)
 
 ![fntpic/u8g2_font_6x13B_tr_short.png](fntpic/u8g2_font_6x13B_tr_short.png) u8g2_font_6x13B_tr  [X11](fntgrpx11)
@@ -453,6 +454,8 @@
 ![fntpic/u8g2_font_6x13B_mf_short.png](fntpic/u8g2_font_6x13B_mf_short.png) u8g2_font_6x13B_mf  [X11](fntgrpx11)
 
 ![fntpic/u8g2_font_6x13B_mr_short.png](fntpic/u8g2_font_6x13B_mr_short.png) u8g2_font_6x13B_mr  [X11](fntgrpx11)
+
+![fntpic/u8g2_font_6x13B_t_hebrew_short.png](fntpic/u8g2_font_6x13B_t_hebrew_short.png) u8g2_font_6x13B_t_hebrew  [X11](fntgrpx11)
 
 ![fntpic/u8g2_font_6x13O_tf_short.png](fntpic/u8g2_font_6x13O_tf_short.png) u8g2_font_6x13O_tf  [X11](fntgrpx11)
 
@@ -753,6 +756,14 @@
 
 ![fntpic/u8g2_font_unifont_t_cyrillic_short.png](fntpic/u8g2_font_unifont_t_cyrillic_short.png) u8g2_font_unifont_t_cyrillic  [Unifont](fntgrpunifont)
 
+![fntpic/u8g2_font_unifont_t_hebrew_short.png](fntpic/u8g2_font_unifont_t_hebrew_short.png) u8g2_font_unifont_t_hebrew  [Unifont](fntgrpunifont)
+
+![fntpic/u8g2_font_unifont_t_bengali_short.png](fntpic/u8g2_font_unifont_t_bengali_short.png) u8g2_font_unifont_t_bengali  [Unifont](fntgrpunifont)
+
+![fntpic/u8g2_font_unifont_t_urdu_short.png](fntpic/u8g2_font_unifont_t_urdu_short.png) u8g2_font_unifont_t_urdu  [Unifont](fntgrpunifont)
+
+![fntpic/u8g2_font_unifont_t_polish_short.png](fntpic/u8g2_font_unifont_t_polish_short.png) u8g2_font_unifont_t_polish  [Unifont](fntgrpunifont)
+
 ![fntpic/u8g2_font_unifont_t_arabic_short.png](fntpic/u8g2_font_unifont_t_arabic_short.png) u8g2_font_unifont_t_arabic  [Unifont](fntgrpunifont)
 
 ![fntpic/u8g2_font_unifont_t_chinese1_short.png](fntpic/u8g2_font_unifont_t_chinese1_short.png) u8g2_font_unifont_t_chinese1  [Unifont](fntgrpunifont)
@@ -943,6 +954,8 @@
 ![fntpic/u8g2_font_cu12_t_greek_short.png](fntpic/u8g2_font_cu12_t_greek_short.png) u8g2_font_cu12_t_greek  [cu12](fntgrpcu12)
 
 ![fntpic/u8g2_font_cu12_t_cyrillic_short.png](fntpic/u8g2_font_cu12_t_cyrillic_short.png) u8g2_font_cu12_t_cyrillic  [cu12](fntgrpcu12)
+
+![fntpic/u8g2_font_cu12_t_hebrew_short.png](fntpic/u8g2_font_cu12_t_hebrew_short.png) u8g2_font_cu12_t_hebrew  [cu12](fntgrpcu12)
 
 ![fntpic/u8g2_font_cu12_t_arabic_short.png](fntpic/u8g2_font_cu12_t_arabic_short.png) u8g2_font_cu12_t_arabic  [cu12](fntgrpcu12)
 
