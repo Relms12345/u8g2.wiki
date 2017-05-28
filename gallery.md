@@ -1,6 +1,7 @@
 
 [tocstart]: # (toc start)
 
+  * [28 May 2017: MAX7219 32x8 LED Matrix](#28-may-2017-max7219-32x8-led-matrix)
   * [01 Apr 2017: SSD1306 & LPC824](#01-apr-2017-ssd1306--lpc824)
   * [24 Mar 2017: WEMOS OLED Shield](#24-mar-2017-wemos-oled-shield)
   * [5 Feb 2017: SSD1607 200x200 eInk](#5-feb-2017-ssd1607-200x200-eink)
@@ -39,7 +40,7 @@
 
 # 28 May 2017: MAX7219 32x8 LED Matrix
 
-![img/max7218_led_matrix.jpg](img/max7218_led_matrix.jpg)
+![img/max7219_led_matrix.jpg](img/max7219_led_matrix.jpg)
 
 
 The MAX7219 is a LED driver for one 8x8 LED matrix. Multiple 8x8 blocks can be
