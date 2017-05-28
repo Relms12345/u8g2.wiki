@@ -55,6 +55,7 @@ as `cs`.
 U8G2_MAX7219_32X8_F_4W_SW_SPI u8g2(U8G2_R0, /* clock=*/ 11, /* data=*/ 12, /* cs=*/ 10, /* dc=*/ U8X8_PIN_NONE, /* reset=*/ U8X8_PIN_NONE);
 ```
 
+Support will be added with U8g2 v2.16.
 
 # 01 Apr 2017: SSD1306 & LPC824
 
