@@ -1222,6 +1222,16 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_RA8835_320X240_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 640 bytes |
 | U8G2_RA8835_320X240_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 9600 bytes |
 
+## MAX7219 32X8
+| Controller "max7219", Display "32x8" | Descirption |
+|---|---|
+| U8G2_MAX7219_32X8_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 32 bytes |
+| U8G2_MAX7219_32X8_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 64 bytes |
+| U8G2_MAX7219_32X8_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | full framebuffer, size = 32 bytes |
+| U8G2_MAX7219_32X8_1_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 32 bytes |
+| U8G2_MAX7219_32X8_2_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 64 bytes |
+| U8G2_MAX7219_32X8_F_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 32 bytes |
+
 ## A2PRINTER 384X240
 | Controller "a2printer", Display "384x240" | Descirption |
 |---|---|

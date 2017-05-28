@@ -1034,6 +1034,13 @@ The last argument is discussed here: [Porting-to-new-MCU-platform](Porting-to-ne
 | u8g2_Setup_ra8835_320x240_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 640 bytes |
 | u8g2_Setup_ra8835_320x240_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 9600 bytes |
 
+## MAX7219 32X8
+| Controller "max7219", Display "32x8" | Descirption |
+|---|---|
+| u8g2_Setup_max7219_32x8_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 32 bytes |
+| u8g2_Setup_max7219_32x8_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 64 bytes |
+| u8g2_Setup_max7219_32x8_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 32 bytes |
+
 ## A2PRINTER 384X240
 | Controller "a2printer", Display "384x240" | Descirption |
 |---|---|
