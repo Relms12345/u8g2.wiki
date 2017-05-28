@@ -44,7 +44,7 @@
 
 
 The MAX7219 is a LED driver for one 8x8 LED matrix. Multiple 8x8 blocks can be
-connected together. I have added support a 32x8 LED matrix.
+connected together. I have added support for a 32x8 LED matrix.
 
 U8x8 API is not supported, but the U8x8 fonts are also available for U8g2.
 The MAX7219 does not require a `dc` input signal, it has to be set to
