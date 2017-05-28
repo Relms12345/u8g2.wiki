@@ -37,6 +37,24 @@
 
 [tocend]: # (toc end)
 
+# 28 May 2017: MAX7219 32x8 LED Matrix
+
+![img/max7218_led_matrix.jpg](img/max7218_led_matrix.jpg)
+
+
+The MAX7219 is a LED driver for one 8x8 LED matrix. Multiple 8x8 blocks can be
+connected together. I have added support a 32x8 LED matrix.
+
+U8x8 API is not supported, but the U8x8 fonts are also available for U8g2.
+The MAX7219 does not require a `dc` input signal, it has to be set to
+`U8X8_PIN_NONE`. The `LOAD` input line of the MAX7219 has to be connected
+to `cs`.
+
+```
+U8G2_MAX7219_32X8_F_4W_SW_SPI u8g2(U8G2_R0, /* clock=*/ 11, /* data=*/ 12, /* cs=*/ 10, /* dc=*/ U8X8_PIN_NONE, /* reset=*/ U8X8_PIN_NONE);
+```
+
+
 # 01 Apr 2017: SSD1306 & LPC824
 
 ![img/ssd1306_lpc824.jpg](img/ssd1306_lpc824.jpg)
