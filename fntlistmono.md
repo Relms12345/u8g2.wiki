@@ -1,39 +1,3 @@
-
-[tocstart]: # (toc start)
-
-  * [Monospaced and 8x8 Fonts for U8g2, Capital A Height](#monospaced-and-8x8-fonts-for-u8g2-capital-a-height)
-    * [5 Pixel Height](#5-pixel-height)
-    * [6 Pixel Height](#6-pixel-height)
-    * [7 Pixel Height](#7-pixel-height)
-    * [8 Pixel Height](#8-pixel-height)
-    * [9 Pixel Height](#9-pixel-height)
-    * [10 Pixel Height](#10-pixel-height)
-    * [11 Pixel Height](#11-pixel-height)
-    * [12 Pixel Height](#12-pixel-height)
-    * [13 Pixel Height](#13-pixel-height)
-    * [14 Pixel Height](#14-pixel-height)
-    * [16 Pixel Height](#16-pixel-height)
-    * [19 Pixel Height](#19-pixel-height)
-    * [21 Pixel Height](#21-pixel-height)
-    * [22 Pixel Height](#22-pixel-height)
-    * [24 Pixel Height](#24-pixel-height)
-    * [25 Pixel Height](#25-pixel-height)
-    * [26 Pixel Height](#26-pixel-height)
-    * [27 Pixel Height](#27-pixel-height)
-    * [30 Pixel Height](#30-pixel-height)
-    * [33 Pixel Height](#33-pixel-height)
-    * [38 Pixel Height](#38-pixel-height)
-    * [39 Pixel Height](#39-pixel-height)
-    * [42 Pixel Height](#42-pixel-height)
-    * [46 Pixel Height](#46-pixel-height)
-    * [49 Pixel Height](#49-pixel-height)
-    * [53 Pixel Height](#53-pixel-height)
-    * [57 Pixel Height](#57-pixel-height)
-    * [61 Pixel Height](#61-pixel-height)
-    * [63 Pixel Height](#63-pixel-height)
-
-[tocend]: # (toc end)
-
 # Monospaced and 8x8 Fonts for U8g2, Capital A Height
 
 
@@ -94,6 +58,8 @@
 ![fntpic/u8g2_font_6x12_mf_short.png](fntpic/u8g2_font_6x12_mf_short.png) u8g2_font_6x12_mf  [X11](fntgrpx11)
 
 ![fntpic/u8g2_font_6x12_mr_short.png](fntpic/u8g2_font_6x12_mr_short.png) u8g2_font_6x12_mr  [X11](fntgrpx11)
+
+![fntpic/u8g2_font_6x12_me_short.png](fntpic/u8g2_font_6x12_me_short.png) u8g2_font_6x12_me  [X11](fntgrpx11)
 
 ![fntpic/u8g2_font_profont11_mf_short.png](fntpic/u8g2_font_profont11_mf_short.png) u8g2_font_profont11_mf  [Profont](fntgrpprofont)
 
@@ -195,6 +161,8 @@
 
 ![fntpic/u8g2_font_6x13_mr_short.png](fntpic/u8g2_font_6x13_mr_short.png) u8g2_font_6x13_mr  [X11](fntgrpx11)
 
+![fntpic/u8g2_font_6x13_me_short.png](fntpic/u8g2_font_6x13_me_short.png) u8g2_font_6x13_me  [X11](fntgrpx11)
+
 ![fntpic/u8g2_font_6x13B_mf_short.png](fntpic/u8g2_font_6x13B_mf_short.png) u8g2_font_6x13B_mf  [X11](fntgrpx11)
 
 ![fntpic/u8g2_font_6x13B_mr_short.png](fntpic/u8g2_font_6x13B_mr_short.png) u8g2_font_6x13B_mr  [X11](fntgrpx11)
@@ -207,6 +175,8 @@
 
 ![fntpic/u8g2_font_7x13_mr_short.png](fntpic/u8g2_font_7x13_mr_short.png) u8g2_font_7x13_mr  [X11](fntgrpx11)
 
+![fntpic/u8g2_font_7x13_me_short.png](fntpic/u8g2_font_7x13_me_short.png) u8g2_font_7x13_me  [X11](fntgrpx11)
+
 ![fntpic/u8g2_font_7x13B_mf_short.png](fntpic/u8g2_font_7x13B_mf_short.png) u8g2_font_7x13B_mf  [X11](fntgrpx11)
 
 ![fntpic/u8g2_font_7x13B_mr_short.png](fntpic/u8g2_font_7x13B_mr_short.png) u8g2_font_7x13B_mr  [X11](fntgrpx11)
@@ -218,6 +188,8 @@
 ![fntpic/u8g2_font_8x13_mf_short.png](fntpic/u8g2_font_8x13_mf_short.png) u8g2_font_8x13_mf  [X11](fntgrpx11)
 
 ![fntpic/u8g2_font_8x13_mr_short.png](fntpic/u8g2_font_8x13_mr_short.png) u8g2_font_8x13_mr  [X11](fntgrpx11)
+
+![fntpic/u8g2_font_8x13_me_short.png](fntpic/u8g2_font_8x13_me_short.png) u8g2_font_8x13_me  [X11](fntgrpx11)
 
 ![fntpic/u8g2_font_8x13O_mf_short.png](fntpic/u8g2_font_8x13O_mf_short.png) u8g2_font_8x13O_mf  [X11](fntgrpx11)
 
@@ -257,6 +229,8 @@
 ![fntpic/u8g2_font_9x15_mf_short.png](fntpic/u8g2_font_9x15_mf_short.png) u8g2_font_9x15_mf  [X11](fntgrpx11)
 
 ![fntpic/u8g2_font_9x15_mr_short.png](fntpic/u8g2_font_9x15_mr_short.png) u8g2_font_9x15_mr  [X11](fntgrpx11)
+
+![fntpic/u8g2_font_9x15_me_short.png](fntpic/u8g2_font_9x15_me_short.png) u8g2_font_9x15_me  [X11](fntgrpx11)
 
 ![fntpic/u8g2_font_9x15B_mf_short.png](fntpic/u8g2_font_9x15B_mf_short.png) u8g2_font_9x15B_mf  [X11](fntgrpx11)
 
@@ -370,6 +344,8 @@
 ![fntpic/u8g2_font_10x20_mf_short.png](fntpic/u8g2_font_10x20_mf_short.png) u8g2_font_10x20_mf  [X11](fntgrpx11)
 
 ![fntpic/u8g2_font_10x20_mr_short.png](fntpic/u8g2_font_10x20_mr_short.png) u8g2_font_10x20_mr  [X11](fntgrpx11)
+
+![fntpic/u8g2_font_10x20_me_short.png](fntpic/u8g2_font_10x20_me_short.png) u8g2_font_10x20_me  [X11](fntgrpx11)
 
 ![fntpic/u8g2_font_crox2cb_mn_short.png](fntpic/u8g2_font_crox2cb_mn_short.png) u8g2_font_crox2cb_mn  [crox](fntgrpcrox)
 
