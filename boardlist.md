@@ -9,6 +9,7 @@ U8g2 is much more portable than U8glib. It is expected, that U8g2 will work with
 | Adafruit Feather ESP8266 |  ? | ? | ? | n.a. | ok | n.a. | ? | ? |
 | Adafruit Feather 32u4 | ? | ? | ? | n.a. | ok | ok | ? | ? |
 | Wemos D1 Mini ESP8266 | ok | ok | ? | ? | ok | ok | ? | ? |
+| Ai-Thinker NodeMCU-32S | ? | ? | ? | ? | ok | ok | ? | ? |
 
 **n.a.**: Not available/not implemented
 
