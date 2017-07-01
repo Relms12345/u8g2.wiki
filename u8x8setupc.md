@@ -17,6 +17,8 @@
     * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
     * [SSD1306 64X48_ER](#ssd1306-64x48_er)
     * [SSD1306 64X48_ER](#ssd1306-64x48_er)
+    * [SSD1306 64X32_NONAME](#ssd1306-64x32_noname)
+    * [SSD1306 64X32_NONAME](#ssd1306-64x32_noname)
     * [SSD1309 128X64_NONAME2](#ssd1309-128x64_noname2)
     * [SSD1309 128X64_NONAME2](#ssd1309-128x64_noname2)
     * [SSD1309 128X64_NONAME0](#ssd1309-128x64_noname0)
@@ -43,6 +45,7 @@
     * [UC1611 EA_DOGXL240](#uc1611-ea_dogxl240)
     * [UC1611 EA_DOGXL240](#uc1611-ea_dogxl240)
     * [ST7565 EA_DOGM128](#st7565-ea_dogm128)
+    * [ST7565 64128N](#st7565-64128n)
     * [ST7565 ZOLEN_128X64](#st7565-zolen_128x64)
     * [ST7565 LM6059](#st7565-lm6059)
     * [ST7565 ERC12864](#st7565-erc12864)
@@ -170,6 +173,21 @@
 | u8x8_Setup(u8x8_d_ssd1306_64x48_er, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
 | u8x8_Setup(u8x8_d_ssd1306_64x48_er, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8_d_ssd1306_64x48_er, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+
+## SSD1306 64X32_NONAME
+| Controller "ssd1306", Display "64x32_noname" |
+|---|
+| u8x8_Setup(u8x8_d_ssd1306_64x32_noname, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1306_64x32_noname, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1306_64x32_noname, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1306_64x32_noname, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
+## SSD1306 64X32_NONAME
+| Controller "ssd1306", Display "64x32_noname" |
+|---|
+| u8x8_Setup(u8x8_d_ssd1306_64x32_noname, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1306_64x32_noname, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1306_64x32_noname, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 
 ## SSD1309 128X64_NONAME2
 | Controller "ssd1309", Display "128x64_noname2" |
@@ -351,6 +369,14 @@
 | u8x8_Setup(u8x8_d_st7565_ea_dogm128, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
 | u8x8_Setup(u8x8_d_st7565_ea_dogm128, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8_d_st7565_ea_dogm128, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
+## ST7565 64128N
+| Controller "st7565", Display "64128n" |
+|---|
+| u8x8_Setup(u8x8_d_st7565_64128n, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st7565_64128n, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st7565_64128n, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_st7565_64128n, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
 
 ## ST7565 ZOLEN_128X64
 | Controller "st7565", Display "zolen_128x64" |

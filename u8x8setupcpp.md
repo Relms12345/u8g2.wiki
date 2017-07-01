@@ -20,6 +20,8 @@
     * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
     * [SSD1306 64X48_ER](#ssd1306-64x48_er)
     * [SSD1306 64X48_ER](#ssd1306-64x48_er)
+    * [SSD1306 64X32_NONAME](#ssd1306-64x32_noname)
+    * [SSD1306 64X32_NONAME](#ssd1306-64x32_noname)
     * [SSD1309 128X64_NONAME2](#ssd1309-128x64_noname2)
     * [SSD1309 128X64_NONAME2](#ssd1309-128x64_noname2)
     * [SSD1309 128X64_NONAME0](#ssd1309-128x64_noname0)
@@ -46,6 +48,7 @@
     * [UC1611 EA_DOGXL240](#uc1611-ea_dogxl240)
     * [UC1611 EA_DOGXL240](#uc1611-ea_dogxl240)
     * [ST7565 EA_DOGM128](#st7565-ea_dogm128)
+    * [ST7565 64128N](#st7565-64128n)
     * [ST7565 ZOLEN_128X64](#st7565-zolen_128x64)
     * [ST7565 LM6059](#st7565-lm6059)
     * [ST7565 ERC12864](#st7565-erc12864)
@@ -256,6 +259,22 @@ The following communication protocols are supported:
 | U8X8_SSD1306_64X48_ER_HW_I2C([reset [, clock, data]]) |
 | U8X8_SSD1306_64X48_ER_2ND_HW_I2C([reset]) |
 
+## SSD1306 64X32_NONAME
+| Controller "ssd1306", Display "64x32_noname" |
+|---|
+| U8X8_SSD1306_64X32_NONAME_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1306_64X32_NONAME_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1306_64X32_NONAME_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1306_64X32_NONAME_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1306_64X32_NONAME_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SSD1306 64X32_NONAME
+| Controller "ssd1306", Display "64x32_noname" |
+|---|
+| U8X8_SSD1306_64X32_NONAME_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SSD1306_64X32_NONAME_HW_I2C([reset [, clock, data]]) |
+| U8X8_SSD1306_64X32_NONAME_2ND_HW_I2C([reset]) |
+
 ## SSD1309 128X64_NONAME2
 | Controller "ssd1309", Display "128x64_noname2" |
 |---|
@@ -452,6 +471,15 @@ The following communication protocols are supported:
 | U8X8_ST7565_EA_DOGM128_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_ST7565_EA_DOGM128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7565_EA_DOGM128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## ST7565 64128N
+| Controller "st7565", Display "64128n" |
+|---|
+| U8X8_ST7565_64128N_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_ST7565_64128N_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7565_64128N_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST7565_64128N_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_ST7565_64128N_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
 ## ST7565 ZOLEN_128X64
 | Controller "st7565", Display "zolen_128x64" |
