@@ -51,7 +51,7 @@ for undoScale() and setScale2x2().
  * `setDefaultForegroundColor()`, `setDefaultBackgroundColor()` and 
 `setDefaultMidColor()` are not required any more. These functions do not
 exist in U8g2. Use `setDrawColor()` instead.
- * `getFontLineSpacing()` and `setFontLineSpacingFactor()` are not supported any more. 
+ * `getFontLineSpacing()` and `setFontLineSpacingFactor()` are not supported any more. Instead you can calculate the line spacing by calculating the difference `getAscent()-getDescent()`.
  * `getStrPixelWidth()` is replaced by `getStrWidth()` 
  * `setHardwareBackup()` not supported any more (and hopefully not required any more). 
  * Cursor functions are not available. This includes:
