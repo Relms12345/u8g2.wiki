@@ -1444,7 +1444,7 @@ All display output and key processing is done inside this function.
     * `u8g2`: A pointer to the u8g2 structure.
     * `title`: Multiline description for the value (Lines have to be separated with `\n`).
     * `pre`: Text before the `value`.
-    * `value`: A variable which contains the input from the user.
+    * `value`: A pointer to a variable which will be filled with the input from the user.
     * `lo`: Lowest value, which can be selected by the user.    
     * `hi`: Highest value, which can be selected by the user.
     * `digits`: Number of digits  (1 to 3).
