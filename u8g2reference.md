@@ -1229,9 +1229,10 @@ The last two characters of the font name define the type and character set for t
 
 | Font Name  | Character Set |
 |-------------|-----------|
-| u8g2_xxx_xf | Glyphs with unicode 32 to 255 are included in the font |
-| u8g2_xxx_xr | Only characters from 32 to 127 are included  |
-| u8g2_xxx_xu | Numbers and uppercase letters |
+| u8g2_xxx_xe | Extended: Glyphs with unicode 32 to 701 are included in the font (v2.16.x will also include big ß) |
+| u8g2_xxx_xf | Full: Glyphs with unicode 32 to 255 are included in the font |
+| u8g2_xxx_xr | Restricted: Only characters from 32 to 127 are included  |
+| u8g2_xxx_xu | Uppercase: Numbers and uppercase letters |
 | u8g2_xxx_xn | Numbers and some extra glyphs for date and time printing are included |
 | u8g2_xxx_x_something | Special selection of glyphs. See the font picture for details. |
 
