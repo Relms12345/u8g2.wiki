@@ -265,7 +265,7 @@ the color index 1 will set a pixel.
   * **See also:** [drawFrame](u8g2reference#drawframe) [setDrawColor](u8g2reference#setdrawcolor) 
   * **Example:**
 ```
-u8g.drawBox(3,7,25,15);
+u8g2.drawBox(3,7,25,15);
 ```
 ![ref/u8g2_box.png](ref/u8g2_box.png)
 
@@ -423,7 +423,7 @@ the color index 1 will set a pixel.
   * **See also:** [drawBox](u8g2reference#drawbox) [setDrawColor](u8g2reference#setdrawcolor) 
   * **Example:**
 ```
-u8g.drawFrame(3,7,25,15);
+u8g2.drawFrame(3,7,25,15);
 ```
 ![ref/u8g2_frame.png](ref/u8g2_frame.png)
 
@@ -502,7 +502,7 @@ This procedure will use the current color ([setDrawColor](u8g2reference#setdrawc
   * **See also:** [drawPixel](u8g2reference#drawpixel) [setDrawColor](u8g2reference#setdrawcolor) 
   * **Example:**
 ```
-u8g.drawLine(20, 5, 5, 32);
+u8g2.drawLine(20, 5, 5, 32);
 ```
 ![ref/u8g2_line.png](ref/u8g2_line.png)
 
@@ -615,7 +615,7 @@ The upper side is only draw if it is flat.
   * **Returns:** -
   * **Example:**
 ```
-u8g.drawTriangle(20,5, 27,50, 5,32);
+u8g2.drawTriangle(20,5, 27,50, 5,32);
 ```
 ![ref/u8g2_triangle.png](ref/u8g2_triangle.png)
 

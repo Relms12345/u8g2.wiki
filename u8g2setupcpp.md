@@ -187,7 +187,6 @@ If supported `U8G2_R2` is identical to `u8g2::setFlipMode(1)`.
 
 ## Wiring
 
-
 | Pin Argument | Description | Datasheet Names |
 |---|---|---|
 | clock | SPI or I2C clock line | SCL, SCLK, ... |
@@ -197,6 +196,9 @@ If supported `U8G2_R2` is identical to `u8g2::setFlipMode(1)`.
 | dc | Data/command selection line (register select) | D/C, A0, RS, ... |
 | enable | "Write" for the 8080 interface, "enable" for the 6800 interface | 8080: WR, 6800: E |
 | reset | Reset line | |
+
+In some cases a pin is not required, although it is mentioned in the constructor. In this case, use `U8X8_PIN_NONE` instead of the Arduino pin number. Example: `cs` pin for the ST7920 8080 interface.
+
 
 ## 16 Bit Mode
 
