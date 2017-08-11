@@ -275,6 +275,22 @@ The following communication protocols are supported:
 | U8X8_SSD1306_64X32_NONAME_HW_I2C([reset [, clock, data]]) |
 | U8X8_SSD1306_64X32_NONAME_2ND_HW_I2C([reset]) |
 
+## SSD1306 96X16_ER
+| Controller "ssd1306", Display "96x16_er" |
+|---|
+| U8X8_SSD1306_96X16_ER_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1306_96X16_ER_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1306_96X16_ER_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1306_96X16_ER_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1306_96X16_ER_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SSD1306 96X16_ER
+| Controller "ssd1306", Display "96x16_er" |
+|---|
+| U8X8_SSD1306_96X16_ER_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SSD1306_96X16_ER_HW_I2C([reset [, clock, data]]) |
+| U8X8_SSD1306_96X16_ER_2ND_HW_I2C([reset]) |
+
 ## SSD1309 128X64_NONAME2
 | Controller "ssd1309", Display "128x64_noname2" |
 |---|
@@ -574,6 +590,16 @@ The following communication protocols are supported:
 | U8X8_IST3020_ERC19264_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_IST3020_ERC19264_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_IST3020_ERC19264_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SBN1661 122X32
+| Controller "sbn1661", Display "122x32" |
+|---|
+| U8X8_SBN1661_122X32(d0, d1, d2, d3, d4, d5, d6, d7, dc, e1, e2, reset) |
+
+## SED1520 122X32
+| Controller "sed1520", Display "122x32" |
+|---|
+| U8X8_SED1520_122X32(d0, d1, d2, d3, d4, d5, d6, d7, dc, e1, e2, reset) |
 
 ## KS0108 128X64
 | Controller "ks0108", Display "128x64" |
