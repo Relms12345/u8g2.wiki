@@ -38,6 +38,21 @@
 
 [tocend]: # (toc end)
 
+# 11 Aug 2017: SED1520 122x32 LCD
+
+![img/sed1520_uno_test_board.jpg](img/sed1520_uno_test_board.jpg)
+
+The SED1520 has a 8 bit parallel interface. U8g2 will configure this display in
+6800 mode: The R/W input pin has to be tied to GND (0 volt).
+
+U8x8 and hardware flip are not supported.
+
+
+```
+U8G2_SED1520_122X32_1 u8g2(U8G2_R0, 8, 9, 10, 11, 4, 5, 6, 7, /*dc=*/ A0, /*e1=*/ A3, /*e2=*/ A2, /* reset=*/  A4);
+```
+
+
 # 28 May 2017: MAX7219 32x8 LED Matrix
 
 ![img/max7219_led_matrix.jpg](img/max7219_led_matrix.jpg)
