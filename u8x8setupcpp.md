@@ -22,6 +22,8 @@
     * [SSD1306 64X48_ER](#ssd1306-64x48_er)
     * [SSD1306 64X32_NONAME](#ssd1306-64x32_noname)
     * [SSD1306 64X32_NONAME](#ssd1306-64x32_noname)
+    * [SSD1306 96X16_ER](#ssd1306-96x16_er)
+    * [SSD1306 96X16_ER](#ssd1306-96x16_er)
     * [SSD1309 128X64_NONAME2](#ssd1309-128x64_noname2)
     * [SSD1309 128X64_NONAME2](#ssd1309-128x64_noname2)
     * [SSD1309 128X64_NONAME0](#ssd1309-128x64_noname0)
@@ -60,6 +62,8 @@
     * [ST7588 JLX12864](#st7588-jlx12864)
     * [NT7534 TG12864R](#nt7534-tg12864r)
     * [IST3020 ERC19264](#ist3020-erc19264)
+    * [SBN1661 122X32](#sbn1661-122x32)
+    * [SED1520 122X32](#sed1520-122x32)
     * [KS0108 128X64](#ks0108-128x64)
     * [KS0108 ERM19264](#ks0108-erm19264)
     * [SSD1322 NHD_256X64](#ssd1322-nhd_256x64)
@@ -153,6 +157,7 @@ The following communication protocols are supported:
 |---|
 | U8X8_SSD1305_128X32_NONAME_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_SSD1305_128X32_NONAME_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1305_128X32_NONAME_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1305_128X32_NONAME_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1305_128X32_NONAME_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -168,6 +173,7 @@ The following communication protocols are supported:
 |---|
 | U8X8_SSD1306_128X64_NONAME_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_SSD1306_128X64_NONAME_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1306_128X64_NONAME_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1306_128X64_NONAME_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_SSD1306_128X64_NONAME_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1306_128X64_NONAME_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
@@ -177,6 +183,7 @@ The following communication protocols are supported:
 |---|
 | U8X8_SSD1306_128X64_VCOMH0_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_SSD1306_128X64_VCOMH0_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1306_128X64_VCOMH0_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1306_128X64_VCOMH0_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_SSD1306_128X64_VCOMH0_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1306_128X64_VCOMH0_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
@@ -200,6 +207,7 @@ The following communication protocols are supported:
 |---|
 | U8X8_SH1106_128X64_NONAME_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_SH1106_128X64_NONAME_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SH1106_128X64_NONAME_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SH1106_128X64_NONAME_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_SH1106_128X64_NONAME_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SH1106_128X64_NONAME_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
@@ -209,6 +217,7 @@ The following communication protocols are supported:
 |---|
 | U8X8_SH1106_128X64_VCOMH0_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_SH1106_128X64_VCOMH0_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SH1106_128X64_VCOMH0_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SH1106_128X64_VCOMH0_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_SH1106_128X64_VCOMH0_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SH1106_128X64_VCOMH0_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
@@ -232,6 +241,7 @@ The following communication protocols are supported:
 |---|
 | U8X8_SSD1306_128X32_UNIVISION_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_SSD1306_128X32_UNIVISION_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1306_128X32_UNIVISION_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1306_128X32_UNIVISION_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_SSD1306_128X32_UNIVISION_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1306_128X32_UNIVISION_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
@@ -248,6 +258,7 @@ The following communication protocols are supported:
 |---|
 | U8X8_SSD1306_64X48_ER_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_SSD1306_64X48_ER_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1306_64X48_ER_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1306_64X48_ER_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_SSD1306_64X48_ER_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1306_64X48_ER_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
@@ -264,6 +275,7 @@ The following communication protocols are supported:
 |---|
 | U8X8_SSD1306_64X32_NONAME_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_SSD1306_64X32_NONAME_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1306_64X32_NONAME_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1306_64X32_NONAME_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_SSD1306_64X32_NONAME_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1306_64X32_NONAME_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
@@ -280,6 +292,7 @@ The following communication protocols are supported:
 |---|
 | U8X8_SSD1306_96X16_ER_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_SSD1306_96X16_ER_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1306_96X16_ER_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1306_96X16_ER_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_SSD1306_96X16_ER_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1306_96X16_ER_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
@@ -296,6 +309,7 @@ The following communication protocols are supported:
 |---|
 | U8X8_SSD1309_128X64_NONAME2_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_SSD1309_128X64_NONAME2_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1309_128X64_NONAME2_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1309_128X64_NONAME2_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1309_128X64_NONAME2_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -311,6 +325,7 @@ The following communication protocols are supported:
 |---|
 | U8X8_SSD1309_128X64_NONAME0_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_SSD1309_128X64_NONAME0_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1309_128X64_NONAME0_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1309_128X64_NONAME0_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1309_128X64_NONAME0_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -326,6 +341,7 @@ The following communication protocols are supported:
 |---|
 | U8X8_SSD1325_NHD_128X64_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_SSD1325_NHD_128X64_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1325_NHD_128X64_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1325_NHD_128X64_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_SSD1325_NHD_128X64_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1325_NHD_128X64_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
@@ -342,6 +358,7 @@ The following communication protocols are supported:
 |---|
 | U8X8_SSD1327_SEEED_96X96_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_SSD1327_SEEED_96X96_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1327_SEEED_96X96_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1327_SEEED_96X96_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_SSD1327_SEEED_96X96_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1327_SEEED_96X96_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
@@ -358,6 +375,7 @@ The following communication protocols are supported:
 |---|
 | U8X8_SSD1329_128X96_NONAME_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_SSD1329_128X96_NONAME_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1329_128X96_NONAME_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1329_128X96_NONAME_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1329_128X96_NONAME_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -366,6 +384,7 @@ The following communication protocols are supported:
 |---|
 | U8X8_UC1701_EA_DOGS102_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_UC1701_EA_DOGS102_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1701_EA_DOGS102_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1701_EA_DOGS102_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_UC1701_EA_DOGS102_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_UC1701_EA_DOGS102_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
@@ -375,6 +394,7 @@ The following communication protocols are supported:
 |---|
 | U8X8_UC1701_MINI12864_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_UC1701_MINI12864_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1701_MINI12864_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1701_MINI12864_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_UC1701_MINI12864_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_UC1701_MINI12864_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
@@ -384,6 +404,7 @@ The following communication protocols are supported:
 |---|
 | U8X8_PCD8544_84X48_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_PCD8544_84X48_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_PCD8544_84X48_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_PCD8544_84X48_3W_SW_SPI(clock, data, cs [, reset]) |
 
 ## PCF8812 96X65
@@ -391,6 +412,7 @@ The following communication protocols are supported:
 |---|
 | U8X8_PCF8812_96X65_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_PCF8812_96X65_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_PCF8812_96X65_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_PCF8812_96X65_3W_SW_SPI(clock, data, cs [, reset]) |
 
 ## UC1604 JLX19264
@@ -398,6 +420,7 @@ The following communication protocols are supported:
 |---|
 | U8X8_UC1604_JLX19264_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_UC1604_JLX19264_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1604_JLX19264_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1604_JLX19264_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_UC1604_JLX19264_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_UC1604_JLX19264_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
@@ -414,6 +437,7 @@ The following communication protocols are supported:
 |---|
 | U8X8_UC1608_ERC24064_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_UC1608_ERC24064_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1608_ERC24064_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1608_ERC24064_3W_SW_SPI(clock, data, cs [, reset]) |
 
 ## UC1608 ERC24064
@@ -428,6 +452,7 @@ The following communication protocols are supported:
 |---|
 | U8X8_UC1608_240X128_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_UC1608_240X128_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1608_240X128_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1608_240X128_3W_SW_SPI(clock, data, cs [, reset]) |
 
 ## UC1608 240X128
@@ -442,6 +467,7 @@ The following communication protocols are supported:
 |---|
 | U8X8_UC1610_EA_DOGXL160_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_UC1610_EA_DOGXL160_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1610_EA_DOGXL160_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1610_EA_DOGXL160_3W_SW_SPI(clock, data, cs [, reset]) |
 
 ## UC1610 EA_DOGXL160
@@ -456,6 +482,7 @@ The following communication protocols are supported:
 |---|
 | U8X8_UC1611_EA_DOGM240_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_UC1611_EA_DOGM240_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1611_EA_DOGM240_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1611_EA_DOGM240_3W_SW_SPI(clock, data, cs [, reset]) |
 
 ## UC1611 EA_DOGM240
@@ -470,6 +497,7 @@ The following communication protocols are supported:
 |---|
 | U8X8_UC1611_EA_DOGXL240_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_UC1611_EA_DOGXL240_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1611_EA_DOGXL240_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1611_EA_DOGXL240_3W_SW_SPI(clock, data, cs [, reset]) |
 
 ## UC1611 EA_DOGXL240
@@ -484,6 +512,7 @@ The following communication protocols are supported:
 |---|
 | U8X8_ST7565_EA_DOGM128_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_ST7565_EA_DOGM128_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7565_EA_DOGM128_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7565_EA_DOGM128_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_ST7565_EA_DOGM128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7565_EA_DOGM128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
@@ -493,6 +522,7 @@ The following communication protocols are supported:
 |---|
 | U8X8_ST7565_64128N_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_ST7565_64128N_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7565_64128N_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7565_64128N_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_ST7565_64128N_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7565_64128N_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
@@ -502,6 +532,7 @@ The following communication protocols are supported:
 |---|
 | U8X8_ST7565_ZOLEN_128X64_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_ST7565_ZOLEN_128X64_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7565_ZOLEN_128X64_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7565_ZOLEN_128X64_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_ST7565_ZOLEN_128X64_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7565_ZOLEN_128X64_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
@@ -511,6 +542,7 @@ The following communication protocols are supported:
 |---|
 | U8X8_ST7565_LM6059_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_ST7565_LM6059_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7565_LM6059_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7565_LM6059_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_ST7565_LM6059_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7565_LM6059_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
@@ -520,6 +552,7 @@ The following communication protocols are supported:
 |---|
 | U8X8_ST7565_ERC12864_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_ST7565_ERC12864_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7565_ERC12864_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7565_ERC12864_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_ST7565_ERC12864_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7565_ERC12864_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
@@ -529,6 +562,7 @@ The following communication protocols are supported:
 |---|
 | U8X8_ST7565_NHD_C12864_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_ST7565_NHD_C12864_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7565_NHD_C12864_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7565_NHD_C12864_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_ST7565_NHD_C12864_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7565_NHD_C12864_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
@@ -538,6 +572,7 @@ The following communication protocols are supported:
 |---|
 | U8X8_ST7565_NHD_C12832_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_ST7565_NHD_C12832_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7565_NHD_C12832_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7565_NHD_C12832_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_ST7565_NHD_C12832_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7565_NHD_C12832_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
@@ -547,6 +582,7 @@ The following communication protocols are supported:
 |---|
 | U8X8_ST7565_EA_DOGM132_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_ST7565_EA_DOGM132_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7565_EA_DOGM132_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7565_EA_DOGM132_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_ST7565_EA_DOGM132_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7565_EA_DOGM132_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
@@ -556,6 +592,7 @@ The following communication protocols are supported:
 |---|
 | U8X8_ST7567_PI_132X64_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_ST7567_PI_132X64_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7567_PI_132X64_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7567_PI_132X64_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7567_PI_132X64_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -564,6 +601,7 @@ The following communication protocols are supported:
 |---|
 | U8X8_ST7588_JLX12864_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_ST7588_JLX12864_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7588_JLX12864_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7588_JLX12864_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_ST7588_JLX12864_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7588_JLX12864_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
@@ -580,6 +618,7 @@ The following communication protocols are supported:
 |---|
 | U8X8_NT7534_TG12864R_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_NT7534_TG12864R_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_NT7534_TG12864R_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_NT7534_TG12864R_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_NT7534_TG12864R_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -588,6 +627,7 @@ The following communication protocols are supported:
 |---|
 | U8X8_IST3020_ERC19264_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_IST3020_ERC19264_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_IST3020_ERC19264_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_IST3020_ERC19264_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_IST3020_ERC19264_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -616,6 +656,7 @@ The following communication protocols are supported:
 |---|
 | U8X8_SSD1322_NHD_256X64_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_SSD1322_NHD_256X64_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1322_NHD_256X64_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1322_NHD_256X64_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_SSD1322_NHD_256X64_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1322_NHD_256X64_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
@@ -625,6 +666,7 @@ The following communication protocols are supported:
 |---|
 | U8X8_SSD1606_172X72_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_SSD1606_172X72_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1606_172X72_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1606_172X72_3W_SW_SPI(clock, data, cs [, reset]) |
 
 ## SSD1607 200X200
@@ -632,6 +674,7 @@ The following communication protocols are supported:
 |---|
 | U8X8_SSD1607_200X200_4W_SW_SPI(clock, data, cs, dc [, reset]) |
 | U8X8_SSD1607_200X200_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1607_200X200_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1607_200X200_3W_SW_SPI(clock, data, cs [, reset]) |
 
 # Links 
