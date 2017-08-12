@@ -1,45 +1,4 @@
 
-[tocstart]: # (toc start)
-
-  * [Amstrad CPC extended](#amstrad-cpc-extended)
-    * [Reference](#reference)
-    * [Copyright](#copyright)
-  * [Baby](#baby)
-    * [Reference](#reference)
-    * [Copyright](#copyright)
-  * [Blipfest 07](#blipfest-07)
-    * [Reference](#reference)
-    * [Copyright](#copyright)
-  * [Chikita](#chikita)
-    * [Reference](#reference)
-    * [Copyright](#copyright)
-  * [Lucasfont Alternate](#lucasfont-alternate)
-    * [Reference](#reference)
-    * [Copyright](#copyright)
-  * [P01type](#p01type)
-    * [Reference](#reference)
-    * [Copyright](#copyright)
-  * [Pixelle (Micro)](#pixelle-micro)
-    * [Reference](#reference)
-    * [Copyright](#copyright)
-  * [Robot de Niro](#robot-de-niro)
-    * [Reference](#reference)
-    * [Copyright](#copyright)
-  * [Trixel Square](#trixel-square)
-    * [Reference](#reference)
-    * [Copyright](#copyright)
-  * [Font Details](#font-details)
-    * [amstrad_cpc_extended](#amstrad_cpc_extended)
-    * [baby](#baby)
-    * [blipfest_07](#blipfest_07)
-    * [chikita](#chikita)
-    * [lucasfont_alternate](#lucasfont_alternate)
-    * [p01type](#p01type)
-    * [pixelle_micro](#pixelle_micro)
-    * [robot_de_niro](#robot_de_niro)
-    * [trixel_square](#trixel_square)
-
-[tocend]: # (toc end)
 
 This page contains fonts from http://fontstruct.com.
 
@@ -175,6 +134,21 @@ The `FontStruction` "Trixel Square"
 under a Creative Commons Attribution Share Alike license
 (http://creativecommons.org/licenses/by-sa/3.0/).
 
+
+# HaxrCorp 4089
+
+## Reference
+
+Link: https://fontstruct.com/fontstructions/show/192981/haxrcorp_4089
+
+## Copyright
+
+The FontStruction “HaxrCorp 4089” 
+(https://fontstruct.com/fontstructions/show/192981) by “sahwar” is licensed 
+under a Creative Commons Attribution Share Alike 
+license (http://creativecommons.org/licenses/by-sa/3.0/).
+
+
 # Font Details
 
 
@@ -227,3 +201,9 @@ under a Creative Commons Attribution Share Alike license
 ![fntpic/u8g2_font_trixel_square_tf.png](fntpic/u8g2_font_trixel_square_tf.png)
 ![fntpic/u8g2_font_trixel_square_tr.png](fntpic/u8g2_font_trixel_square_tr.png)
 ![fntpic/u8g2_font_trixel_square_tn.png](fntpic/u8g2_font_trixel_square_tn.png)
+
+## haxrcorp4089
+![fntpic/u8g2_font_haxrcorp4089_tr.png](fntpic/u8g2_font_haxrcorp4089_tr.png)
+![fntpic/u8g2_font_haxrcorp4089_tn.png](fntpic/u8g2_font_haxrcorp4089_tn.png)
+
+![fntpic/u8g2_font_haxrcorp4089_t_cyrillic.png](fntpic/u8g2_font_haxrcorp4089_t_cyrillic.png)

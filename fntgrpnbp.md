@@ -1,30 +1,4 @@
 
-[tocstart]: # (toc start)
-
-  * [Reference](#reference)
-  * [Copyright](#copyright)
-  * [Font Pictures](#font-pictures)
-    * [mozart_nbp](#mozart_nbp)
-    * [glasstown_nbp](#glasstown_nbp)
-    * [shylock_nbp](#shylock_nbp)
-    * [roentgen_nbp](#roentgen_nbp)
-    * [calibration_gothic_nbp](#calibration_gothic_nbp)
-    * [smart_patrol_nbp](#smart_patrol_nbp)
-    * [prospero_bold_nbp](#prospero_bold_nbp)
-    * [prospero_nbp](#prospero_nbp)
-    * [balthasar_regular_nbp](#balthasar_regular_nbp)
-    * [balthasar_titling_nbp](#balthasar_titling_nbp)
-    * [synchronizer_nbp](#synchronizer_nbp)
-    * [mercutio_basic_nbp](#mercutio_basic_nbp)
-    * [mercutio_sc_nbp](#mercutio_sc_nbp)
-    * [miranda_nbp](#miranda_nbp)
-    * [nine_by_five_nbp](#nine_by_five_nbp)
-    * [rosencrantz_nbp](#rosencrantz_nbp)
-    * [guildenstern_nbp](#guildenstern_nbp)
-    * [astragal_nbp](#astragal_nbp)
-
-[tocend]: # (toc end)
-
 # Reference
 
 This page contains fonts from [http://www.fontspace.com/total-fontgeek-dtf-ltd](http://www.fontspace.com/total-fontgeek-dtf-ltd).

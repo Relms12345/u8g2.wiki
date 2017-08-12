@@ -1,12 +1,4 @@
 
-[tocstart]: # (toc start)
-
-  * [Reference](#reference)
-  * [Copyright](#copyright)
-  * [Font Details](#font-details)
-    * [cu12](#cu12)
-
-[tocend]: # (toc end)
 
 # Reference
 
@@ -51,14 +43,17 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ![fntpic/u8g2_font_cu12_tf.png](fntpic/u8g2_font_cu12_tf.png)
 ![fntpic/u8g2_font_cu12_tr.png](fntpic/u8g2_font_cu12_tr.png)
 ![fntpic/u8g2_font_cu12_tn.png](fntpic/u8g2_font_cu12_tn.png)
+![fntpic/u8g2_font_cu12_te.png](fntpic/u8g2_font_cu12_te.png)
 
 ![fntpic/u8g2_font_cu12_hf.png](fntpic/u8g2_font_cu12_hf.png)
 ![fntpic/u8g2_font_cu12_hr.png](fntpic/u8g2_font_cu12_hr.png)
 ![fntpic/u8g2_font_cu12_hn.png](fntpic/u8g2_font_cu12_hn.png)
+![fntpic/u8g2_font_cu12_he.png](fntpic/u8g2_font_cu12_he.png)
 
 ![fntpic/u8g2_font_cu12_mf.png](fntpic/u8g2_font_cu12_mf.png)
 ![fntpic/u8g2_font_cu12_mr.png](fntpic/u8g2_font_cu12_mr.png)
 ![fntpic/u8g2_font_cu12_mn.png](fntpic/u8g2_font_cu12_mn.png)
+![fntpic/u8g2_font_cu12_me.png](fntpic/u8g2_font_cu12_me.png)
 
 ![fntpic/u8g2_font_cu12_t_symbols.png](fntpic/u8g2_font_cu12_t_symbols.png)
 
