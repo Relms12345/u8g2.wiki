@@ -452,7 +452,7 @@ The glyph can be drawn only, if the encoding exists in the active font.
 has the unicode 9731 (dezimal) / 2603 (hex): "☃".
 The "snowman" is also part of the u8g2 font `u8g2_font_unifont_t_symbols` (see below).
 ```
-    u8g2.setFont(&u8g2_font_unifont_t_symbols);
+    u8g2.setFont(u8g2_font_unifont_t_symbols);
     u8g2.drawGlyph(5, 20, 0x2603);	/* dec 9731/hex 2603 Snowman */
 ```
 ![ref/u8g2_snowman_glyph.png](ref/u8g2_snowman_glyph.png)
@@ -653,7 +653,7 @@ and the `strlen` function will not return the number of visible characters. Use
   * **See also:** [setFont](u8g2reference#setfont) [drawStr](u8g2reference#drawstr) [print](u8g2reference#print)
   * **Example:**
 ```
-    u8g2.setFont(&u8g2_font_unifont_t_symbols);
+    u8g2.setFont(u8g2_font_unifont_t_symbols);
     u8g2.drawUTF8(5, 20, "Snowman: ☃");	
 ```
 ![ref/u8g2_snowman_utf8.png](ref/u8g2_snowman_utf8.png)
