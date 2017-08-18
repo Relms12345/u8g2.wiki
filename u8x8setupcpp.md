@@ -41,6 +41,8 @@
     * [UC1604 JLX19264](#uc1604-jlx19264)
     * [UC1608 ERC24064](#uc1608-erc24064)
     * [UC1608 ERC24064](#uc1608-erc24064)
+    * [UC1608 ERC240120](#uc1608-erc240120)
+    * [UC1608 ERC240120](#uc1608-erc240120)
     * [UC1608 240X128](#uc1608-240x128)
     * [UC1608 240X128](#uc1608-240x128)
     * [UC1610 EA_DOGXL160](#uc1610-ea_dogxl160)
@@ -69,6 +71,7 @@
     * [SSD1322 NHD_256X64](#ssd1322-nhd_256x64)
     * [SSD1606 172X72](#ssd1606-172x72)
     * [SSD1607 200X200](#ssd1607-200x200)
+    * [IL3820 296X128](#il3820-296x128)
   * [Links ](#links-)
 
 [tocend]: # (toc end)
@@ -447,6 +450,21 @@ The following communication protocols are supported:
 | U8X8_UC1608_ERC24064_HW_I2C([reset [, clock, data]]) |
 | U8X8_UC1608_ERC24064_2ND_HW_I2C([reset]) |
 
+## UC1608 ERC240120
+| Controller "uc1608", Display "erc240120" |
+|---|
+| U8X8_UC1608_ERC240120_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_UC1608_ERC240120_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1608_ERC240120_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1608_ERC240120_3W_SW_SPI(clock, data, cs [, reset]) |
+
+## UC1608 ERC240120
+| Controller "uc1608", Display "erc240120" |
+|---|
+| U8X8_UC1608_ERC240120_SW_I2C(clock,  data [,  reset]) |
+| U8X8_UC1608_ERC240120_HW_I2C([reset [, clock, data]]) |
+| U8X8_UC1608_ERC240120_2ND_HW_I2C([reset]) |
+
 ## UC1608 240X128
 | Controller "uc1608", Display "240x128" |
 |---|
@@ -676,6 +694,14 @@ The following communication protocols are supported:
 | U8X8_SSD1607_200X200_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1607_200X200_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1607_200X200_3W_SW_SPI(clock, data, cs [, reset]) |
+
+## IL3820 296X128
+| Controller "il3820", Display "296x128" |
+|---|
+| U8X8_IL3820_296X128_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_IL3820_296X128_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_IL3820_296X128_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_IL3820_296X128_3W_SW_SPI(clock, data, cs [, reset]) |
 
 # Links 
  * [U8g2 C Setup](u8g2setupc)

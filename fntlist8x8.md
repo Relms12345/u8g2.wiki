@@ -7,6 +7,14 @@
 
 # Fonts for U8x8
 
+![fntpic/u8x8_font_amstrad_cpc_extended_f_short.png](fntpic/u8x8_font_amstrad_cpc_extended_f_short.png) u8x8_font_amstrad_cpc_extended_f  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8x8_font_amstrad_cpc_extended_r_short.png](fntpic/u8x8_font_amstrad_cpc_extended_r_short.png) u8x8_font_amstrad_cpc_extended_r  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8x8_font_amstrad_cpc_extended_n_short.png](fntpic/u8x8_font_amstrad_cpc_extended_n_short.png) u8x8_font_amstrad_cpc_extended_n  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8x8_font_amstrad_cpc_extended_u_short.png](fntpic/u8x8_font_amstrad_cpc_extended_u_short.png) u8x8_font_amstrad_cpc_extended_u  [Fontstruct](fntgrpfontstruct)
+
 ![fntpic/u8x8_font_5x7_f_short.png](fntpic/u8x8_font_5x7_f_short.png) u8x8_font_5x7_f  [X11](fntgrpx11)
 
 ![fntpic/u8x8_font_5x7_r_short.png](fntpic/u8x8_font_5x7_r_short.png) u8x8_font_5x7_r  [X11](fntgrpx11)
@@ -18,14 +26,6 @@
 ![fntpic/u8x8_font_5x8_r_short.png](fntpic/u8x8_font_5x8_r_short.png) u8x8_font_5x8_r  [X11](fntgrpx11)
 
 ![fntpic/u8x8_font_5x8_n_short.png](fntpic/u8x8_font_5x8_n_short.png) u8x8_font_5x8_n  [X11](fntgrpx11)
-
-![fntpic/u8x8_font_amstrad_cpc_extended_f_short.png](fntpic/u8x8_font_amstrad_cpc_extended_f_short.png) u8x8_font_amstrad_cpc_extended_f  [Fontstruct](fntgrpfontstruct)
-
-![fntpic/u8x8_font_amstrad_cpc_extended_r_short.png](fntpic/u8x8_font_amstrad_cpc_extended_r_short.png) u8x8_font_amstrad_cpc_extended_r  [Fontstruct](fntgrpfontstruct)
-
-![fntpic/u8x8_font_amstrad_cpc_extended_n_short.png](fntpic/u8x8_font_amstrad_cpc_extended_n_short.png) u8x8_font_amstrad_cpc_extended_n  [Fontstruct](fntgrpfontstruct)
-
-![fntpic/u8x8_font_amstrad_cpc_extended_u_short.png](fntpic/u8x8_font_amstrad_cpc_extended_u_short.png) u8x8_font_amstrad_cpc_extended_u  [Fontstruct](fntgrpfontstruct)
 
 ![fntpic/u8x8_font_artossans8_r_short.png](fntpic/u8x8_font_artossans8_r_short.png) u8x8_font_artossans8_r  [Open Game Art](fntgrpopengameart)
 

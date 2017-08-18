@@ -47,6 +47,8 @@
     * [UC1604 JLX19264](#uc1604-jlx19264)
     * [UC1608 ERC24064](#uc1608-erc24064)
     * [UC1608 ERC24064](#uc1608-erc24064)
+    * [UC1608 ERC240120](#uc1608-erc240120)
+    * [UC1608 ERC240120](#uc1608-erc240120)
     * [UC1608 240X128](#uc1608-240x128)
     * [UC1608 240X128](#uc1608-240x128)
     * [UC1610 EA_DOGXL160](#uc1610-ea_dogxl160)
@@ -82,6 +84,7 @@
     * [SSD1322 NHD_256X64](#ssd1322-nhd_256x64)
     * [SSD1606 172X72](#ssd1606-172x72)
     * [SSD1607 200X200](#ssd1607-200x200)
+    * [IL3820 296X128](#il3820-296x128)
     * [SED1330 240X128](#sed1330-240x128)
     * [RA8835 NHD_240X128](#ra8835-nhd_240x128)
     * [RA8835 320X240](#ra8835-320x240)
@@ -699,6 +702,29 @@ The last argument is discussed here: [Porting-to-new-MCU-platform](Porting-to-ne
 | u8g2_Setup_uc1608_i2c_erc24064_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 480 bytes |
 | u8g2_Setup_uc1608_i2c_erc24064_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 1920 bytes |
 
+## UC1608 ERC240120
+| Controller "uc1608", Display "erc240120" | Descirption |
+|---|---|
+| u8g2_Setup_uc1608_erc240120_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 240 bytes |
+| u8g2_Setup_uc1608_erc240120_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 480 bytes |
+| u8g2_Setup_uc1608_erc240120_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 3600 bytes |
+| u8g2_Setup_uc1608_erc240120_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 240 bytes |
+| u8g2_Setup_uc1608_erc240120_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 480 bytes |
+| u8g2_Setup_uc1608_erc240120_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 3600 bytes |
+
+## UC1608 ERC240120
+| Controller "uc1608", Display "erc240120" | Descirption |
+|---|---|
+| u8g2_Setup_uc1608_i2c_erc240120_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 240 bytes |
+| u8g2_Setup_uc1608_i2c_erc240120_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 480 bytes |
+| u8g2_Setup_uc1608_i2c_erc240120_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | full framebuffer, size = 3600 bytes |
+| u8g2_Setup_uc1608_i2c_erc240120_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 240 bytes |
+| u8g2_Setup_uc1608_i2c_erc240120_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 480 bytes |
+| u8g2_Setup_uc1608_i2c_erc240120_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 3600 bytes |
+| u8g2_Setup_uc1608_i2c_erc240120_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 240 bytes |
+| u8g2_Setup_uc1608_i2c_erc240120_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 480 bytes |
+| u8g2_Setup_uc1608_i2c_erc240120_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 3600 bytes |
+
 ## UC1608 240X128
 | Controller "uc1608", Display "240x128" | Descirption |
 |---|---|
@@ -1099,6 +1125,16 @@ The last argument is discussed here: [Porting-to-new-MCU-platform](Porting-to-ne
 | u8g2_Setup_ssd1607_200x200_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 200 bytes |
 | u8g2_Setup_ssd1607_200x200_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 400 bytes |
 | u8g2_Setup_ssd1607_200x200_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 5000 bytes |
+
+## IL3820 296X128
+| Controller "il3820", Display "296x128" | Descirption |
+|---|---|
+| u8g2_Setup_il3820_296x128_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 296 bytes |
+| u8g2_Setup_il3820_296x128_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 592 bytes |
+| u8g2_Setup_il3820_296x128_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 4736 bytes |
+| u8g2_Setup_il3820_296x128_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 296 bytes |
+| u8g2_Setup_il3820_296x128_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 592 bytes |
+| u8g2_Setup_il3820_296x128_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 4736 bytes |
 
 ## SED1330 240X128
 | Controller "sed1330", Display "240x128" | Descirption |

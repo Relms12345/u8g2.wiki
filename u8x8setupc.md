@@ -38,6 +38,8 @@
     * [UC1604 JLX19264](#uc1604-jlx19264)
     * [UC1608 ERC24064](#uc1608-erc24064)
     * [UC1608 ERC24064](#uc1608-erc24064)
+    * [UC1608 ERC240120](#uc1608-erc240120)
+    * [UC1608 ERC240120](#uc1608-erc240120)
     * [UC1608 240X128](#uc1608-240x128)
     * [UC1608 240X128](#uc1608-240x128)
     * [UC1610 EA_DOGXL160](#uc1610-ea_dogxl160)
@@ -66,6 +68,7 @@
     * [SSD1322 NHD_256X64](#ssd1322-nhd_256x64)
     * [SSD1606 172X72](#ssd1606-172x72)
     * [SSD1607 200X200](#ssd1607-200x200)
+    * [IL3820 296X128](#il3820-296x128)
   * [Links](#links)
 
 [tocend]: # (toc end)
@@ -329,6 +332,19 @@
 | u8x8_Setup(u8x8_d_uc1608_erc24064, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8_d_uc1608_erc24064, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
 
+## UC1608 ERC240120
+| Controller "uc1608", Display "erc240120" |
+|---|
+| u8x8_Setup(u8x8_d_uc1608_erc240120, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_uc1608_erc240120, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+
+## UC1608 ERC240120
+| Controller "uc1608", Display "erc240120" |
+|---|
+| u8x8_Setup(u8x8_d_uc1608_erc240120, u8x8_cad_uc16xx_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_uc1608_erc240120, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_uc1608_erc240120, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
+
 ## UC1608 240X128
 | Controller "uc1608", Display "240x128" |
 |---|
@@ -520,6 +536,12 @@
 |---|
 | u8x8_Setup(u8x8_d_ssd1607_200x200, u8x8_cad_011, u8x8_byte_4wire_sw_spi, uC specific) |
 | u8x8_Setup(u8x8_d_ssd1607_200x200, u8x8_cad_011, u8x8_byte_3wire_sw_spi, uC specific) |
+
+## IL3820 296X128
+| Controller "il3820", Display "296x128" |
+|---|
+| u8x8_Setup(u8x8_d_il3820_296x128, u8x8_cad_011, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_il3820_296x128, u8x8_cad_011, u8x8_byte_3wire_sw_spi, uC specific) |
 
 # Links
  * [U8g2 C Setup](u8g2setupc)

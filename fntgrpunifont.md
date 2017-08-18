@@ -63,3 +63,5 @@ GNU Font Embedding Exception: http://www.gnu.org/licenses/gpl-faq.html#FontExcep
 ![fntpic/u8g2_font_unifont_t_korean2.png](fntpic/u8g2_font_unifont_t_korean2.png)
 
 ![fntpic/u8g2_font_unifont_t_symbols.png](fntpic/u8g2_font_unifont_t_symbols.png)
+
+![fntpic/u8g2_font_unifont_h_symbols.png](fntpic/u8g2_font_unifont_h_symbols.png)

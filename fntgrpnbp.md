@@ -98,6 +98,8 @@ Note: "rosencrantz-nbp" includes "guildenstern-nbp".
 
 ![fntpic/u8g2_font_mozart_nbp_t_all.png](fntpic/u8g2_font_mozart_nbp_t_all.png)
 
+![fntpic/u8g2_font_mozart_nbp_h_all.png](fntpic/u8g2_font_mozart_nbp_h_all.png)
+
 ## glasstown_nbp
 ![fntpic/u8g2_font_glasstown_nbp_tf.png](fntpic/u8g2_font_glasstown_nbp_tf.png)
 ![fntpic/u8g2_font_glasstown_nbp_tr.png](fntpic/u8g2_font_glasstown_nbp_tr.png)
@@ -118,6 +120,8 @@ Note: "rosencrantz-nbp" includes "guildenstern-nbp".
 ![fntpic/u8g2_font_roentgen_nbp_tn.png](fntpic/u8g2_font_roentgen_nbp_tn.png)
 
 ![fntpic/u8g2_font_roentgen_nbp_t_all.png](fntpic/u8g2_font_roentgen_nbp_t_all.png)
+
+![fntpic/u8g2_font_roentgen_nbp_h_all.png](fntpic/u8g2_font_roentgen_nbp_h_all.png)
 
 ## calibration_gothic_nbp
 ![fntpic/u8g2_font_calibration_gothic_nbp_tf.png](fntpic/u8g2_font_calibration_gothic_nbp_tf.png)
