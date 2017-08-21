@@ -442,6 +442,8 @@ The following communication protocols are supported:
 | U8X8_UC1608_ERC24064_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1608_ERC24064_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1608_ERC24064_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_UC1608_ERC24064_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_UC1608_ERC24064_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
 ## UC1608 ERC24064
 | Controller "uc1608", Display "erc24064" |
@@ -457,6 +459,8 @@ The following communication protocols are supported:
 | U8X8_UC1608_ERC240120_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1608_ERC240120_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1608_ERC240120_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_UC1608_ERC240120_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_UC1608_ERC240120_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
 ## UC1608 ERC240120
 | Controller "uc1608", Display "erc240120" |
@@ -472,6 +476,8 @@ The following communication protocols are supported:
 | U8X8_UC1608_240X128_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1608_240X128_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1608_240X128_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_UC1608_240X128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_UC1608_240X128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
 ## UC1608 240X128
 | Controller "uc1608", Display "240x128" |
@@ -487,6 +493,8 @@ The following communication protocols are supported:
 | U8X8_UC1610_EA_DOGXL160_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1610_EA_DOGXL160_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1610_EA_DOGXL160_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_UC1610_EA_DOGXL160_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_UC1610_EA_DOGXL160_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
 ## UC1610 EA_DOGXL160
 | Controller "uc1610", Display "ea_dogxl160" |
@@ -502,6 +510,8 @@ The following communication protocols are supported:
 | U8X8_UC1611_EA_DOGM240_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1611_EA_DOGM240_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1611_EA_DOGM240_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_UC1611_EA_DOGM240_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_UC1611_EA_DOGM240_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
 ## UC1611 EA_DOGM240
 | Controller "uc1611", Display "ea_dogm240" |
@@ -517,6 +527,8 @@ The following communication protocols are supported:
 | U8X8_UC1611_EA_DOGXL240_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1611_EA_DOGXL240_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1611_EA_DOGXL240_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_UC1611_EA_DOGXL240_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_UC1611_EA_DOGXL240_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
 ## UC1611 EA_DOGXL240
 | Controller "uc1611", Display "ea_dogxl240" |
