@@ -1,6 +1,7 @@
 
 [tocstart]: # (toc start)
 
+  * [27 Aug 2017: IL3820 WaveShare 2.9" 296x128 e-Ink](#27-aug-2017-il3820-waveshare-29-296x128-eink)
   * [11 Aug 2017: SED1520 122x32 LCD](#11-aug-2017-sed1520-122x32-lcd)
   * [28 May 2017: MAX7219 32x8 LED Matrix](#28-may-2017-max7219-32x8-led-matrix)
   * [01 Apr 2017: SSD1306 & LPC824](#01-apr-2017-ssd1306--lpc824)
@@ -38,6 +39,20 @@
   * [3 Dec 2015: SSD1306 Test board](#3-dec-2015-ssd1306-test-board)
 
 [tocend]: # (toc end)
+
+# 27 Aug 2017: IL3820 WaveShare 2.9" 296x128 e-Ink
+
+![img/uno_waveshare29.jpg](img/uno_waveshare29.jpg)
+
+Version 2.7 will include support for the WaveShare 2.9" e-Ink display. For U8g2 
+the same restrictions apply as described below. On the picture above, the display
+is driven by an Arduino Uno (The Protoboard includes the required level converter)
+
+```
+U8G2_IL3820_296X128_1_4W_SW_SPI u8g2(U8G2_R0, /* clock=*/ 13, /* data=*/ 11, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);	// WaveShare 2.9 inch eInk/ePaper Display, enable 16 bit mode for this display!
+```
+
+
 
 # 11 Aug 2017: SED1520 122x32 LCD
 
