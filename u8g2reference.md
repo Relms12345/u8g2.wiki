@@ -177,11 +177,19 @@ void u8g2_ClearBuffer(u8g2_t *u8g2);
 ```
   * **Description:** Clears all pixel in the memory frame buffer. Use  [sendBuffer](u8g2reference#sendbuffer) to transfer
 the cleared frame buffer to the display. In most cases, this procedure is useful only with a full frame buffer in the RAM of the 
-microcontroller (Constructor with buffer option "f", see [here](u8g2setupcpp#buffer-size))
+microcontroller (Constructor with buffer option "f", see [here](u8g2setupcpp#buffer-size)).
+This procedure will also send a refresh message ([refreshDisplay](u8x8reference#refreshdisplay))
+to an e-Paper/e-Ink device.
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
   * **Returns:** -
   * **Note:** This procedure will write the content of the buffer at the [current page position](u8g2reference#getpagecurrtilerow) of the display.
+This means, that this procedure could be used for partial
+updates on paged devices (constructor with buffer option "1" or "2").
+However, this will only work for LCDs. It 
+will **not** work with most e-Paper/e-Ink devices because of the buffer switch 
+in the display controller. Conclusion: Use this command only together with full
+buffer constructors. It will then work with all LCDs and e-Paper/e-Ink devices.
   * **See also:** [sendBuffer](u8g2reference#sendbuffer)
   * **Example:**
 ```
