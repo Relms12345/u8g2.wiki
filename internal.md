@@ -83,6 +83,8 @@ uint8_t u8x8_d_<controller>_<display>(u8x8_t *u8x8, uint8_t msg, uint8_t arg_int
       // init the display by sending an init sequence
       u8x8_d_helper_display_init(u8x8);  
       u8x8_cad_SendSequence(u8x8, <adr of the init sequence>);
+      // LCD: power safe mode, RAM not cleared (will be done later)
+      // e-paper: normal mode, RAM and display should be cleared at this point
       break;
     case U8X8_MSG_DISPLAY_SET_POWER_SAVE:
       // arg_int == 0: wakeup, normal mode
