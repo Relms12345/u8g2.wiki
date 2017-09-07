@@ -59,6 +59,19 @@ tools/inoupdate$ make ino
 ```
 This will the constructor list for the examples.
 
+# LCD and e-paper
+
+## Powersave Mode
+
+LCD: Powersave mode will make the content of the display invisible.
+
+e-paper: Powersave mode will try to lower the power consumption, however the display content will not be affected.
+
+
+
+## Refresh
+
+
 # New Displays
 
 ## Display Procedure
