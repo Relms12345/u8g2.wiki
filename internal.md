@@ -62,7 +62,7 @@ tools/inoupdate$ make ino
 ```
 This will the constructor list for the examples.
 
-# LCD and e-paper
+# LCD and ePaper
 
 ## Powersave Mode
 
