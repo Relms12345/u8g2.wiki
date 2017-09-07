@@ -555,6 +555,12 @@
 | u8x8_Setup(u8x8_d_il3820_296x128, u8x8_cad_011, u8x8_byte_4wire_sw_spi, uC specific) |
 | u8x8_Setup(u8x8_d_il3820_296x128, u8x8_cad_011, u8x8_byte_3wire_sw_spi, uC specific) |
 
+## IL3820 V2_296X128
+| Controller "il3820", Display "v2_296x128" |
+|---|
+| u8x8_Setup(u8x8_d_il3820_v2_296x128, u8x8_cad_011, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_il3820_v2_296x128, u8x8_cad_011, u8x8_byte_3wire_sw_spi, uC specific) |
+
 # Links
  * [U8g2 C Setup](u8g2setupc)
  * [U8g2 C++ Setup](u8g2setupcpp)

@@ -715,6 +715,14 @@ The following communication protocols are supported:
 | U8X8_IL3820_296X128_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_IL3820_296X128_3W_SW_SPI(clock, data, cs [, reset]) |
 
+## IL3820 V2_296X128
+| Controller "il3820", Display "v2_296x128" |
+|---|
+| U8X8_IL3820_V2_296X128_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_IL3820_V2_296X128_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_IL3820_V2_296X128_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_IL3820_V2_296X128_3W_SW_SPI(clock, data, cs [, reset]) |
+
 # Links 
  * [U8g2 C Setup](u8g2setupc)
  * [U8g2 C++ Setup](u8g2setupcpp)

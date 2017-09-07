@@ -1172,6 +1172,16 @@ The last argument is discussed here: [Porting-to-new-MCU-platform](Porting-to-ne
 | u8g2_Setup_il3820_296x128_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 592 bytes |
 | u8g2_Setup_il3820_296x128_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 4736 bytes |
 
+## IL3820 V2_296X128
+| Controller "il3820", Display "v2_296x128" | Descirption |
+|---|---|
+| u8g2_Setup_il3820_v2_296x128_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 296 bytes |
+| u8g2_Setup_il3820_v2_296x128_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 592 bytes |
+| u8g2_Setup_il3820_v2_296x128_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 4736 bytes |
+| u8g2_Setup_il3820_v2_296x128_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 296 bytes |
+| u8g2_Setup_il3820_v2_296x128_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 592 bytes |
+| u8g2_Setup_il3820_v2_296x128_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 4736 bytes |
+
 ## SED1330 240X128
 | Controller "sed1330", Display "240x128" | Descirption |
 |---|---|

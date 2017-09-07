@@ -1507,6 +1507,22 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_IL3820_296X128_2_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 592 bytes |
 | U8G2_IL3820_296X128_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) | full framebuffer, size = 4736 bytes |
 
+## IL3820 V2_296X128
+| Controller "il3820", Display "v2_296x128" | Descirption |
+|---|---|
+| U8G2_IL3820_V2_296X128_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 296 bytes |
+| U8G2_IL3820_V2_296X128_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 592 bytes |
+| U8G2_IL3820_V2_296X128_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | full framebuffer, size = 4736 bytes |
+| U8G2_IL3820_V2_296X128_1_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 296 bytes |
+| U8G2_IL3820_V2_296X128_2_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 592 bytes |
+| U8G2_IL3820_V2_296X128_F_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 4736 bytes |
+| U8G2_IL3820_V2_296X128_1_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 296 bytes |
+| U8G2_IL3820_V2_296X128_2_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 592 bytes |
+| U8G2_IL3820_V2_296X128_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 4736 bytes |
+| U8G2_IL3820_V2_296X128_1_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 296 bytes |
+| U8G2_IL3820_V2_296X128_2_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 592 bytes |
+| U8G2_IL3820_V2_296X128_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) | full framebuffer, size = 4736 bytes |
+
 ## SED1330 240X128
 | Controller "sed1330", Display "240x128" | Descirption |
 |---|---|
