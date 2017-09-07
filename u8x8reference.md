@@ -17,6 +17,7 @@
     * [home](#home)
     * [initDisplay](#initdisplay)
     * [print](#print)
+    * [refreshDisplay](#refreshdisplay)
     * [setContrast](#setcontrast)
     * [setCursor](#setcursor)
     * [setFlipMode](#setflipmode)

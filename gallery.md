@@ -1,7 +1,7 @@
 
 [tocstart]: # (toc start)
 
-  * [27 Aug 2017: IL3820 WaveShare 296x128 e-Ink](#27-aug-2017-il3820-waveshare-296x128-e-ink)
+  * [27 Aug 2017: IL3820 WaveShare 296x128 e Ink](#27-aug-2017-il3820-waveshare-296x128-e-ink)
   * [11 Aug 2017: SED1520 122x32 LCD](#11-aug-2017-sed1520-122x32-lcd)
   * [28 May 2017: MAX7219 32x8 LED Matrix](#28-may-2017-max7219-32x8-led-matrix)
   * [01 Apr 2017: SSD1306 & LPC824](#01-apr-2017-ssd1306--lpc824)

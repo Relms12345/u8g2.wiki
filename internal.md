@@ -2,6 +2,9 @@
 [tocstart]: # (toc start)
 
   * [Rebuild Fonts](#rebuild-fonts)
+  * [LCD and e-paper](#lcd-and-epaper)
+    * [Powersave Mode](#powersave-mode)
+    * [Refresh](#refresh)
   * [New Displays](#new-displays)
     * [Display Procedure](#display-procedure)
     * [Update u8x8.h](#update-u8x8h)
