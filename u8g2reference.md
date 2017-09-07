@@ -183,13 +183,6 @@ to an e-Paper/e-Ink device.
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
   * **Returns:** -
-  * **Note:** This procedure will write the content of the buffer at the [current page position](u8g2reference#getpagecurrtilerow) of the display.
-This means, that this procedure could be used for partial
-updates on paged devices (constructor with buffer option "1" or "2").
-However, this will only work for LCDs. It 
-will **not** work with most e-Paper/e-Ink devices because of the buffer switch 
-in the display controller. Conclusion: Use this command only together with full
-buffer constructors. It will then work with all LCDs and e-Paper/e-Ink devices.
   * **See also:** [sendBuffer](u8g2reference#sendbuffer)
   * **Example:**
 ```
@@ -991,13 +984,21 @@ void u8g2_SendBuffer(u8g2_t *u8g2);
 Use  [clearBuffer](u8g2reference#clearbuffer) to clear the buffer and the
 draw functions to draw something into the frame buffer.
 This procedure is useful only with a full frame buffer in the RAM of the 
-microcontroller (Constructor with buffer option "f", see [here](u8g2setupcpp#buffer-size))
+microcontroller (Constructor with buffer option "f", see [here](u8g2setupcpp#buffer-size)).
+This procedure will also send a refresh message ([refreshDisplay](u8x8reference#refreshdisplay))
+to an e-Paper/e-Ink device.
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
   * **Returns:** -
   * **Note:** Actually this procedure will sent the current page to the display. 
 This means, the content of the [internal pixel buffer](u8g2reference#getbufferptr)
 will be placed in the tile row given by the [current page position](u8g2reference#getpagecurrtilerow).
+This means, that this procedure could be used for partial
+updates on paged devices (constructor with buffer option "1" or "2").
+However, this will only work for LCDs. It 
+will **not** work with most e-Paper/e-Ink devices because of the buffer switch 
+in the display controller. Conclusion: Use this command only together with full
+buffer constructors. It will then work with all LCDs and e-Paper/e-Ink devices.
   * **See also:** [clearBuffer](u8g2reference#clearbuffer)
   * **Example:**
 ```
