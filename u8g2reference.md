@@ -934,6 +934,8 @@ There are some restrictions: Do not change the content when executing this loop.
 Always redraw everything. It is not possible to redraw only parts oft the content.
 The advantage is lesser RAM consumption compared to a full frame buffer in RAM, see 
 [sendBuffer](u8g2reference#sendbuffer).
+This procedure will send a refresh message ([refreshDisplay](u8x8reference#refreshdisplay))
+to an e-Paper/e-Ink device after completion of the loop (just before returning 0).
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
   * **Returns:** 0, once the loop is completed (all data transfered to the display).

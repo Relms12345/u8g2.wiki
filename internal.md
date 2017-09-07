@@ -80,7 +80,21 @@ For the u8x8-API this call must be done by the user. For the u8g2-API this call
 is automatically performed by the [sendBuffer](u8g2reference#sendbuffer)
 and [nextPage](u8g2reference#nextPage) calls.
 
-The refresh message **must** be sent only during power up mode.
+The refresh message **must** be sent only during power up mode of the e-Paper/e-Ink
+device. This leads to the following problem: The C++ begin() sequence looks like this:
+1. [initDisplay](u8g2reference#initdisplay)
+2. [clearDisplay](u8g2reference#cleardisplay)
+3. [setPowerSave(0)](u8g2reference#setpowersave)
+
+While this is fine for LCDs, the problem for e-Paper/e-Ink is, that a refresh message
+is sent during step 2, but the power save might still be enabled. To solve this,
+the procedures above behave differently for LCDs and e-Paper/e-Ink devices:
+
+| Procedure | Result for LCD | Result for e-Paper/e-Ink |
+|----------|-------|------------|
+| initDisplay | Power Save enabled, display RAM undefined, empty display screen | Power Save disabled, display RAM cleared, empty display screen |
+| clearDisplay | Display RAM cleared | Display RAM cleared (redundant, because it is already empty) |
+| setPowerSave(0) | Display RAM is visible on the screen |  Disable Power Save (redundant, because it is already disabled) |
 
 # New Displays
 
