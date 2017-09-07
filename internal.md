@@ -65,12 +65,17 @@ This will the constructor list for the examples.
 
 LCD: Powersave mode will make the content of the display invisible.
 
-e-paper: Powersave mode will try to lower the power consumption, however the display content will not be affected.
+e-Paper: Powersave mode will try to lower the power consumption, however the display content will not be affected.
 
-
+In both cases the RAM content is not affected and can still be written. This means, that the RAM can be written during 
+power down mode. After enabling power up, the new display content will be visible (for e-Paper devices an additional
+refresh is required).
 
 ## Refresh
 
+E-Paper devices have to handle the `U8X8_MSG_DISPLAY_REFRESH` message. LCDs must ignore this message.
+
+The refresh message **must** be sent only during power up mode.
 
 # New Displays
 
