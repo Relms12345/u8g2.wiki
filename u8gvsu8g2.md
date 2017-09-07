@@ -39,7 +39,7 @@ This includes drawStrP(), getStrWidthP(), etc
 Use the print function with the F() macro instead.
  * In U8glib font transparency was defined in the `begin()` statement. This is now
 handled by `setFontMode()`. 
- * `U8G_PROGMEM` is new called `U8X8_PROGMEM`
+ * `U8G_PROGMEM` is new called `U8X8_PROGMEM`.
  * Screen rotation is handled by the constructor in U8g2.
 The functions undoRotation, setRot90, setRot180 and setRot270 are
 replaced by the first argument of the U8g2 constructor.
