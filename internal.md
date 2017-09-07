@@ -120,12 +120,19 @@ uint8_t u8x8_d_<controller>_<display>(u8x8_t *u8x8, uint8_t msg, uint8_t arg_int
       // init the display by sending an init sequence
       u8x8_d_helper_display_init(u8x8);  
       u8x8_cad_SendSequence(u8x8, <adr of the init sequence>);
-      // LCD: power safe mode, RAM not cleared (will be done later)
-      // e-paper: normal mode, RAM and display should be cleared at this point
+      // LCD: Put controller in power safe mode and do not clear  
+      //     the controller RAM (will be done later)
+      // e-paper/e-Ink: Leave the controller in normal mode (activated charge pump, etc)
+      //     ensure, that the controller RAM and the display content are cleared
       break;
     case U8X8_MSG_DISPLAY_SET_POWER_SAVE:
       // arg_int == 0: wakeup, normal mode
       // arg_int == 1: power safe 
+      // Power save mode means, that power is reduced, but still the controller RAM
+      // is valid. Sometimes a controller might have several power modes (normal,
+      // sleep, deep sleep, etc). As long as the RAM can be written, any power down 
+      // mode is fine. Do not switch to a power down mode, where the controller RAM
+      // gets invalid.
       ...
       break;
 #ifdef U8X8_WITH_SET_FLIP_MODE
@@ -147,6 +154,11 @@ uint8_t u8x8_d_<controller>_<display>(u8x8_t *u8x8, uint8_t msg, uint8_t arg_int
       /* arg_ptr: (u8x8_tile_t *) */
       /* arg_int: How often u8x8_tile_t should be repeated */
       ...
+      break;
+    case U8X8_MSG_DISPLAY_REFRESH:
+      // LCD: Do nothing
+      // e-Paper/e-Ink: Make controller RAM visible on the display.
+      //    It can be assumed, that the controler is NOT in power save mode.
       break;
     default:
       return 0;
