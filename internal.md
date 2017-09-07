@@ -73,7 +73,12 @@ refresh is required).
 
 ## Refresh
 
-E-Paper devices have to handle the `U8X8_MSG_DISPLAY_REFRESH` message. LCDs must ignore this message.
+E-Paper devices have to handle the `U8X8_MSG_DISPLAY_REFRESH` message. 
+LCDs must ignore this message.
+`U8X8_MSG_DISPLAY_REFRESH` is sent to the device via call to [refreshDisplay](u8x8reference#refreshdisplay).
+For the u8x8-API this call must be done by the user. For the u8g2-API this call
+is automatically performed by the [sendBuffer](u8g2reference#sendbuffer)
+and [nextPage](u8g2reference#nextPage) calls.
 
 The refresh message **must** be sent only during power up mode.
 

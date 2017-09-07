@@ -386,6 +386,23 @@ u8x8.print("Hello World");
 ```
 ![ref/u8x8_hello_world.png](ref/u8x8_hello_world.png)
 
+
+## refreshDisplay
+  * **C++ Prototype:**
+```
+void U8X8::refreshDisplay(uint8_t value)
+```
+  * **C Prototype:**
+```
+void u8x8_RefreshDisplay(u8x8_t *u8x8);
+```
+  * **Description:** Transfer the content of the display RAM to the display itself.
+This is only required for e-Paper/e-Ink devices.
+  * **Arguments:**
+    * `u8x8`: A pointer to the u8x8 structure.
+  * **Returns:** -
+  * **See also:** -
+
 ## setContrast
   * **C++ Prototype:**
 ```
