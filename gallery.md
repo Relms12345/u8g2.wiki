@@ -60,14 +60,13 @@ Disable power save mode only for screen updates:
 ```
 void setup(void) {
   u8g2.begin();			// e-paper is cleared, charge pump is active
-					// charge pump still active after .begin()
+    // charge pump still active after .begin()
   u8g2.setPowerSave(1);	// set power save mode: disable charge pump
 }
 
 ...
 
-  u8g2.setPowerSave(0);	// before updating the e-paper, enable charge pump
-					// this will require about 300ms
+  u8g2.setPowerSave(0);	// before drawing, enable charge pump (req. 300ms)
   u8g2.firstPage();
   do {
     draw();
