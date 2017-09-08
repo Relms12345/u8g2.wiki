@@ -52,6 +52,30 @@ There are two constructors:
  * `U8G2_IL3820_296X128...`: Slow, lot of screen flicker, init code from vendor
  * `U8G2_IL3820_V2_296X128...`: Faster, lesser screen flicker, maybe little bit lesser display quality
 
+For both devices, the power save command controlls the charge pump of the
+e-paper controller. For minimal power consumption, enable power save mode.
+Disable power save mode only for screen updates:
+
+
+```
+void setup(void) {
+  u8g2.begin();			// e-paper is cleared, charge pump is active
+					// charge pump still active after .begin()
+  u8g2.setPowerSave(1);	// set power save mode: disable charge pump
+}
+
+...
+
+  u8g2.setPowerSave(0);	// before updating the e-paper, enable charge pump
+					// this will require about 300ms
+  u8g2.firstPage();
+  do {
+    draw();
+  } while ( u8g2.nextPage() );
+  u8g2.setPowerSave(1);	// disable charge pump
+```
+
+
 The above picture was generated with this constructor:
 ```
 U8G2_IL3820_296X128_1_4W_SW_SPI u8g2(U8G2_R0, /* clock=*/ 13, /* data=*/ 11, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);	// WaveShare 2.9 inch eInk/ePaper Display, enable 16 bit mode for this display!
