@@ -46,8 +46,13 @@
 
 Version 2.7 will include support for the WaveShare 2.9" 296x128 e-Ink display. For U8g2 
 the same restrictions apply as described below. On the picture above, the display
-is driven by an Arduino Uno (The Protoboard includes the required level converter)
+is driven by an Arduino Uno (The Protoboard includes the required level converter).
 
+There are two constructors:
+ * `U8G2_IL3820_296X128...`: Slow, lot of screen flicker, init code from vendor
+ * `U8G2_IL3820_V2_296X128...`: Faster, lesser screen flicker, maybe little bit lesser display quality
+
+The above picture was generated with this constructor:
 ```
 U8G2_IL3820_296X128_1_4W_SW_SPI u8g2(U8G2_R0, /* clock=*/ 13, /* data=*/ 11, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);	// WaveShare 2.9 inch eInk/ePaper Display, enable 16 bit mode for this display!
 ```
