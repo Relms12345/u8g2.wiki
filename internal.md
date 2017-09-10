@@ -2,7 +2,7 @@
 [tocstart]: # (toc start)
 
   * [Rebuild Fonts](#rebuild-fonts)
-  * [LCD and e-paper](#lcd-and-epaper)
+  * [LCD and ePaper](#lcd-and-epaper)
     * [Powersave Mode](#powersave-mode)
     * [Refresh](#refresh)
   * [New Displays](#new-displays)
