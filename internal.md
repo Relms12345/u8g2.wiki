@@ -261,6 +261,20 @@ Often the following code seems to be required (enter on terminal):
 stty -F /dev/ttyACM0 speed 1200 cs8 -cstopb -parenb
 ```
 
+The following code will reset and wait for the board:
+```
+# reset arduino board
+stty -F /dev/ttyACM0 speed 1200 cs8 
+
+# wait for it...
+# https://stackoverflow.com/questions/43016993/how-can-i-force-a-leonardo-to-reset-with-avrdude
+while :; do
+  sleep 0.5
+  [ -c /dev/ttyACM0 ] && break
+done
+```
+
+
 # TTF to BDF
 Usually, the following options should be used
 
