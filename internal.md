@@ -241,7 +241,7 @@ A library, which has been installed via local zip file, is located in the
   * `__XTENSA__`, `__xtensa__`: gcc predefined for xtensa architecture (ESP8266)
   * `XTENSA_EL`, `XTENSA`, `xtensa`: gcc predefined for ESP32
   * `ARDUINO_ARCH_ESP8266`, `ESP8266`: Defined by the esp8266 Arduino board file
-  * `ESP_PLATFORM`: Define by Arduino IDE for ESP32 boards
+  * `ARDUINO_ARCH_ESP32`, `ESP_PLATFORM`: Defined by Arduino IDE for ESP32 boards
   * `__AVR_ARCH__`: Build-in macro that resolves to a decimal number that identifies the architecture. Possible values are:
     * 2: avr2, ATTiny
     * 25: avr25, ATTiny with MOVW instruction
