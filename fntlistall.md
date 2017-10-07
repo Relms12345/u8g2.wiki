@@ -344,6 +344,56 @@
 
 ![fntpic/u8g2_font_6x10_mn_short.png](fntpic/u8g2_font_6x10_mn_short.png) u8g2_font_6x10_mn  [X11](fntgrpx11)
 
+![fntpic/u8g2_font_t0_11_tf_short.png](fntpic/u8g2_font_t0_11_tf_short.png) u8g2_font_t0_11_tf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_11_tr_short.png](fntpic/u8g2_font_t0_11_tr_short.png) u8g2_font_t0_11_tr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_11_te_short.png](fntpic/u8g2_font_t0_11_te_short.png) u8g2_font_t0_11_te  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_11_mf_short.png](fntpic/u8g2_font_t0_11_mf_short.png) u8g2_font_t0_11_mf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_11_mr_short.png](fntpic/u8g2_font_t0_11_mr_short.png) u8g2_font_t0_11_mr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_11_me_short.png](fntpic/u8g2_font_t0_11_me_short.png) u8g2_font_t0_11_me  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_11_t_all_short.png](fntpic/u8g2_font_t0_11_t_all_short.png) u8g2_font_t0_11_t_all  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_11b_tf_short.png](fntpic/u8g2_font_t0_11b_tf_short.png) u8g2_font_t0_11b_tf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_11b_tr_short.png](fntpic/u8g2_font_t0_11b_tr_short.png) u8g2_font_t0_11b_tr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_11b_te_short.png](fntpic/u8g2_font_t0_11b_te_short.png) u8g2_font_t0_11b_te  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_11b_mf_short.png](fntpic/u8g2_font_t0_11b_mf_short.png) u8g2_font_t0_11b_mf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_11b_mr_short.png](fntpic/u8g2_font_t0_11b_mr_short.png) u8g2_font_t0_11b_mr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_11b_me_short.png](fntpic/u8g2_font_t0_11b_me_short.png) u8g2_font_t0_11b_me  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_12_tf_short.png](fntpic/u8g2_font_t0_12_tf_short.png) u8g2_font_t0_12_tf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_12_tr_short.png](fntpic/u8g2_font_t0_12_tr_short.png) u8g2_font_t0_12_tr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_12_te_short.png](fntpic/u8g2_font_t0_12_te_short.png) u8g2_font_t0_12_te  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_12_mf_short.png](fntpic/u8g2_font_t0_12_mf_short.png) u8g2_font_t0_12_mf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_12_mr_short.png](fntpic/u8g2_font_t0_12_mr_short.png) u8g2_font_t0_12_mr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_12_me_short.png](fntpic/u8g2_font_t0_12_me_short.png) u8g2_font_t0_12_me  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_12b_tf_short.png](fntpic/u8g2_font_t0_12b_tf_short.png) u8g2_font_t0_12b_tf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_12b_tr_short.png](fntpic/u8g2_font_t0_12b_tr_short.png) u8g2_font_t0_12b_tr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_12b_te_short.png](fntpic/u8g2_font_t0_12b_te_short.png) u8g2_font_t0_12b_te  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_12b_mf_short.png](fntpic/u8g2_font_t0_12b_mf_short.png) u8g2_font_t0_12b_mf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_12b_mr_short.png](fntpic/u8g2_font_t0_12b_mr_short.png) u8g2_font_t0_12b_mr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_12b_me_short.png](fntpic/u8g2_font_t0_12b_me_short.png) u8g2_font_t0_12b_me  [UW ttyp0](fntgrpttyp0)
+
 ![fntpic/u8g2_font_profont12_tf_short.png](fntpic/u8g2_font_profont12_tf_short.png) u8g2_font_profont12_tf  [Profont](fntgrpprofont)
 
 ![fntpic/u8g2_font_profont12_tr_short.png](fntpic/u8g2_font_profont12_tr_short.png) u8g2_font_profont12_tr  [Profont](fntgrpprofont)
@@ -492,6 +542,70 @@
 ![fntpic/u8g2_font_8x13O_mf_short.png](fntpic/u8g2_font_8x13O_mf_short.png) u8g2_font_8x13O_mf  [X11](fntgrpx11)
 
 ![fntpic/u8g2_font_8x13O_mr_short.png](fntpic/u8g2_font_8x13O_mr_short.png) u8g2_font_8x13O_mr  [X11](fntgrpx11)
+
+![fntpic/u8g2_font_t0_11_tn_short.png](fntpic/u8g2_font_t0_11_tn_short.png) u8g2_font_t0_11_tn  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_11_mn_short.png](fntpic/u8g2_font_t0_11_mn_short.png) u8g2_font_t0_11_mn  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_11b_tn_short.png](fntpic/u8g2_font_t0_11b_tn_short.png) u8g2_font_t0_11b_tn  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_11b_mn_short.png](fntpic/u8g2_font_t0_11b_mn_short.png) u8g2_font_t0_11b_mn  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_12_tn_short.png](fntpic/u8g2_font_t0_12_tn_short.png) u8g2_font_t0_12_tn  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_12_mn_short.png](fntpic/u8g2_font_t0_12_mn_short.png) u8g2_font_t0_12_mn  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_12b_tn_short.png](fntpic/u8g2_font_t0_12b_tn_short.png) u8g2_font_t0_12b_tn  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_12b_mn_short.png](fntpic/u8g2_font_t0_12b_mn_short.png) u8g2_font_t0_12b_mn  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_13_tf_short.png](fntpic/u8g2_font_t0_13_tf_short.png) u8g2_font_t0_13_tf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_13_tr_short.png](fntpic/u8g2_font_t0_13_tr_short.png) u8g2_font_t0_13_tr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_13_te_short.png](fntpic/u8g2_font_t0_13_te_short.png) u8g2_font_t0_13_te  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_13_mf_short.png](fntpic/u8g2_font_t0_13_mf_short.png) u8g2_font_t0_13_mf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_13_mr_short.png](fntpic/u8g2_font_t0_13_mr_short.png) u8g2_font_t0_13_mr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_13_me_short.png](fntpic/u8g2_font_t0_13_me_short.png) u8g2_font_t0_13_me  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_13b_tf_short.png](fntpic/u8g2_font_t0_13b_tf_short.png) u8g2_font_t0_13b_tf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_13b_tr_short.png](fntpic/u8g2_font_t0_13b_tr_short.png) u8g2_font_t0_13b_tr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_13b_te_short.png](fntpic/u8g2_font_t0_13b_te_short.png) u8g2_font_t0_13b_te  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_13b_mf_short.png](fntpic/u8g2_font_t0_13b_mf_short.png) u8g2_font_t0_13b_mf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_13b_mr_short.png](fntpic/u8g2_font_t0_13b_mr_short.png) u8g2_font_t0_13b_mr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_13b_me_short.png](fntpic/u8g2_font_t0_13b_me_short.png) u8g2_font_t0_13b_me  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_14_tf_short.png](fntpic/u8g2_font_t0_14_tf_short.png) u8g2_font_t0_14_tf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_14_tr_short.png](fntpic/u8g2_font_t0_14_tr_short.png) u8g2_font_t0_14_tr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_14_te_short.png](fntpic/u8g2_font_t0_14_te_short.png) u8g2_font_t0_14_te  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_14_mf_short.png](fntpic/u8g2_font_t0_14_mf_short.png) u8g2_font_t0_14_mf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_14_mr_short.png](fntpic/u8g2_font_t0_14_mr_short.png) u8g2_font_t0_14_mr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_14_me_short.png](fntpic/u8g2_font_t0_14_me_short.png) u8g2_font_t0_14_me  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_14b_tf_short.png](fntpic/u8g2_font_t0_14b_tf_short.png) u8g2_font_t0_14b_tf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_14b_tr_short.png](fntpic/u8g2_font_t0_14b_tr_short.png) u8g2_font_t0_14b_tr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_14b_te_short.png](fntpic/u8g2_font_t0_14b_te_short.png) u8g2_font_t0_14b_te  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_14b_mf_short.png](fntpic/u8g2_font_t0_14b_mf_short.png) u8g2_font_t0_14b_mf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_14b_mr_short.png](fntpic/u8g2_font_t0_14b_mr_short.png) u8g2_font_t0_14b_mr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_14b_me_short.png](fntpic/u8g2_font_t0_14b_me_short.png) u8g2_font_t0_14b_me  [UW ttyp0](fntgrpttyp0)
 
 ![fntpic/u8g2_font_profont15_tf_short.png](fntpic/u8g2_font_profont15_tf_short.png) u8g2_font_profont15_tf  [Profont](fntgrpprofont)
 
@@ -667,6 +781,54 @@
 ![fntpic/u8g2_font_9x18B_mf_short.png](fntpic/u8g2_font_9x18B_mf_short.png) u8g2_font_9x18B_mf  [X11](fntgrpx11)
 
 ![fntpic/u8g2_font_9x18B_mr_short.png](fntpic/u8g2_font_9x18B_mr_short.png) u8g2_font_9x18B_mr  [X11](fntgrpx11)
+
+![fntpic/u8g2_font_t0_15_tf_short.png](fntpic/u8g2_font_t0_15_tf_short.png) u8g2_font_t0_15_tf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_15_tr_short.png](fntpic/u8g2_font_t0_15_tr_short.png) u8g2_font_t0_15_tr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_15_te_short.png](fntpic/u8g2_font_t0_15_te_short.png) u8g2_font_t0_15_te  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_15_mf_short.png](fntpic/u8g2_font_t0_15_mf_short.png) u8g2_font_t0_15_mf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_15_mr_short.png](fntpic/u8g2_font_t0_15_mr_short.png) u8g2_font_t0_15_mr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_15_me_short.png](fntpic/u8g2_font_t0_15_me_short.png) u8g2_font_t0_15_me  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_15b_tf_short.png](fntpic/u8g2_font_t0_15b_tf_short.png) u8g2_font_t0_15b_tf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_15b_tr_short.png](fntpic/u8g2_font_t0_15b_tr_short.png) u8g2_font_t0_15b_tr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_15b_te_short.png](fntpic/u8g2_font_t0_15b_te_short.png) u8g2_font_t0_15b_te  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_15b_mf_short.png](fntpic/u8g2_font_t0_15b_mf_short.png) u8g2_font_t0_15b_mf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_15b_mr_short.png](fntpic/u8g2_font_t0_15b_mr_short.png) u8g2_font_t0_15b_mr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_15b_me_short.png](fntpic/u8g2_font_t0_15b_me_short.png) u8g2_font_t0_15b_me  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_16_tf_short.png](fntpic/u8g2_font_t0_16_tf_short.png) u8g2_font_t0_16_tf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_16_tr_short.png](fntpic/u8g2_font_t0_16_tr_short.png) u8g2_font_t0_16_tr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_16_te_short.png](fntpic/u8g2_font_t0_16_te_short.png) u8g2_font_t0_16_te  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_16_mf_short.png](fntpic/u8g2_font_t0_16_mf_short.png) u8g2_font_t0_16_mf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_16_mr_short.png](fntpic/u8g2_font_t0_16_mr_short.png) u8g2_font_t0_16_mr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_16_me_short.png](fntpic/u8g2_font_t0_16_me_short.png) u8g2_font_t0_16_me  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_16b_tf_short.png](fntpic/u8g2_font_t0_16b_tf_short.png) u8g2_font_t0_16b_tf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_16b_tr_short.png](fntpic/u8g2_font_t0_16b_tr_short.png) u8g2_font_t0_16b_tr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_16b_te_short.png](fntpic/u8g2_font_t0_16b_te_short.png) u8g2_font_t0_16b_te  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_16b_mf_short.png](fntpic/u8g2_font_t0_16b_mf_short.png) u8g2_font_t0_16b_mf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_16b_mr_short.png](fntpic/u8g2_font_t0_16b_mr_short.png) u8g2_font_t0_16b_mr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_16b_me_short.png](fntpic/u8g2_font_t0_16b_me_short.png) u8g2_font_t0_16b_me  [UW ttyp0](fntgrpttyp0)
 
 ![fntpic/u8g2_font_mercutio_basic_nbp_tf_short.png](fntpic/u8g2_font_mercutio_basic_nbp_tf_short.png) u8g2_font_mercutio_basic_nbp_tf  [NBP](fntgrpnbp)
 
@@ -885,6 +1047,70 @@
 
 ![fntpic/u8g2_font_8x13O_mn_short.png](fntpic/u8g2_font_8x13O_mn_short.png) u8g2_font_8x13O_mn  [X11](fntgrpx11)
 
+![fntpic/u8g2_font_t0_13_tn_short.png](fntpic/u8g2_font_t0_13_tn_short.png) u8g2_font_t0_13_tn  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_13_mn_short.png](fntpic/u8g2_font_t0_13_mn_short.png) u8g2_font_t0_13_mn  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_13b_tn_short.png](fntpic/u8g2_font_t0_13b_tn_short.png) u8g2_font_t0_13b_tn  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_13b_mn_short.png](fntpic/u8g2_font_t0_13b_mn_short.png) u8g2_font_t0_13b_mn  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_14_tn_short.png](fntpic/u8g2_font_t0_14_tn_short.png) u8g2_font_t0_14_tn  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_14_mn_short.png](fntpic/u8g2_font_t0_14_mn_short.png) u8g2_font_t0_14_mn  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_14b_tn_short.png](fntpic/u8g2_font_t0_14b_tn_short.png) u8g2_font_t0_14b_tn  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_14b_mn_short.png](fntpic/u8g2_font_t0_14b_mn_short.png) u8g2_font_t0_14b_mn  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_17_tf_short.png](fntpic/u8g2_font_t0_17_tf_short.png) u8g2_font_t0_17_tf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_17_tr_short.png](fntpic/u8g2_font_t0_17_tr_short.png) u8g2_font_t0_17_tr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_17_te_short.png](fntpic/u8g2_font_t0_17_te_short.png) u8g2_font_t0_17_te  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_17_mf_short.png](fntpic/u8g2_font_t0_17_mf_short.png) u8g2_font_t0_17_mf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_17_mr_short.png](fntpic/u8g2_font_t0_17_mr_short.png) u8g2_font_t0_17_mr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_17_me_short.png](fntpic/u8g2_font_t0_17_me_short.png) u8g2_font_t0_17_me  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_17b_tf_short.png](fntpic/u8g2_font_t0_17b_tf_short.png) u8g2_font_t0_17b_tf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_17b_tr_short.png](fntpic/u8g2_font_t0_17b_tr_short.png) u8g2_font_t0_17b_tr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_17b_te_short.png](fntpic/u8g2_font_t0_17b_te_short.png) u8g2_font_t0_17b_te  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_17b_mf_short.png](fntpic/u8g2_font_t0_17b_mf_short.png) u8g2_font_t0_17b_mf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_17b_mr_short.png](fntpic/u8g2_font_t0_17b_mr_short.png) u8g2_font_t0_17b_mr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_17b_me_short.png](fntpic/u8g2_font_t0_17b_me_short.png) u8g2_font_t0_17b_me  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_18_tf_short.png](fntpic/u8g2_font_t0_18_tf_short.png) u8g2_font_t0_18_tf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_18_tr_short.png](fntpic/u8g2_font_t0_18_tr_short.png) u8g2_font_t0_18_tr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_18_te_short.png](fntpic/u8g2_font_t0_18_te_short.png) u8g2_font_t0_18_te  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_18_mf_short.png](fntpic/u8g2_font_t0_18_mf_short.png) u8g2_font_t0_18_mf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_18_mr_short.png](fntpic/u8g2_font_t0_18_mr_short.png) u8g2_font_t0_18_mr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_18_me_short.png](fntpic/u8g2_font_t0_18_me_short.png) u8g2_font_t0_18_me  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_18b_tf_short.png](fntpic/u8g2_font_t0_18b_tf_short.png) u8g2_font_t0_18b_tf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_18b_tr_short.png](fntpic/u8g2_font_t0_18b_tr_short.png) u8g2_font_t0_18b_tr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_18b_te_short.png](fntpic/u8g2_font_t0_18b_te_short.png) u8g2_font_t0_18b_te  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_18b_mf_short.png](fntpic/u8g2_font_t0_18b_mf_short.png) u8g2_font_t0_18b_mf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_18b_mr_short.png](fntpic/u8g2_font_t0_18b_mr_short.png) u8g2_font_t0_18b_mr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_18b_me_short.png](fntpic/u8g2_font_t0_18b_me_short.png) u8g2_font_t0_18b_me  [UW ttyp0](fntgrpttyp0)
+
 ![fntpic/u8g2_font_profont17_tf_short.png](fntpic/u8g2_font_profont17_tf_short.png) u8g2_font_profont17_tf  [Profont](fntgrpprofont)
 
 ![fntpic/u8g2_font_profont17_tr_short.png](fntpic/u8g2_font_profont17_tr_short.png) u8g2_font_profont17_tr  [Profont](fntgrpprofont)
@@ -1080,6 +1306,22 @@
 
 ![fntpic/u8g2_font_9x15B_mn_short.png](fntpic/u8g2_font_9x15B_mn_short.png) u8g2_font_9x15B_mn  [X11](fntgrpx11)
 
+![fntpic/u8g2_font_t0_15_tn_short.png](fntpic/u8g2_font_t0_15_tn_short.png) u8g2_font_t0_15_tn  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_15_mn_short.png](fntpic/u8g2_font_t0_15_mn_short.png) u8g2_font_t0_15_mn  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_15b_tn_short.png](fntpic/u8g2_font_t0_15b_tn_short.png) u8g2_font_t0_15b_tn  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_15b_mn_short.png](fntpic/u8g2_font_t0_15b_mn_short.png) u8g2_font_t0_15b_mn  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_16_tn_short.png](fntpic/u8g2_font_t0_16_tn_short.png) u8g2_font_t0_16_tn  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_16_mn_short.png](fntpic/u8g2_font_t0_16_mn_short.png) u8g2_font_t0_16_mn  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_16b_tn_short.png](fntpic/u8g2_font_t0_16b_tn_short.png) u8g2_font_t0_16b_tn  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_16b_mn_short.png](fntpic/u8g2_font_t0_16b_mn_short.png) u8g2_font_t0_16b_mn  [UW ttyp0](fntgrpttyp0)
+
 ![fntpic/u8g2_font_crox3cb_tf_short.png](fntpic/u8g2_font_crox3cb_tf_short.png) u8g2_font_crox3cb_tf  [crox](fntgrpcrox)
 
 ![fntpic/u8g2_font_crox3cb_tr_short.png](fntpic/u8g2_font_crox3cb_tr_short.png) u8g2_font_crox3cb_tr  [crox](fntgrpcrox)
@@ -1157,6 +1399,30 @@
 
 ![fntpic/u8g2_font_10x20_t_arabic_short.png](fntpic/u8g2_font_10x20_t_arabic_short.png) u8g2_font_10x20_t_arabic  [X11](fntgrpx11)
 
+![fntpic/u8g2_font_t0_22_tf_short.png](fntpic/u8g2_font_t0_22_tf_short.png) u8g2_font_t0_22_tf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_22_tr_short.png](fntpic/u8g2_font_t0_22_tr_short.png) u8g2_font_t0_22_tr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_22_te_short.png](fntpic/u8g2_font_t0_22_te_short.png) u8g2_font_t0_22_te  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_22_mf_short.png](fntpic/u8g2_font_t0_22_mf_short.png) u8g2_font_t0_22_mf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_22_mr_short.png](fntpic/u8g2_font_t0_22_mr_short.png) u8g2_font_t0_22_mr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_22_me_short.png](fntpic/u8g2_font_t0_22_me_short.png) u8g2_font_t0_22_me  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_22b_tf_short.png](fntpic/u8g2_font_t0_22b_tf_short.png) u8g2_font_t0_22b_tf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_22b_tr_short.png](fntpic/u8g2_font_t0_22b_tr_short.png) u8g2_font_t0_22b_tr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_22b_te_short.png](fntpic/u8g2_font_t0_22b_te_short.png) u8g2_font_t0_22b_te  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_22b_mf_short.png](fntpic/u8g2_font_t0_22b_mf_short.png) u8g2_font_t0_22b_mf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_22b_mr_short.png](fntpic/u8g2_font_t0_22b_mr_short.png) u8g2_font_t0_22b_mr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_22b_me_short.png](fntpic/u8g2_font_t0_22b_me_short.png) u8g2_font_t0_22b_me  [UW ttyp0](fntgrpttyp0)
+
 ![fntpic/u8g2_font_crox2cb_tn_short.png](fntpic/u8g2_font_crox2cb_tn_short.png) u8g2_font_crox2cb_tn  [crox](fntgrpcrox)
 
 ![fntpic/u8g2_font_crox2cb_mn_short.png](fntpic/u8g2_font_crox2cb_mn_short.png) u8g2_font_crox2cb_mn  [crox](fntgrpcrox)
@@ -1209,6 +1475,22 @@
 ![fntpic/u8g2_font_9x18B_tn_short.png](fntpic/u8g2_font_9x18B_tn_short.png) u8g2_font_9x18B_tn  [X11](fntgrpx11)
 
 ![fntpic/u8g2_font_9x18B_mn_short.png](fntpic/u8g2_font_9x18B_mn_short.png) u8g2_font_9x18B_mn  [X11](fntgrpx11)
+
+![fntpic/u8g2_font_t0_17_tn_short.png](fntpic/u8g2_font_t0_17_tn_short.png) u8g2_font_t0_17_tn  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_17_mn_short.png](fntpic/u8g2_font_t0_17_mn_short.png) u8g2_font_t0_17_mn  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_17b_tn_short.png](fntpic/u8g2_font_t0_17b_tn_short.png) u8g2_font_t0_17b_tn  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_17b_mn_short.png](fntpic/u8g2_font_t0_17b_mn_short.png) u8g2_font_t0_17b_mn  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_18_tn_short.png](fntpic/u8g2_font_t0_18_tn_short.png) u8g2_font_t0_18_tn  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_18_mn_short.png](fntpic/u8g2_font_t0_18_mn_short.png) u8g2_font_t0_18_mn  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_18b_tn_short.png](fntpic/u8g2_font_t0_18b_tn_short.png) u8g2_font_t0_18b_tn  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_18b_mn_short.png](fntpic/u8g2_font_t0_18b_mn_short.png) u8g2_font_t0_18b_mn  [UW ttyp0](fntgrpttyp0)
 
 ![fntpic/u8g2_font_profont22_tf_short.png](fntpic/u8g2_font_profont22_tf_short.png) u8g2_font_profont22_tf  [Profont](fntgrpprofont)
 
@@ -1360,6 +1642,14 @@
 
 
 ## 17 Pixel Height
+
+![fntpic/u8g2_font_t0_22_tn_short.png](fntpic/u8g2_font_t0_22_tn_short.png) u8g2_font_t0_22_tn  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_22_mn_short.png](fntpic/u8g2_font_t0_22_mn_short.png) u8g2_font_t0_22_mn  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_22b_tn_short.png](fntpic/u8g2_font_t0_22b_tn_short.png) u8g2_font_t0_22b_tn  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_22b_mn_short.png](fntpic/u8g2_font_t0_22b_mn_short.png) u8g2_font_t0_22b_mn  [UW ttyp0](fntgrpttyp0)
 
 ![fntpic/u8g2_font_crox5hb_tf_short.png](fntpic/u8g2_font_crox5hb_tf_short.png) u8g2_font_crox5hb_tf  [crox](fntgrpcrox)
 

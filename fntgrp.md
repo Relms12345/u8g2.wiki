@@ -43,4 +43,6 @@
 
 [Thai Fonts](fntgrptlwg)
 
+[UW-ttyp0](fntgrpttyp0)
+
 [Academia Sinica](fntgrpacademiasinica)
