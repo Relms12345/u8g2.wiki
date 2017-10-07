@@ -284,12 +284,29 @@ The following communication protocols are supported:
 | U8X8_SSD1306_64X32_NONAME_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1306_64X32_NONAME_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
+## SSD1306 64X32_1F
+| Controller "ssd1306", Display "64x32_1f" |
+|---|
+| U8X8_SSD1306_64X32_1F_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1306_64X32_1F_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1306_64X32_1F_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1306_64X32_1F_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1306_64X32_1F_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1306_64X32_1F_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
 ## SSD1306 64X32_NONAME
 | Controller "ssd1306", Display "64x32_noname" |
 |---|
 | U8X8_SSD1306_64X32_NONAME_SW_I2C(clock,  data [,  reset]) |
 | U8X8_SSD1306_64X32_NONAME_HW_I2C([reset [, clock, data]]) |
 | U8X8_SSD1306_64X32_NONAME_2ND_HW_I2C([reset]) |
+
+## SSD1306 64X32_1F
+| Controller "ssd1306", Display "64x32_1f" |
+|---|
+| U8X8_SSD1306_64X32_1F_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SSD1306_64X32_1F_HW_I2C([reset [, clock, data]]) |
+| U8X8_SSD1306_64X32_1F_2ND_HW_I2C([reset]) |
 
 ## SSD1306 96X16_ER
 | Controller "ssd1306", Display "96x16_er" |
@@ -487,6 +504,16 @@ The following communication protocols are supported:
 | U8X8_UC1608_240X128_HW_I2C([reset [, clock, data]]) |
 | U8X8_UC1608_240X128_2ND_HW_I2C([reset]) |
 
+## UC1638 160X128
+| Controller "uc1638", Display "160x128" |
+|---|
+| U8X8_UC1638_160X128_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_UC1638_160X128_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1638_160X128_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1638_160X128_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_UC1638_160X128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_UC1638_160X128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
 ## UC1610 EA_DOGXL160
 | Controller "uc1610", Display "ea_dogxl160" |
 |---|
@@ -537,6 +564,23 @@ The following communication protocols are supported:
 | U8X8_UC1611_EA_DOGXL240_SW_I2C(clock,  data [,  reset]) |
 | U8X8_UC1611_EA_DOGXL240_HW_I2C([reset [, clock, data]]) |
 | U8X8_UC1611_EA_DOGXL240_2ND_HW_I2C([reset]) |
+
+## UC1611 EW50850
+| Controller "uc1611", Display "ew50850" |
+|---|
+| U8X8_UC1611_EW50850_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_UC1611_EW50850_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1611_EW50850_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1611_EW50850_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_UC1611_EW50850_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_UC1611_EW50850_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## UC1611 EW50850
+| Controller "uc1611", Display "ew50850" |
+|---|
+| U8X8_UC1611_EW50850_SW_I2C(clock,  data [,  reset]) |
+| U8X8_UC1611_EW50850_HW_I2C([reset [, clock, data]]) |
+| U8X8_UC1611_EW50850_2ND_HW_I2C([reset]) |
 
 ## ST7565 EA_DOGM128
 | Controller "st7565", Display "ea_dogm128" |
@@ -608,6 +652,23 @@ The following communication protocols are supported:
 | U8X8_ST7565_NHD_C12832_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7565_NHD_C12832_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
+## UC1601 128X32
+| Controller "uc1601", Display "128x32" |
+|---|
+| U8X8_UC1601_128X32_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_UC1601_128X32_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1601_128X32_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1601_128X32_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_UC1601_128X32_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_UC1601_128X32_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## UC1601 128X32
+| Controller "uc1601", Display "128x32" |
+|---|
+| U8X8_UC1601_128X32_SW_I2C(clock,  data [,  reset]) |
+| U8X8_UC1601_128X32_HW_I2C([reset [, clock, data]]) |
+| U8X8_UC1601_128X32_2ND_HW_I2C([reset]) |
+
 ## ST7565 EA_DOGM132
 | Controller "st7565", Display "ea_dogm132" |
 |---|
@@ -626,6 +687,15 @@ The following communication protocols are supported:
 | U8X8_ST7567_PI_132X64_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7567_PI_132X64_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7567_PI_132X64_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## ST7567 JLX12864
+| Controller "st7567", Display "jlx12864" |
+|---|
+| U8X8_ST7567_JLX12864_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_ST7567_JLX12864_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7567_JLX12864_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7567_JLX12864_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_ST7567_JLX12864_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
 ## ST7588 JLX12864
 | Controller "st7588", Display "jlx12864" |
