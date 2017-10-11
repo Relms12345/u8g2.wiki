@@ -20,6 +20,9 @@
     * [`F_CPU`](#`f_cpu`)
     * [Identify Environment](#identify-environment)
   * [Upload to Arduino Due on Linux](#upload-to-arduino-due-on-linux)
+  * [reset arduino board](#reset-arduino-board)
+  * [wait for it...](#wait-for-it)
+  * [https://stackoverflow.com/questions/43016993/how-can-i-force-a-leonardo-to-reset-with-avrdude](#httpsstackoverflowcomquestions43016993howcaniforcealeonardotoresetwithavrdude)
   * [TTF to BDF](#ttf-to-bdf)
   * [External Lib Refs](#external-lib-refs)
 

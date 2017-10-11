@@ -1,6 +1,8 @@
 
 [tocstart]: # (toc start)
 
+  * [11 Oct 2017: ST75256 JLX256128](#11-oct-2017-st75256-jlx256128)
+  * [11 Oct 2017: ST75256 JLX172104](#11-oct-2017-st75256-jlx172104)
   * [27 Aug 2017: IL3820 WaveShare 296x128 e Ink](#27-aug-2017-il3820-waveshare-296x128-e-ink)
   * [11 Aug 2017: SED1520 122x32 LCD](#11-aug-2017-sed1520-122x32-lcd)
   * [28 May 2017: MAX7219 32x8 LED Matrix](#28-may-2017-max7219-32x8-led-matrix)
@@ -39,6 +41,16 @@
   * [3 Dec 2015: SSD1306 Test board](#3-dec-2015-ssd1306-test-board)
 
 [tocend]: # (toc end)
+
+# 11 Oct 2017: ST75256 JLX256128
+
+![img/st75256_jlx256128.jpg](img/st75256_jlx256128.jpg)
+
+There are several display types with the ST75256 controller avaiilable. This is
+the 256x128 variant. Support will be added with version 2.9.
+
+Remember do enable 16 Bit mode for U8g2.
+
 
 # 11 Oct 2017: ST75256 JLX172104
 
