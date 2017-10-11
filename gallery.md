@@ -40,6 +40,23 @@
 
 [tocend]: # (toc end)
 
+# 11 Oct 2017: ST75256 JLX172104
+
+![img/st75256_jlx172104.jpg](img/st75256_jlx172104.jpg)
+
+Version 2.9 will include support for the ST75256 controller. It took me almost
+one year to figure out the right init sequence for this controller.
+
+I placed the display module JLX172104 on an Arduino Shield (together with 
+a 5V - 3.3V level shifter). Everything is driven by an Uno board.
+
+
+
+```
+U8G2_ST75256_JLX172104_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
+```
+
+
 # 27 Aug 2017: IL3820 WaveShare 296x128 e Ink
 
 ![img/uno_waveshare29.jpg](img/uno_waveshare29.jpg)
