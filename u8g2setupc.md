@@ -1140,6 +1140,38 @@ The last argument is discussed here: [Porting-to-new-MCU-platform](Porting-to-ne
 | u8g2_Setup_st7588_i2c_jlx12864_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 256 bytes |
 | u8g2_Setup_st7588_i2c_jlx12864_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 1024 bytes |
 
+## ST75256 JLX256128
+| Controller "st75256", Display "jlx256128" | Descirption |
+|---|---|
+| u8g2_Setup_st75256_jlx256128_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_st75256_jlx256128_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 512 bytes |
+| u8g2_Setup_st75256_jlx256128_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 4096 bytes |
+| u8g2_Setup_st75256_jlx256128_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_st75256_jlx256128_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 512 bytes |
+| u8g2_Setup_st75256_jlx256128_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 4096 bytes |
+| u8g2_Setup_st75256_jlx256128_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_st75256_jlx256128_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 512 bytes |
+| u8g2_Setup_st75256_jlx256128_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | full framebuffer, size = 4096 bytes |
+| u8g2_Setup_st75256_jlx256128_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_st75256_jlx256128_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 512 bytes |
+| u8g2_Setup_st75256_jlx256128_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 4096 bytes |
+
+## ST75256 JLX172104
+| Controller "st75256", Display "jlx172104" | Descirption |
+|---|---|
+| u8g2_Setup_st75256_jlx172104_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 176 bytes |
+| u8g2_Setup_st75256_jlx172104_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 352 bytes |
+| u8g2_Setup_st75256_jlx172104_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 2288 bytes |
+| u8g2_Setup_st75256_jlx172104_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 176 bytes |
+| u8g2_Setup_st75256_jlx172104_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 352 bytes |
+| u8g2_Setup_st75256_jlx172104_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 2288 bytes |
+| u8g2_Setup_st75256_jlx172104_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 176 bytes |
+| u8g2_Setup_st75256_jlx172104_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 352 bytes |
+| u8g2_Setup_st75256_jlx172104_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | full framebuffer, size = 2288 bytes |
+| u8g2_Setup_st75256_jlx172104_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 176 bytes |
+| u8g2_Setup_st75256_jlx172104_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 352 bytes |
+| u8g2_Setup_st75256_jlx172104_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 2288 bytes |
+
 ## NT7534 TG12864R
 | Controller "nt7534", Display "tg12864r" | Descirption |
 |---|---|

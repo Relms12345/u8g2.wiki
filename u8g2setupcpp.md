@@ -1469,6 +1469,50 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_ST7588_JLX12864_2_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 256 bytes |
 | U8G2_ST7588_JLX12864_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 1024 bytes |
 
+## ST75256 JLX256128
+| Controller "st75256", Display "jlx256128" | Descirption |
+|---|---|
+| U8G2_ST75256_JLX256128_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_ST75256_JLX256128_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 512 bytes |
+| U8G2_ST75256_JLX256128_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | full framebuffer, size = 4096 bytes |
+| U8G2_ST75256_JLX256128_1_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_ST75256_JLX256128_2_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 512 bytes |
+| U8G2_ST75256_JLX256128_F_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 4096 bytes |
+| U8G2_ST75256_JLX256128_1_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_ST75256_JLX256128_2_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 512 bytes |
+| U8G2_ST75256_JLX256128_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 4096 bytes |
+| U8G2_ST75256_JLX256128_1_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 256 bytes |
+| U8G2_ST75256_JLX256128_2_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 512 bytes |
+| U8G2_ST75256_JLX256128_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) | full framebuffer, size = 4096 bytes |
+| U8G2_ST75256_JLX256128_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_ST75256_JLX256128_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 512 bytes |
+| U8G2_ST75256_JLX256128_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 4096 bytes |
+| U8G2_ST75256_JLX256128_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_ST75256_JLX256128_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 512 bytes |
+| U8G2_ST75256_JLX256128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 4096 bytes |
+
+## ST75256 JLX172104
+| Controller "st75256", Display "jlx172104" | Descirption |
+|---|---|
+| U8G2_ST75256_JLX172104_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 176 bytes |
+| U8G2_ST75256_JLX172104_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 352 bytes |
+| U8G2_ST75256_JLX172104_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | full framebuffer, size = 2288 bytes |
+| U8G2_ST75256_JLX172104_1_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 176 bytes |
+| U8G2_ST75256_JLX172104_2_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 352 bytes |
+| U8G2_ST75256_JLX172104_F_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 2288 bytes |
+| U8G2_ST75256_JLX172104_1_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 176 bytes |
+| U8G2_ST75256_JLX172104_2_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 352 bytes |
+| U8G2_ST75256_JLX172104_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 2288 bytes |
+| U8G2_ST75256_JLX172104_1_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 176 bytes |
+| U8G2_ST75256_JLX172104_2_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 352 bytes |
+| U8G2_ST75256_JLX172104_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) | full framebuffer, size = 2288 bytes |
+| U8G2_ST75256_JLX172104_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 176 bytes |
+| U8G2_ST75256_JLX172104_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 352 bytes |
+| U8G2_ST75256_JLX172104_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 2288 bytes |
+| U8G2_ST75256_JLX172104_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 176 bytes |
+| U8G2_ST75256_JLX172104_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 352 bytes |
+| U8G2_ST75256_JLX172104_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 2288 bytes |
+
 ## NT7534 TG12864R
 | Controller "nt7534", Display "tg12864r" | Descirption |
 |---|---|
