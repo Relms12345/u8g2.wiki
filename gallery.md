@@ -49,7 +49,7 @@
 There are several display types with the ST75256 controller avaiilable. This is
 the 256x128 variant. Support will be added with version 2.9.
 
-Remember do enable 16 Bit mode for U8g2.
+Remember to enable 16 Bit mode for U8g2.
 
 
 # 11 Oct 2017: ST75256 JLX172104
