@@ -1267,7 +1267,7 @@ void U8G2::setFontDirection(uint8_t dir)
 ```
   * **C:**
 ```
-void u8g2_SetFontDirection(uint8_t dir)
+void u8g2_SetFontDirection(u8g2_t *u8g2, uint8_t dir)
 ```
   * **Description:** The arguments defines the drawing direction of all strings or glyphs.
   
