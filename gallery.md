@@ -42,6 +42,19 @@
 
 [tocend]: # (toc end)
 
+# 21 Oct 2017:  ST75256 JLX25664
+
+![img/st75256_jlx25664.jpg](img/st75256_jlx25664.jpg)
+
+Another display with ST75256 controller, mounted on a proto shield for
+the Arduino Due. This 256x64 display is configured for I2C bus. 
+16 Bit mode must be enabled for U8g2.
+
+```
+U8G2_ST75256_JLX25664_1_2ND_HW_I2C u8g2(U8G2_R0, /* reset=*/ 8);
+```
+
+
 # 11 Oct 2017: ST75256 JLX256128
 
 ![img/st75256_jlx256128.jpg](img/st75256_jlx256128.jpg)
@@ -51,6 +64,9 @@ the 256x128 variant. Support will be added with version 2.9.
 
 Remember to enable 16 Bit mode for U8g2.
 
+```
+U8G2_ST75256_JLX256128_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
+```
 
 # 11 Oct 2017: ST75256 JLX172104
 
