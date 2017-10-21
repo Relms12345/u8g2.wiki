@@ -699,7 +699,8 @@ void u8g2_DrawXBMP(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, u8g2_uint_t w, u8
   By default, drawXBM will draw solid bitmaps. This differs from the previous
   versions: Use setBitmapMode(1) to switch to the previous behavior. 
   The XBMP version of this procedure expects the bitmap to be in PROGMEM area (AVR only).
-  Many tools (including GIMP) can save a bitmap as XBM. The result will look like this 
+  Many tools (including GIMP) can save a bitmap as XBM. A nice step by step instruction is [here (external link)](https://sandhansblog.wordpress.com/2017/04/16/interfacing-displaying-a-custom-graphic-on-an-0-96-i2c-oled/).
+  The result will look like this: 
 
 **Example:**
 ```

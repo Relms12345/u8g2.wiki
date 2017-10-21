@@ -295,6 +295,21 @@
 | u8x8_Setup(u8x8_d_ssd1327_seeed_96x96, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8_d_ssd1327_seeed_96x96, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 
+## SSD1327 MIDAS_128X128
+| Controller "ssd1327", Display "midas_128x128" |
+|---|
+| u8x8_Setup(u8x8_d_ssd1327_midas_128x128, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1327_midas_128x128, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1327_midas_128x128, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1327_midas_128x128, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
+## SSD1327 MIDAS_128X128
+| Controller "ssd1327", Display "midas_128x128" |
+|---|
+| u8x8_Setup(u8x8_d_ssd1327_midas_128x128, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1327_midas_128x128, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1327_midas_128x128, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+
 ## SSD1329 128X96_NONAME
 | Controller "ssd1329", Display "128x96_noname" |
 |---|
@@ -574,6 +589,13 @@
 | u8x8_Setup(u8x8_d_st75256_jlx256128, u8x8_cad_011, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8_d_st75256_jlx256128, u8x8_cad_011, u8x8_byte_8bit_8080mode, uC specific) |
 
+## ST75256 JLX256128
+| Controller "st75256", Display "jlx256128" |
+|---|
+| u8x8_Setup(u8x8_d_st75256_jlx256128, u8x8_cad_st75256_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_st75256_jlx256128, u8x8_cad_st75256_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_st75256_jlx256128, u8x8_cad_st75256_i2c, uc specific, uC specific) |
+
 ## ST75256 JLX172104
 | Controller "st75256", Display "jlx172104" |
 |---|
@@ -581,6 +603,13 @@
 | u8x8_Setup(u8x8_d_st75256_jlx172104, u8x8_cad_011, u8x8_byte_3wire_sw_spi, uC specific) |
 | u8x8_Setup(u8x8_d_st75256_jlx172104, u8x8_cad_011, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8_d_st75256_jlx172104, u8x8_cad_011, u8x8_byte_8bit_8080mode, uC specific) |
+
+## ST75256 JLX172104
+| Controller "st75256", Display "jlx172104" |
+|---|
+| u8x8_Setup(u8x8_d_st75256_jlx172104, u8x8_cad_st75256_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_st75256_jlx172104, u8x8_cad_st75256_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_st75256_jlx172104, u8x8_cad_st75256_i2c, uc specific, uC specific) |
 
 ## NT7534 TG12864R
 | Controller "nt7534", Display "tg12864r" |

@@ -401,6 +401,23 @@ The following communication protocols are supported:
 | U8X8_SSD1327_SEEED_96X96_HW_I2C([reset [, clock, data]]) |
 | U8X8_SSD1327_SEEED_96X96_2ND_HW_I2C([reset]) |
 
+## SSD1327 MIDAS_128X128
+| Controller "ssd1327", Display "midas_128x128" |
+|---|
+| U8X8_SSD1327_MIDAS_128X128_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1327_MIDAS_128X128_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1327_MIDAS_128X128_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1327_MIDAS_128X128_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1327_MIDAS_128X128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1327_MIDAS_128X128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SSD1327 MIDAS_128X128
+| Controller "ssd1327", Display "midas_128x128" |
+|---|
+| U8X8_SSD1327_MIDAS_128X128_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SSD1327_MIDAS_128X128_HW_I2C([reset [, clock, data]]) |
+| U8X8_SSD1327_MIDAS_128X128_2ND_HW_I2C([reset]) |
+
 ## SSD1329 128X96_NONAME
 | Controller "ssd1329", Display "128x96_noname" |
 |---|
@@ -734,6 +751,13 @@ The following communication protocols are supported:
 | U8X8_ST75256_JLX256128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST75256_JLX256128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
+## ST75256 JLX256128
+| Controller "st75256", Display "jlx256128" |
+|---|
+| U8X8_ST75256_JLX256128_SW_I2C(clock,  data [,  reset]) |
+| U8X8_ST75256_JLX256128_HW_I2C([reset [, clock, data]]) |
+| U8X8_ST75256_JLX256128_2ND_HW_I2C([reset]) |
+
 ## ST75256 JLX172104
 | Controller "st75256", Display "jlx172104" |
 |---|
@@ -743,6 +767,13 @@ The following communication protocols are supported:
 | U8X8_ST75256_JLX172104_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_ST75256_JLX172104_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST75256_JLX172104_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## ST75256 JLX172104
+| Controller "st75256", Display "jlx172104" |
+|---|
+| U8X8_ST75256_JLX172104_SW_I2C(clock,  data [,  reset]) |
+| U8X8_ST75256_JLX172104_HW_I2C([reset [, clock, data]]) |
+| U8X8_ST75256_JLX172104_2ND_HW_I2C([reset]) |
 
 ## NT7534 TG12864R
 | Controller "nt7534", Display "tg12864r" |
