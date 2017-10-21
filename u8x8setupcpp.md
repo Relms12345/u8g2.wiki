@@ -34,6 +34,8 @@
     * [SSD1325 NHD_128X64](#ssd1325-nhd_128x64)
     * [SSD1327 SEEED_96X96](#ssd1327-seeed_96x96)
     * [SSD1327 SEEED_96X96](#ssd1327-seeed_96x96)
+    * [SSD1327 MIDAS_128X128](#ssd1327-midas_128x128)
+    * [SSD1327 MIDAS_128X128](#ssd1327-midas_128x128)
     * [SSD1329 128X96_NONAME](#ssd1329-128x96_noname)
     * [UC1701 EA_DOGS102](#uc1701-ea_dogs102)
     * [UC1701 MINI12864](#uc1701-mini12864)
@@ -71,6 +73,10 @@
     * [ST7588 JLX12864](#st7588-jlx12864)
     * [ST7588 JLX12864](#st7588-jlx12864)
     * [ST75256 JLX256128](#st75256-jlx256128)
+    * [ST75256 JLX256128](#st75256-jlx256128)
+    * [ST75256 JLX25664](#st75256-jlx25664)
+    * [ST75256 JLX25664](#st75256-jlx25664)
+    * [ST75256 JLX172104](#st75256-jlx172104)
     * [ST75256 JLX172104](#st75256-jlx172104)
     * [NT7534 TG12864R](#nt7534-tg12864r)
     * [IST3020 ERC19264](#ist3020-erc19264)
@@ -757,6 +763,23 @@ The following communication protocols are supported:
 | U8X8_ST75256_JLX256128_SW_I2C(clock,  data [,  reset]) |
 | U8X8_ST75256_JLX256128_HW_I2C([reset [, clock, data]]) |
 | U8X8_ST75256_JLX256128_2ND_HW_I2C([reset]) |
+
+## ST75256 JLX25664
+| Controller "st75256", Display "jlx25664" |
+|---|
+| U8X8_ST75256_JLX25664_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_ST75256_JLX25664_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST75256_JLX25664_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST75256_JLX25664_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST75256_JLX25664_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_ST75256_JLX25664_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## ST75256 JLX25664
+| Controller "st75256", Display "jlx25664" |
+|---|
+| U8X8_ST75256_JLX25664_SW_I2C(clock,  data [,  reset]) |
+| U8X8_ST75256_JLX25664_HW_I2C([reset [, clock, data]]) |
+| U8X8_ST75256_JLX25664_2ND_HW_I2C([reset]) |
 
 ## ST75256 JLX172104
 | Controller "st75256", Display "jlx172104" |

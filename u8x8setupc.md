@@ -31,6 +31,8 @@
     * [SSD1325 NHD_128X64](#ssd1325-nhd_128x64)
     * [SSD1327 SEEED_96X96](#ssd1327-seeed_96x96)
     * [SSD1327 SEEED_96X96](#ssd1327-seeed_96x96)
+    * [SSD1327 MIDAS_128X128](#ssd1327-midas_128x128)
+    * [SSD1327 MIDAS_128X128](#ssd1327-midas_128x128)
     * [SSD1329 128X96_NONAME](#ssd1329-128x96_noname)
     * [UC1701 EA_DOGS102](#uc1701-ea_dogs102)
     * [UC1701 MINI12864](#uc1701-mini12864)
@@ -68,6 +70,10 @@
     * [ST7588 JLX12864](#st7588-jlx12864)
     * [ST7588 JLX12864](#st7588-jlx12864)
     * [ST75256 JLX256128](#st75256-jlx256128)
+    * [ST75256 JLX256128](#st75256-jlx256128)
+    * [ST75256 JLX25664](#st75256-jlx25664)
+    * [ST75256 JLX25664](#st75256-jlx25664)
+    * [ST75256 JLX172104](#st75256-jlx172104)
     * [ST75256 JLX172104](#st75256-jlx172104)
     * [NT7534 TG12864R](#nt7534-tg12864r)
     * [IST3020 ERC19264](#ist3020-erc19264)
@@ -595,6 +601,21 @@
 | u8x8_Setup(u8x8_d_st75256_jlx256128, u8x8_cad_st75256_i2c, u8x8_byte_sw_i2c, uC specific) |
 | u8x8_Setup(u8x8_d_st75256_jlx256128, u8x8_cad_st75256_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8_d_st75256_jlx256128, u8x8_cad_st75256_i2c, uc specific, uC specific) |
+
+## ST75256 JLX25664
+| Controller "st75256", Display "jlx25664" |
+|---|
+| u8x8_Setup(u8x8_d_st75256_jlx25664, u8x8_cad_011, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st75256_jlx25664, u8x8_cad_011, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st75256_jlx25664, u8x8_cad_011, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_st75256_jlx25664, u8x8_cad_011, u8x8_byte_8bit_8080mode, uC specific) |
+
+## ST75256 JLX25664
+| Controller "st75256", Display "jlx25664" |
+|---|
+| u8x8_Setup(u8x8_d_st75256_jlx25664, u8x8_cad_st75256_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_st75256_jlx25664, u8x8_cad_st75256_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_st75256_jlx25664, u8x8_cad_st75256_i2c, uc specific, uC specific) |
 
 ## ST75256 JLX172104
 | Controller "st75256", Display "jlx172104" |

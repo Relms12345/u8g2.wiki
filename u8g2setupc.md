@@ -31,6 +31,8 @@
     * [SSD1325 NHD_128X64](#ssd1325-nhd_128x64)
     * [SSD1327 SEEED_96X96](#ssd1327-seeed_96x96)
     * [SSD1327 SEEED_96X96](#ssd1327-seeed_96x96)
+    * [SSD1327 MIDAS_128X128](#ssd1327-midas_128x128)
+    * [SSD1327 MIDAS_128X128](#ssd1327-midas_128x128)
     * [SSD1329 128X96_NONAME](#ssd1329-128x96_noname)
     * [LD7032 60X32](#ld7032-60x32)
     * [LD7032 60X32](#ld7032-60x32)
@@ -77,6 +79,10 @@
     * [ST7588 JLX12864](#st7588-jlx12864)
     * [ST7588 JLX12864](#st7588-jlx12864)
     * [ST75256 JLX256128](#st75256-jlx256128)
+    * [ST75256 JLX256128](#st75256-jlx256128)
+    * [ST75256 JLX25664](#st75256-jlx25664)
+    * [ST75256 JLX25664](#st75256-jlx25664)
+    * [ST75256 JLX172104](#st75256-jlx172104)
     * [ST75256 JLX172104](#st75256-jlx172104)
     * [NT7534 TG12864R](#nt7534-tg12864r)
     * [IST3020 ERC19264](#ist3020-erc19264)
@@ -1207,6 +1213,35 @@ The last argument is discussed here: [Porting-to-new-MCU-platform](Porting-to-ne
 | u8g2_Setup_st75256_i2c_jlx256128_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 256 bytes |
 | u8g2_Setup_st75256_i2c_jlx256128_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 512 bytes |
 | u8g2_Setup_st75256_i2c_jlx256128_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 4096 bytes |
+
+## ST75256 JLX25664
+| Controller "st75256", Display "jlx25664" | Descirption |
+|---|---|
+| u8g2_Setup_st75256_jlx25664_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_st75256_jlx25664_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 512 bytes |
+| u8g2_Setup_st75256_jlx25664_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 2048 bytes |
+| u8g2_Setup_st75256_jlx25664_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_st75256_jlx25664_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 512 bytes |
+| u8g2_Setup_st75256_jlx25664_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 2048 bytes |
+| u8g2_Setup_st75256_jlx25664_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_st75256_jlx25664_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 512 bytes |
+| u8g2_Setup_st75256_jlx25664_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | full framebuffer, size = 2048 bytes |
+| u8g2_Setup_st75256_jlx25664_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_st75256_jlx25664_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 512 bytes |
+| u8g2_Setup_st75256_jlx25664_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 2048 bytes |
+
+## ST75256 JLX25664
+| Controller "st75256", Display "jlx25664" | Descirption |
+|---|---|
+| u8g2_Setup_st75256_i2c_jlx25664_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_st75256_i2c_jlx25664_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 512 bytes |
+| u8g2_Setup_st75256_i2c_jlx25664_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | full framebuffer, size = 2048 bytes |
+| u8g2_Setup_st75256_i2c_jlx25664_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_st75256_i2c_jlx25664_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 512 bytes |
+| u8g2_Setup_st75256_i2c_jlx25664_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 2048 bytes |
+| u8g2_Setup_st75256_i2c_jlx25664_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_st75256_i2c_jlx25664_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 512 bytes |
+| u8g2_Setup_st75256_i2c_jlx25664_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 2048 bytes |
 
 ## ST75256 JLX172104
 | Controller "st75256", Display "jlx172104" | Descirption |
