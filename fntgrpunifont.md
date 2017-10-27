@@ -1,12 +1,5 @@
 
-[tocstart]: # (toc start)
 
-  * [Reference](#reference)
-  * [Copyright](#copyright)
-  * [Font Details](#font-details)
-    * [unifont](#unifont)
-
-[tocend]: # (toc end)
 
 # Reference
 

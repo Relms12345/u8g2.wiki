@@ -224,6 +224,9 @@ If supported `U8G2_R2` is identical to `u8g2::setFlipMode(1)`.
 
 In some cases a pin is not required, although it is mentioned in the constructor. In this case, use `U8X8_PIN_NONE` instead of the Arduino pin number. Example: `cs` pin for the ST7920 8080 interface.
 
+In the reference section below, optional pins are enclosed in "[" and "]". The "[" and "]" never appear in the constructor.
+Example: The "reset" pin number can be skipped if the display has its own reset circuit.
+
 
 ## 16 Bit Mode
 
