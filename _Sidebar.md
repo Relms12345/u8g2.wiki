@@ -2,7 +2,7 @@
 
 **[Home Page](https://github.com/olikraus/u8g2/wiki)** and **[Gallery](gallery)**
 
-**[Ardiono IDE Installation](u8g2install)**
+**[Arduino IDE Installation](u8g2install)**
 
 **[Hardware Setup and Wiring](setup_tutorial)**
 
