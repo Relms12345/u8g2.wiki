@@ -208,6 +208,16 @@ The following communication protocols are supported:
 | U8X8_SSD1306_128X64_VCOMH0_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1306_128X64_VCOMH0_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
+## SSD1306 128X64_ALT0
+| Controller "ssd1306", Display "128x64_alt0" |
+|---|
+| U8X8_SSD1306_128X64_ALT0_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1306_128X64_ALT0_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1306_128X64_ALT0_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1306_128X64_ALT0_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1306_128X64_ALT0_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1306_128X64_ALT0_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
 ## SSD1306 128X64_NONAME
 | Controller "ssd1306", Display "128x64_noname" |
 |---|
@@ -221,6 +231,13 @@ The following communication protocols are supported:
 | U8X8_SSD1306_128X64_VCOMH0_SW_I2C(clock,  data [,  reset]) |
 | U8X8_SSD1306_128X64_VCOMH0_HW_I2C([reset [, clock, data]]) |
 | U8X8_SSD1306_128X64_VCOMH0_2ND_HW_I2C([reset]) |
+
+## SSD1306 128X64_ALT0
+| Controller "ssd1306", Display "128x64_alt0" |
+|---|
+| U8X8_SSD1306_128X64_ALT0_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SSD1306_128X64_ALT0_HW_I2C([reset [, clock, data]]) |
+| U8X8_SSD1306_128X64_ALT0_2ND_HW_I2C([reset]) |
 
 ## SH1106 128X64_NONAME
 | Controller "sh1106", Display "128x64_noname" |
@@ -242,6 +259,16 @@ The following communication protocols are supported:
 | U8X8_SH1106_128X64_VCOMH0_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SH1106_128X64_VCOMH0_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
+## SH1106 128X64_WINSTAR
+| Controller "sh1106", Display "128x64_winstar" |
+|---|
+| U8X8_SH1106_128X64_WINSTAR_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SH1106_128X64_WINSTAR_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SH1106_128X64_WINSTAR_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SH1106_128X64_WINSTAR_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SH1106_128X64_WINSTAR_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SH1106_128X64_WINSTAR_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
 ## SH1106 128X64_NONAME
 | Controller "sh1106", Display "128x64_noname" |
 |---|
@@ -255,6 +282,13 @@ The following communication protocols are supported:
 | U8X8_SH1106_128X64_VCOMH0_SW_I2C(clock,  data [,  reset]) |
 | U8X8_SH1106_128X64_VCOMH0_HW_I2C([reset [, clock, data]]) |
 | U8X8_SH1106_128X64_VCOMH0_2ND_HW_I2C([reset]) |
+
+## SH1106 128X64_WINSTAR
+| Controller "sh1106", Display "128x64_winstar" |
+|---|
+| U8X8_SH1106_128X64_WINSTAR_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SH1106_128X64_WINSTAR_HW_I2C([reset [, clock, data]]) |
+| U8X8_SH1106_128X64_WINSTAR_2ND_HW_I2C([reset]) |
 
 ## SSD1306 128X32_UNIVISION
 | Controller "ssd1306", Display "128x32_univision" |
@@ -389,6 +423,23 @@ The following communication protocols are supported:
 | U8X8_SSD1325_NHD_128X64_SW_I2C(clock,  data [,  reset]) |
 | U8X8_SSD1325_NHD_128X64_HW_I2C([reset [, clock, data]]) |
 | U8X8_SSD1325_NHD_128X64_2ND_HW_I2C([reset]) |
+
+## SSD1326 ER_256X32
+| Controller "ssd1326", Display "er_256x32" |
+|---|
+| U8X8_SSD1326_ER_256X32_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1326_ER_256X32_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1326_ER_256X32_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1326_ER_256X32_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1326_ER_256X32_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1326_ER_256X32_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SSD1326 ER_256X32
+| Controller "ssd1326", Display "er_256x32" |
+|---|
+| U8X8_SSD1326_ER_256X32_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SSD1326_ER_256X32_HW_I2C([reset [, clock, data]]) |
+| U8X8_SSD1326_ER_256X32_2ND_HW_I2C([reset]) |
 
 ## SSD1327 SEEED_96X96
 | Controller "ssd1327", Display "seeed_96x96" |
