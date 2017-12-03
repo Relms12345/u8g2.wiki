@@ -4,6 +4,10 @@
 
 **[Gallery](gallery)**
 
+**[Install](u8g2install)**
+
+**[Wiring](setup_tutorial)**
+
 **[U8g2 C++/Arduino Setup](u8g2setupcpp)**
 
 **[U8g2 C Setup](u8g2setupc)**
