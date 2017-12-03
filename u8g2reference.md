@@ -164,7 +164,7 @@ void U8G2::clear(void)
 3. [clearBuffer](u8g2reference#clearbuffer)
   * **Arguments:**
   * **Returns:** -
-  * **See also:** [print](u8g2reference#print) [home](u8g2reference#home) [clearBuffer](u8g2reference#clearbuffer))
+  * **See also:** [print](u8g2reference#print) [home](u8g2reference#home) [clearBuffer](u8g2reference#clearbuffer)
 
 ## clearBuffer
   * **C++/Arduino Prototype:**
