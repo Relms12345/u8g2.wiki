@@ -4,9 +4,9 @@
 
 **[Gallery](gallery)**
 
-**[Install](u8g2install)**
+**[Ardiono IDE Installation](u8g2install)**
 
-**[Wiring](setup_tutorial)**
+**[Hardware Setup and Wiring](setup_tutorial)**
 
 **[U8g2 C++/Arduino Setup](u8g2setupcpp)**
 
