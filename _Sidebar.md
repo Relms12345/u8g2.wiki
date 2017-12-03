@@ -12,7 +12,7 @@
 
 **[U8g2 Reference Manual](u8g2reference)**
 
-**[Fonts](fntlistall)**
+**[U8g2 Fonts](fntlistall)**
 
 **[U8g2 C++/Arduino Setup](u8g2setupcpp)**
 
@@ -22,7 +22,7 @@
 
 **[U8x8 Reference Manual](u8x8reference)**
 
-**[Fonts](fntlist8x8)**
+**[U8x8 Fonts](fntlist8x8)**
 
 **[U8x8 C++/Arduino Setup](u8x8setupcpp)**
 
