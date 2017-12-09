@@ -897,6 +897,16 @@ The following communication protocols are supported:
 | U8X8_SSD1322_NHD_256X64_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1322_NHD_256X64_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
+## SSD1322 NHD_128X64
+| Controller "ssd1322", Display "nhd_128x64" |
+|---|
+| U8X8_SSD1322_NHD_128X64_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1322_NHD_128X64_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1322_NHD_128X64_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1322_NHD_128X64_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1322_NHD_128X64_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1322_NHD_128X64_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
 ## SSD1606 172X72
 | Controller "ssd1606", Display "172x72" |
 |---|

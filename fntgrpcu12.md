@@ -63,6 +63,8 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ![fntpic/u8g2_font_cu12_t_cyrillic.png](fntpic/u8g2_font_cu12_t_cyrillic.png)
 
+![fntpic/u8g2_font_cu12_t_tibetan.png](fntpic/u8g2_font_cu12_t_tibetan.png)
+
 ![fntpic/u8g2_font_cu12_t_hebrew.png](fntpic/u8g2_font_cu12_t_hebrew.png)
 
 ![fntpic/u8g2_font_cu12_t_arabic.png](fntpic/u8g2_font_cu12_t_arabic.png)
