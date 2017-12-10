@@ -581,7 +581,7 @@ greater or equal to 256.
     * `u8g2`: A pointer to the u8g2 structure.
     * `x`, `y`: Position of the first character on the display.
     * `s`:  Text.
-  * **Returns:** `x` plus the width of the string. 
+  * **Returns:** Width of the string. 
   * **Note 1:** This drawing function depends on the current [font mode](u8g2reference#setfontmode) and [drawing color](u8g2reference#setdrawcolor).
   * **Note 2:** Use the [print](u8g2reference#print) function to print the value of a numeric variable.
   * **See also:** [setFont](u8g2reference#setfont) [drawUTF8](u8g2reference#drawutf8) [drawGlyph](u8g2reference#drawglyph) [print](u8g2reference#print)
@@ -648,7 +648,7 @@ and the `strlen` function will not return the number of visible characters. Use
     * `u8g2`: A pointer to the u8g2 structure.
     * `x`, `y`: Position of the first character on the display.
     * `s`:  UTF-8 encoded text.
-  * **Returns:** `x` plus the width of the string. 
+  * **Returns:** Width of the string. 
   * **Note 1:** This drawing function depends on the current [font mode](u8g2reference#setfontmode) and [drawing color](u8g2reference#setdrawcolor).
   * **Note 2:** Use the [print](u8g2reference#print) function to print the value of a numeric variable.
   * **See also:** [setFont](u8g2reference#setfont) [drawStr](u8g2reference#drawstr) [print](u8g2reference#print)
