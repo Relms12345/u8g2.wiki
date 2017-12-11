@@ -47,9 +47,9 @@
 ![img/esp32_ssd1306.jpg](img/esp32_ssd1306.jpg)
 
 I just made a picture of the ESP32 Thing with a SSD1306 OLED. Some OLEDs
-can be fit directly into the pinheader of the ESP32 board.
+fit directly into the pinheader of the ESP32 board.
 
-SW I2C and HW I2C with pinremapping will work:
+SW I2C and HW I2C with pin-remapping will work:
 
 ```
 U8G2_SSD1306_128X64_NONAME_1_SW_I2C u8g2(U8G2_R2, /* clock=*/ 16, /* data=*/ 17, /* reset=*/ U8X8_PIN_NONE);   // ESP32 Thing, pure SW emulated I2C
