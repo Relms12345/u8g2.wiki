@@ -26,7 +26,7 @@ Overview
 
  * [Gallery](gallery)
  * [How to install U8g2](u8g2install)
- * [Intoduction to U8g2](setup_tutorial)
+ * [Introduction to U8g2](setup_tutorial)
  * [U8g vs. U8g2 (with code porting guide)](u8gvsu8g2)
  * [Supported Arduino Boards](boardlist)
  * [FAQ](https://github.com/olikraus/u8g2/blob/master/doc/faq.txt)
