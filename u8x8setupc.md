@@ -7,12 +7,20 @@
     * [SSD1305 128X32_NONAME](#ssd1305-128x32_noname)
     * [SSD1306 128X64_NONAME](#ssd1306-128x64_noname)
     * [SSD1306 128X64_VCOMH0](#ssd1306-128x64_vcomh0)
+    * [SSD1306 128X64_ALT0](#ssd1306-128x64_alt0)
     * [SSD1306 128X64_NONAME](#ssd1306-128x64_noname)
     * [SSD1306 128X64_VCOMH0](#ssd1306-128x64_vcomh0)
+    * [SSD1306 128X64_ALT0](#ssd1306-128x64_alt0)
     * [SH1106 128X64_NONAME](#sh1106-128x64_noname)
     * [SH1106 128X64_VCOMH0](#sh1106-128x64_vcomh0)
+    * [SH1106 128X64_WINSTAR](#sh1106-128x64_winstar)
     * [SH1106 128X64_NONAME](#sh1106-128x64_noname)
     * [SH1106 128X64_VCOMH0](#sh1106-128x64_vcomh0)
+    * [SH1106 128X64_WINSTAR](#sh1106-128x64_winstar)
+    * [SH1107 128X64](#sh1107-128x64)
+    * [SH1107 128X64](#sh1107-128x64)
+    * [SH1107 SEEED_96X96](#sh1107-seeed_96x96)
+    * [SH1107 SEEED_96X96](#sh1107-seeed_96x96)
     * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
     * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
     * [SSD1306 64X48_ER](#ssd1306-64x48_er)
@@ -29,6 +37,8 @@
     * [SSD1309 128X64_NONAME0](#ssd1309-128x64_noname0)
     * [SSD1325 NHD_128X64](#ssd1325-nhd_128x64)
     * [SSD1325 NHD_128X64](#ssd1325-nhd_128x64)
+    * [SSD1326 ER_256X32](#ssd1326-er_256x32)
+    * [SSD1326 ER_256X32](#ssd1326-er_256x32)
     * [SSD1327 SEEED_96X96](#ssd1327-seeed_96x96)
     * [SSD1327 SEEED_96X96](#ssd1327-seeed_96x96)
     * [SSD1327 MIDAS_128X128](#ssd1327-midas_128x128)
@@ -82,8 +92,10 @@
     * [KS0108 128X64](#ks0108-128x64)
     * [KS0108 ERM19264](#ks0108-erm19264)
     * [SSD1322 NHD_256X64](#ssd1322-nhd_256x64)
+    * [SSD1322 NHD_128X64](#ssd1322-nhd_128x64)
     * [SSD1606 172X72](#ssd1606-172x72)
     * [SSD1607 200X200](#ssd1607-200x200)
+    * [SSD1607 GD_200X200](#ssd1607-gd_200x200)
     * [IL3820 296X128](#il3820-296x128)
     * [IL3820 V2_296X128](#il3820-v2_296x128)
   * [Links](#links)
@@ -197,6 +209,36 @@
 | u8x8_Setup(u8x8_d_sh1106_128x64_winstar, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
 | u8x8_Setup(u8x8_d_sh1106_128x64_winstar, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8_d_sh1106_128x64_winstar, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+
+## SH1107 128X64
+| Controller "sh1107", Display "128x64" |
+|---|
+| u8x8_Setup(u8x8_d_sh1107_128x64, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_sh1107_128x64, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_sh1107_128x64, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_sh1107_128x64, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
+## SH1107 128X64
+| Controller "sh1107", Display "128x64" |
+|---|
+| u8x8_Setup(u8x8_d_sh1107_128x64, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_sh1107_128x64, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_sh1107_128x64, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+
+## SH1107 SEEED_96X96
+| Controller "sh1107", Display "seeed_96x96" |
+|---|
+| u8x8_Setup(u8x8_d_sh1107_seeed_96x96, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_sh1107_seeed_96x96, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_sh1107_seeed_96x96, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_sh1107_seeed_96x96, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
+## SH1107 SEEED_96X96
+| Controller "sh1107", Display "seeed_96x96" |
+|---|
+| u8x8_Setup(u8x8_d_sh1107_seeed_96x96, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_sh1107_seeed_96x96, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_sh1107_seeed_96x96, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 
 ## SSD1306 128X32_UNIVISION
 | Controller "ssd1306", Display "128x32_univision" |
@@ -738,6 +780,12 @@
 |---|
 | u8x8_Setup(u8x8_d_ssd1607_200x200, u8x8_cad_011, u8x8_byte_4wire_sw_spi, uC specific) |
 | u8x8_Setup(u8x8_d_ssd1607_200x200, u8x8_cad_011, u8x8_byte_3wire_sw_spi, uC specific) |
+
+## SSD1607 GD_200X200
+| Controller "ssd1607", Display "gd_200x200" |
+|---|
+| u8x8_Setup(u8x8_d_ssd1607_gd_200x200, u8x8_cad_011, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1607_gd_200x200, u8x8_cad_011, u8x8_byte_3wire_sw_spi, uC specific) |
 
 ## IL3820 296X128
 | Controller "il3820", Display "296x128" |

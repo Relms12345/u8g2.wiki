@@ -10,12 +10,20 @@
     * [SSD1305 128X32_NONAME](#ssd1305-128x32_noname)
     * [SSD1306 128X64_NONAME](#ssd1306-128x64_noname)
     * [SSD1306 128X64_VCOMH0](#ssd1306-128x64_vcomh0)
+    * [SSD1306 128X64_ALT0](#ssd1306-128x64_alt0)
     * [SSD1306 128X64_NONAME](#ssd1306-128x64_noname)
     * [SSD1306 128X64_VCOMH0](#ssd1306-128x64_vcomh0)
+    * [SSD1306 128X64_ALT0](#ssd1306-128x64_alt0)
     * [SH1106 128X64_NONAME](#sh1106-128x64_noname)
     * [SH1106 128X64_VCOMH0](#sh1106-128x64_vcomh0)
+    * [SH1106 128X64_WINSTAR](#sh1106-128x64_winstar)
     * [SH1106 128X64_NONAME](#sh1106-128x64_noname)
     * [SH1106 128X64_VCOMH0](#sh1106-128x64_vcomh0)
+    * [SH1106 128X64_WINSTAR](#sh1106-128x64_winstar)
+    * [SH1107 128X64](#sh1107-128x64)
+    * [SH1107 128X64](#sh1107-128x64)
+    * [SH1107 SEEED_96X96](#sh1107-seeed_96x96)
+    * [SH1107 SEEED_96X96](#sh1107-seeed_96x96)
     * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
     * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
     * [SSD1306 64X48_ER](#ssd1306-64x48_er)
@@ -32,6 +40,8 @@
     * [SSD1309 128X64_NONAME0](#ssd1309-128x64_noname0)
     * [SSD1325 NHD_128X64](#ssd1325-nhd_128x64)
     * [SSD1325 NHD_128X64](#ssd1325-nhd_128x64)
+    * [SSD1326 ER_256X32](#ssd1326-er_256x32)
+    * [SSD1326 ER_256X32](#ssd1326-er_256x32)
     * [SSD1327 SEEED_96X96](#ssd1327-seeed_96x96)
     * [SSD1327 SEEED_96X96](#ssd1327-seeed_96x96)
     * [SSD1327 MIDAS_128X128](#ssd1327-midas_128x128)
@@ -85,8 +95,10 @@
     * [KS0108 128X64](#ks0108-128x64)
     * [KS0108 ERM19264](#ks0108-erm19264)
     * [SSD1322 NHD_256X64](#ssd1322-nhd_256x64)
+    * [SSD1322 NHD_128X64](#ssd1322-nhd_128x64)
     * [SSD1606 172X72](#ssd1606-172x72)
     * [SSD1607 200X200](#ssd1607-200x200)
+    * [SSD1607 GD_200X200](#ssd1607-gd_200x200)
     * [IL3820 296X128](#il3820-296x128)
     * [IL3820 V2_296X128](#il3820-v2_296x128)
   * [Links ](#links-)
@@ -289,6 +301,40 @@ The following communication protocols are supported:
 | U8X8_SH1106_128X64_WINSTAR_SW_I2C(clock,  data [,  reset]) |
 | U8X8_SH1106_128X64_WINSTAR_HW_I2C([reset [, clock, data]]) |
 | U8X8_SH1106_128X64_WINSTAR_2ND_HW_I2C([reset]) |
+
+## SH1107 128X64
+| Controller "sh1107", Display "128x64" |
+|---|
+| U8X8_SH1107_128X64_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SH1107_128X64_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SH1107_128X64_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SH1107_128X64_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SH1107_128X64_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SH1107_128X64_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SH1107 128X64
+| Controller "sh1107", Display "128x64" |
+|---|
+| U8X8_SH1107_128X64_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SH1107_128X64_HW_I2C([reset [, clock, data]]) |
+| U8X8_SH1107_128X64_2ND_HW_I2C([reset]) |
+
+## SH1107 SEEED_96X96
+| Controller "sh1107", Display "seeed_96x96" |
+|---|
+| U8X8_SH1107_SEEED_96X96_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SH1107_SEEED_96X96_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SH1107_SEEED_96X96_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SH1107_SEEED_96X96_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SH1107_SEEED_96X96_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SH1107_SEEED_96X96_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SH1107 SEEED_96X96
+| Controller "sh1107", Display "seeed_96x96" |
+|---|
+| U8X8_SH1107_SEEED_96X96_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SH1107_SEEED_96X96_HW_I2C([reset [, clock, data]]) |
+| U8X8_SH1107_SEEED_96X96_2ND_HW_I2C([reset]) |
 
 ## SSD1306 128X32_UNIVISION
 | Controller "ssd1306", Display "128x32_univision" |
@@ -922,6 +968,14 @@ The following communication protocols are supported:
 | U8X8_SSD1607_200X200_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1607_200X200_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1607_200X200_3W_SW_SPI(clock, data, cs [, reset]) |
+
+## SSD1607 GD_200X200
+| Controller "ssd1607", Display "gd_200x200" |
+|---|
+| U8X8_SSD1607_GD_200X200_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1607_GD_200X200_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1607_GD_200X200_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1607_GD_200X200_3W_SW_SPI(clock, data, cs [, reset]) |
 
 ## IL3820 296X128
 | Controller "il3820", Display "296x128" |
