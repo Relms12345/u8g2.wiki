@@ -33,7 +33,7 @@
 
 [Profont](fntgrpprofont)
 
-[Siji Symbol Font (v2.21.x)](fntgrpsiji)
+[Siji Icon Font (v2.21.x)](fntgrpsiji)
 
 [U8g](fntgrpu8g)
 
