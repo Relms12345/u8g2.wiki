@@ -33,6 +33,8 @@
 
 [Profont](fntgrpprofont)
 
+[Siji Symbol Font (v2.21.x)](fntgrpsiji)
+
 [U8g](fntgrpu8g)
 
 [Unifont](fntgrpunifont)
@@ -40,6 +42,8 @@
 [X11](fntgrpx11)
 
 [Japanese efont](fntgrpefont)
+
+[WenQuanYi bitmap fonts (v2.21.x)](fntgrpwqy)
 
 [Thai Fonts](fntgrptlwg)
 
