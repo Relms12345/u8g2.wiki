@@ -164,11 +164,13 @@ u8x8.drawGlyph(u8x8.getCols()-1, u8x8.getRows()-1, 'B');
   * **C++ Prototype:**
 ```
 void U8X8::drawString(uint8_t x, uint8_t y, const char *s)    
+void U8X8::draw1x2String(uint8_t x, uint8_t y, const char *s)    
 void U8X8::draw2x2String(uint8_t x, uint8_t y, const char *s)    
 ```
   * **C Prototype:**
 ```
 void u8x8_DrawString(u8x8_t *u8x8, uint8_t x, uint8_t y, const char *s);
+void u8x8_Draw1x2String(u8x8_t *u8x8, uint8_t x, uint8_t y, const char *s);
 void u8x8_Draw2x2String(u8x8_t *u8x8, uint8_t x, uint8_t y, const char *s);
 ```
   * **Description:** Draw a string. The first character is placed in column `x` and row `y`.
@@ -201,7 +203,15 @@ This is the character map of the font. The hex code can be derived from this cha
 
 ![fntpic/u8x8_font_amstrad_cpc_extended_f.png](fntpic/u8x8_font_amstrad_cpc_extended_f.png)
 
-This is an example for the 2x2 procedure:
+1x2 procedure:
+```
+u8x8.setFont(u8x8_font_amstrad_cpc_extended_r);
+u8x8.drawString(1, 1, "Hello World");  
+u8x8.draw1x2String(1, 3, "Hello World");  
+```
+![ref/u8x8_1x2.png](ref/u8x8_1x2.png)
+
+2x2 procedure:
 ```
 u8x8.setFont(u8x8_font_amstrad_cpc_extended_r);
 u8x8.drawString(1, 1, "U8x8");  
@@ -257,11 +267,13 @@ u8x8.drawTile(1, 3, 2, tiles);
   * **C++ Prototype:**
 ```
 void U8X8::drawUTF8(uint8_t x, uint8_t y, const char *s)    
+void U8X8::draw1x2UTF8(uint8_t x, uint8_t y, const char *s)    
 void U8X8::draw2x2UTF8(uint8_t x, uint8_t y, const char *s)    
 ```
   * **C Prototype:**
 ```
 void u8x8_DrawUTF8(u8x8_t *u8x8, uint8_t x, uint8_t y, const char *s);
+void u8x8_Draw1x2UTF8(u8x8_t *u8x8, uint8_t x, uint8_t y, const char *s);
 void u8x8_Draw2x2UTF8(u8x8_t *u8x8, uint8_t x, uint8_t y, const char *s);
 ```
   * **Description:** Draw a string which is encoded as UTF-8. There are two
