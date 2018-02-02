@@ -36,7 +36,8 @@ also contains the display orientation as first argument.
       `u8g2_SetFontDirection()`
  * "P" versions of the string functions are not yet implemented.
 This includes drawStrP(), getStrWidthP(), etc
-Use the print function with the F() macro instead.
+Use the print function with the F() macro instead. See also the
+PrintHelloWorld and PrintProgmem examples.
  * In U8glib font transparency was defined in the `begin()` statement. This is now
 handled by `setFontMode()`. 
  * `U8G_PROGMEM` is new called `U8X8_PROGMEM`.
