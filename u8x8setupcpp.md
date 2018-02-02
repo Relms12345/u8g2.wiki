@@ -302,22 +302,22 @@ The following communication protocols are supported:
 | U8X8_SH1106_128X64_WINSTAR_HW_I2C([reset [, clock, data]]) |
 | U8X8_SH1106_128X64_WINSTAR_2ND_HW_I2C([reset]) |
 
-## SH1107 128X64
-| Controller "sh1107", Display "128x64" |
+## SH1107 64X128
+| Controller "sh1107", Display "64x128" |
 |---|
-| U8X8_SH1107_128X64_4W_SW_SPI(clock, data, cs, dc [, reset]) |
-| U8X8_SH1107_128X64_4W_HW_SPI(cs, dc [, reset]) |
-| U8X8_SH1107_128X64_2ND_4W_HW_SPI(cs, dc [, reset]) |
-| U8X8_SH1107_128X64_3W_SW_SPI(clock, data, cs [, reset]) |
-| U8X8_SH1107_128X64_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
-| U8X8_SH1107_128X64_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SH1107_64X128_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SH1107_64X128_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SH1107_64X128_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SH1107_64X128_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SH1107_64X128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SH1107_64X128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
-## SH1107 128X64
-| Controller "sh1107", Display "128x64" |
+## SH1107 64X128
+| Controller "sh1107", Display "64x128" |
 |---|
-| U8X8_SH1107_128X64_SW_I2C(clock,  data [,  reset]) |
-| U8X8_SH1107_128X64_HW_I2C([reset [, clock, data]]) |
-| U8X8_SH1107_128X64_2ND_HW_I2C([reset]) |
+| U8X8_SH1107_64X128_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SH1107_64X128_HW_I2C([reset [, clock, data]]) |
+| U8X8_SH1107_64X128_2ND_HW_I2C([reset]) |
 
 ## SH1107 SEEED_96X96
 | Controller "sh1107", Display "seeed_96x96" |
@@ -565,6 +565,14 @@ The following communication protocols are supported:
 | U8X8_PCF8812_96X65_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_PCF8812_96X65_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_PCF8812_96X65_3W_SW_SPI(clock, data, cs [, reset]) |
+
+## HX1230 96X68
+| Controller "hx1230", Display "96x68" |
+|---|
+| U8X8_HX1230_96X68_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_HX1230_96X68_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_HX1230_96X68_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_HX1230_96X68_3W_SW_SPI(clock, data, cs [, reset]) |
 
 ## UC1604 JLX19264
 | Controller "uc1604", Display "jlx19264" |
