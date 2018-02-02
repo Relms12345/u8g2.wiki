@@ -44,6 +44,23 @@
 
 [tocend]: # (toc end)
 
+# 2 Feb 2018:  HX1230 96x68
+
+![img/hx1230_96x68.jpg](img/hx1230_96x68.jpg)
+
+Recently I received this little and inexpense LCD with a HX1230 controller. The 
+display module is configured as 3-wire SPI. There is no proper specification for the
+backlight, but it works when connected to 3.3V power supply directly. 
+
+In my picture the HX1230 is connected to an Uno Board (SMD Version).
+The display module is powered by 5V, the backlight by 3.3V. Use 3W_SW_SPI 
+constructor:
+
+```
+U8G2_HX1230_96X68_1_3W_SW_SPI u8g2(U8G2_R0, /* clock=*/ 13, /* data=*/ 11, /* cs=*/ 10, /* reset=*/ 8);
+```
+
+
 # 11 Dec 2017:  ESP32 and SSD1306 OLED
 
 ![img/esp32_ssd1306.jpg](img/esp32_ssd1306.jpg)
