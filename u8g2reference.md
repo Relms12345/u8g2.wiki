@@ -510,7 +510,7 @@ u8g2.drawLine(20, 5, 5, 32);
 ## drawPixel
   * **C++/Arduino:**
 ```
-void U8GLIB::drawPixel(u8g2_uint_t x, u8g2_uint_t y)
+void U8G2::drawPixel(u8g2_uint_t x, u8g2_uint_t y)
 ```
   * **C:**
 ```
@@ -800,7 +800,7 @@ The advantage is lesser RAM consumption compared to a full frame buffer in RAM, 
 ## getAscent
   * **C++/Arduino:** 
 ```
-int8_t U8GLIB::getAscent(void)
+int8_t U8G2::getAscent(void)
 ```
   * **C:**
 ```
