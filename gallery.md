@@ -667,7 +667,7 @@ U8G2_LD7032_60X32_1_4W_SW_SPI u8g2(U8G2_R0, /* clock=*/ 11, /* data=*/ 12, /* cs
 
 ![img/arduboy.jpg](img/arduboy.jpg)
 
-I finally received my own Arduboy. Of course I ported U8g2 to the Ardoboy environment.
+I finally received my own Arduboy. Of course I ported U8g2 to the Arduboy environment.
 There is also a special edition of "Little Rook Chess" included in the examples:
 Buttons and display of the Arduboy are supported.
 
