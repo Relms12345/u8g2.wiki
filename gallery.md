@@ -1,6 +1,7 @@
 
 [tocstart]: # (toc start)
 
+  * [2 Feb 2018:  HX1230 96x68](#2-feb-2018--hx1230-96x68)
   * [11 Dec 2017:  ESP32 and SSD1306 OLED](#11-dec-2017--esp32-and-ssd1306-oled)
   * [21 Oct 2017:  ST75256 JLX25664](#21-oct-2017--st75256-jlx25664)
   * [11 Oct 2017: ST75256 JLX256128](#11-oct-2017-st75256-jlx256128)

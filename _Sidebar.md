@@ -1,10 +1,4 @@
 
-[tocstart]: # (toc start)
-
-  * [U8g2](#u8g2)
-  * [U8x8](#u8x8)
-
-[tocend]: # (toc end)
 
 ![https://raw.githubusercontent.com/wiki/olikraus/u8g2/ref/u8g2_logo_transparent_orange.png](https://raw.githubusercontent.com/wiki/olikraus/u8g2/ref/u8g2_logo_transparent_orange.png) 
 
