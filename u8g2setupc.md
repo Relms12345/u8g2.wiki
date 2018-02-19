@@ -175,7 +175,7 @@ The last argument is discussed here: [Porting-to-new-MCU-platform](Porting-to-ne
 # Setup Function Reference
 
 ## SSD1305 128X32_NONAME
-| Controller "ssd1305", Display "128x32_noname" | Descirption |
+| Controller "ssd1305", Display "128x32_noname" | Description |
 |---|---|
 | u8g2_Setup_ssd1305_128x32_noname_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 128 bytes |
 | u8g2_Setup_ssd1305_128x32_noname_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 256 bytes |
