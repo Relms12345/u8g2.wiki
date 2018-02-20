@@ -16,7 +16,7 @@
   * [13 Jan 2017: SSD1309 128x64](#13-jan-2017-ssd1309-128x64)
   * [7 Jan 2017: ST7565 DOGM132](#7-jan-2017-st7565-dogm132)
   * [6 Jan 2017: SSD1305 128x32](#6-jan-2017-ssd1305-128x32)
-  * [2018: SSD1306 128x32](https://github.com/DyadicGit/u8x8_example_128x32_OLED_display)
+  * [3 Jan 2018: SSD1306 128x32](https://github.com/DyadicGit/u8x8_example_128x32_OLED_display)
   * [5 Jan 2017: SSD1327 96x96](#5-jan-2017-ssd1327-96x96)
   * [4 Jan 2017: NT7534 TG12864R](#4-jan-2017-nt7534-tg12864r)
   * [2 Jan 2017: ST7567 132x64](#2-jan-2017-st7567-132x64)
