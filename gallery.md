@@ -328,14 +328,15 @@ Solder bridge at S1 at the back side of the SSD1305 128x32 OLED:
  * 0: SPI
  * 1: I2C
 
-# 2 Jan 2018 SSD1306 128x32 I2C 
+# 2 Jan 2018: SSD1306 128x32 
 ![u8x8_example_128x32_OLED_display](https://github.com/DyadicGit/u8x8_example_128x32_OLED_display/blob/master/asserts/image_of_the_display.jpg)
 
-..Playground for u8x8lib on a I2C 128x32 OLED display based on SSD1306 drivers, which I bought on eBay.
-Used u8x8 library on Arduino Uno R3, programmed on Atom IDE with PlatformIO...
-* Uses custom made Icons.
-..U8X8_SSD1306_128X32_UNIVISION_SW_I2C u8x8(/* clock=A5*/ 19, /* data=A4*/ 18);..
-
+Playground for u8x8lib on a I2C 128x32 OLED display based on SSD1306 drivers, which I bought on eBay.
+Used u8x8 library on Arduino Uno R3, programmed on Atom IDE with PlatformIO.
+Used custom made Icons.
+```
+U8X8_SSD1306_128X32_UNIVISION_SW_I2C u8x8(/* clock=A5*/ 19, /* data=A4*/ 18);
+```
 [u8x8 example on Arduino UNO R3 with a 128x32 I2C OLED Display](https://github.com/DyadicGit/u8x8_example_128x32_OLED_display)
 
 # 5 Jan 2017: SSD1327 96x96
