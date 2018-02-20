@@ -333,7 +333,7 @@ Solder bridge at S1 at the back side of the SSD1305 128x32 OLED:
 
 * Used u8x8 on a I2C 128x32 OLED display based on SSD1306 drivers, which I bought on eBay.
 * Used Arduino Uno R3, programmed on Atom IDE with PlatformIO.
-* Used custom made Icons.
+* Used custom made icons.
 ```
 U8X8_SSD1306_128X32_UNIVISION_SW_I2C u8x8(/* clock=A5*/ 19, /* data=A4*/ 18);
 ```
