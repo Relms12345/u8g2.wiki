@@ -338,7 +338,8 @@ Solder bridge at S1 at the back side of the SSD1305 128x32 OLED:
 U8X8_SSD1306_128X32_UNIVISION_SW_I2C u8x8(/* clock=A5*/ 19, /* data=A4*/ 18);
 ```
 [u8x8 example on Arduino UNO R3 with a 128x32 I2C OLED Display](https://github.com/DyadicGit/u8x8_example_128x32_OLED_display)
-All credit goes to *olikraus* and his u8g2 project.
+
+All credit goes to *olikraus* and his *u8g2* project.
 
 # 5 Jan 2017: SSD1327 96x96
 
