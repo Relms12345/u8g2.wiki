@@ -203,6 +203,22 @@ The following communication protocols are supported:
 | U8X8_SSD1305_128X32_NONAME_HW_I2C([reset [, clock, data]]) |
 | U8X8_SSD1305_128X32_NONAME_2ND_HW_I2C([reset]) |
 
+## SSD1305 128X64_ADAFRUIT
+| Controller "ssd1305", Display "128x64_adafruit" |
+|---|
+| U8X8_SSD1305_128X64_ADAFRUIT_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1305_128X64_ADAFRUIT_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1305_128X64_ADAFRUIT_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1305_128X64_ADAFRUIT_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1305_128X64_ADAFRUIT_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SSD1305 128X64_ADAFRUIT
+| Controller "ssd1305", Display "128x64_adafruit" |
+|---|
+| U8X8_SSD1305_128X64_ADAFRUIT_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SSD1305_128X64_ADAFRUIT_HW_I2C([reset [, clock, data]]) |
+| U8X8_SSD1305_128X64_ADAFRUIT_2ND_HW_I2C([reset]) |
+
 ## SSD1306 128X64_NONAME
 | Controller "ssd1306", Display "128x64_noname" |
 |---|
@@ -389,6 +405,23 @@ The following communication protocols are supported:
 | U8X8_SSD1306_64X48_ER_SW_I2C(clock,  data [,  reset]) |
 | U8X8_SSD1306_64X48_ER_HW_I2C([reset [, clock, data]]) |
 | U8X8_SSD1306_64X48_ER_2ND_HW_I2C([reset]) |
+
+## SSD1306 48X64_WINSTAR
+| Controller "ssd1306", Display "48x64_winstar" |
+|---|
+| U8X8_SSD1306_48X64_WINSTAR_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1306_48X64_WINSTAR_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1306_48X64_WINSTAR_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1306_48X64_WINSTAR_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1306_48X64_WINSTAR_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1306_48X64_WINSTAR_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SSD1306 48X64_WINSTAR
+| Controller "ssd1306", Display "48x64_winstar" |
+|---|
+| U8X8_SSD1306_48X64_WINSTAR_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SSD1306_48X64_WINSTAR_HW_I2C([reset [, clock, data]]) |
+| U8X8_SSD1306_48X64_WINSTAR_2ND_HW_I2C([reset]) |
 
 ## SSD1306 64X32_NONAME
 | Controller "ssd1306", Display "64x32_noname" |

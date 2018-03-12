@@ -286,6 +286,38 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1305_128X32_NONAME_2_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 256 bytes |
 | U8G2_SSD1305_128X32_NONAME_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 512 bytes |
 
+## SSD1305 128X64_ADAFRUIT
+| Controller "ssd1305", Display "128x64_adafruit" | Descirption |
+|---|---|
+| U8G2_SSD1305_128X64_ADAFRUIT_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
+| U8G2_SSD1305_128X64_ADAFRUIT_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_SSD1305_128X64_ADAFRUIT_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
+| U8G2_SSD1305_128X64_ADAFRUIT_1_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 128 bytes |
+| U8G2_SSD1305_128X64_ADAFRUIT_2_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_SSD1305_128X64_ADAFRUIT_F_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
+| U8G2_SSD1305_128X64_ADAFRUIT_1_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 128 bytes |
+| U8G2_SSD1305_128X64_ADAFRUIT_2_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_SSD1305_128X64_ADAFRUIT_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
+| U8G2_SSD1305_128X64_ADAFRUIT_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 128 bytes |
+| U8G2_SSD1305_128X64_ADAFRUIT_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_SSD1305_128X64_ADAFRUIT_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
+| U8G2_SSD1305_128X64_ADAFRUIT_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 128 bytes |
+| U8G2_SSD1305_128X64_ADAFRUIT_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_SSD1305_128X64_ADAFRUIT_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
+
+## SSD1305 128X64_ADAFRUIT
+| Controller "ssd1305", Display "128x64_adafruit" | Descirption |
+|---|---|
+| U8G2_SSD1305_128X64_ADAFRUIT_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 128 bytes |
+| U8G2_SSD1305_128X64_ADAFRUIT_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 256 bytes |
+| U8G2_SSD1305_128X64_ADAFRUIT_F_SW_I2C(rotation, clock,  data [,  reset]) | full framebuffer, size = 1024 bytes |
+| U8G2_SSD1305_128X64_ADAFRUIT_1_HW_I2C(rotation, [reset [, clock, data]]) | page buffer, size = 128 bytes |
+| U8G2_SSD1305_128X64_ADAFRUIT_2_HW_I2C(rotation, [reset [, clock, data]]) | page buffer, size = 256 bytes |
+| U8G2_SSD1305_128X64_ADAFRUIT_F_HW_I2C(rotation, [reset [, clock, data]]) | full framebuffer, size = 1024 bytes |
+| U8G2_SSD1305_128X64_ADAFRUIT_1_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 128 bytes |
+| U8G2_SSD1305_128X64_ADAFRUIT_2_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 256 bytes |
+| U8G2_SSD1305_128X64_ADAFRUIT_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 1024 bytes |
+
 ## SSD1306 128X64_NONAME
 | Controller "ssd1306", Display "128x64_noname" | Descirption |
 |---|---|
@@ -670,6 +702,41 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1306_64X48_ER_1_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 64 bytes |
 | U8G2_SSD1306_64X48_ER_2_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 128 bytes |
 | U8G2_SSD1306_64X48_ER_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 384 bytes |
+
+## SSD1306 48X64_WINSTAR
+| Controller "ssd1306", Display "48x64_winstar" | Descirption |
+|---|---|
+| U8G2_SSD1306_48X64_WINSTAR_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 48 bytes |
+| U8G2_SSD1306_48X64_WINSTAR_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 96 bytes |
+| U8G2_SSD1306_48X64_WINSTAR_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | full framebuffer, size = 384 bytes |
+| U8G2_SSD1306_48X64_WINSTAR_1_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 48 bytes |
+| U8G2_SSD1306_48X64_WINSTAR_2_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 96 bytes |
+| U8G2_SSD1306_48X64_WINSTAR_F_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 384 bytes |
+| U8G2_SSD1306_48X64_WINSTAR_1_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 48 bytes |
+| U8G2_SSD1306_48X64_WINSTAR_2_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 96 bytes |
+| U8G2_SSD1306_48X64_WINSTAR_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 384 bytes |
+| U8G2_SSD1306_48X64_WINSTAR_1_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 48 bytes |
+| U8G2_SSD1306_48X64_WINSTAR_2_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 96 bytes |
+| U8G2_SSD1306_48X64_WINSTAR_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) | full framebuffer, size = 384 bytes |
+| U8G2_SSD1306_48X64_WINSTAR_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 48 bytes |
+| U8G2_SSD1306_48X64_WINSTAR_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 96 bytes |
+| U8G2_SSD1306_48X64_WINSTAR_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 384 bytes |
+| U8G2_SSD1306_48X64_WINSTAR_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 48 bytes |
+| U8G2_SSD1306_48X64_WINSTAR_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 96 bytes |
+| U8G2_SSD1306_48X64_WINSTAR_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 384 bytes |
+
+## SSD1306 48X64_WINSTAR
+| Controller "ssd1306", Display "48x64_winstar" | Descirption |
+|---|---|
+| U8G2_SSD1306_48X64_WINSTAR_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 48 bytes |
+| U8G2_SSD1306_48X64_WINSTAR_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 96 bytes |
+| U8G2_SSD1306_48X64_WINSTAR_F_SW_I2C(rotation, clock,  data [,  reset]) | full framebuffer, size = 384 bytes |
+| U8G2_SSD1306_48X64_WINSTAR_1_HW_I2C(rotation, [reset [, clock, data]]) | page buffer, size = 48 bytes |
+| U8G2_SSD1306_48X64_WINSTAR_2_HW_I2C(rotation, [reset [, clock, data]]) | page buffer, size = 96 bytes |
+| U8G2_SSD1306_48X64_WINSTAR_F_HW_I2C(rotation, [reset [, clock, data]]) | full framebuffer, size = 384 bytes |
+| U8G2_SSD1306_48X64_WINSTAR_1_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 48 bytes |
+| U8G2_SSD1306_48X64_WINSTAR_2_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 96 bytes |
+| U8G2_SSD1306_48X64_WINSTAR_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 384 bytes |
 
 ## SSD1306 64X32_NONAME
 | Controller "ssd1306", Display "64x32_noname" | Descirption |
