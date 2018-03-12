@@ -15,7 +15,23 @@
     * [16 Pixel Height](#16-pixel-height)
     * [17 Pixel Height](#17-pixel-height)
     * [19 Pixel Height](#19-pixel-height)
+    * [21 Pixel Height](#21-pixel-height)
+    * [22 Pixel Height](#22-pixel-height)
+    * [24 Pixel Height](#24-pixel-height)
+    * [25 Pixel Height](#25-pixel-height)
     * [26 Pixel Height](#26-pixel-height)
+    * [27 Pixel Height](#27-pixel-height)
+    * [30 Pixel Height](#30-pixel-height)
+    * [33 Pixel Height](#33-pixel-height)
+    * [38 Pixel Height](#38-pixel-height)
+    * [39 Pixel Height](#39-pixel-height)
+    * [42 Pixel Height](#42-pixel-height)
+    * [46 Pixel Height](#46-pixel-height)
+    * [49 Pixel Height](#49-pixel-height)
+    * [53 Pixel Height](#53-pixel-height)
+    * [57 Pixel Height](#57-pixel-height)
+    * [61 Pixel Height](#61-pixel-height)
+    * [63 Pixel Height](#63-pixel-height)
 
 [tocend]: # (toc end)
 
@@ -58,6 +74,14 @@
 ![fntpic/u8g2_font_chroma48medium8_8n_short.png](fntpic/u8g2_font_chroma48medium8_8n_short.png) u8g2_font_chroma48medium8_8n  [Open Game Art](fntgrpopengameart)
 
 ![fntpic/u8g2_font_chroma48medium8_8u_short.png](fntpic/u8g2_font_chroma48medium8_8u_short.png) u8g2_font_chroma48medium8_8u  [Open Game Art](fntgrpopengameart)
+
+![fntpic/u8g2_font_pcsenior_8f_short.png](fntpic/u8g2_font_pcsenior_8f_short.png) u8g2_font_pcsenior_8f  [Codeman38](fntgrpcodeman38)
+
+![fntpic/u8g2_font_pcsenior_8r_short.png](fntpic/u8g2_font_pcsenior_8r_short.png) u8g2_font_pcsenior_8r  [Codeman38](fntgrpcodeman38)
+
+![fntpic/u8g2_font_pcsenior_8n_short.png](fntpic/u8g2_font_pcsenior_8n_short.png) u8g2_font_pcsenior_8n  [Codeman38](fntgrpcodeman38)
+
+![fntpic/u8g2_font_pcsenior_8u_short.png](fntpic/u8g2_font_pcsenior_8u_short.png) u8g2_font_pcsenior_8u  [Codeman38](fntgrpcodeman38)
 
 
 ## 7 Pixel Height
@@ -116,6 +140,32 @@
 
 ![fntpic/u8g2_font_victoriamedium8_8u_short.png](fntpic/u8g2_font_victoriamedium8_8u_short.png) u8g2_font_victoriamedium8_8u  [Open Game Art](fntgrpopengameart)
 
+![fntpic/u8g2_font_pxplusibmcgathin_8f_short.png](fntpic/u8g2_font_pxplusibmcgathin_8f_short.png) u8g2_font_pxplusibmcgathin_8f  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_pxplusibmcgathin_8r_short.png](fntpic/u8g2_font_pxplusibmcgathin_8r_short.png) u8g2_font_pxplusibmcgathin_8r  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_pxplusibmcgathin_8n_short.png](fntpic/u8g2_font_pxplusibmcgathin_8n_short.png) u8g2_font_pxplusibmcgathin_8n  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_pxplusibmcgathin_8u_short.png](fntpic/u8g2_font_pxplusibmcgathin_8u_short.png) u8g2_font_pxplusibmcgathin_8u  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_pxplusibmcga_8f_short.png](fntpic/u8g2_font_pxplusibmcga_8f_short.png) u8g2_font_pxplusibmcga_8f  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_pxplusibmcga_8r_short.png](fntpic/u8g2_font_pxplusibmcga_8r_short.png) u8g2_font_pxplusibmcga_8r  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_pxplusibmcga_8n_short.png](fntpic/u8g2_font_pxplusibmcga_8n_short.png) u8g2_font_pxplusibmcga_8n  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_pxplusibmcga_8u_short.png](fntpic/u8g2_font_pxplusibmcga_8u_short.png) u8g2_font_pxplusibmcga_8u  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_pxplustandynewtv_8f_short.png](fntpic/u8g2_font_pxplustandynewtv_8f_short.png) u8g2_font_pxplustandynewtv_8f  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_pxplustandynewtv_8r_short.png](fntpic/u8g2_font_pxplustandynewtv_8r_short.png) u8g2_font_pxplustandynewtv_8r  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_pxplustandynewtv_8n_short.png](fntpic/u8g2_font_pxplustandynewtv_8n_short.png) u8g2_font_pxplustandynewtv_8n  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_pxplustandynewtv_8u_short.png](fntpic/u8g2_font_pxplustandynewtv_8u_short.png) u8g2_font_pxplustandynewtv_8u  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_pxplustandynewtv_8_all_short.png](fntpic/u8g2_font_pxplustandynewtv_8_all_short.png) u8g2_font_pxplustandynewtv_8_all  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
 
 ## 8 Pixel Height
 
@@ -158,6 +208,14 @@
 ![fntpic/u8g2_font_profont12_mr_short.png](fntpic/u8g2_font_profont12_mr_short.png) u8g2_font_profont12_mr  [Profont](fntgrpprofont)
 
 ![fntpic/u8g2_font_profont12_mn_short.png](fntpic/u8g2_font_profont12_mn_short.png) u8g2_font_profont12_mn  [Profont](fntgrpprofont)
+
+![fntpic/u8g2_font_pressstart2p_8f_short.png](fntpic/u8g2_font_pressstart2p_8f_short.png) u8g2_font_pressstart2p_8f  [Codeman38](fntgrpcodeman38)
+
+![fntpic/u8g2_font_pressstart2p_8r_short.png](fntpic/u8g2_font_pressstart2p_8r_short.png) u8g2_font_pressstart2p_8r  [Codeman38](fntgrpcodeman38)
+
+![fntpic/u8g2_font_pressstart2p_8n_short.png](fntpic/u8g2_font_pressstart2p_8n_short.png) u8g2_font_pressstart2p_8n  [Codeman38](fntgrpcodeman38)
+
+![fntpic/u8g2_font_pressstart2p_8u_short.png](fntpic/u8g2_font_pressstart2p_8u_short.png) u8g2_font_pressstart2p_8u  [Codeman38](fntgrpcodeman38)
 
 
 ## 9 Pixel Height
@@ -319,6 +377,22 @@
 
 ![fntpic/u8g2_font_crox2c_mr_short.png](fntpic/u8g2_font_crox2c_mr_short.png) u8g2_font_crox2c_mr  [crox](fntgrpcrox)
 
+![fntpic/u8g2_font_pxplusibmvga9_mf_short.png](fntpic/u8g2_font_pxplusibmvga9_mf_short.png) u8g2_font_pxplusibmvga9_mf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_pxplusibmvga9_mr_short.png](fntpic/u8g2_font_pxplusibmvga9_mr_short.png) u8g2_font_pxplusibmvga9_mr  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_pxplusibmvga9_mn_short.png](fntpic/u8g2_font_pxplusibmvga9_mn_short.png) u8g2_font_pxplusibmvga9_mn  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_pxplusibmvga9_m_all_short.png](fntpic/u8g2_font_pxplusibmvga9_m_all_short.png) u8g2_font_pxplusibmvga9_m_all  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_pxplusibmvga8_mf_short.png](fntpic/u8g2_font_pxplusibmvga8_mf_short.png) u8g2_font_pxplusibmvga8_mf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_pxplusibmvga8_mr_short.png](fntpic/u8g2_font_pxplusibmvga8_mr_short.png) u8g2_font_pxplusibmvga8_mr  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_pxplusibmvga8_mn_short.png](fntpic/u8g2_font_pxplusibmvga8_mn_short.png) u8g2_font_pxplusibmvga8_mn  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
+![fntpic/u8g2_font_pxplusibmvga8_m_all_short.png](fntpic/u8g2_font_pxplusibmvga8_m_all_short.png) u8g2_font_pxplusibmvga8_m_all  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
+
 
 ## 11 Pixel Height
 
@@ -389,216 +463,6 @@
 ![fntpic/u8g2_font_cu12_mn_short.png](fntpic/u8g2_font_cu12_mn_short.png) u8g2_font_cu12_mn  [cu12](fntgrpcu12)
 
 ![fntpic/u8g2_font_cu12_me_short.png](fntpic/u8g2_font_cu12_me_short.png) u8g2_font_cu12_me  [cu12](fntgrpcu12)
-
-![fntpic/u8g2_font_inr16_mf_short.png](fntpic/u8g2_font_inr16_mf_short.png) u8g2_font_inr16_mf  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inr16_mr_short.png](fntpic/u8g2_font_inr16_mr_short.png) u8g2_font_inr16_mr  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inr16_mn_short.png](fntpic/u8g2_font_inr16_mn_short.png) u8g2_font_inr16_mn  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inr19_mf_short.png](fntpic/u8g2_font_inr19_mf_short.png) u8g2_font_inr19_mf  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inr19_mr_short.png](fntpic/u8g2_font_inr19_mr_short.png) u8g2_font_inr19_mr  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inr19_mn_short.png](fntpic/u8g2_font_inr19_mn_short.png) u8g2_font_inr19_mn  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inr21_mf_short.png](fntpic/u8g2_font_inr21_mf_short.png) u8g2_font_inr21_mf  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inr21_mr_short.png](fntpic/u8g2_font_inr21_mr_short.png) u8g2_font_inr21_mr  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inr21_mn_short.png](fntpic/u8g2_font_inr21_mn_short.png) u8g2_font_inr21_mn  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inr24_mf_short.png](fntpic/u8g2_font_inr24_mf_short.png) u8g2_font_inr24_mf  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inr24_mr_short.png](fntpic/u8g2_font_inr24_mr_short.png) u8g2_font_inr24_mr  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inr24_mn_short.png](fntpic/u8g2_font_inr24_mn_short.png) u8g2_font_inr24_mn  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inr27_mf_short.png](fntpic/u8g2_font_inr27_mf_short.png) u8g2_font_inr27_mf  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inr27_mr_short.png](fntpic/u8g2_font_inr27_mr_short.png) u8g2_font_inr27_mr  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inr27_mn_short.png](fntpic/u8g2_font_inr27_mn_short.png) u8g2_font_inr27_mn  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inr30_mf_short.png](fntpic/u8g2_font_inr30_mf_short.png) u8g2_font_inr30_mf  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inr30_mr_short.png](fntpic/u8g2_font_inr30_mr_short.png) u8g2_font_inr30_mr  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inr30_mn_short.png](fntpic/u8g2_font_inr30_mn_short.png) u8g2_font_inr30_mn  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inr33_mf_short.png](fntpic/u8g2_font_inr33_mf_short.png) u8g2_font_inr33_mf  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inr33_mr_short.png](fntpic/u8g2_font_inr33_mr_short.png) u8g2_font_inr33_mr  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inr33_mn_short.png](fntpic/u8g2_font_inr33_mn_short.png) u8g2_font_inr33_mn  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inr38_mf_short.png](fntpic/u8g2_font_inr38_mf_short.png) u8g2_font_inr38_mf  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inr38_mr_short.png](fntpic/u8g2_font_inr38_mr_short.png) u8g2_font_inr38_mr  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inr38_mn_short.png](fntpic/u8g2_font_inr38_mn_short.png) u8g2_font_inr38_mn  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inr42_mf_short.png](fntpic/u8g2_font_inr42_mf_short.png) u8g2_font_inr42_mf  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inr42_mr_short.png](fntpic/u8g2_font_inr42_mr_short.png) u8g2_font_inr42_mr  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inr42_mn_short.png](fntpic/u8g2_font_inr42_mn_short.png) u8g2_font_inr42_mn  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inr46_mf_short.png](fntpic/u8g2_font_inr46_mf_short.png) u8g2_font_inr46_mf  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inr46_mr_short.png](fntpic/u8g2_font_inr46_mr_short.png) u8g2_font_inr46_mr  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inr46_mn_short.png](fntpic/u8g2_font_inr46_mn_short.png) u8g2_font_inr46_mn  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inr49_mf_short.png](fntpic/u8g2_font_inr49_mf_short.png) u8g2_font_inr49_mf  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inr49_mr_short.png](fntpic/u8g2_font_inr49_mr_short.png) u8g2_font_inr49_mr  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inr49_mn_short.png](fntpic/u8g2_font_inr49_mn_short.png) u8g2_font_inr49_mn  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inr53_mf_short.png](fntpic/u8g2_font_inr53_mf_short.png) u8g2_font_inr53_mf  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inr53_mr_short.png](fntpic/u8g2_font_inr53_mr_short.png) u8g2_font_inr53_mr  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inr53_mn_short.png](fntpic/u8g2_font_inr53_mn_short.png) u8g2_font_inr53_mn  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inr57_mn_short.png](fntpic/u8g2_font_inr57_mn_short.png) u8g2_font_inr57_mn  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inr62_mn_short.png](fntpic/u8g2_font_inr62_mn_short.png) u8g2_font_inr62_mn  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inb16_mf_short.png](fntpic/u8g2_font_inb16_mf_short.png) u8g2_font_inb16_mf  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inb16_mr_short.png](fntpic/u8g2_font_inb16_mr_short.png) u8g2_font_inb16_mr  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inb16_mn_short.png](fntpic/u8g2_font_inb16_mn_short.png) u8g2_font_inb16_mn  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inb19_mf_short.png](fntpic/u8g2_font_inb19_mf_short.png) u8g2_font_inb19_mf  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inb19_mr_short.png](fntpic/u8g2_font_inb19_mr_short.png) u8g2_font_inb19_mr  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inb19_mn_short.png](fntpic/u8g2_font_inb19_mn_short.png) u8g2_font_inb19_mn  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inb21_mf_short.png](fntpic/u8g2_font_inb21_mf_short.png) u8g2_font_inb21_mf  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inb21_mr_short.png](fntpic/u8g2_font_inb21_mr_short.png) u8g2_font_inb21_mr  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inb21_mn_short.png](fntpic/u8g2_font_inb21_mn_short.png) u8g2_font_inb21_mn  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inb24_mf_short.png](fntpic/u8g2_font_inb24_mf_short.png) u8g2_font_inb24_mf  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inb24_mr_short.png](fntpic/u8g2_font_inb24_mr_short.png) u8g2_font_inb24_mr  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inb24_mn_short.png](fntpic/u8g2_font_inb24_mn_short.png) u8g2_font_inb24_mn  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inb27_mf_short.png](fntpic/u8g2_font_inb27_mf_short.png) u8g2_font_inb27_mf  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inb27_mr_short.png](fntpic/u8g2_font_inb27_mr_short.png) u8g2_font_inb27_mr  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inb27_mn_short.png](fntpic/u8g2_font_inb27_mn_short.png) u8g2_font_inb27_mn  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inb30_mf_short.png](fntpic/u8g2_font_inb30_mf_short.png) u8g2_font_inb30_mf  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inb30_mr_short.png](fntpic/u8g2_font_inb30_mr_short.png) u8g2_font_inb30_mr  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inb30_mn_short.png](fntpic/u8g2_font_inb30_mn_short.png) u8g2_font_inb30_mn  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inb33_mf_short.png](fntpic/u8g2_font_inb33_mf_short.png) u8g2_font_inb33_mf  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inb33_mr_short.png](fntpic/u8g2_font_inb33_mr_short.png) u8g2_font_inb33_mr  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inb33_mn_short.png](fntpic/u8g2_font_inb33_mn_short.png) u8g2_font_inb33_mn  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inb38_mf_short.png](fntpic/u8g2_font_inb38_mf_short.png) u8g2_font_inb38_mf  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inb38_mr_short.png](fntpic/u8g2_font_inb38_mr_short.png) u8g2_font_inb38_mr  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inb38_mn_short.png](fntpic/u8g2_font_inb38_mn_short.png) u8g2_font_inb38_mn  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inb42_mf_short.png](fntpic/u8g2_font_inb42_mf_short.png) u8g2_font_inb42_mf  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inb42_mr_short.png](fntpic/u8g2_font_inb42_mr_short.png) u8g2_font_inb42_mr  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inb42_mn_short.png](fntpic/u8g2_font_inb42_mn_short.png) u8g2_font_inb42_mn  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inb46_mf_short.png](fntpic/u8g2_font_inb46_mf_short.png) u8g2_font_inb46_mf  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inb46_mr_short.png](fntpic/u8g2_font_inb46_mr_short.png) u8g2_font_inb46_mr  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inb46_mn_short.png](fntpic/u8g2_font_inb46_mn_short.png) u8g2_font_inb46_mn  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inb49_mf_short.png](fntpic/u8g2_font_inb49_mf_short.png) u8g2_font_inb49_mf  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inb49_mr_short.png](fntpic/u8g2_font_inb49_mr_short.png) u8g2_font_inb49_mr  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inb49_mn_short.png](fntpic/u8g2_font_inb49_mn_short.png) u8g2_font_inb49_mn  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inb53_mf_short.png](fntpic/u8g2_font_inb53_mf_short.png) u8g2_font_inb53_mf  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inb53_mr_short.png](fntpic/u8g2_font_inb53_mr_short.png) u8g2_font_inb53_mr  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inb53_mn_short.png](fntpic/u8g2_font_inb53_mn_short.png) u8g2_font_inb53_mn  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inb57_mn_short.png](fntpic/u8g2_font_inb57_mn_short.png) u8g2_font_inb57_mn  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_inb63_mn_short.png](fntpic/u8g2_font_inb63_mn_short.png) u8g2_font_inb63_mn  [Inconsolata](fntgrpinconsolata)
-
-![fntpic/u8g2_font_pressstart2p_8f_short.png](fntpic/u8g2_font_pressstart2p_8f_short.png) u8g2_font_pressstart2p_8f  [Codeman38](fntgrpcodeman38)
-
-![fntpic/u8g2_font_pressstart2p_8r_short.png](fntpic/u8g2_font_pressstart2p_8r_short.png) u8g2_font_pressstart2p_8r  [Codeman38](fntgrpcodeman38)
-
-![fntpic/u8g2_font_pressstart2p_8n_short.png](fntpic/u8g2_font_pressstart2p_8n_short.png) u8g2_font_pressstart2p_8n  [Codeman38](fntgrpcodeman38)
-
-![fntpic/u8g2_font_pressstart2p_8u_short.png](fntpic/u8g2_font_pressstart2p_8u_short.png) u8g2_font_pressstart2p_8u  [Codeman38](fntgrpcodeman38)
-
-![fntpic/u8g2_font_pcsenior_8f_short.png](fntpic/u8g2_font_pcsenior_8f_short.png) u8g2_font_pcsenior_8f  [Codeman38](fntgrpcodeman38)
-
-![fntpic/u8g2_font_pcsenior_8r_short.png](fntpic/u8g2_font_pcsenior_8r_short.png) u8g2_font_pcsenior_8r  [Codeman38](fntgrpcodeman38)
-
-![fntpic/u8g2_font_pcsenior_8n_short.png](fntpic/u8g2_font_pcsenior_8n_short.png) u8g2_font_pcsenior_8n  [Codeman38](fntgrpcodeman38)
-
-![fntpic/u8g2_font_pcsenior_8u_short.png](fntpic/u8g2_font_pcsenior_8u_short.png) u8g2_font_pcsenior_8u  [Codeman38](fntgrpcodeman38)
-
-![fntpic/u8g2_font_pxplusibmcgathin_8f_short.png](fntpic/u8g2_font_pxplusibmcgathin_8f_short.png) u8g2_font_pxplusibmcgathin_8f  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
-
-![fntpic/u8g2_font_pxplusibmcgathin_8r_short.png](fntpic/u8g2_font_pxplusibmcgathin_8r_short.png) u8g2_font_pxplusibmcgathin_8r  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
-
-![fntpic/u8g2_font_pxplusibmcgathin_8n_short.png](fntpic/u8g2_font_pxplusibmcgathin_8n_short.png) u8g2_font_pxplusibmcgathin_8n  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
-
-![fntpic/u8g2_font_pxplusibmcgathin_8u_short.png](fntpic/u8g2_font_pxplusibmcgathin_8u_short.png) u8g2_font_pxplusibmcgathin_8u  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
-
-![fntpic/u8g2_font_pxplusibmcga_8f_short.png](fntpic/u8g2_font_pxplusibmcga_8f_short.png) u8g2_font_pxplusibmcga_8f  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
-
-![fntpic/u8g2_font_pxplusibmcga_8r_short.png](fntpic/u8g2_font_pxplusibmcga_8r_short.png) u8g2_font_pxplusibmcga_8r  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
-
-![fntpic/u8g2_font_pxplusibmcga_8n_short.png](fntpic/u8g2_font_pxplusibmcga_8n_short.png) u8g2_font_pxplusibmcga_8n  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
-
-![fntpic/u8g2_font_pxplusibmcga_8u_short.png](fntpic/u8g2_font_pxplusibmcga_8u_short.png) u8g2_font_pxplusibmcga_8u  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
-
-![fntpic/u8g2_font_pxplustandynewtv_8f_short.png](fntpic/u8g2_font_pxplustandynewtv_8f_short.png) u8g2_font_pxplustandynewtv_8f  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
-
-![fntpic/u8g2_font_pxplustandynewtv_8r_short.png](fntpic/u8g2_font_pxplustandynewtv_8r_short.png) u8g2_font_pxplustandynewtv_8r  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
-
-![fntpic/u8g2_font_pxplustandynewtv_8n_short.png](fntpic/u8g2_font_pxplustandynewtv_8n_short.png) u8g2_font_pxplustandynewtv_8n  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
-
-![fntpic/u8g2_font_pxplustandynewtv_8u_short.png](fntpic/u8g2_font_pxplustandynewtv_8u_short.png) u8g2_font_pxplustandynewtv_8u  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
-
-![fntpic/u8g2_font_pxplustandynewtv_8_all_short.png](fntpic/u8g2_font_pxplustandynewtv_8_all_short.png) u8g2_font_pxplustandynewtv_8_all  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
-
-![fntpic/u8g2_font_pxplusibmvga9_mf_short.png](fntpic/u8g2_font_pxplusibmvga9_mf_short.png) u8g2_font_pxplusibmvga9_mf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
-
-![fntpic/u8g2_font_pxplusibmvga9_mr_short.png](fntpic/u8g2_font_pxplusibmvga9_mr_short.png) u8g2_font_pxplusibmvga9_mr  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
-
-![fntpic/u8g2_font_pxplusibmvga9_mn_short.png](fntpic/u8g2_font_pxplusibmvga9_mn_short.png) u8g2_font_pxplusibmvga9_mn  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
-
-![fntpic/u8g2_font_pxplusibmvga9_m_all_short.png](fntpic/u8g2_font_pxplusibmvga9_m_all_short.png) u8g2_font_pxplusibmvga9_m_all  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
-
-![fntpic/u8g2_font_pxplusibmvga8_mf_short.png](fntpic/u8g2_font_pxplusibmvga8_mf_short.png) u8g2_font_pxplusibmvga8_mf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
-
-![fntpic/u8g2_font_pxplusibmvga8_mr_short.png](fntpic/u8g2_font_pxplusibmvga8_mr_short.png) u8g2_font_pxplusibmvga8_mr  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
-
-![fntpic/u8g2_font_pxplusibmvga8_mn_short.png](fntpic/u8g2_font_pxplusibmvga8_mn_short.png) u8g2_font_pxplusibmvga8_mn  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
-
-![fntpic/u8g2_font_pxplusibmvga8_m_all_short.png](fntpic/u8g2_font_pxplusibmvga8_m_all_short.png) u8g2_font_pxplusibmvga8_m_all  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
 
 ![fntpic/u8g2_font_px437wyse700a_mf_short.png](fntpic/u8g2_font_px437wyse700a_mf_short.png) u8g2_font_px437wyse700a_mf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
 
@@ -696,6 +560,18 @@
 
 ![fntpic/u8g2_font_crox3c_mn_short.png](fntpic/u8g2_font_crox3c_mn_short.png) u8g2_font_crox3c_mn  [crox](fntgrpcrox)
 
+![fntpic/u8g2_font_inr16_mf_short.png](fntpic/u8g2_font_inr16_mf_short.png) u8g2_font_inr16_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr16_mr_short.png](fntpic/u8g2_font_inr16_mr_short.png) u8g2_font_inr16_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr16_mn_short.png](fntpic/u8g2_font_inr16_mn_short.png) u8g2_font_inr16_mn  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb16_mf_short.png](fntpic/u8g2_font_inb16_mf_short.png) u8g2_font_inb16_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb16_mr_short.png](fntpic/u8g2_font_inb16_mr_short.png) u8g2_font_inb16_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb16_mn_short.png](fntpic/u8g2_font_inb16_mn_short.png) u8g2_font_inb16_mn  [Inconsolata](fntgrpinconsolata)
+
 
 ## 17 Pixel Height
 
@@ -712,8 +588,196 @@
 
 ![fntpic/u8g2_font_profont29_mn_short.png](fntpic/u8g2_font_profont29_mn_short.png) u8g2_font_profont29_mn  [Profont](fntgrpprofont)
 
+![fntpic/u8g2_font_inr19_mf_short.png](fntpic/u8g2_font_inr19_mf_short.png) u8g2_font_inr19_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr19_mr_short.png](fntpic/u8g2_font_inr19_mr_short.png) u8g2_font_inr19_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr19_mn_short.png](fntpic/u8g2_font_inr19_mn_short.png) u8g2_font_inr19_mn  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb19_mf_short.png](fntpic/u8g2_font_inb19_mf_short.png) u8g2_font_inb19_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb19_mr_short.png](fntpic/u8g2_font_inb19_mr_short.png) u8g2_font_inb19_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb19_mn_short.png](fntpic/u8g2_font_inb19_mn_short.png) u8g2_font_inb19_mn  [Inconsolata](fntgrpinconsolata)
+
+
+## 21 Pixel Height
+
+![fntpic/u8g2_font_inb21_mf_short.png](fntpic/u8g2_font_inb21_mf_short.png) u8g2_font_inb21_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb21_mr_short.png](fntpic/u8g2_font_inb21_mr_short.png) u8g2_font_inb21_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb21_mn_short.png](fntpic/u8g2_font_inb21_mn_short.png) u8g2_font_inb21_mn  [Inconsolata](fntgrpinconsolata)
+
+
+## 22 Pixel Height
+
+![fntpic/u8g2_font_inr21_mf_short.png](fntpic/u8g2_font_inr21_mf_short.png) u8g2_font_inr21_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr21_mr_short.png](fntpic/u8g2_font_inr21_mr_short.png) u8g2_font_inr21_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr21_mn_short.png](fntpic/u8g2_font_inr21_mn_short.png) u8g2_font_inr21_mn  [Inconsolata](fntgrpinconsolata)
+
+
+## 24 Pixel Height
+
+![fntpic/u8g2_font_inb24_mf_short.png](fntpic/u8g2_font_inb24_mf_short.png) u8g2_font_inb24_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb24_mr_short.png](fntpic/u8g2_font_inb24_mr_short.png) u8g2_font_inb24_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb24_mn_short.png](fntpic/u8g2_font_inb24_mn_short.png) u8g2_font_inb24_mn  [Inconsolata](fntgrpinconsolata)
+
+
+## 25 Pixel Height
+
+![fntpic/u8g2_font_inr24_mf_short.png](fntpic/u8g2_font_inr24_mf_short.png) u8g2_font_inr24_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr24_mr_short.png](fntpic/u8g2_font_inr24_mr_short.png) u8g2_font_inr24_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr24_mn_short.png](fntpic/u8g2_font_inr24_mn_short.png) u8g2_font_inr24_mn  [Inconsolata](fntgrpinconsolata)
+
 
 ## 26 Pixel Height
 
 ![fntpic/u8g2_font_freedoomr25_mn_short.png](fntpic/u8g2_font_freedoomr25_mn_short.png) u8g2_font_freedoomr25_mn  [U8glib](fntgrpu8g)
+
+
+## 27 Pixel Height
+
+![fntpic/u8g2_font_inr27_mf_short.png](fntpic/u8g2_font_inr27_mf_short.png) u8g2_font_inr27_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr27_mr_short.png](fntpic/u8g2_font_inr27_mr_short.png) u8g2_font_inr27_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr27_mn_short.png](fntpic/u8g2_font_inr27_mn_short.png) u8g2_font_inr27_mn  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb27_mf_short.png](fntpic/u8g2_font_inb27_mf_short.png) u8g2_font_inb27_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb27_mr_short.png](fntpic/u8g2_font_inb27_mr_short.png) u8g2_font_inb27_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb27_mn_short.png](fntpic/u8g2_font_inb27_mn_short.png) u8g2_font_inb27_mn  [Inconsolata](fntgrpinconsolata)
+
+
+## 30 Pixel Height
+
+![fntpic/u8g2_font_inr30_mf_short.png](fntpic/u8g2_font_inr30_mf_short.png) u8g2_font_inr30_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr30_mr_short.png](fntpic/u8g2_font_inr30_mr_short.png) u8g2_font_inr30_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr30_mn_short.png](fntpic/u8g2_font_inr30_mn_short.png) u8g2_font_inr30_mn  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb30_mf_short.png](fntpic/u8g2_font_inb30_mf_short.png) u8g2_font_inb30_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb30_mr_short.png](fntpic/u8g2_font_inb30_mr_short.png) u8g2_font_inb30_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb30_mn_short.png](fntpic/u8g2_font_inb30_mn_short.png) u8g2_font_inb30_mn  [Inconsolata](fntgrpinconsolata)
+
+
+## 33 Pixel Height
+
+![fntpic/u8g2_font_inr33_mf_short.png](fntpic/u8g2_font_inr33_mf_short.png) u8g2_font_inr33_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr33_mr_short.png](fntpic/u8g2_font_inr33_mr_short.png) u8g2_font_inr33_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr33_mn_short.png](fntpic/u8g2_font_inr33_mn_short.png) u8g2_font_inr33_mn  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb33_mf_short.png](fntpic/u8g2_font_inb33_mf_short.png) u8g2_font_inb33_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb33_mr_short.png](fntpic/u8g2_font_inb33_mr_short.png) u8g2_font_inb33_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb33_mn_short.png](fntpic/u8g2_font_inb33_mn_short.png) u8g2_font_inb33_mn  [Inconsolata](fntgrpinconsolata)
+
+
+## 38 Pixel Height
+
+![fntpic/u8g2_font_inb38_mf_short.png](fntpic/u8g2_font_inb38_mf_short.png) u8g2_font_inb38_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb38_mr_short.png](fntpic/u8g2_font_inb38_mr_short.png) u8g2_font_inb38_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb38_mn_short.png](fntpic/u8g2_font_inb38_mn_short.png) u8g2_font_inb38_mn  [Inconsolata](fntgrpinconsolata)
+
+
+## 39 Pixel Height
+
+![fntpic/u8g2_font_inr38_mf_short.png](fntpic/u8g2_font_inr38_mf_short.png) u8g2_font_inr38_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr38_mr_short.png](fntpic/u8g2_font_inr38_mr_short.png) u8g2_font_inr38_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr38_mn_short.png](fntpic/u8g2_font_inr38_mn_short.png) u8g2_font_inr38_mn  [Inconsolata](fntgrpinconsolata)
+
+
+## 42 Pixel Height
+
+![fntpic/u8g2_font_inr42_mf_short.png](fntpic/u8g2_font_inr42_mf_short.png) u8g2_font_inr42_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr42_mr_short.png](fntpic/u8g2_font_inr42_mr_short.png) u8g2_font_inr42_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr42_mn_short.png](fntpic/u8g2_font_inr42_mn_short.png) u8g2_font_inr42_mn  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb42_mf_short.png](fntpic/u8g2_font_inb42_mf_short.png) u8g2_font_inb42_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb42_mr_short.png](fntpic/u8g2_font_inb42_mr_short.png) u8g2_font_inb42_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb42_mn_short.png](fntpic/u8g2_font_inb42_mn_short.png) u8g2_font_inb42_mn  [Inconsolata](fntgrpinconsolata)
+
+
+## 46 Pixel Height
+
+![fntpic/u8g2_font_inr46_mf_short.png](fntpic/u8g2_font_inr46_mf_short.png) u8g2_font_inr46_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr46_mr_short.png](fntpic/u8g2_font_inr46_mr_short.png) u8g2_font_inr46_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr46_mn_short.png](fntpic/u8g2_font_inr46_mn_short.png) u8g2_font_inr46_mn  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb46_mf_short.png](fntpic/u8g2_font_inb46_mf_short.png) u8g2_font_inb46_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb46_mr_short.png](fntpic/u8g2_font_inb46_mr_short.png) u8g2_font_inb46_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb46_mn_short.png](fntpic/u8g2_font_inb46_mn_short.png) u8g2_font_inb46_mn  [Inconsolata](fntgrpinconsolata)
+
+
+## 49 Pixel Height
+
+![fntpic/u8g2_font_inr49_mf_short.png](fntpic/u8g2_font_inr49_mf_short.png) u8g2_font_inr49_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr49_mr_short.png](fntpic/u8g2_font_inr49_mr_short.png) u8g2_font_inr49_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr49_mn_short.png](fntpic/u8g2_font_inr49_mn_short.png) u8g2_font_inr49_mn  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb49_mf_short.png](fntpic/u8g2_font_inb49_mf_short.png) u8g2_font_inb49_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb49_mr_short.png](fntpic/u8g2_font_inb49_mr_short.png) u8g2_font_inb49_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb49_mn_short.png](fntpic/u8g2_font_inb49_mn_short.png) u8g2_font_inb49_mn  [Inconsolata](fntgrpinconsolata)
+
+
+## 53 Pixel Height
+
+![fntpic/u8g2_font_inr53_mf_short.png](fntpic/u8g2_font_inr53_mf_short.png) u8g2_font_inr53_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr53_mr_short.png](fntpic/u8g2_font_inr53_mr_short.png) u8g2_font_inr53_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr53_mn_short.png](fntpic/u8g2_font_inr53_mn_short.png) u8g2_font_inr53_mn  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb53_mf_short.png](fntpic/u8g2_font_inb53_mf_short.png) u8g2_font_inb53_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb53_mr_short.png](fntpic/u8g2_font_inb53_mr_short.png) u8g2_font_inb53_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb53_mn_short.png](fntpic/u8g2_font_inb53_mn_short.png) u8g2_font_inb53_mn  [Inconsolata](fntgrpinconsolata)
+
+
+## 57 Pixel Height
+
+![fntpic/u8g2_font_inr57_mn_short.png](fntpic/u8g2_font_inr57_mn_short.png) u8g2_font_inr57_mn  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb57_mn_short.png](fntpic/u8g2_font_inb57_mn_short.png) u8g2_font_inb57_mn  [Inconsolata](fntgrpinconsolata)
+
+
+## 61 Pixel Height
+
+![fntpic/u8g2_font_inr62_mn_short.png](fntpic/u8g2_font_inr62_mn_short.png) u8g2_font_inr62_mn  [Inconsolata](fntgrpinconsolata)
+
+
+## 63 Pixel Height
+
+![fntpic/u8g2_font_inb63_mn_short.png](fntpic/u8g2_font_inb63_mn_short.png) u8g2_font_inb63_mn  [Inconsolata](fntgrpinconsolata)
 
