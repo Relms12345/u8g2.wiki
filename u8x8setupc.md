@@ -231,6 +231,21 @@
 | u8x8_Setup(u8x8_d_sh1106_128x64_winstar, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8_d_sh1106_128x64_winstar, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 
+## SH1106 72X40_WISE
+| Controller "sh1106", Display "72x40_wise" |
+|---|
+| u8x8_Setup(u8x8_d_sh1106_72x40_wise, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_sh1106_72x40_wise, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_sh1106_72x40_wise, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_sh1106_72x40_wise, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
+## SH1106 72X40_WISE
+| Controller "sh1106", Display "72x40_wise" |
+|---|
+| u8x8_Setup(u8x8_d_sh1106_72x40_wise, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_sh1106_72x40_wise, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_sh1106_72x40_wise, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+
 ## SH1107 64X128
 | Controller "sh1107", Display "64x128" |
 |---|

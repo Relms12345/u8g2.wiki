@@ -532,6 +532,41 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SH1106_128X64_WINSTAR_2_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 256 bytes |
 | U8G2_SH1106_128X64_WINSTAR_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 1024 bytes |
 
+## SH1106 72X40_WISE
+| Controller "sh1106", Display "72x40_wise" | Descirption |
+|---|---|
+| U8G2_SH1106_72X40_WISE_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 72 bytes |
+| U8G2_SH1106_72X40_WISE_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 144 bytes |
+| U8G2_SH1106_72X40_WISE_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | full framebuffer, size = 360 bytes |
+| U8G2_SH1106_72X40_WISE_1_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 72 bytes |
+| U8G2_SH1106_72X40_WISE_2_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 144 bytes |
+| U8G2_SH1106_72X40_WISE_F_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 360 bytes |
+| U8G2_SH1106_72X40_WISE_1_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 72 bytes |
+| U8G2_SH1106_72X40_WISE_2_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 144 bytes |
+| U8G2_SH1106_72X40_WISE_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 360 bytes |
+| U8G2_SH1106_72X40_WISE_1_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 72 bytes |
+| U8G2_SH1106_72X40_WISE_2_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 144 bytes |
+| U8G2_SH1106_72X40_WISE_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) | full framebuffer, size = 360 bytes |
+| U8G2_SH1106_72X40_WISE_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 72 bytes |
+| U8G2_SH1106_72X40_WISE_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 144 bytes |
+| U8G2_SH1106_72X40_WISE_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 360 bytes |
+| U8G2_SH1106_72X40_WISE_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 72 bytes |
+| U8G2_SH1106_72X40_WISE_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 144 bytes |
+| U8G2_SH1106_72X40_WISE_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 360 bytes |
+
+## SH1106 72X40_WISE
+| Controller "sh1106", Display "72x40_wise" | Descirption |
+|---|---|
+| U8G2_SH1106_72X40_WISE_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 72 bytes |
+| U8G2_SH1106_72X40_WISE_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 144 bytes |
+| U8G2_SH1106_72X40_WISE_F_SW_I2C(rotation, clock,  data [,  reset]) | full framebuffer, size = 360 bytes |
+| U8G2_SH1106_72X40_WISE_1_HW_I2C(rotation, [reset [, clock, data]]) | page buffer, size = 72 bytes |
+| U8G2_SH1106_72X40_WISE_2_HW_I2C(rotation, [reset [, clock, data]]) | page buffer, size = 144 bytes |
+| U8G2_SH1106_72X40_WISE_F_HW_I2C(rotation, [reset [, clock, data]]) | full framebuffer, size = 360 bytes |
+| U8G2_SH1106_72X40_WISE_1_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 72 bytes |
+| U8G2_SH1106_72X40_WISE_2_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 144 bytes |
+| U8G2_SH1106_72X40_WISE_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 360 bytes |
+
 ## SH1107 64X128
 | Controller "sh1107", Display "64x128" | Descirption |
 |---|---|

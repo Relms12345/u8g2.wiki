@@ -325,6 +325,23 @@ The following communication protocols are supported:
 | U8X8_SH1106_128X64_WINSTAR_HW_I2C([reset [, clock, data]]) |
 | U8X8_SH1106_128X64_WINSTAR_2ND_HW_I2C([reset]) |
 
+## SH1106 72X40_WISE
+| Controller "sh1106", Display "72x40_wise" |
+|---|
+| U8X8_SH1106_72X40_WISE_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SH1106_72X40_WISE_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SH1106_72X40_WISE_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SH1106_72X40_WISE_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SH1106_72X40_WISE_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SH1106_72X40_WISE_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SH1106 72X40_WISE
+| Controller "sh1106", Display "72x40_wise" |
+|---|
+| U8X8_SH1106_72X40_WISE_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SH1106_72X40_WISE_HW_I2C([reset [, clock, data]]) |
+| U8X8_SH1106_72X40_WISE_2ND_HW_I2C([reset]) |
+
 ## SH1107 64X128
 | Controller "sh1107", Display "64x128" |
 |---|
