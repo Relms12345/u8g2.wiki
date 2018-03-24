@@ -55,7 +55,8 @@ All available constructors are listed in the [setup guide](u8x8setupcpp).
 ## begin
   * **C++ Prototype:**
 ```
-void U8X8::begin(void)    
+bool U8X8::begin(void)    
+bool U8X8::begin(uint8_t menu_select_pin, uint8_t menu_next_pin, uint8_t menu_prev_pin, uint8_t menu_up_pin = U8X8_PIN_NONE, uint8_t menu_down_pin = U8X8_PIN_NONE, uint8_t menu_home_pin = U8X8_PIN_NONE)
 ```
   * **Description:** Simplified setup procedure of the display for the Arduino enviornment.
 See the [setup guide](u8x8setupcpp) for the selection of a suitable U8x8 constructor.
@@ -65,7 +66,7 @@ the display. `begin` will call
 2. [clearDisplay](u8x8reference#cleardisplay)
 3. [setPowerSave](u8x8reference#setpowersave)
   * **Arguments:** -
-  * **Returns:** -
+  * **Returns:** Always returns 1/true.
   * **See also:** [initDisplay](u8x8reference#initdisplay) [setPowerSave](u8x8reference#setpowersave) [clearDisplay](u8x8reference#cleardisplay) [U8G2::begin](u8g2reference#begin)
   * **Example:**
 ```

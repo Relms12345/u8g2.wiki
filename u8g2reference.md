@@ -117,8 +117,8 @@ Note: U8G2_MIRROR works together with [setFlipMode](u8g2reference#setflipmode).
 ## begin
   * **C++/Arduino Prototype:**
 ```
-void U8G2::begin(void)
-void U8G2::begin(uint8_t menu_select_pin, uint8_t menu_next_pin, uint8_t menu_prev_pin, uint8_t menu_up_pin = U8X8_PIN_NONE, uint8_t menu_down_pin = U8X8_PIN_NONE, uint8_t menu_home_pin = U8X8_PIN_NONE)
+bool U8G2::begin(void)
+bool U8G2::begin(uint8_t menu_select_pin, uint8_t menu_next_pin, uint8_t menu_prev_pin, uint8_t menu_up_pin = U8X8_PIN_NONE, uint8_t menu_down_pin = U8X8_PIN_NONE, uint8_t menu_home_pin = U8X8_PIN_NONE)
  ```
   * **Description:** Simplified setup procedure of the display for the Arduino enviornment.
 See the [setup guide](u8g2setupcpp) for the selection of a suitable U8g2 constructor.
@@ -134,7 +134,7 @@ Select, next and prev pins are also required for the user interface procedures (
 2. [clearDisplay](u8g2reference#cleardisplay)
 3. [setPowerSave](u8g2reference#setpowersave)
   * **Arguments:** -
-  * **Returns:** -
+  * **Returns:** Always 1/true
   * **See also:** [initDisplay](u8g2reference#initdisplay) [setPowerSave](u8g2reference#setpowersave) [clearDisplay](u8g2reference#cleardisplay) [U8X8::begin](u8x8reference#begin)
   * **Example:**
 ```
