@@ -233,6 +233,10 @@ is complete, but you may find some additional hints.
 
 Discussion: https://github.com/olikraus/u8g2/issues/117
 
+## Atmel AVR (ATMega328p)
+
+Example GPIO and Delay function: https://github.com/olikraus/u8g2/issues/175
+
 ## STM32
 
 Discussion: https://github.com/olikraus/u8g2/issues/179
