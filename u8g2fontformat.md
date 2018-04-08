@@ -1,19 +1,13 @@
 # U8g2 Font Format
 
 
-<p>
 The data format of U8G2 fonts is based on the BDF font format. Its glyph bitmaps are compressed
 with a run-lenght-encoding algorithm and its header data are designed with variable bit field width to minimize flash memory footprint.
-</p>
 
 
 
 
 <table border>
-
-<tr>
-    <th colspan =3>Font Header (23 Bytes)</th>
-</tr>
 <tr>
     <th >Offset (Byte)</th><th >Size</th><th >Content</th>
 </tr>
@@ -46,8 +40,10 @@ with a run-lenght-encoding algorithm and its header data are designed with varia
 <tr><td>    19+20. </td><td> 2 Bytes </td><td> Array offset of glyph "a"</td></tr>  
 <tr><td>    21+22. </td><td> 2 Bytes </td><td> Array offset of glyph 0x0100</td></tr>
 <tr></tr>
+</table>
     
 
+<table border>
 
 <tr>
     <td colspan =3></td>
