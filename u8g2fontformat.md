@@ -1,9 +1,12 @@
 # U8g2 Font Format
 
+<h2>Data format of U8G2 BDF Fonts</h2>
+
 <p>
-The data format of U8G2 fonts is based on the BDF font format. Its glyphs are compressed
-with run-lenght-encoding algorithm.
+The data format of U8G2 fonts is based on the BDF font format. Its glyph bitmaps are compressed
+with a run-lenght-encoding algorithm and its header data are designed with variable bit field width to minimize flash memory footprint.
 </p>
+
 
 
 
@@ -60,11 +63,11 @@ with run-lenght-encoding algorithm.
 <tr><td>        0. </td><td> 1/2 Byte(s) </td><td> Unicode of character/glyph</td></tr>
 <tr><td>      	1. (+1)</td><td> 1 Byte </td><td> jump offset to next glyph</td></tr>
 <tr></tr>
-<tr><td>                </td><td> 1 Byte </td><td> glyph bitmap width (RLE)</td></tr>
-<tr><td>                </td><td> 1 Byte </td><td> glyph bitmap height (RLE)</td></tr>
-<tr><td>                </td><td> 1 Byte </td><td> glyph bitmap <i>x</i> offset (RLE)</td></tr>
-<tr><td>                </td><td> 1 Byte </td><td> glyph bitmap <i>y</i> offset (RLE)</td></tr>
-<tr><td>                </td><td> 1 Byte </td><td> character pitch (RLE)</td></tr>
+<tr><td>                </td><td> 1 Byte </td><td> glyph bitmap width (variable width)</td></tr>
+<tr><td>                </td><td> 1 Byte </td><td> glyph bitmap height (variable width)</td></tr>
+<tr><td>                </td><td> 1 Byte </td><td> glyph bitmap <i>x</i> offset (variable width)</td></tr>
+<tr><td>                </td><td> 1 Byte </td><td> glyph bitmap <i>y</i> offset (variable width)</td></tr>
+<tr><td>                </td><td> 1 Byte </td><td> character pitch (variable width)</td></tr>
 <tr></tr>
 <tr><td>                </td><td> <i>n</i> Bytes </td><td> Bitmap (horizontal, RLE)</td></tr>  
 <tr></tr>
@@ -73,7 +76,7 @@ with run-lenght-encoding algorithm.
 
 <h3>Font header</h3>
 <p>
-The font header (see table below) is always 23 Bytes long. It contains decoding
+The font header (see table above) is always 23 Bytes long. It contains decoding
 parameters for the glyph bitmap data, font outline data, such as overall font bounding box 
 dimensions, and index offsets for frequently used character ranges.
 </p>
@@ -151,13 +154,6 @@ Bounding box mode is the second last character of the font name (see <a href="ht
 For tabular data, the height of the font bounding box is a valid choice for the line pitch. For plain text, Ascents and descent of 'A', 'g' and '(', which are provided by the font header, can serve as base for typographically correct line pitch.
 </p>
 
-<h3>Pitches and distances</h3>
-
-<h4>Line pitch</h4>
-<p>
-For tabular data, the height of the font bounding box is a valid choice for the line pitch. For plain text, Ascents and descent of 'A', 'g' and '(', which are provided by the font header, can serve as base for typographically correct line pitch.
-</p>
-
 <h4>Horizontal pitch and line break</h4>
 <p>
 Horizontal pitch after each glyph is provided by the glyph header data.
@@ -172,11 +168,10 @@ For calculation of line breaks, the width and x-offset of the glyph bounding box
 
 <p>
 Glyph data (glyph header data as well as glyph bitmap) is stored in bit arrays independent of
-byte boundaries to minimize flash memory footprint (see section <a href="#Glyph_data">Glyph data</a>). Each data can be accesses independently and stateless, since all offsets are provided by the font header. However, the decoder functions are designed to decode all glyph data in fixed sequence to increase efficiency.
+byte boundaries to minimize flash memory footprint (see section <a href="#Glyph_data">Glyph data</a>). Each data can be accessed independently and stateless, since all offsets are provided by the font header. However, the decoder functions are designed to decode all glyph data in fixed sequence to increase efficiency.
 </p>
 <p>
 A state variable of type <tt>u8g2_font_decode_t</tt> contains decoder state es well as decoded glyph header data.
 The functions <tt>u8g2_font_decode_get_unsigned_bits</tt> and <tt>u8g2_font_decode_get_signed_bits</tt> fetch the byte-independent data, store it to standard fixed-width integer types and update the decoder state variable.
 </p>
-
 
