@@ -19,6 +19,8 @@
     * [SH1106 128X64_NONAME](#sh1106-128x64_noname)
     * [SH1106 128X64_VCOMH0](#sh1106-128x64_vcomh0)
     * [SH1106 128X64_WINSTAR](#sh1106-128x64_winstar)
+    * [SH1106 72X40_WISE](#sh1106-72x40_wise)
+    * [SH1106 72X40_WISE](#sh1106-72x40_wise)
     * [SH1107 64X128](#sh1107-64x128)
     * [SH1107 64X128](#sh1107-64x128)
     * [SH1107 SEEED_96X96](#sh1107-seeed_96x96)
@@ -88,6 +90,10 @@
     * [ST7588 JLX12864](#st7588-jlx12864)
     * [ST75256 JLX256128](#st75256-jlx256128)
     * [ST75256 JLX256128](#st75256-jlx256128)
+    * [ST75256 JLX256160](#st75256-jlx256160)
+    * [ST75256 JLX256160](#st75256-jlx256160)
+    * [ST75256 JLX240160](#st75256-jlx240160)
+    * [ST75256 JLX240160](#st75256-jlx240160)
     * [ST75256 JLX25664](#st75256-jlx25664)
     * [ST75256 JLX25664](#st75256-jlx25664)
     * [ST75256 JLX172104](#st75256-jlx172104)
@@ -760,6 +766,36 @@
 | u8x8_Setup(u8x8_d_st75256_jlx256128, u8x8_cad_st75256_i2c, u8x8_byte_sw_i2c, uC specific) |
 | u8x8_Setup(u8x8_d_st75256_jlx256128, u8x8_cad_st75256_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8_d_st75256_jlx256128, u8x8_cad_st75256_i2c, uc specific, uC specific) |
+
+## ST75256 JLX256160
+| Controller "st75256", Display "jlx256160" |
+|---|
+| u8x8_Setup(u8x8_d_st75256_jlx256160, u8x8_cad_011, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st75256_jlx256160, u8x8_cad_011, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st75256_jlx256160, u8x8_cad_011, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_st75256_jlx256160, u8x8_cad_011, u8x8_byte_8bit_8080mode, uC specific) |
+
+## ST75256 JLX256160
+| Controller "st75256", Display "jlx256160" |
+|---|
+| u8x8_Setup(u8x8_d_st75256_jlx256160, u8x8_cad_st75256_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_st75256_jlx256160, u8x8_cad_st75256_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_st75256_jlx256160, u8x8_cad_st75256_i2c, uc specific, uC specific) |
+
+## ST75256 JLX240160
+| Controller "st75256", Display "jlx240160" |
+|---|
+| u8x8_Setup(u8x8_d_st75256_jlx240160, u8x8_cad_011, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st75256_jlx240160, u8x8_cad_011, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st75256_jlx240160, u8x8_cad_011, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_st75256_jlx240160, u8x8_cad_011, u8x8_byte_8bit_8080mode, uC specific) |
+
+## ST75256 JLX240160
+| Controller "st75256", Display "jlx240160" |
+|---|
+| u8x8_Setup(u8x8_d_st75256_jlx240160, u8x8_cad_st75256_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_st75256_jlx240160, u8x8_cad_st75256_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_st75256_jlx240160, u8x8_cad_st75256_i2c, uc specific, uC specific) |
 
 ## ST75256 JLX25664
 | Controller "st75256", Display "jlx25664" |

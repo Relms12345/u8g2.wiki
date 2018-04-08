@@ -1,3 +1,15 @@
+
+[tocstart]: # (toc start)
+
+  * [U8g2 Font Format](#u8g2-font-format)
+    * [Font header](#font-header)
+    * [Glyph data](#glyph-data)
+    * [Glyph bitmaps](#glyph-bitmaps)
+    * [Pitches and distances](#pitches-and-distances)
+    * [Font Decoder](#font-decoder)
+
+[tocend]: # (toc end)
+
 # U8g2 Font Format
 
 
