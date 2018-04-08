@@ -9,6 +9,9 @@ with a run-lenght-encoding algorithm and its header data are designed with varia
 
 <table border>
 <tr>
+    <th colspan =3>Font Header</th>
+</tr>    
+<tr>
     <th >Offset (Byte)</th><th >Size</th><th >Content</th>
 </tr>
 
