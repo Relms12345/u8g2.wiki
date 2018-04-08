@@ -1,6 +1,5 @@
 # U8g2 Font Format
 
-<h2>Data format of U8G2 BDF Fonts</h2>
 
 <p>
 The data format of U8G2 fonts is based on the BDF font format. Its glyph bitmaps are compressed
@@ -122,7 +121,7 @@ Run lengths go beyond lines. Glyph bitmaps don't contain end markers, since thei
 
 <p>
 In contrast to some other gfx systems, the co-ordinates of the bounding boxes point to the right and upwards.
-For the most characters, <i>x</i>-offset is the horizontal distance between the most left pixel of the glyph and the left border, so in the picture above, the <i>x</i>-offset is quite exaggerated. <i>y</i>-offset is the vertical distance between baseline and the lowest pixel. For most glyphs withount descender, it is equal to zero, for glyphs with descender, it is negative.
+For the most characters, <i>x</i>-offset is the horizontal distance between the very left pixel of the glyph and the left border, so in the picture above, the <i>x</i>-offset is quite exaggerated. <i>y</i>-offset is the vertical distance between baseline and the lowest pixel. For most glyphs withount descender, it is equal to zero, for glyphs with descender, it is negative.
 </p>
 <p>
 Generally, the font bounding box is the outline of all glyph bounding boxes, with all offsets taken into account.
