@@ -5,8 +5,6 @@ The data format of U8G2 fonts is based on the BDF font format. Its glyph bitmaps
 with a run-lenght-encoding algorithm and its header data are designed with variable bit field width to minimize flash memory footprint.
 
 
-
-
 <table border>
 <tr>
     <th colspan =3>Font Header</th>
@@ -23,11 +21,11 @@ with a run-lenght-encoding algorithm and its header data are designed with varia
 <tr></tr>
 <tr><td>        2. </td><td> 1 Byte </td><td> <i>m<sub>0</sub></i> Bit width of Zero-Bit run-length encoding in bitmap</td></tr>
 <tr><td>        3. </td><td> 1 Byte </td><td> <i>m<sub>1</sub></i> Bit width of One-Bit run-length encoding in bitmap</td></tr>
-<tr><td>        4. </td><td> 1 Byte </td><td> Bit width of glyph bitmap width</td></tr>
-<tr><td>        5. </td><td> 1 Byte </td><td> Bit width of glyph bitmap height</td></tr>
-<tr><td>        6. </td><td> 1 Byte </td><td> Bit width of glyph bitmap <i>x</i> offset</td></tr>
-<tr><td>        7. </td><td> 1 Byte </td><td> Bit width of glyph bitmap <i>y</i> offset</td></tr>
-<tr><td>        8. </td><td> 1 Byte </td><td> Bit width of glyph character pitch</td></tr>
+<tr><td>        4. </td><td> 1 Byte </td><td> Bit width of glyph bitmap width (bitcntW) </td></tr>
+<tr><td>        5. </td><td> 1 Byte </td><td> Bit width of glyph bitmap height (bitcntH) </td></tr>
+<tr><td>        6. </td><td> 1 Byte </td><td> Bit width of glyph bitmap <i>x</i> offset (bitcntX)</td></tr>
+<tr><td>        7. </td><td> 1 Byte </td><td> Bit width of glyph bitmap <i>y</i> offset (bitcntY) </td></tr>
+<tr><td>        8. </td><td> 1 Byte </td><td> Bit width of glyph character pitch, delta to next glyph (bitcntD)</td></tr>
 <tr></tr>
 <tr><td>        9. </td><td> 1 Byte </td><td> Font Bounding Box width</td></tr>      
 <tr><td>       10. </td><td> 1 Byte </td><td> Font Bounding Box height</td></tr>    
@@ -61,11 +59,11 @@ with a run-lenght-encoding algorithm and its header data are designed with varia
 <tr><td>        0. </td><td> 1/2 Byte(s) </td><td> Unicode of character/glyph</td></tr>
 <tr><td>      	1. (+1)</td><td> 1 Byte </td><td> jump offset to next glyph</td></tr>
 <tr></tr>
-<tr><td>                </td><td> 1 Byte </td><td> glyph bitmap width (variable width)</td></tr>
-<tr><td>                </td><td> 1 Byte </td><td> glyph bitmap height (variable width)</td></tr>
-<tr><td>                </td><td> 1 Byte </td><td> glyph bitmap <i>x</i> offset (variable width)</td></tr>
-<tr><td>                </td><td> 1 Byte </td><td> glyph bitmap <i>y</i> offset (variable width)</td></tr>
-<tr><td>                </td><td> 1 Byte </td><td> character pitch (variable width)</td></tr>
+<tr><td>                </td><td> bitcntW </td><td> glyph bitmap width (variable width)</td></tr>
+<tr><td>                </td><td> bitcntH </td><td> glyph bitmap height (variable width)</td></tr>
+<tr><td>                </td><td> bitcntX </td><td> glyph bitmap <i>x</i> offset (variable width)</td></tr>
+<tr><td>                </td><td> bitcntY </td><td> glyph bitmap <i>y</i> offset (variable width)</td></tr>
+<tr><td>                </td><td> bitcntD </td><td> character pitch (variable width)</td></tr>
 <tr></tr>
 <tr><td>                </td><td> <i>n</i> Bytes </td><td> Bitmap (horizontal, RLE)</td></tr>  
 <tr></tr>
