@@ -14,7 +14,7 @@
 
 
 The data format of U8G2 fonts is based on the BDF font format. Its glyph bitmaps are compressed
-with a run-lenght-encoding algorithm and its header data are designed with variable bit field width to minimize flash memory footprint.
+with a run-length-encoding algorithm and its header data are designed with variable bit field width to minimize flash memory footprint.
 
 
 <table>
@@ -87,11 +87,11 @@ parameters for the glyph bitmap data, font outline data, such as overall font bo
 dimensions, and index offsets for frequently used character ranges.
 
 ## Glyph data
-Data for each glyph contains the unicode with 1 or 2 Byte lenght for the range below and above 0x100, respectively.
+Data for each glyph contains the Unicode with 1 or 2 Byte length for the range below and above 0x100, respectively.
 After that follows the jump offset to the next glyph.
 
-For finding the corresponding glyph to a unicode, the array is jumped through, until the correct
-unicode is either found or excessed. For the most important code range from 32...255 (decimal), array offsets of important glyphs ('A', 'a' and 0x100) are provided by the font header to minimize search overhead.
+For finding the corresponding glyph to a Unicode, the array is jumped through, until the correct
+Unicode is either found or excessed. For the most important code range from 32...255 (decimal), array offsets of important glyphs ('A', 'a' and 0x100) are provided by the font header to minimize search overhead.
 
 All following glyph data does not rely on byte boundaries, but their bit widths are provided by the font header (See "Bit width of XX"). Since only relevant bit width for each property is stored instead of full bytes, we have reasonable reduction of stored data without much decoding overhead.
 
@@ -116,11 +116,11 @@ Run lengths go beyond lines. Glyph bitmaps don't contain end markers, since thei
 
 ![u8g2_font_boundingbox](https://user-images.githubusercontent.com/38105124/38458706-776214a6-3aa1-11e8-8625-380d0e5ac612.png)
 
-In contrast to some other gfx systems, the co-ordinates of the bounding boxes point to the right and upwards.
+In contrast to some other GFX systems, the co-ordinates of the bounding boxes point to the right and upwards.
 For the most characters, <i>x</i>-offset is the horizontal distance between the very left pixel of the glyph and the left border, so in the picture above, the <i>x</i>-offset is quite exaggerated. <i>y</i>-offset is the vertical distance between baseline and the lowest pixel. For most glyphs without descender, it is equal to zero, for glyphs with descender, it is negative.
 
 Generally, the font bounding box is the outline of all glyph bounding boxes, with all offsets taken into account.
-Due to some large glyphs (e.g. for '@' and '|'), the font bounding box can be quite large - larger that typical character pitch or line height. 
+Due to some large glyphs (e.g. for '@' and '|'), the font bounding box can be quite large - larger than typical character pitch or line height. 
 
 There are some fonts, where the font bounding box is a bit larger than the outline of all contained glyphs. This happens, when glyphs are removed. However, this makes no difference in font decoding or display.
 
@@ -155,6 +155,6 @@ For calculation of line breaks, the width and x-offset of the glyph bounding box
 Glyph data (glyph header data as well as glyph bitmap) is stored in bit arrays independent of
 byte boundaries to minimize flash memory footprint (see section <a href="#Glyph_data">Glyph data</a>). Each data can be accessed independently and stateless, since all offsets are provided by the font header. However, the decoder functions are designed to decode all glyph data in fixed sequence to increase efficiency.
 
-A state variable of type <tt>u8g2_font_decode_t</tt> contains decoder state es well as decoded glyph header data.
+A state variable of type <tt>u8g2_font_decode_t</tt> contains decoder state as well as decoded glyph header data.
 The functions <tt>u8g2_font_decode_get_unsigned_bits</tt> and <tt>u8g2_font_decode_get_signed_bits</tt> fetch the byte-independent data, store it to standard fixed-width integer types and update the decoder state variable.
 
