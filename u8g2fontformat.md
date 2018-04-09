@@ -153,7 +153,7 @@ For calculation of line breaks, the width and x-offset of the glyph bounding box
 ## Font Decoder
 
 Glyph data (glyph header data as well as glyph bitmap) is stored in bit arrays independent of
-byte boundaries to minimize flash memory footprint (see section [Glyph Data](glyph-data) ). Each data can be accessed independently and stateless, since all offsets are provided by the font header. However, the decoder functions are designed to decode all glyph data in fixed sequence to increase efficiency.
+byte boundaries to minimize flash memory footprint (see section [Glyph Data](https://github.com/olikraus/u8g2/wiki/u8g2fontformat#glyph-data) ). Each data can be accessed independently and stateless, since all offsets are provided by the font header. However, the decoder functions are designed to decode all glyph data in fixed sequence to increase efficiency.
 
 A state variable of type <tt>u8g2_font_decode_t</tt> contains decoder state as well as decoded glyph header data.
 The functions <tt>u8g2_font_decode_get_unsigned_bits</tt> and <tt>u8g2_font_decode_get_signed_bits</tt> fetch the byte-independent data, store it to standard fixed-width integer types and update the decoder state variable.
