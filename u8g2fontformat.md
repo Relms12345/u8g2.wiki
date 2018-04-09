@@ -64,7 +64,7 @@ with a run-length-encoding algorithm and its header data are designed with varia
     <th colspan =3>Glyph (variable length)</th>
 </tr>    
 <tr>
-    <th >Offset</th><th >Size (uncompressed)</th><th >Content</th>
+    <th >Offset</th><th >Size</th><th >Content</th>
 </tr>
 <tr></tr>
 <tr><td>        0. </td><td> 1/2 Byte(s) </td><td> Unicode of character/glyph</td></tr>
