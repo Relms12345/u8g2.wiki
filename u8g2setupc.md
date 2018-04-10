@@ -439,6 +439,35 @@ The last argument is discussed here: [Porting-to-new-MCU-platform](Porting-to-ne
 | u8g2_Setup_sh1106_i2c_72x40_wise_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 144 bytes |
 | u8g2_Setup_sh1106_i2c_72x40_wise_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 360 bytes |
 
+## SH1106 64X32
+| Controller "sh1106", Display "64x32" | Descirption |
+|---|---|
+| u8g2_Setup_sh1106_64x32_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 64 bytes |
+| u8g2_Setup_sh1106_64x32_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_sh1106_64x32_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 256 bytes |
+| u8g2_Setup_sh1106_64x32_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 64 bytes |
+| u8g2_Setup_sh1106_64x32_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_sh1106_64x32_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 256 bytes |
+| u8g2_Setup_sh1106_64x32_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 64 bytes |
+| u8g2_Setup_sh1106_64x32_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_sh1106_64x32_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | full framebuffer, size = 256 bytes |
+| u8g2_Setup_sh1106_64x32_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 64 bytes |
+| u8g2_Setup_sh1106_64x32_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_sh1106_64x32_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 256 bytes |
+
+## SH1106 64X32
+| Controller "sh1106", Display "64x32" | Descirption |
+|---|---|
+| u8g2_Setup_sh1106_i2c_64x32_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 64 bytes |
+| u8g2_Setup_sh1106_i2c_64x32_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_sh1106_i2c_64x32_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | full framebuffer, size = 256 bytes |
+| u8g2_Setup_sh1106_i2c_64x32_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 64 bytes |
+| u8g2_Setup_sh1106_i2c_64x32_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_sh1106_i2c_64x32_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 256 bytes |
+| u8g2_Setup_sh1106_i2c_64x32_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 64 bytes |
+| u8g2_Setup_sh1106_i2c_64x32_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_sh1106_i2c_64x32_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 256 bytes |
+
 ## SH1107 64X128
 | Controller "sh1107", Display "64x128" | Descirption |
 |---|---|
