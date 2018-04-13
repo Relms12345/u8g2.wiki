@@ -51,8 +51,8 @@
 
 ![img/sh1122_256x64.jpg](img/sh1122_256x64.jpg)
 
-The SH1122 OLED has small display with a high resolution. The SH1122 is a gray
-level display without monochrome mode. This will make the display refresh a 
+The SH1122 OLED is a small display with a high resolution. The SH1122 
+is a gray level controller without monochrome mode. This will make the display refresh a 
 little bit slow. 
 
 The U8x8 API is not supported due to a different memory architecture.
