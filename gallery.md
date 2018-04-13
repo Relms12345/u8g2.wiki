@@ -1,6 +1,7 @@
 
 [tocstart]: # (toc start)
 
+  * [13 Apr 2018:  SH1122 256x64 OLED](#13-apr-2018--sh1122-256x64-oled)
   * [2 Feb 2018:  HX1230 96x68](#2-feb-2018--hx1230-96x68)
   * [11 Dec 2017:  ESP32 and SSD1306 OLED](#11-dec-2017--esp32-and-ssd1306-oled)
   * [21 Oct 2017:  ST75256 JLX25664](#21-oct-2017--st75256-jlx25664)
@@ -45,6 +46,23 @@
   * [3 Dec 2015: SSD1306 Test board](#3-dec-2015-ssd1306-test-board)
 
 [tocend]: # (toc end)
+
+# 13 Apr 2018:  SH1122 256x64 OLED
+
+![img/sh1122_256x64.jpg](img/sh1122_256x64.jpg)
+
+The SH1122 OLED has small display with a high resolution. The SH1122 is a gray
+level display without monochrome mode. This will make the display refresh a 
+little bit slow. 
+
+The U8x8 API is not supported due to a different memory architecture.
+
+This is the U8g2 constructor for this display will be available with v2.22:
+
+```
+U8G2_SH1122_256X64_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);				// Enable U8G2_16BIT in u8g2.h
+```
+
 
 # 2 Feb 2018:  HX1230 96x68
 
