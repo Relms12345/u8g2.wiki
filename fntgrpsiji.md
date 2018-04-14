@@ -1,12 +1,4 @@
 
-[tocstart]: # (toc start)
-
-  * [Reference](#reference)
-  * [Copyright](#copyright)
-  * [Font Details](#font-details)
-    * [siji](#siji)
-
-[tocend]: # (toc end)
 
 # Reference
 
@@ -26,5 +18,3 @@ Siji icon font is available under the "GNU General Public License v2.0": [https:
 
 ## siji
 ![fntpic/u8g2_font_siji_t_6x10.png](fntpic/u8g2_font_siji_t_6x10.png)
-
-![fntpic/u8g2_font_siji_t.png](fntpic/u8g2_font_siji_t.png)
