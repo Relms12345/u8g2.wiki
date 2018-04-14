@@ -82,6 +82,7 @@
     * [ST7565 LM6059](#st7565-lm6059)
     * [ST7565 ERC12864](#st7565-erc12864)
     * [ST7565 NHD_C12864](#st7565-nhd_c12864)
+    * [ST7565 JLX12864](#st7565-jlx12864)
     * [ST7565 NHD_C12832](#st7565-nhd_c12832)
     * [UC1601 128X32](#uc1601-128x32)
     * [UC1601 128X32](#uc1601-128x32)
@@ -708,6 +709,14 @@
 | u8x8_Setup(u8x8_d_st7565_nhd_c12864, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
 | u8x8_Setup(u8x8_d_st7565_nhd_c12864, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8_d_st7565_nhd_c12864, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
+## ST7565 JLX12864
+| Controller "st7565", Display "jlx12864" |
+|---|
+| u8x8_Setup(u8x8_d_st7565_jlx12864, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st7565_jlx12864, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st7565_jlx12864, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_st7565_jlx12864, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
 
 ## ST7565 NHD_C12832
 | Controller "st7565", Display "nhd_c12832" |

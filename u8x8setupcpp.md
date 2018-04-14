@@ -85,6 +85,7 @@
     * [ST7565 LM6059](#st7565-lm6059)
     * [ST7565 ERC12864](#st7565-erc12864)
     * [ST7565 NHD_C12864](#st7565-nhd_c12864)
+    * [ST7565 JLX12864](#st7565-jlx12864)
     * [ST7565 NHD_C12832](#st7565-nhd_c12832)
     * [UC1601 128X32](#uc1601-128x32)
     * [UC1601 128X32](#uc1601-128x32)
@@ -878,6 +879,16 @@ The following communication protocols are supported:
 | U8X8_ST7565_NHD_C12864_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_ST7565_NHD_C12864_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7565_NHD_C12864_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## ST7565 JLX12864
+| Controller "st7565", Display "jlx12864" |
+|---|
+| U8X8_ST7565_JLX12864_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_ST7565_JLX12864_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7565_JLX12864_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7565_JLX12864_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST7565_JLX12864_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_ST7565_JLX12864_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
 ## ST7565 NHD_C12832
 | Controller "st7565", Display "nhd_c12832" |
