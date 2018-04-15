@@ -146,7 +146,7 @@ For tabular data, the height of the font bounding box is a valid choice for the 
 
 Horizontal pitch after each glyph is provided by the glyph header data.
 
-No preparations for kerning have been taken. Advanced kerning could be implemented manually by counting white space between glyphs in display memory and for calculating of kerning correction. However, one should avoid kerning on LCD screens for better readability.
+No preparations for kerning have been taken. Advanced kerning could be implemented either manually by counting white space between glyphs in display memory and for calculating of kerning correction, or using kerning information, which is available for some BDF fonts, but exported in a separate file. However, one should avoid kerning on LCD screens for better readability.
 
 For calculation of line breaks, the width and x-offset of the glyph bounding box are suitable.
 
