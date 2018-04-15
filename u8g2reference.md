@@ -30,6 +30,8 @@
     * [firstPage](#firstpage)
     * [getAscent](#getascent)
     * [getDescent](#getdescent)
+    * [getDisplayHeight](#getdisplayheight)
+    * [getDisplayWidth](#getdisplaywidth)
     * [getMenuEvent](#getmenuevent)
     * [getStrWidth](#getstrwidth)
     * [getUTF8Width](#getutf8width)
@@ -833,6 +835,37 @@ This value depends on the current reference height (see [setFontRefHeightAll](u8
   * **Example:** In the picture below, the ascent is 18 and the descent value is -5 (minus 5!).
 ![ref/u8g2_ascent_descent.png](ref/u8g2_ascent_descent.png)
 
+## getDisplayHeight
+  * **C++/Arduino:**
+```
+u8g2_uint_t getDisplayHeight(void)
+```
+  * **C:**
+```
+u8g2_uint_t u8g2_GetDisplayHeight(u8g2_t *u8g2)
+```
+  * **Description:** Returns the height of the display.
+  * **Arguments:**
+    * `u8g2` : Pointer to the `u8g2` structure (C interface only).
+  * **Returns:**The height of the display.
+  * **See also:** [getDisplayWidth](u8g2reference#getdisplaywidth)
+  * **Example:** -
+  
+## getDisplayWidth
+  * **C++/Arduino:**
+```
+u8g2_uint_t getDisplayWidth(void)
+```
+  * **C:**
+```
+u8g2_uint_t u8g2_GetDisplayWidth(u8g2_t *u8g2)
+```
+  * **Description:** Returns the width of the display.
+  * **Arguments:**
+    * `u8g2` : Pointer to the `u8g2` structure (C interface only).
+  * **Returns:**The width of the display.
+  * **See also:** [getDisplayHeight](u8g2reference#getdisplayheight)
+  * **Example:** -
 
 ## getMenuEvent
   * **C++/Arduino:**

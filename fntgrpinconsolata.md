@@ -1,3 +1,41 @@
+
+[tocstart]: # (toc start)
+
+  * [Inconsolata LGC](#inconsolata-lgc)
+    * [Reference](#reference)
+    * [Copyright](#copyright)
+  * [Font Details](#font-details)
+    * [inr16](#inr16)
+    * [inr19](#inr19)
+    * [inr21](#inr21)
+    * [inr24](#inr24)
+    * [inr27](#inr27)
+    * [inr30](#inr30)
+    * [inr33](#inr33)
+    * [inr38](#inr38)
+    * [inr42](#inr42)
+    * [inr46](#inr46)
+    * [inr49](#inr49)
+    * [inr53](#inr53)
+    * [inr57](#inr57)
+    * [inr62](#inr62)
+    * [inb16](#inb16)
+    * [inb19](#inb19)
+    * [inb21](#inb21)
+    * [inb24](#inb24)
+    * [inb27](#inb27)
+    * [inb30](#inb30)
+    * [inb33](#inb33)
+    * [inb38](#inb38)
+    * [inb42](#inb42)
+    * [inb46](#inb46)
+    * [inb49](#inb49)
+    * [inb53](#inb53)
+    * [inb57](#inb57)
+    * [inb63](#inb63)
+
+[tocend]: # (toc end)
+
 # Inconsolata LGC
 
 ## Reference
