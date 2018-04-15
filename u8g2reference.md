@@ -847,7 +847,7 @@ u8g2_uint_t u8g2_GetDisplayHeight(u8g2_t *u8g2)
   * **Description:** Returns the height of the display.
   * **Arguments:**
     * `u8g2` : Pointer to the `u8g2` structure (C interface only).
-  * **Returns:**The height of the display.
+  * **Returns:** The height of the display.
   * **See also:** [getDisplayWidth](u8g2reference#getdisplaywidth)
   * **Example:** -
   
@@ -863,7 +863,7 @@ u8g2_uint_t u8g2_GetDisplayWidth(u8g2_t *u8g2)
   * **Description:** Returns the width of the display.
   * **Arguments:**
     * `u8g2` : Pointer to the `u8g2` structure (C interface only).
-  * **Returns:**The width of the display.
+  * **Returns:** The width of the display.
   * **See also:** [getDisplayHeight](u8g2reference#getdisplayheight)
   * **Example:** -
 
