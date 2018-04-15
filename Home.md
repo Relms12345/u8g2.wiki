@@ -49,5 +49,6 @@ Font Reference
  
 Other
 
- * [U8g2 Developer Information](internal)
  * [Porting to new MCR platform](Porting-to-new-MCU-platform)
+ * [U8g2 Developer Information](internal)
+ * [U8g2 Font Format](u8g2fontformat)
