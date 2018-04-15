@@ -32,6 +32,8 @@
     * [getDescent](#getdescent)
     * [getDisplayHeight](#getdisplayheight)
     * [getDisplayWidth](#getdisplaywidth)
+    * [getMaxCharHeight](#getmaxcharheight)
+    * [getMaxCharWidth](#getmaxcharwidth)
     * [getMenuEvent](#getmenuevent)
     * [getStrWidth](#getstrwidth)
     * [getUTF8Width](#getutf8width)
@@ -865,6 +867,38 @@ u8g2_uint_t u8g2_GetDisplayWidth(u8g2_t *u8g2)
     * `u8g2` : Pointer to the `u8g2` structure (C interface only).
   * **Returns:** The width of the display.
   * **See also:** [getDisplayHeight](u8g2reference#getdisplayheight)
+  * **Example:** -
+
+## getMaxCharHeight
+  * **C++/Arduino:**
+```
+u8g2_uint_t getMaxCharHeight(void)
+```
+  * **C:**
+```
+int8_t u8g2_GetMaxCharHeight(u8g2_t *u8g2)
+```
+  * **Description:** Each glyph is stored as a bitmap. This returns the height of the largest bitmap in the font.
+  * **Arguments:**
+    * `u8g2` : Pointer to the `u8g2` structure (C interface only).
+  * **Returns:** The largest height of any glyph in the font.
+  * **See also:** [getMaxCharWidth](u8g2reference#getmaxcharwidth)
+  * **Example:** -
+
+## getMaxCharWidth
+  * **C++/Arduino:**
+```
+u8g2_uint_t getMaxCharWidth(void)
+```
+  * **C:**
+```
+int8_t u8g2_GetMaxCharWidth(u8g2_t *u8g2)
+```
+  * **Description:** Each glyph is stored as a bitmap. This returns the width of the largest bitmap in the font.
+  * **Arguments:**
+    * `u8g2` : Pointer to the `u8g2` structure (C interface only).
+  * **Returns:** The largest width of any glyph in the font.
+  * **See also:** [getMaxCharHeight](u8g2reference#getmaxcharheight)
   * **Example:** -
 
 ## getMenuEvent
