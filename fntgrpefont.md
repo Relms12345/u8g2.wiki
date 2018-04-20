@@ -1,27 +1,4 @@
 
-[tocstart]: # (toc start)
-
-  * [Reference](#reference)
-  * [Notes ](#notes-)
-  * [Copyright](#copyright)
-    * [File README](#file-readme)
-    * [File README.baekmuk](#file-readmebaekmuk)
-    * [File Copyright](#file-copyright)
-    * [File README.naga10](#file-readmenaga10)
-    * [b10](#b10)
-    * [b10_b](#b10_b)
-    * [f10](#f10)
-    * [f10_b](#f10_b)
-    * [b12](#b12)
-    * [b12_b](#b12_b)
-    * [f12](#f12)
-    * [f12_b](#f12_b)
-    * [b16](#b16)
-    * [b16_b](#b16_b)
-    * [f16](#f16)
-    * [f16_b](#f16_b)
-
-[tocend]: # (toc end)
 
 # Reference
 
@@ -350,10 +327,14 @@ This file is in japanese only, please download [here](http://openlab.ring.gr.jp/
 
 ![fntpic/u8g2_font_b12_t_japanese2.png](fntpic/u8g2_font_b12_t_japanese2.png)
 
+![fntpic/u8g2_font_b12_t_japanese3.png](fntpic/u8g2_font_b12_t_japanese3.png)
+
 ## b12_b
 ![fntpic/u8g2_font_b12_b_t_japanese1.png](fntpic/u8g2_font_b12_b_t_japanese1.png)
 
 ![fntpic/u8g2_font_b12_b_t_japanese2.png](fntpic/u8g2_font_b12_b_t_japanese2.png)
+
+![fntpic/u8g2_font_b12_b_t_japanese3.png](fntpic/u8g2_font_b12_b_t_japanese3.png)
 
 ## f12
 ![fntpic/u8g2_font_f12_t_japanese1.png](fntpic/u8g2_font_f12_t_japanese1.png)
@@ -370,10 +351,14 @@ This file is in japanese only, please download [here](http://openlab.ring.gr.jp/
 
 ![fntpic/u8g2_font_b16_t_japanese2.png](fntpic/u8g2_font_b16_t_japanese2.png)
 
+![fntpic/u8g2_font_b16_t_japanese3.png](fntpic/u8g2_font_b16_t_japanese3.png)
+
 ## b16_b
 ![fntpic/u8g2_font_b16_b_t_japanese1.png](fntpic/u8g2_font_b16_b_t_japanese1.png)
 
 ![fntpic/u8g2_font_b16_b_t_japanese2.png](fntpic/u8g2_font_b16_b_t_japanese2.png)
+
+![fntpic/u8g2_font_b16_b_t_japanese3.png](fntpic/u8g2_font_b16_b_t_japanese3.png)
 
 ## f16
 ![fntpic/u8g2_font_f16_t_japanese1.png](fntpic/u8g2_font_f16_t_japanese1.png)

@@ -694,6 +694,14 @@
 | u8x8_Setup(u8x8_d_st7565_lm6059, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8_d_st7565_lm6059, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
 
+## ST7565 LX12864
+| Controller "st7565", Display "lx12864" |
+|---|
+| u8x8_Setup(u8x8_d_st7565_lx12864, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st7565_lx12864, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st7565_lx12864, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_st7565_lx12864, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
 ## ST7565 ERC12864
 | Controller "st7565", Display "erc12864" |
 |---|
