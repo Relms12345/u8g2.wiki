@@ -41,12 +41,12 @@ the screen is handled by U8x8log automatically.
 
 Steps are:
 
- # Create U8x8 object
- # Create U8x8log object
- # Setup static memory for the text window
- # U8x8.begin()
- # U8x8log.begin(): This will connect to U8x8 and the static memory
- # Use U8x8log to print to the display
+ 1. Create U8x8 object
+ 2. Create U8x8log object
+ 3. Setup static memory for the text window
+ 4. U8x8.begin()
+ 5. U8x8log.begin(): This will connect to U8x8 and the static memory
+ 6. Use U8x8log to print to the display
 
 ```
 // U8x8 constructor for your display
