@@ -35,9 +35,26 @@ Implementation:
 
 ## U8x8 with automatic display update
 
+For the automatic display update, connect the U8x8log object with the U8x8  object.
+No further access to U8x8 is required. Just print data to U8x8log. Refresh of 
+the screen is handled by U8x8log automatically.
+
+Steps are:
+
+ # Create U8x8 object
+ # Create U8x8log object
+ # Setup static memory for the text window
+ # U8x8.begin()
+ # U8x8log.begin(): This will connect to U8x8 and the static memory
+ # Use U8x8log to print to the display
+
 ```
 // U8x8 constructor for your display
 U8X8_SSD1306_128X64_NONAME_4W_HW_SPI u8x8(/* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
+
+// Create a U8x8log object
+U8X8LOG u8x8log;
+
 
 // Define the dimension of the U8x8log window
 #define U8LOG_WIDTH 16
@@ -45,9 +62,6 @@ U8X8_SSD1306_128X64_NONAME_4W_HW_SPI u8x8(/* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8
 
 // Allocate static memory for the U8x8log window
 uint8_t u8log_buffer[U8LOG_WIDTH*U8LOG_HEIGHT];
-
-// Create a U8x8log object
-U8X8LOG u8x8log;
 
 void setup(void)
 {
