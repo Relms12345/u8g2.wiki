@@ -6,14 +6,13 @@ automatic vertical scrolling. Text is written to the current cursor position
 within the text window. The cursor position is modified by special character 
 commands:
 
-|---|---|---|
 | Char | Decimal | Description |
 |---|---|---|
 | `\n` | 10 | Goto first position of the next line.  |
 | `\r` | 13 | Goto first position of the same line.  |
 | `\t` | 9 | Jump to the next tab position.  |
 | `\f` | 12 | Clear the screen and goto upper left corner.  |
-|---|---|---|
+
 
 U8log can be used for:
  * Output of boot/startup information
