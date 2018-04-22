@@ -33,7 +33,7 @@ Implementation:
  
 # Examples
 
-## U8x8 with automatic display update
+## U8x8 with Automatic Display Update
 
 For the automatic display update, connect the U8x8log object with the U8x8  object.
 No further access to U8x8 is required. Just print data to U8x8log. Refresh of 
@@ -47,6 +47,10 @@ Steps are:
  4. U8x8.begin()
  5. U8x8log.begin(): This will connect to U8x8 and the static memory
  6. Use U8x8log to print to the display
+
+The size of the static memory depends on the number of chars which may fit on
+the display. For U8x8 just device the display width and height by 8 to get
+the corresponding width and height for the text window.
 
 ```
 // U8x8 constructor for your display
@@ -90,6 +94,7 @@ void loop(void) {
 }
 ```
 
+This example is available as .ino file
+[here](https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8x8/Terminal/Terminal.ino).
 
-```
  
