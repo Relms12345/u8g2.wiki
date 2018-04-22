@@ -26,5 +26,56 @@ Features:
  * All features of Arduino `Serial.print` are supported
  * Automatic or manual display update
  
+Implementation:
+ * `class U8G2LOG` for U8g2
+ * `class U8X8LOG` for U8x8
+ * `u8x8_t`  struct  with plain c API
+ 
+# Examples
 
+## U8x8 with automatic display update
+
+```
+// U8x8 constructor for your display
+U8X8_SSD1306_128X64_NONAME_4W_HW_SPI u8x8(/* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
+
+// Define the dimension of the U8x8log window
+#define U8LOG_WIDTH 16
+#define U8LOG_HEIGHT 8
+
+// Allocate static memory for the U8x8log window
+uint8_t u8log_buffer[U8LOG_WIDTH*U8LOG_HEIGHT];
+
+// Create a U8x8log object
+U8X8LOG u8x8log;
+
+void setup(void)
+{
+  // Startup U8x8
+  u8x8.begin();
+  
+  // Set a suitable font. This font will be used for U8x8log
+  u8x8.setFont(u8x8_font_chroma48medium8_r);
+  
+  // Start U8x8log, connect to U8x8, set the dimension and assign the static memory
+  u8x8log.begin(u8x8, U8LOG_WIDTH, U8LOG_HEIGHT, u8log_buffer);
+  
+  // Set the U8x8log redraw mode
+  u8x8log.setRedrawMode(1);		// 0: Update screen with newline, 1: Update screen for every char  
+}
+
+void loop(void) {
+  // Print a number on the U8x8log window
+  // The display will be refreshed
+  u8x8log.print(millis());
+  // Print a new line, scroll the text window content if required
+  // Refresh the screen
+  u8x8log.print("\n");
+  
+  delay(500);
+}
+```
+
+
+```
  
