@@ -20,4 +20,11 @@ U8log can be used for:
  * Debugging
  * Output of sensor values
  
+
+Features:
+ * Vertical scolling
+ * All features of Arduino `Serial.print` are supported
+ * Automatic or manual display update
+ 
+
  
