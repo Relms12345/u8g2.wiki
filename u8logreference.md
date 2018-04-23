@@ -164,7 +164,7 @@ refreshes the display only with a newline char.
 This example is available as .ino file
 [here](https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8g2_page_buffer/Terminal/Terminal.ino).
 
- ## U8g2 Minimal Exampe with Automatic Display Update
+ ## U8g2 Minimal Example with Automatic Display Update
  
  Without further description, this is just a minimal U8g2 example:
  
@@ -176,7 +176,7 @@ uint8_t u8log_buffer[32*10];
 void setup(void) {
   u8g2.begin();    
   u8g2.setFont(u8g2_font_tom_thumb_4x6_mf);	// set the font for the terminal window
-  u8g2log.begin(u8g2, 32, 10, u8log_buffer);		// connect to u8g2, assign buffer
+  u8g2log.begin(u8g2, 32, 10, u8log_buffer);	// connect to u8g2, assign buffer
 }
 
 void loop(void) {
