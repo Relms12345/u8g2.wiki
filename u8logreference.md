@@ -35,7 +35,7 @@ Implementation:
 
 ## U8x8 with Automatic Display Update
 
-For the automatic display update, connect the U8x8log object with the U8x8  object.
+For the automatic display update, connect the U8x8log object with the U8x8 object.
 No further access to U8x8 is required. Just print data to U8x8log. Refresh of 
 the screen is handled by U8x8log automatically.
 
@@ -45,11 +45,11 @@ Steps are:
  2. Create U8x8log object
  3. Setup static memory for the text window
  4. U8x8.begin()
- 5. U8x8log.begin(): This will connect to U8x8 and the static memory
+ 5. U8x8log.begin(): This will connect to U8x8 and assign the static memory
  6. Use U8x8log to print to the display
 
 The size of the static memory depends on the number of chars which may fit on
-the display. For U8x8 just device the display width and height by 8 to get
+the display. For U8x8 just devide the display width and height by 8 to get
 the corresponding width and height for the text window.
 
 ```
@@ -97,4 +97,67 @@ void loop(void) {
 This example is available as .ino file
 [here](https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8x8/Terminal/Terminal.ino).
 
- 
+ ## U8g2 with Automatic Display Update
+
+This is almost identical to the previous example:
+Connect the U8g2log object with the U8g2 object.
+No further access to U8g2 is required. Just print data to U8g2log. Refresh of 
+the screen is handled by U8g2log automatically.
+
+Steps are:
+
+ 1. Create U8g2 object
+ 2. Create U8g2log object
+ 3. Setup static memory for the text window
+ 4. U8g2.begin()
+ 5. U8g2log.begin(): This will connect to U8g2 and assign the static memory
+ 6. Use U8g2log to print to the display
+
+The size of the static memory depends on the number of chars which may fit on
+the display and the font, which is used for the chars. To simplify the calculation, 
+it is suggested to use monospaced fonts only. A list of monospaced fonts
+is available [here](fntlistmono).
+
+Example: 
+ * Assume 128x64 OLED display and font `u8g2_font_tom_thumb_4x6_mf`
+ * Chars in the font `u8g2_font_tom_thumb_4x6_mf` all have a height of 6 and width of 4 pixel.
+ * Width for the text window: 128 / 4 = 32 chars
+ * Height for the text window: 64 / 6 = 10 chars
+
+
+```
+// U8g2 constructor
+U8G2_SSD1306_128X64_NONAME_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
+
+// Create a U8g2log object
+U8G2LOG u8g2log;
+
+// assume 4x6 font, define width and height
+#define U8LOG_WIDTH 32
+#define U8LOG_HEIGHT 10
+
+// allocate memory
+uint8_t u8log_buffer[U8LOG_WIDTH*U8LOG_HEIGHT];
+
+void setup(void) {
+  u8g2.begin();    
+  u8g2.setFont(u8g2_font_tom_thumb_4x6_mf);	// set the font for the terminal window
+  u8g2log.begin(u8g2, U8LOG_WIDTH, U8LOG_HEIGHT, u8log_buffer);
+  u8g2log.setLineHeightOffset(0);	// set extra space between lines in pixel, this can be negative
+  u8g2log.setRedrawMode(0);		// 0: Update screen with newline, 1: Update screen for every char  
+}
+
+void loop(void) {
+  // Print a number on the U8g2log window
+  u8g2log.print(millis());
+  // Print a new line, scroll the text window content if required
+  // Refresh the screen
+  u8g2log.print("\n");
+  
+  delay(500);
+}
+```
+
+For U8g2 it is better to keep `u8g2log.setRedrawMode(0)` at the default value 0, which
+refreshes the display only with a newline char. 
+
