@@ -161,3 +161,5 @@ void loop(void) {
 For U8g2 it is better to keep `u8g2log.setRedrawMode(0)` at the default value 0, which
 refreshes the display only with a newline char. 
 
+This example is available as .ino file
+[here](https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8g2_page_buffer/Terminal/Terminal.ino).
