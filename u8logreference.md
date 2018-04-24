@@ -219,10 +219,10 @@ void loop(void) {
   u8g2.firstPage();
   do {
     u8g2.setFont(u8g2_font_6x13_tr);		// font for the title
-    u8g2.setCursor(0, 13);					// title position on the display
-    u8g2.print("Log Output: ");				// output title
-    u8g2.setFont(u8g2_font_5x7_tr);			// set the font for the terminal window
-    u8g2.drawLog(0, 23, u8g2log);			// draw the terminal window on the display
+    u8g2.setCursor(0, 13);			// title position on the display
+    u8g2.print("Log Output: ");			// output title
+    u8g2.setFont(u8g2_font_5x7_tr);		// set the font for the terminal window
+    u8g2.drawLog(0, 23, u8g2log);		// draw the terminal window on the display
   } while ( u8g2.nextPage() );
 
   delay(500);
