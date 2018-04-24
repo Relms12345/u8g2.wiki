@@ -187,3 +187,13 @@ void loop(void) {
 }
 ```
 
+## U8g2 with Manual Update
+
+This will create an independent U8log object, which can be placed along with 
+other graphics and text on the screen. The U8log object can have any size 
+and can be placed at any position on the screen.
+
+The main difference to the previous examples is:
+ * `u8g2log.begin` does not receive `u8g2` object as first argument.
+ * Use `u8g2.drawLog()` to draw the u8g2log object.
+
