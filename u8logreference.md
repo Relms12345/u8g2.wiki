@@ -197,3 +197,37 @@ The main difference to the previous examples is:
  * `u8g2log.begin` does not receive `u8g2` object as first argument.
  * Use `u8g2.drawLog()` to draw the u8g2log object.
 
+
+```
+U8G2_SSD1306_128X64_NONAME_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
+
+#define U8LOG_WIDTH 20
+#define U8LOG_HEIGHT 6
+uint8_t u8log_buffer[U8LOG_WIDTH*U8LOG_HEIGHT];
+U8G2LOG u8g2log;
+
+void setup(void) {
+  u8g2.begin();  
+  u8g2log.begin(U8LOG_WIDTH, U8LOG_HEIGHT, u8log_buffer);
+}
+
+void loop(void) {
+  u8g2log.print(millis());
+  u8g2log.print("\n");
+
+  // print the log window together with a title
+  u8g2.firstPage();
+  do {
+    u8g2.setFont(u8g2_font_6x13_tr);		// font for the title
+    u8g2.setCursor(0, 13);					// title position on the display
+    u8g2.print("Log Output: ");				// output title
+    u8g2.setFont(u8g2_font_5x7_tr);			// set the font for the terminal window
+    u8g2.drawLog(0, 23, u8g2log);			// draw the terminal window on the display
+  } while ( u8g2.nextPage() );
+
+  delay(500);
+}
+```
+
+This example is available as .ino file
+[here](https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8g2_page_buffer/DrawLog/DrawLog.ino).
