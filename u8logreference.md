@@ -4,6 +4,7 @@
   * [Introduction to U8log](#introduction-to-u8log)
   * [Examples](#examples)
     * [U8x8 with Automatic Display Update](#u8x8-with-automatic-display-update)
+    * [U8g2 with Automatic Display Update](#u8g2-with-automatic-display-update)
     * [U8g2 Minimal Example with Automatic Display Update](#u8g2-minimal-example-with-automatic-display-update)
     * [U8g2 with Manual Update](#u8g2-with-manual-update)
   * [Reference](#reference)
@@ -115,7 +116,7 @@ void loop(void) {
 This example is available as .ino file
 [here](https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8x8/Terminal/Terminal.ino).
 
- ## U8g2 with Automatic Display Update
+## U8g2 with Automatic Display Update
 
 This is almost identical to the previous example:
 Connect the U8g2log object with the U8g2 object.
