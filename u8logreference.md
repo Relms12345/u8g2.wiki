@@ -295,11 +295,11 @@ uint8_t u8log_buffer[U8LOG_WIDTH*U8LOG_HEIGHT];
 void U8X8LOG::print(...)
 void U8G2LOG::print(...)
 ```
-  * **Description:** Use the Arduino `print` function to print text to the u8log terminal. 
+  * **Description:** Use the Arduino `print` function to print text or values to the u8log terminal. 
 All features of the Arduino `print` function are supported, including the F() make and 
 printing of values.
   * **Arguments:**
-    * `u8log`: A pointer to the u8log structure.
+    * See Arduino specification for `print`.
   * **Returns:** -
   * **See also:**  [https://www.arduino.cc/reference/en/language/functions/communication/serial/print/](https://www.arduino.cc/reference/en/language/functions/communication/serial/print/)
 
