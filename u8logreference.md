@@ -269,7 +269,7 @@ void setup(void) {
 ## Init
   * **C Prototype:**
 ```
-void u8log_Init(u8log_t *u8log, uint8_t width, uint8_t height, uint8_t *buf);
+void u8log_Init(u8log_t *u8log, uint8_t width, uint8_t height, uint8_t *buf)
 ```
   * **Description:** Init a u8log structure with a buffer of the given dimension.
   * **Arguments:**
@@ -302,6 +302,20 @@ printing of values.
     * `u8log`: A pointer to the u8log structure.
   * **Returns:** -
   * **See also:**  [https://www.arduino.cc/reference/en/language/functions/communication/serial/print/](https://www.arduino.cc/reference/en/language/functions/communication/serial/print/)
+
+## SetCallback
+  * **C Prototype:**
+```
+void u8log_SetCallback(u8log_t *u8log, u8log_cb cb, void *aux_data)
+```
+  * **Description:** Connect u8log structure to u8x8 or u8g2 structure.
+  * **Arguments:**
+    * `u8log`: A pointer to the u8log structure.
+    * `cb`: Callback function  for display refresh. This `u8log_u8x8_cb` for u8x8 or `u8log_u8g2_cb` for u8g2.
+    * `aux_data`: The address of the u8x8 structure or the address of the u8g2 structure.
+  * **Returns:** -
+  * **See also:** 
+  
 
 ## setLineHeightOffset
   * **C++ Prototype:**
