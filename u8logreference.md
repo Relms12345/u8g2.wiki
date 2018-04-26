@@ -231,3 +231,127 @@ void loop(void) {
 
 This example is available as .ino file
 [here](https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8g2_page_buffer/DrawLog/DrawLog.ino).
+
+
+# Reference
+
+## begin
+  * **C++ Prototype:**
+```
+    bool U8X8LOG::begin(class U8X8 &u8x8, uint8_t width, uint8_t height, uint8_t *buf)
+    bool U8X8LOG::begin(uint8_t width, uint8_t height, uint8_t *buf)
+    bool U8G2LOG::begin(class U8G2 &u8g2, uint8_t width, uint8_t height, uint8_t *buf) 
+    bool U8G2LOG::begin(uint8_t width, uint8_t height, uint8_t *buf)
+```
+  * **Description:** Assign memory for a log window to the u8log class. Some 
+variants also assign the u8log class to u8x8 or u8g2 object for automatic refresh.
+  * **Arguments:**
+    * `u8x8`: U8x8 object.
+    * `u8g2`: U8g2 object.
+    * `width`: Width of the log window in characters.
+    * `height`: Height of the log window in characters.
+    * `buf`: Pointer to a memory area of size `width*height`
+  * **Returns:** Always returns 1/true.
+  * **See also:** [init](u8logreference#init)
+  * **Example:**
+```
+#define U8LOG_WIDTH 20
+#define U8LOG_HEIGHT 6
+uint8_t u8log_buffer[U8LOG_WIDTH*U8LOG_HEIGHT];
+U8G2LOG u8g2log;
+
+void setup(void) {
+  u8g2.begin();  
+  u8g2log.begin(U8LOG_WIDTH, U8LOG_HEIGHT, u8log_buffer);
+}
+```
+
+## Init
+  * **C Prototype:**
+```
+void u8log_Init(u8log_t *u8log, uint8_t width, uint8_t height, uint8_t *buf);
+```
+  * **Description:** Init a u8log structure with a buffer of the given dimension.
+  * **Arguments:**
+    * `u8log`: A pointer to the u8log structure..
+    * `width`: Width of the log window in characters.
+    * `height`: Height of the log window in characters.
+    * `buf`: Pointer to a memory area of size `width*height`
+  * **Returns:** -
+  * **See also:** [begin](u8logreference#begin) 
+  * **Example:**
+```
+u8log_t u8log;
+#define U8LOG_WIDTH 16
+#define U8LOG_HEIGHT 8
+uint8_t u8log_buffer[U8LOG_WIDTH*U8LOG_HEIGHT];
+...
+   u8log_Init(&u8log, U8LOG_WIDTH, U8LOG_HEIGHT, u8log_buffer);
+```
+
+## print
+  * **C++ Prototype:**
+```
+void U8X8LOG::print(...)
+void U8G2LOG::print(...)
+```
+  * **Description:** Use the Arduino `print` function to print text to the u8log terminal. 
+All features of the Arduino `print` function are supported, including the F() make and 
+printing of values.
+  * **Arguments:**
+    * `u8log`: A pointer to the u8log structure.
+  * **Returns:** -
+  * **See also:**  [https://www.arduino.cc/reference/en/language/functions/communication/serial/print/](https://www.arduino.cc/reference/en/language/functions/communication/serial/print/)
+
+## setLineHeightOffset
+  * **C++ Prototype:**
+```
+void U8G2LOG::setLineHeightOffset(int8_t line_height_offset)
+```
+  * **C Prototype:**
+```
+void u8log_SetLineHeightOffset(u8log_t *u8log, int8_t line_height_offset)
+```
+  * **Description:** Extend or shrink the line spacing of the log window for U8g2.
+  * **Arguments:**
+    * `u8log`: A pointer to the u8log structure.
+    * `line_height_offset`: A positive or negative value, which is added to the line offset for U8g2.
+  * **Returns:** -
+  * **See also:** 
+
+## setRedrawMode
+  * **C++ Prototype:**
+```
+void U8X8LOG::setRedrawMode(uint8_t is_redraw_line_for_each_char)
+void U8G2LOG::setRedrawMode(uint8_t is_redraw_line_for_each_char)
+```
+  * **C Prototype:**
+```
+void u8log_SetRedrawMode(u8log_t *u8log, uint8_t is_redraw_line_for_each_char)
+```
+  * **Description:** Define the refresh mode if the u8log is connected to U8g2 or U8x8.
+Due to the slower refresh, it is suggested to use mode 0 for U8g2. U8x8 will work with both modes.
+  * **Arguments:**
+    * `u8log`: A pointer to the u8log structure.
+    * `is_redraw_line_for_each_char`: The refresh mode. 0: Refresh only with every newline, 1: Refresh with every char.
+  * **Returns:** -
+  * **See also:** 
+  
+## writeString
+  * **C++ Prototype:**
+```
+void U8X8LOG::writeString(const char *s)
+void U8G2LOG::writeString(const char *s)
+```
+  * **C Prototype:**
+```
+void u8log_WriteString(u8log_t *u8log, const char *s)
+```
+  * **Description:** Write string s to the u8log terminal.
+  * **Arguments:**
+    * `u8log`: A pointer to the u8log structure.
+    * `s`: A pointer to a`'\0'` terminated C string.  
+  * **Returns:** -
+  * **See also:** 
+  
+
