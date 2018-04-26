@@ -1,4 +1,21 @@
 
+[tocstart]: # (toc start)
+
+  * [Introduction to U8log](#introduction-to-u8log)
+  * [Examples](#examples)
+    * [U8x8 with Automatic Display Update](#u8x8-with-automatic-display-update)
+    * [U8g2 with Manual Update](#u8g2-with-manual-update)
+  * [Reference](#reference)
+    * [begin](#begin)
+    * [Init](#init)
+    * [print](#print)
+    * [SetCallback](#setcallback)
+    * [setLineHeightOffset](#setlineheightoffset)
+    * [setRedrawMode](#setredrawmode)
+    * [writeString](#writestring)
+
+[tocend]: # (toc end)
+
 # Introduction to U8log
 
 U8log is an extension to U8g2 and U8x8. It implements a text window with 

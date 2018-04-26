@@ -1,4 +1,29 @@
 
+[tocstart]: # (toc start)
+
+  * [Reference](#reference)
+  * [Copyright](#copyright)
+  * [Font Details](#font-details)
+    * [t0_11](#t0_11)
+    * [t0_11b](#t0_11b)
+    * [t0_12](#t0_12)
+    * [t0_12b](#t0_12b)
+    * [t0_13](#t0_13)
+    * [t0_13b](#t0_13b)
+    * [t0_14](#t0_14)
+    * [t0_14b](#t0_14b)
+    * [t0_15](#t0_15)
+    * [t0_15b](#t0_15b)
+    * [t0_16](#t0_16)
+    * [t0_16b](#t0_16b)
+    * [t0_17](#t0_17)
+    * [t0_17b](#t0_17b)
+    * [t0_18](#t0_18)
+    * [t0_18b](#t0_18b)
+    * [t0_22](#t0_22)
+    * [t0_22b](#t0_22b)
+
+[tocend]: # (toc end)
 
 # Reference
 
