@@ -21,6 +21,8 @@ U8g2 also includes U8x8 library. Features for U8g2 and U8x8 are:
    * Only fonts allowed with fixed size per character (8x8 pixel).
    * Writes directly to the display. No buffer in the microcontroller required.
 
+There is one more class/sub-library "U8log", which emulates an output terminal
+(like Arduino serial monitor): [U8log Reference Manual](u8logreference)
 
 Overview
 
@@ -39,6 +41,7 @@ Code Reference
  * [U8x8 C Setup](u8x8setupc)
  * [U8g2 Reference Manual](u8g2reference)
  * [U8x8 Reference Manual](u8x8reference)
+ * [U8log Reference Manual](u8logreference)
 
 Font Reference
 
