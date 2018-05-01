@@ -27,7 +27,7 @@
 
 [Logisoso](fntgrplogisoso):  "Logisoso" font, different sizes.
 
-[NBP](fntgrpnbp): Bitmap fonts from font author NBP.
+[NBP](fntgrpnbp): Bitmap fonts from font author Nate547.
 
 [Old School PC Fonts](fntgrpoldschoolpcfonts)
 
