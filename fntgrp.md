@@ -29,7 +29,7 @@
 
 [NBP](fntgrpnbp): Bitmap fonts from font author NBP.
 
-[Old School PC Fonts (v2.1.x)](fntgrpoldschoolpcfonts)
+[Old School PC Fonts](fntgrpoldschoolpcfonts)
 
 [Old Standard](fntgrpoldstandard): "Old Standard" font, different sizes.
 
@@ -49,14 +49,14 @@
 
 [UW-ttyp0](fntgrpttyp0) 
 
-[WenQuanYi bitmap fonts (v2.21.x)](fntgrpwqy): Chinese font.
+[WenQuanYi bitmap fonts](fntgrpwqy): Chinese font.
 
 [X11](fntgrpx11): Monospace fonts from the X11 project.
 
 
 ## Other
 
-[Siji Icon Font (v2.21.x)](fntgrpsiji) : Siji Icon Font
+[Siji Icon Font](fntgrpsiji) : Siji Icon Font
 
 [Open Iconic](fntgrpiconic): Large number of icons with different sizes.
 
