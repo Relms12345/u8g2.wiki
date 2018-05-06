@@ -1,12 +1,4 @@
 
-[tocstart]: # (toc start)
-
-  * [Reference](#reference)
-  * [Copyright](#copyright)
-  * [Font Details](#font-details)
-    * [tom_thumb_4x6](#tom_thumb_4x6)
-
-[tocend]: # (toc end)
 
 # Reference
 

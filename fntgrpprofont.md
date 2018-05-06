@@ -1,18 +1,4 @@
 
-[tocstart]: # (toc start)
-
-  * [Reference](#reference)
-  * [Copyright](#copyright)
-  * [Font Details](#font-details)
-    * [profont10](#profont10)
-    * [profont11](#profont11)
-    * [profont12](#profont12)
-    * [profont15](#profont15)
-    * [profont17](#profont17)
-    * [profont22](#profont22)
-    * [profont29](#profont29)
-
-[tocend]: # (toc end)
 
 # Reference
 
