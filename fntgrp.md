@@ -2,6 +2,8 @@
 [tocstart]: # (toc start)
 
   * [Font Groups](#font-groups)
+    * [Language Fonts](#language-fonts)
+    * [Other](#other)
 
 [tocend]: # (toc end)
 

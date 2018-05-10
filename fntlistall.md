@@ -1,3 +1,61 @@
+
+[tocstart]: # (toc start)
+
+  * [U8g2 Font names](#u8g2-font-names)
+  * [All U8g2 Fonts, Capital A Height](#all-u8g2-fonts-capital-a-height)
+    * [4 Pixel Height](#4-pixel-height)
+    * [5 Pixel Height](#5-pixel-height)
+    * [6 Pixel Height](#6-pixel-height)
+    * [7 Pixel Height](#7-pixel-height)
+    * [8 Pixel Height](#8-pixel-height)
+    * [9 Pixel Height](#9-pixel-height)
+    * [10 Pixel Height](#10-pixel-height)
+    * [11 Pixel Height](#11-pixel-height)
+    * [12 Pixel Height](#12-pixel-height)
+    * [13 Pixel Height](#13-pixel-height)
+    * [14 Pixel Height](#14-pixel-height)
+    * [15 Pixel Height](#15-pixel-height)
+    * [16 Pixel Height](#16-pixel-height)
+    * [17 Pixel Height](#17-pixel-height)
+    * [18 Pixel Height](#18-pixel-height)
+    * [19 Pixel Height](#19-pixel-height)
+    * [20 Pixel Height](#20-pixel-height)
+    * [21 Pixel Height](#21-pixel-height)
+    * [22 Pixel Height](#22-pixel-height)
+    * [23 Pixel Height](#23-pixel-height)
+    * [24 Pixel Height](#24-pixel-height)
+    * [25 Pixel Height](#25-pixel-height)
+    * [26 Pixel Height](#26-pixel-height)
+    * [27 Pixel Height](#27-pixel-height)
+    * [28 Pixel Height](#28-pixel-height)
+    * [29 Pixel Height](#29-pixel-height)
+    * [30 Pixel Height](#30-pixel-height)
+    * [32 Pixel Height](#32-pixel-height)
+    * [33 Pixel Height](#33-pixel-height)
+    * [34 Pixel Height](#34-pixel-height)
+    * [35 Pixel Height](#35-pixel-height)
+    * [38 Pixel Height](#38-pixel-height)
+    * [39 Pixel Height](#39-pixel-height)
+    * [41 Pixel Height](#41-pixel-height)
+    * [42 Pixel Height](#42-pixel-height)
+    * [46 Pixel Height](#46-pixel-height)
+    * [48 Pixel Height](#48-pixel-height)
+    * [49 Pixel Height](#49-pixel-height)
+    * [50 Pixel Height](#50-pixel-height)
+    * [53 Pixel Height](#53-pixel-height)
+    * [54 Pixel Height](#54-pixel-height)
+    * [56 Pixel Height](#56-pixel-height)
+    * [57 Pixel Height](#57-pixel-height)
+    * [58 Pixel Height](#58-pixel-height)
+    * [61 Pixel Height](#61-pixel-height)
+    * [62 Pixel Height](#62-pixel-height)
+    * [63 Pixel Height](#63-pixel-height)
+    * [64 Pixel Height](#64-pixel-height)
+    * [78 Pixel Height](#78-pixel-height)
+    * [92 Pixel Height](#92-pixel-height)
+
+[tocend]: # (toc end)
+
 # U8g2 Font names
 
 ```
@@ -2437,4 +2495,175 @@
 
 ![fntpic/u8g2_font_inb46_mf_short.png](fntpic/u8g2_font_inb46_mf_short.png) u8g2_font_inb46_mf  [Inconsolata](fntgrpinconsolata)
 
-![fntpic/u8g2_font_inb46_mr_short.png](fntpic/u8g2_font_inb46_mr_short.png) u8g2_font_inb46_mr  [Inconso
+![fntpic/u8g2_font_inb46_mr_short.png](fntpic/u8g2_font_inb46_mr_short.png) u8g2_font_inb46_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb46_mn_short.png](fntpic/u8g2_font_inb46_mn_short.png) u8g2_font_inb46_mn  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_logisoso46_tf_short.png](fntpic/u8g2_font_logisoso46_tf_short.png) u8g2_font_logisoso46_tf  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso46_tr_short.png](fntpic/u8g2_font_logisoso46_tr_short.png) u8g2_font_logisoso46_tr  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso46_tn_short.png](fntpic/u8g2_font_logisoso46_tn_short.png) u8g2_font_logisoso46_tn  [Logisoso](fntgrplogisoso)
+
+
+## 48 Pixel Height
+
+![fntpic/u8g2_font_open_iconic_all_6x_t_short.png](fntpic/u8g2_font_open_iconic_all_6x_t_short.png) u8g2_font_open_iconic_all_6x_t  [Open Iconic](fntgrpiconic)
+
+![fntpic/u8g2_font_open_iconic_app_6x_t_short.png](fntpic/u8g2_font_open_iconic_app_6x_t_short.png) u8g2_font_open_iconic_app_6x_t  [Open Iconic](fntgrpiconic)
+
+![fntpic/u8g2_font_open_iconic_check_6x_t_short.png](fntpic/u8g2_font_open_iconic_check_6x_t_short.png) u8g2_font_open_iconic_check_6x_t  [Open Iconic](fntgrpiconic)
+
+![fntpic/u8g2_font_open_iconic_email_6x_t_short.png](fntpic/u8g2_font_open_iconic_email_6x_t_short.png) u8g2_font_open_iconic_email_6x_t  [Open Iconic](fntgrpiconic)
+
+![fntpic/u8g2_font_open_iconic_embedded_6x_t_short.png](fntpic/u8g2_font_open_iconic_embedded_6x_t_short.png) u8g2_font_open_iconic_embedded_6x_t  [Open Iconic](fntgrpiconic)
+
+![fntpic/u8g2_font_open_iconic_gui_6x_t_short.png](fntpic/u8g2_font_open_iconic_gui_6x_t_short.png) u8g2_font_open_iconic_gui_6x_t  [Open Iconic](fntgrpiconic)
+
+![fntpic/u8g2_font_open_iconic_human_6x_t_short.png](fntpic/u8g2_font_open_iconic_human_6x_t_short.png) u8g2_font_open_iconic_human_6x_t  [Open Iconic](fntgrpiconic)
+
+![fntpic/u8g2_font_open_iconic_mime_6x_t_short.png](fntpic/u8g2_font_open_iconic_mime_6x_t_short.png) u8g2_font_open_iconic_mime_6x_t  [Open Iconic](fntgrpiconic)
+
+![fntpic/u8g2_font_open_iconic_play_6x_t_short.png](fntpic/u8g2_font_open_iconic_play_6x_t_short.png) u8g2_font_open_iconic_play_6x_t  [Open Iconic](fntgrpiconic)
+
+![fntpic/u8g2_font_open_iconic_text_6x_t_short.png](fntpic/u8g2_font_open_iconic_text_6x_t_short.png) u8g2_font_open_iconic_text_6x_t  [Open Iconic](fntgrpiconic)
+
+![fntpic/u8g2_font_open_iconic_thing_6x_t_short.png](fntpic/u8g2_font_open_iconic_thing_6x_t_short.png) u8g2_font_open_iconic_thing_6x_t  [Open Iconic](fntgrpiconic)
+
+![fntpic/u8g2_font_open_iconic_weather_6x_t_short.png](fntpic/u8g2_font_open_iconic_weather_6x_t_short.png) u8g2_font_open_iconic_weather_6x_t  [Open Iconic](fntgrpiconic)
+
+![fntpic/u8g2_font_open_iconic_www_6x_t_short.png](fntpic/u8g2_font_open_iconic_www_6x_t_short.png) u8g2_font_open_iconic_www_6x_t  [Open Iconic](fntgrpiconic)
+
+
+## 49 Pixel Height
+
+![fntpic/u8g2_font_fur49_tn_short.png](fntpic/u8g2_font_fur49_tn_short.png) u8g2_font_fur49_tn  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fur49_t_symbol_short.png](fntpic/u8g2_font_fur49_t_symbol_short.png) u8g2_font_fur49_t_symbol  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_inr49_mf_short.png](fntpic/u8g2_font_inr49_mf_short.png) u8g2_font_inr49_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr49_mr_short.png](fntpic/u8g2_font_inr49_mr_short.png) u8g2_font_inr49_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr49_mn_short.png](fntpic/u8g2_font_inr49_mn_short.png) u8g2_font_inr49_mn  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb49_mf_short.png](fntpic/u8g2_font_inb49_mf_short.png) u8g2_font_inb49_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb49_mr_short.png](fntpic/u8g2_font_inb49_mr_short.png) u8g2_font_inb49_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb49_mn_short.png](fntpic/u8g2_font_inb49_mn_short.png) u8g2_font_inb49_mn  [Inconsolata](fntgrpinconsolata)
+
+
+## 50 Pixel Height
+
+![fntpic/u8g2_font_fub49_tn_short.png](fntpic/u8g2_font_fub49_tn_short.png) u8g2_font_fub49_tn  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_fub49_t_symbol_short.png](fntpic/u8g2_font_fub49_t_symbol_short.png) u8g2_font_fub49_t_symbol  [Free Universal](fntgrpfreeuniversal)
+
+![fntpic/u8g2_font_logisoso50_tf_short.png](fntpic/u8g2_font_logisoso50_tf_short.png) u8g2_font_logisoso50_tf  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso50_tr_short.png](fntpic/u8g2_font_logisoso50_tr_short.png) u8g2_font_logisoso50_tr  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso50_tn_short.png](fntpic/u8g2_font_logisoso50_tn_short.png) u8g2_font_logisoso50_tn  [Logisoso](fntgrplogisoso)
+
+
+## 53 Pixel Height
+
+![fntpic/u8g2_font_inr53_mf_short.png](fntpic/u8g2_font_inr53_mf_short.png) u8g2_font_inr53_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr53_mr_short.png](fntpic/u8g2_font_inr53_mr_short.png) u8g2_font_inr53_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inr53_mn_short.png](fntpic/u8g2_font_inr53_mn_short.png) u8g2_font_inr53_mn  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb53_mf_short.png](fntpic/u8g2_font_inb53_mf_short.png) u8g2_font_inb53_mf  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb53_mr_short.png](fntpic/u8g2_font_inb53_mr_short.png) u8g2_font_inb53_mr  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb53_mn_short.png](fntpic/u8g2_font_inb53_mn_short.png) u8g2_font_inb53_mn  [Inconsolata](fntgrpinconsolata)
+
+
+## 54 Pixel Height
+
+![fntpic/u8g2_font_logisoso54_tf_short.png](fntpic/u8g2_font_logisoso54_tf_short.png) u8g2_font_logisoso54_tf  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso54_tr_short.png](fntpic/u8g2_font_logisoso54_tr_short.png) u8g2_font_logisoso54_tr  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso54_tn_short.png](fntpic/u8g2_font_logisoso54_tn_short.png) u8g2_font_logisoso54_tn  [Logisoso](fntgrplogisoso)
+
+
+## 56 Pixel Height
+
+![fntpic/u8g2_font_open_iconic_arrow_8x_t_short.png](fntpic/u8g2_font_open_iconic_arrow_8x_t_short.png) u8g2_font_open_iconic_arrow_8x_t  [Open Iconic](fntgrpiconic)
+
+![fntpic/u8g2_font_open_iconic_other_8x_t_short.png](fntpic/u8g2_font_open_iconic_other_8x_t_short.png) u8g2_font_open_iconic_other_8x_t  [Open Iconic](fntgrpiconic)
+
+
+## 57 Pixel Height
+
+![fntpic/u8g2_font_inr57_mn_short.png](fntpic/u8g2_font_inr57_mn_short.png) u8g2_font_inr57_mn  [Inconsolata](fntgrpinconsolata)
+
+![fntpic/u8g2_font_inb57_mn_short.png](fntpic/u8g2_font_inb57_mn_short.png) u8g2_font_inb57_mn  [Inconsolata](fntgrpinconsolata)
+
+
+## 58 Pixel Height
+
+![fntpic/u8g2_font_logisoso58_tf_short.png](fntpic/u8g2_font_logisoso58_tf_short.png) u8g2_font_logisoso58_tf  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso58_tr_short.png](fntpic/u8g2_font_logisoso58_tr_short.png) u8g2_font_logisoso58_tr  [Logisoso](fntgrplogisoso)
+
+![fntpic/u8g2_font_logisoso58_tn_short.png](fntpic/u8g2_font_logisoso58_tn_short.png) u8g2_font_logisoso58_tn  [Logisoso](fntgrplogisoso)
+
+
+## 61 Pixel Height
+
+![fntpic/u8g2_font_inr62_mn_short.png](fntpic/u8g2_font_inr62_mn_short.png) u8g2_font_inr62_mn  [Inconsolata](fntgrpinconsolata)
+
+
+## 62 Pixel Height
+
+![fntpic/u8g2_font_logisoso62_tn_short.png](fntpic/u8g2_font_logisoso62_tn_short.png) u8g2_font_logisoso62_tn  [Logisoso](fntgrplogisoso)
+
+
+## 63 Pixel Height
+
+![fntpic/u8g2_font_inb63_mn_short.png](fntpic/u8g2_font_inb63_mn_short.png) u8g2_font_inb63_mn  [Inconsolata](fntgrpinconsolata)
+
+
+## 64 Pixel Height
+
+![fntpic/u8g2_font_open_iconic_all_8x_t_short.png](fntpic/u8g2_font_open_iconic_all_8x_t_short.png) u8g2_font_open_iconic_all_8x_t  [Open Iconic](fntgrpiconic)
+
+![fntpic/u8g2_font_open_iconic_app_8x_t_short.png](fntpic/u8g2_font_open_iconic_app_8x_t_short.png) u8g2_font_open_iconic_app_8x_t  [Open Iconic](fntgrpiconic)
+
+![fntpic/u8g2_font_open_iconic_check_8x_t_short.png](fntpic/u8g2_font_open_iconic_check_8x_t_short.png) u8g2_font_open_iconic_check_8x_t  [Open Iconic](fntgrpiconic)
+
+![fntpic/u8g2_font_open_iconic_email_8x_t_short.png](fntpic/u8g2_font_open_iconic_email_8x_t_short.png) u8g2_font_open_iconic_email_8x_t  [Open Iconic](fntgrpiconic)
+
+![fntpic/u8g2_font_open_iconic_embedded_8x_t_short.png](fntpic/u8g2_font_open_iconic_embedded_8x_t_short.png) u8g2_font_open_iconic_embedded_8x_t  [Open Iconic](fntgrpiconic)
+
+![fntpic/u8g2_font_open_iconic_gui_8x_t_short.png](fntpic/u8g2_font_open_iconic_gui_8x_t_short.png) u8g2_font_open_iconic_gui_8x_t  [Open Iconic](fntgrpiconic)
+
+![fntpic/u8g2_font_open_iconic_human_8x_t_short.png](fntpic/u8g2_font_open_iconic_human_8x_t_short.png) u8g2_font_open_iconic_human_8x_t  [Open Iconic](fntgrpiconic)
+
+![fntpic/u8g2_font_open_iconic_mime_8x_t_short.png](fntpic/u8g2_font_open_iconic_mime_8x_t_short.png) u8g2_font_open_iconic_mime_8x_t  [Open Iconic](fntgrpiconic)
+
+![fntpic/u8g2_font_open_iconic_play_8x_t_short.png](fntpic/u8g2_font_open_iconic_play_8x_t_short.png) u8g2_font_open_iconic_play_8x_t  [Open Iconic](fntgrpiconic)
+
+![fntpic/u8g2_font_open_iconic_text_8x_t_short.png](fntpic/u8g2_font_open_iconic_text_8x_t_short.png) u8g2_font_open_iconic_text_8x_t  [Open Iconic](fntgrpiconic)
+
+![fntpic/u8g2_font_open_iconic_thing_8x_t_short.png](fntpic/u8g2_font_open_iconic_thing_8x_t_short.png) u8g2_font_open_iconic_thing_8x_t  [Open Iconic](fntgrpiconic)
+
+![fntpic/u8g2_font_open_iconic_weather_8x_t_short.png](fntpic/u8g2_font_open_iconic_weather_8x_t_short.png) u8g2_font_open_iconic_weather_8x_t  [Open Iconic](fntgrpiconic)
+
+![fntpic/u8g2_font_open_iconic_www_8x_t_short.png](fntpic/u8g2_font_open_iconic_www_8x_t_short.png) u8g2_font_open_iconic_www_8x_t  [Open Iconic](fntgrpiconic)
+
+
+## 78 Pixel Height
+
+![fntpic/u8g2_font_logisoso78_tn_short.png](fntpic/u8g2_font_logisoso78_tn_short.png) u8g2_font_logisoso78_tn  [Logisoso](fntgrplogisoso)
+
+
+## 92 Pixel Height
+
+![fntpic/u8g2_font_logisoso92_tn_short.png](fntpic/u8g2_font_logisoso92_tn_short.png) u8g2_font_logisoso92_tn  [Logisoso](fntgrplogisoso)
+
