@@ -93,6 +93,8 @@ Copyright string from the font file: "Public domain font.  Share and enjoy." or 
 
 ![fntpic/u8g2_font_6x12_m_symbols.png](fntpic/u8g2_font_6x12_m_symbols.png)
 
+![fntpic/u8g2_font_6x12_t_cyrillic.png](fntpic/u8g2_font_6x12_t_cyrillic.png)
+
 ## 6x13
 ![fntpic/u8g2_font_6x13_tf.png](fntpic/u8g2_font_6x13_tf.png)
 ![fntpic/u8g2_font_6x13_tr.png](fntpic/u8g2_font_6x13_tr.png)
