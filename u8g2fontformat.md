@@ -100,7 +100,7 @@ For the most important code range from 32...255 (decimal), array offsets of impo
 The address for the unicode glyphs is the end of the initial data structore plus the 16 bit offset from bytes 21/22 of the initial data structure.
 All glyphs start with the unicode (2 bytes) and the offet to the next glyph (1 byte). 
 
-U8g2 version 2.23 introduces an additional jump table for more quicker lookup of the unicode glyphs. This jump table preceeds
+U8g2 version 2.23 introduces an additional jump table for more quicker lookup of the unicode glyphs (issue #596). This jump table preceeds
 the unicode glyph table. This means, the above calculated address points to the junp table.
 The jump table looks like this:
 
@@ -120,9 +120,7 @@ This is the code to locate the start address of the glyph block. Inputs are:
 The variable `font` will contain the start address of the glyphs.
 
 ```
-    unicode_lookup_table = font; 
-  
-    /* issue 596: search for the glyph start in the unicode lookup table */
+    unicode_lookup_table = font;   
     do
     {
       font += u8g2_font_get_word(unicode_lookup_table, 0);
@@ -131,7 +129,7 @@ The variable `font` will contain the start address of the glyphs.
     } while( e < encoding );
 ```
 
-For finding the corresponding glyph to a Unicode, the array is jumped through, until the correct
+For finding the corresponding glyph to a Unicode, the glyph array is jumped through, until the correct
 Unicode is either found or excessed. 
 
 All following glyph data does not rely on byte boundaries, but their bit widths are provided by the font header (See "Bit width of XX"). Since only relevant bit width for each property is stored instead of full bytes, we have reasonable reduction of stored data without much decoding overhead.
