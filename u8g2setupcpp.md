@@ -271,7 +271,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 # Constructor Reference
 
 ## SSD1305 128X32_NONAME
-| Controller "ssd1305", Display "128x32_noname" | Descirption |
+| Controller "ssd1305", Display "128x32_noname" | Description |
 |---|---|
 | U8G2_SSD1305_128X32_NONAME_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
 | U8G2_SSD1305_128X32_NONAME_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
@@ -290,7 +290,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1305_128X32_NONAME_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 512 bytes |
 
 ## SSD1305 128X32_NONAME
-| Controller "ssd1305", Display "128x32_noname" | Descirption |
+| Controller "ssd1305", Display "128x32_noname" | Description |
 |---|---|
 | U8G2_SSD1305_128X32_NONAME_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 128 bytes |
 | U8G2_SSD1305_128X32_NONAME_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 256 bytes |
@@ -303,7 +303,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1305_128X32_NONAME_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 512 bytes |
 
 ## SSD1305 128X64_ADAFRUIT
-| Controller "ssd1305", Display "128x64_adafruit" | Descirption |
+| Controller "ssd1305", Display "128x64_adafruit" | Description |
 |---|---|
 | U8G2_SSD1305_128X64_ADAFRUIT_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
 | U8G2_SSD1305_128X64_ADAFRUIT_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
@@ -322,7 +322,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1305_128X64_ADAFRUIT_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
 
 ## SSD1305 128X64_ADAFRUIT
-| Controller "ssd1305", Display "128x64_adafruit" | Descirption |
+| Controller "ssd1305", Display "128x64_adafruit" | Description |
 |---|---|
 | U8G2_SSD1305_128X64_ADAFRUIT_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 128 bytes |
 | U8G2_SSD1305_128X64_ADAFRUIT_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 256 bytes |
@@ -335,7 +335,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1305_128X64_ADAFRUIT_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 1024 bytes |
 
 ## SSD1306 128X64_NONAME
-| Controller "ssd1306", Display "128x64_noname" | Descirption |
+| Controller "ssd1306", Display "128x64_noname" | Description |
 |---|---|
 | U8G2_SSD1306_128X64_NONAME_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
 | U8G2_SSD1306_128X64_NONAME_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
@@ -357,7 +357,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1306_128X64_NONAME_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
 
 ## SSD1306 128X64_VCOMH0
-| Controller "ssd1306", Display "128x64_vcomh0" | Descirption |
+| Controller "ssd1306", Display "128x64_vcomh0" | Description |
 |---|---|
 | U8G2_SSD1306_128X64_VCOMH0_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
 | U8G2_SSD1306_128X64_VCOMH0_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
@@ -379,7 +379,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1306_128X64_VCOMH0_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
 
 ## SSD1306 128X64_ALT0
-| Controller "ssd1306", Display "128x64_alt0" | Descirption |
+| Controller "ssd1306", Display "128x64_alt0" | Description |
 |---|---|
 | U8G2_SSD1306_128X64_ALT0_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
 | U8G2_SSD1306_128X64_ALT0_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
@@ -401,7 +401,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1306_128X64_ALT0_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
 
 ## SSD1306 128X64_NONAME
-| Controller "ssd1306", Display "128x64_noname" | Descirption |
+| Controller "ssd1306", Display "128x64_noname" | Description |
 |---|---|
 | U8G2_SSD1306_128X64_NONAME_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 128 bytes |
 | U8G2_SSD1306_128X64_NONAME_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 256 bytes |
@@ -414,7 +414,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1306_128X64_NONAME_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 1024 bytes |
 
 ## SSD1306 128X64_VCOMH0
-| Controller "ssd1306", Display "128x64_vcomh0" | Descirption |
+| Controller "ssd1306", Display "128x64_vcomh0" | Description |
 |---|---|
 | U8G2_SSD1306_128X64_VCOMH0_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 128 bytes |
 | U8G2_SSD1306_128X64_VCOMH0_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 256 bytes |
@@ -427,7 +427,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1306_128X64_VCOMH0_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 1024 bytes |
 
 ## SSD1306 128X64_ALT0
-| Controller "ssd1306", Display "128x64_alt0" | Descirption |
+| Controller "ssd1306", Display "128x64_alt0" | Description |
 |---|---|
 | U8G2_SSD1306_128X64_ALT0_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 128 bytes |
 | U8G2_SSD1306_128X64_ALT0_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 256 bytes |
@@ -440,7 +440,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1306_128X64_ALT0_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 1024 bytes |
 
 ## SH1106 128X64_NONAME
-| Controller "sh1106", Display "128x64_noname" | Descirption |
+| Controller "sh1106", Display "128x64_noname" | Description |
 |---|---|
 | U8G2_SH1106_128X64_NONAME_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
 | U8G2_SH1106_128X64_NONAME_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
@@ -462,7 +462,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SH1106_128X64_NONAME_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
 
 ## SH1106 128X64_VCOMH0
-| Controller "sh1106", Display "128x64_vcomh0" | Descirption |
+| Controller "sh1106", Display "128x64_vcomh0" | Description |
 |---|---|
 | U8G2_SH1106_128X64_VCOMH0_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
 | U8G2_SH1106_128X64_VCOMH0_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
@@ -484,7 +484,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SH1106_128X64_VCOMH0_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
 
 ## SH1106 128X64_WINSTAR
-| Controller "sh1106", Display "128x64_winstar" | Descirption |
+| Controller "sh1106", Display "128x64_winstar" | Description |
 |---|---|
 | U8G2_SH1106_128X64_WINSTAR_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
 | U8G2_SH1106_128X64_WINSTAR_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
@@ -506,7 +506,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SH1106_128X64_WINSTAR_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
 
 ## SH1106 128X64_NONAME
-| Controller "sh1106", Display "128x64_noname" | Descirption |
+| Controller "sh1106", Display "128x64_noname" | Description |
 |---|---|
 | U8G2_SH1106_128X64_NONAME_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 128 bytes |
 | U8G2_SH1106_128X64_NONAME_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 256 bytes |
@@ -519,7 +519,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SH1106_128X64_NONAME_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 1024 bytes |
 
 ## SH1106 128X64_VCOMH0
-| Controller "sh1106", Display "128x64_vcomh0" | Descirption |
+| Controller "sh1106", Display "128x64_vcomh0" | Description |
 |---|---|
 | U8G2_SH1106_128X64_VCOMH0_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 128 bytes |
 | U8G2_SH1106_128X64_VCOMH0_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 256 bytes |
@@ -532,7 +532,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SH1106_128X64_VCOMH0_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 1024 bytes |
 
 ## SH1106 128X64_WINSTAR
-| Controller "sh1106", Display "128x64_winstar" | Descirption |
+| Controller "sh1106", Display "128x64_winstar" | Description |
 |---|---|
 | U8G2_SH1106_128X64_WINSTAR_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 128 bytes |
 | U8G2_SH1106_128X64_WINSTAR_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 256 bytes |
@@ -545,7 +545,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SH1106_128X64_WINSTAR_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 1024 bytes |
 
 ## SH1106 72X40_WISE
-| Controller "sh1106", Display "72x40_wise" | Descirption |
+| Controller "sh1106", Display "72x40_wise" | Description |
 |---|---|
 | U8G2_SH1106_72X40_WISE_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 72 bytes |
 | U8G2_SH1106_72X40_WISE_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 144 bytes |
@@ -567,7 +567,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SH1106_72X40_WISE_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 360 bytes |
 
 ## SH1106 72X40_WISE
-| Controller "sh1106", Display "72x40_wise" | Descirption |
+| Controller "sh1106", Display "72x40_wise" | Description |
 |---|---|
 | U8G2_SH1106_72X40_WISE_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 72 bytes |
 | U8G2_SH1106_72X40_WISE_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 144 bytes |
@@ -580,7 +580,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SH1106_72X40_WISE_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 360 bytes |
 
 ## SH1106 64X32
-| Controller "sh1106", Display "64x32" | Descirption |
+| Controller "sh1106", Display "64x32" | Description |
 |---|---|
 | U8G2_SH1106_64X32_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 64 bytes |
 | U8G2_SH1106_64X32_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
@@ -602,7 +602,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SH1106_64X32_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 256 bytes |
 
 ## SH1106 64X32
-| Controller "sh1106", Display "64x32" | Descirption |
+| Controller "sh1106", Display "64x32" | Description |
 |---|---|
 | U8G2_SH1106_64X32_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 64 bytes |
 | U8G2_SH1106_64X32_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 128 bytes |
@@ -615,7 +615,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SH1106_64X32_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 256 bytes |
 
 ## SH1107 64X128
-| Controller "sh1107", Display "64x128" | Descirption |
+| Controller "sh1107", Display "64x128" | Description |
 |---|---|
 | U8G2_SH1107_64X128_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 64 bytes |
 | U8G2_SH1107_64X128_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
@@ -637,7 +637,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SH1107_64X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
 
 ## SH1107 64X128
-| Controller "sh1107", Display "64x128" | Descirption |
+| Controller "sh1107", Display "64x128" | Description |
 |---|---|
 | U8G2_SH1107_64X128_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 64 bytes |
 | U8G2_SH1107_64X128_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 128 bytes |
@@ -650,7 +650,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SH1107_64X128_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 1024 bytes |
 
 ## SH1107 SEEED_96X96
-| Controller "sh1107", Display "seeed_96x96" | Descirption |
+| Controller "sh1107", Display "seeed_96x96" | Description |
 |---|---|
 | U8G2_SH1107_SEEED_96X96_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 96 bytes |
 | U8G2_SH1107_SEEED_96X96_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 192 bytes |
@@ -672,7 +672,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SH1107_SEEED_96X96_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1152 bytes |
 
 ## SH1107 SEEED_96X96
-| Controller "sh1107", Display "seeed_96x96" | Descirption |
+| Controller "sh1107", Display "seeed_96x96" | Description |
 |---|---|
 | U8G2_SH1107_SEEED_96X96_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 96 bytes |
 | U8G2_SH1107_SEEED_96X96_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 192 bytes |
@@ -685,7 +685,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SH1107_SEEED_96X96_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 1152 bytes |
 
 ## SH1107 128X128
-| Controller "sh1107", Display "128x128" | Descirption |
+| Controller "sh1107", Display "128x128" | Description |
 |---|---|
 | U8G2_SH1107_128X128_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
 | U8G2_SH1107_128X128_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
@@ -707,7 +707,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SH1107_128X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 2048 bytes |
 
 ## SH1107 128X128
-| Controller "sh1107", Display "128x128" | Descirption |
+| Controller "sh1107", Display "128x128" | Description |
 |---|---|
 | U8G2_SH1107_128X128_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 128 bytes |
 | U8G2_SH1107_128X128_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 256 bytes |
@@ -720,7 +720,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SH1107_128X128_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 2048 bytes |
 
 ## SH1122 256X64
-| Controller "sh1122", Display "256x64" | Descirption |
+| Controller "sh1122", Display "256x64" | Description |
 |---|---|
 | U8G2_SH1122_256X64_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
 | U8G2_SH1122_256X64_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 512 bytes |
@@ -742,7 +742,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SH1122_256X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 2048 bytes |
 
 ## SH1122 256X64
-| Controller "sh1122", Display "256x64" | Descirption |
+| Controller "sh1122", Display "256x64" | Description |
 |---|---|
 | U8G2_SH1122_256X64_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 256 bytes |
 | U8G2_SH1122_256X64_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 512 bytes |
@@ -755,7 +755,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SH1122_256X64_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 2048 bytes |
 
 ## SSD1306 128X32_UNIVISION
-| Controller "ssd1306", Display "128x32_univision" | Descirption |
+| Controller "ssd1306", Display "128x32_univision" | Description |
 |---|---|
 | U8G2_SSD1306_128X32_UNIVISION_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
 | U8G2_SSD1306_128X32_UNIVISION_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
@@ -777,7 +777,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1306_128X32_UNIVISION_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 512 bytes |
 
 ## SSD1306 128X32_UNIVISION
-| Controller "ssd1306", Display "128x32_univision" | Descirption |
+| Controller "ssd1306", Display "128x32_univision" | Description |
 |---|---|
 | U8G2_SSD1306_128X32_UNIVISION_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 128 bytes |
 | U8G2_SSD1306_128X32_UNIVISION_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 256 bytes |
@@ -790,7 +790,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1306_128X32_UNIVISION_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 512 bytes |
 
 ## SSD1306 64X48_ER
-| Controller "ssd1306", Display "64x48_er" | Descirption |
+| Controller "ssd1306", Display "64x48_er" | Description |
 |---|---|
 | U8G2_SSD1306_64X48_ER_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 64 bytes |
 | U8G2_SSD1306_64X48_ER_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
@@ -812,7 +812,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1306_64X48_ER_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 384 bytes |
 
 ## SSD1306 64X48_ER
-| Controller "ssd1306", Display "64x48_er" | Descirption |
+| Controller "ssd1306", Display "64x48_er" | Description |
 |---|---|
 | U8G2_SSD1306_64X48_ER_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 64 bytes |
 | U8G2_SSD1306_64X48_ER_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 128 bytes |
@@ -825,7 +825,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1306_64X48_ER_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 384 bytes |
 
 ## SSD1306 48X64_WINSTAR
-| Controller "ssd1306", Display "48x64_winstar" | Descirption |
+| Controller "ssd1306", Display "48x64_winstar" | Description |
 |---|---|
 | U8G2_SSD1306_48X64_WINSTAR_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 48 bytes |
 | U8G2_SSD1306_48X64_WINSTAR_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 96 bytes |
@@ -847,7 +847,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1306_48X64_WINSTAR_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 384 bytes |
 
 ## SSD1306 48X64_WINSTAR
-| Controller "ssd1306", Display "48x64_winstar" | Descirption |
+| Controller "ssd1306", Display "48x64_winstar" | Description |
 |---|---|
 | U8G2_SSD1306_48X64_WINSTAR_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 48 bytes |
 | U8G2_SSD1306_48X64_WINSTAR_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 96 bytes |
@@ -860,7 +860,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1306_48X64_WINSTAR_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 384 bytes |
 
 ## SSD1306 64X32_NONAME
-| Controller "ssd1306", Display "64x32_noname" | Descirption |
+| Controller "ssd1306", Display "64x32_noname" | Description |
 |---|---|
 | U8G2_SSD1306_64X32_NONAME_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 64 bytes |
 | U8G2_SSD1306_64X32_NONAME_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
@@ -882,7 +882,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1306_64X32_NONAME_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 256 bytes |
 
 ## SSD1306 64X32_1F
-| Controller "ssd1306", Display "64x32_1f" | Descirption |
+| Controller "ssd1306", Display "64x32_1f" | Description |
 |---|---|
 | U8G2_SSD1306_64X32_1F_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 64 bytes |
 | U8G2_SSD1306_64X32_1F_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
@@ -904,7 +904,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1306_64X32_1F_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 256 bytes |
 
 ## SSD1306 64X32_NONAME
-| Controller "ssd1306", Display "64x32_noname" | Descirption |
+| Controller "ssd1306", Display "64x32_noname" | Description |
 |---|---|
 | U8G2_SSD1306_64X32_NONAME_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 64 bytes |
 | U8G2_SSD1306_64X32_NONAME_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 128 bytes |
@@ -917,7 +917,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1306_64X32_NONAME_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 256 bytes |
 
 ## SSD1306 64X32_1F
-| Controller "ssd1306", Display "64x32_1f" | Descirption |
+| Controller "ssd1306", Display "64x32_1f" | Description |
 |---|---|
 | U8G2_SSD1306_64X32_1F_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 64 bytes |
 | U8G2_SSD1306_64X32_1F_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 128 bytes |
@@ -930,7 +930,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1306_64X32_1F_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 256 bytes |
 
 ## SSD1306 96X16_ER
-| Controller "ssd1306", Display "96x16_er" | Descirption |
+| Controller "ssd1306", Display "96x16_er" | Description |
 |---|---|
 | U8G2_SSD1306_96X16_ER_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 96 bytes |
 | U8G2_SSD1306_96X16_ER_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 192 bytes |
@@ -952,7 +952,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1306_96X16_ER_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 192 bytes |
 
 ## SSD1306 96X16_ER
-| Controller "ssd1306", Display "96x16_er" | Descirption |
+| Controller "ssd1306", Display "96x16_er" | Description |
 |---|---|
 | U8G2_SSD1306_96X16_ER_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 96 bytes |
 | U8G2_SSD1306_96X16_ER_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 192 bytes |
@@ -965,7 +965,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1306_96X16_ER_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 192 bytes |
 
 ## SSD1309 128X64_NONAME2
-| Controller "ssd1309", Display "128x64_noname2" | Descirption |
+| Controller "ssd1309", Display "128x64_noname2" | Description |
 |---|---|
 | U8G2_SSD1309_128X64_NONAME2_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
 | U8G2_SSD1309_128X64_NONAME2_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
@@ -984,7 +984,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1309_128X64_NONAME2_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
 
 ## SSD1309 128X64_NONAME2
-| Controller "ssd1309", Display "128x64_noname2" | Descirption |
+| Controller "ssd1309", Display "128x64_noname2" | Description |
 |---|---|
 | U8G2_SSD1309_128X64_NONAME2_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 128 bytes |
 | U8G2_SSD1309_128X64_NONAME2_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 256 bytes |
@@ -997,7 +997,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1309_128X64_NONAME2_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 1024 bytes |
 
 ## SSD1309 128X64_NONAME0
-| Controller "ssd1309", Display "128x64_noname0" | Descirption |
+| Controller "ssd1309", Display "128x64_noname0" | Description |
 |---|---|
 | U8G2_SSD1309_128X64_NONAME0_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
 | U8G2_SSD1309_128X64_NONAME0_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
@@ -1016,7 +1016,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1309_128X64_NONAME0_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
 
 ## SSD1309 128X64_NONAME0
-| Controller "ssd1309", Display "128x64_noname0" | Descirption |
+| Controller "ssd1309", Display "128x64_noname0" | Description |
 |---|---|
 | U8G2_SSD1309_128X64_NONAME0_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 128 bytes |
 | U8G2_SSD1309_128X64_NONAME0_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 256 bytes |
@@ -1029,7 +1029,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1309_128X64_NONAME0_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 1024 bytes |
 
 ## SSD1325 NHD_128X64
-| Controller "ssd1325", Display "nhd_128x64" | Descirption |
+| Controller "ssd1325", Display "nhd_128x64" | Description |
 |---|---|
 | U8G2_SSD1325_NHD_128X64_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
 | U8G2_SSD1325_NHD_128X64_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
@@ -1051,7 +1051,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1325_NHD_128X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
 
 ## SSD1325 NHD_128X64
-| Controller "ssd1325", Display "nhd_128x64" | Descirption |
+| Controller "ssd1325", Display "nhd_128x64" | Description |
 |---|---|
 | U8G2_SSD1325_NHD_128X64_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 128 bytes |
 | U8G2_SSD1325_NHD_128X64_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 256 bytes |
@@ -1064,7 +1064,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1325_NHD_128X64_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 1024 bytes |
 
 ## SSD1326 ER_256X32
-| Controller "ssd1326", Display "er_256x32" | Descirption |
+| Controller "ssd1326", Display "er_256x32" | Description |
 |---|---|
 | U8G2_SSD1326_ER_256X32_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
 | U8G2_SSD1326_ER_256X32_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 512 bytes |
@@ -1086,7 +1086,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1326_ER_256X32_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
 
 ## SSD1326 ER_256X32
-| Controller "ssd1326", Display "er_256x32" | Descirption |
+| Controller "ssd1326", Display "er_256x32" | Description |
 |---|---|
 | U8G2_SSD1326_ER_256X32_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 256 bytes |
 | U8G2_SSD1326_ER_256X32_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 512 bytes |
@@ -1099,7 +1099,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1326_ER_256X32_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 1024 bytes |
 
 ## SSD1327 SEEED_96X96
-| Controller "ssd1327", Display "seeed_96x96" | Descirption |
+| Controller "ssd1327", Display "seeed_96x96" | Description |
 |---|---|
 | U8G2_SSD1327_SEEED_96X96_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 96 bytes |
 | U8G2_SSD1327_SEEED_96X96_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 192 bytes |
@@ -1121,7 +1121,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1327_SEEED_96X96_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1152 bytes |
 
 ## SSD1327 SEEED_96X96
-| Controller "ssd1327", Display "seeed_96x96" | Descirption |
+| Controller "ssd1327", Display "seeed_96x96" | Description |
 |---|---|
 | U8G2_SSD1327_SEEED_96X96_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 96 bytes |
 | U8G2_SSD1327_SEEED_96X96_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 192 bytes |
@@ -1134,7 +1134,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1327_SEEED_96X96_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 1152 bytes |
 
 ## SSD1327 MIDAS_128X128
-| Controller "ssd1327", Display "midas_128x128" | Descirption |
+| Controller "ssd1327", Display "midas_128x128" | Description |
 |---|---|
 | U8G2_SSD1327_MIDAS_128X128_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
 | U8G2_SSD1327_MIDAS_128X128_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
@@ -1156,7 +1156,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1327_MIDAS_128X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 2048 bytes |
 
 ## SSD1327 MIDAS_128X128
-| Controller "ssd1327", Display "midas_128x128" | Descirption |
+| Controller "ssd1327", Display "midas_128x128" | Description |
 |---|---|
 | U8G2_SSD1327_MIDAS_128X128_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 128 bytes |
 | U8G2_SSD1327_MIDAS_128X128_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 256 bytes |
@@ -1169,7 +1169,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1327_MIDAS_128X128_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 2048 bytes |
 
 ## SSD1329 128X96_NONAME
-| Controller "ssd1329", Display "128x96_noname" | Descirption |
+| Controller "ssd1329", Display "128x96_noname" | Description |
 |---|---|
 | U8G2_SSD1329_128X96_NONAME_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
 | U8G2_SSD1329_128X96_NONAME_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
@@ -1188,7 +1188,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1329_128X96_NONAME_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1536 bytes |
 
 ## LD7032 60X32
-| Controller "ld7032", Display "60x32" | Descirption |
+| Controller "ld7032", Display "60x32" | Description |
 |---|---|
 | U8G2_LD7032_60X32_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 64 bytes |
 | U8G2_LD7032_60X32_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
@@ -1201,7 +1201,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_LD7032_60X32_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 256 bytes |
 
 ## LD7032 60X32
-| Controller "ld7032", Display "60x32" | Descirption |
+| Controller "ld7032", Display "60x32" | Description |
 |---|---|
 | U8G2_LD7032_60X32_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 64 bytes |
 | U8G2_LD7032_60X32_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 128 bytes |
@@ -1214,21 +1214,21 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_LD7032_60X32_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 256 bytes |
 
 ## ST7920 192X32
-| Controller "st7920", Display "192x32" | Descirption |
+| Controller "st7920", Display "192x32" | Description |
 |---|---|
 | U8G2_ST7920_192X32_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 192 bytes |
 | U8G2_ST7920_192X32_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 384 bytes |
 | U8G2_ST7920_192X32_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 768 bytes |
 
 ## ST7920 192X32
-| Controller "st7920", Display "192x32" | Descirption |
+| Controller "st7920", Display "192x32" | Description |
 |---|---|
 | U8G2_ST7920_192X32_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 192 bytes |
 | U8G2_ST7920_192X32_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 384 bytes |
 | U8G2_ST7920_192X32_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 768 bytes |
 
 ## ST7920 192X32
-| Controller "st7920", Display "192x32" | Descirption |
+| Controller "st7920", Display "192x32" | Description |
 |---|---|
 | U8G2_ST7920_192X32_1_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 192 bytes |
 | U8G2_ST7920_192X32_2_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 384 bytes |
@@ -1238,21 +1238,21 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_ST7920_192X32_F_HW_SPI(rotation, cs [, reset]) | full framebuffer, size = 768 bytes |
 
 ## ST7920 128X64
-| Controller "st7920", Display "128x64" | Descirption |
+| Controller "st7920", Display "128x64" | Description |
 |---|---|
 | U8G2_ST7920_128X64_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 128 bytes |
 | U8G2_ST7920_128X64_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 256 bytes |
 | U8G2_ST7920_128X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
 
 ## ST7920 128X64
-| Controller "st7920", Display "128x64" | Descirption |
+| Controller "st7920", Display "128x64" | Description |
 |---|---|
 | U8G2_ST7920_128X64_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 128 bytes |
 | U8G2_ST7920_128X64_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 256 bytes |
 | U8G2_ST7920_128X64_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
 
 ## ST7920 128X64
-| Controller "st7920", Display "128x64" | Descirption |
+| Controller "st7920", Display "128x64" | Description |
 |---|---|
 | U8G2_ST7920_128X64_1_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 128 bytes |
 | U8G2_ST7920_128X64_2_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 256 bytes |
@@ -1262,7 +1262,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_ST7920_128X64_F_HW_SPI(rotation, cs [, reset]) | full framebuffer, size = 1024 bytes |
 
 ## LS013B7DH03 128X128
-| Controller "ls013b7dh03", Display "128x128" | Descirption |
+| Controller "ls013b7dh03", Display "128x128" | Description |
 |---|---|
 | U8G2_LS013B7DH03_128X128_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
 | U8G2_LS013B7DH03_128X128_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
@@ -1275,7 +1275,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_LS013B7DH03_128X128_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 2048 bytes |
 
 ## UC1701 EA_DOGS102
-| Controller "uc1701", Display "ea_dogs102" | Descirption |
+| Controller "uc1701", Display "ea_dogs102" | Description |
 |---|---|
 | U8G2_UC1701_EA_DOGS102_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 104 bytes |
 | U8G2_UC1701_EA_DOGS102_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 208 bytes |
@@ -1297,7 +1297,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_UC1701_EA_DOGS102_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 832 bytes |
 
 ## UC1701 MINI12864
-| Controller "uc1701", Display "mini12864" | Descirption |
+| Controller "uc1701", Display "mini12864" | Description |
 |---|---|
 | U8G2_UC1701_MINI12864_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
 | U8G2_UC1701_MINI12864_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
@@ -1319,7 +1319,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_UC1701_MINI12864_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
 
 ## PCD8544 84X48
-| Controller "pcd8544", Display "84x48" | Descirption |
+| Controller "pcd8544", Display "84x48" | Description |
 |---|---|
 | U8G2_PCD8544_84X48_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 88 bytes |
 | U8G2_PCD8544_84X48_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 176 bytes |
@@ -1335,7 +1335,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_PCD8544_84X48_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) | full framebuffer, size = 528 bytes |
 
 ## PCF8812 96X65
-| Controller "pcf8812", Display "96x65" | Descirption |
+| Controller "pcf8812", Display "96x65" | Description |
 |---|---|
 | U8G2_PCF8812_96X65_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 96 bytes |
 | U8G2_PCF8812_96X65_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 192 bytes |
@@ -1351,7 +1351,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_PCF8812_96X65_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) | full framebuffer, size = 864 bytes |
 
 ## HX1230 96X68
-| Controller "hx1230", Display "96x68" | Descirption |
+| Controller "hx1230", Display "96x68" | Description |
 |---|---|
 | U8G2_HX1230_96X68_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 96 bytes |
 | U8G2_HX1230_96X68_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 192 bytes |
@@ -1367,7 +1367,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_HX1230_96X68_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) | full framebuffer, size = 864 bytes |
 
 ## UC1604 JLX19264
-| Controller "uc1604", Display "jlx19264" | Descirption |
+| Controller "uc1604", Display "jlx19264" | Description |
 |---|---|
 | U8G2_UC1604_JLX19264_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 192 bytes |
 | U8G2_UC1604_JLX19264_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 384 bytes |
@@ -1389,7 +1389,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_UC1604_JLX19264_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1536 bytes |
 
 ## UC1604 JLX19264
-| Controller "uc1604", Display "jlx19264" | Descirption |
+| Controller "uc1604", Display "jlx19264" | Description |
 |---|---|
 | U8G2_UC1604_JLX19264_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 192 bytes |
 | U8G2_UC1604_JLX19264_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 384 bytes |
@@ -1402,7 +1402,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_UC1604_JLX19264_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 1536 bytes |
 
 ## UC1608 ERC24064
-| Controller "uc1608", Display "erc24064" | Descirption |
+| Controller "uc1608", Display "erc24064" | Description |
 |---|---|
 | U8G2_UC1608_ERC24064_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 240 bytes |
 | U8G2_UC1608_ERC24064_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 480 bytes |
@@ -1424,7 +1424,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_UC1608_ERC24064_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1920 bytes |
 
 ## UC1608 ERC24064
-| Controller "uc1608", Display "erc24064" | Descirption |
+| Controller "uc1608", Display "erc24064" | Description |
 |---|---|
 | U8G2_UC1608_ERC24064_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 240 bytes |
 | U8G2_UC1608_ERC24064_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 480 bytes |
@@ -1437,7 +1437,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_UC1608_ERC24064_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 1920 bytes |
 
 ## UC1608 ERC240120
-| Controller "uc1608", Display "erc240120" | Descirption |
+| Controller "uc1608", Display "erc240120" | Description |
 |---|---|
 | U8G2_UC1608_ERC240120_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 240 bytes |
 | U8G2_UC1608_ERC240120_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 480 bytes |
@@ -1459,7 +1459,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_UC1608_ERC240120_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 3600 bytes |
 
 ## UC1608 ERC240120
-| Controller "uc1608", Display "erc240120" | Descirption |
+| Controller "uc1608", Display "erc240120" | Description |
 |---|---|
 | U8G2_UC1608_ERC240120_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 240 bytes |
 | U8G2_UC1608_ERC240120_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 480 bytes |
@@ -1472,7 +1472,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_UC1608_ERC240120_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 3600 bytes |
 
 ## UC1608 240X128
-| Controller "uc1608", Display "240x128" | Descirption |
+| Controller "uc1608", Display "240x128" | Description |
 |---|---|
 | U8G2_UC1608_240X128_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 240 bytes |
 | U8G2_UC1608_240X128_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 480 bytes |
@@ -1494,7 +1494,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_UC1608_240X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 3840 bytes |
 
 ## UC1608 240X128
-| Controller "uc1608", Display "240x128" | Descirption |
+| Controller "uc1608", Display "240x128" | Description |
 |---|---|
 | U8G2_UC1608_240X128_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 240 bytes |
 | U8G2_UC1608_240X128_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 480 bytes |
@@ -1507,7 +1507,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_UC1608_240X128_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 3840 bytes |
 
 ## UC1638 160X128
-| Controller "uc1638", Display "160x128" | Descirption |
+| Controller "uc1638", Display "160x128" | Description |
 |---|---|
 | U8G2_UC1638_160X128_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 160 bytes |
 | U8G2_UC1638_160X128_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 320 bytes |
@@ -1529,7 +1529,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_UC1638_160X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 2560 bytes |
 
 ## UC1610 EA_DOGXL160
-| Controller "uc1610", Display "ea_dogxl160" | Descirption |
+| Controller "uc1610", Display "ea_dogxl160" | Description |
 |---|---|
 | U8G2_UC1610_EA_DOGXL160_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 160 bytes |
 | U8G2_UC1610_EA_DOGXL160_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 320 bytes |
@@ -1551,7 +1551,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_UC1610_EA_DOGXL160_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 2080 bytes |
 
 ## UC1610 EA_DOGXL160
-| Controller "uc1610", Display "ea_dogxl160" | Descirption |
+| Controller "uc1610", Display "ea_dogxl160" | Description |
 |---|---|
 | U8G2_UC1610_EA_DOGXL160_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 160 bytes |
 | U8G2_UC1610_EA_DOGXL160_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 320 bytes |
@@ -1564,7 +1564,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_UC1610_EA_DOGXL160_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 2080 bytes |
 
 ## UC1611 EA_DOGM240
-| Controller "uc1611", Display "ea_dogm240" | Descirption |
+| Controller "uc1611", Display "ea_dogm240" | Description |
 |---|---|
 | U8G2_UC1611_EA_DOGM240_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 240 bytes |
 | U8G2_UC1611_EA_DOGM240_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 480 bytes |
@@ -1586,7 +1586,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_UC1611_EA_DOGM240_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1920 bytes |
 
 ## UC1611 EA_DOGM240
-| Controller "uc1611", Display "ea_dogm240" | Descirption |
+| Controller "uc1611", Display "ea_dogm240" | Description |
 |---|---|
 | U8G2_UC1611_EA_DOGM240_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 240 bytes |
 | U8G2_UC1611_EA_DOGM240_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 480 bytes |
@@ -1599,7 +1599,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_UC1611_EA_DOGM240_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 1920 bytes |
 
 ## UC1611 EA_DOGXL240
-| Controller "uc1611", Display "ea_dogxl240" | Descirption |
+| Controller "uc1611", Display "ea_dogxl240" | Description |
 |---|---|
 | U8G2_UC1611_EA_DOGXL240_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 240 bytes |
 | U8G2_UC1611_EA_DOGXL240_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 480 bytes |
@@ -1621,7 +1621,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_UC1611_EA_DOGXL240_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 3840 bytes |
 
 ## UC1611 EA_DOGXL240
-| Controller "uc1611", Display "ea_dogxl240" | Descirption |
+| Controller "uc1611", Display "ea_dogxl240" | Description |
 |---|---|
 | U8G2_UC1611_EA_DOGXL240_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 240 bytes |
 | U8G2_UC1611_EA_DOGXL240_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 480 bytes |
@@ -1634,7 +1634,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_UC1611_EA_DOGXL240_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 3840 bytes |
 
 ## UC1611 EW50850
-| Controller "uc1611", Display "ew50850" | Descirption |
+| Controller "uc1611", Display "ew50850" | Description |
 |---|---|
 | U8G2_UC1611_EW50850_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 240 bytes |
 | U8G2_UC1611_EW50850_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 480 bytes |
@@ -1656,7 +1656,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_UC1611_EW50850_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 4800 bytes |
 
 ## UC1611 EW50850
-| Controller "uc1611", Display "ew50850" | Descirption |
+| Controller "uc1611", Display "ew50850" | Description |
 |---|---|
 | U8G2_UC1611_EW50850_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 240 bytes |
 | U8G2_UC1611_EW50850_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 480 bytes |
@@ -1669,7 +1669,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_UC1611_EW50850_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 4800 bytes |
 
 ## ST7565 EA_DOGM128
-| Controller "st7565", Display "ea_dogm128" | Descirption |
+| Controller "st7565", Display "ea_dogm128" | Description |
 |---|---|
 | U8G2_ST7565_EA_DOGM128_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
 | U8G2_ST7565_EA_DOGM128_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
@@ -1691,7 +1691,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_ST7565_EA_DOGM128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
 
 ## ST7565 64128N
-| Controller "st7565", Display "64128n" | Descirption |
+| Controller "st7565", Display "64128n" | Description |
 |---|---|
 | U8G2_ST7565_64128N_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
 | U8G2_ST7565_64128N_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
@@ -1713,7 +1713,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_ST7565_64128N_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
 
 ## ST7565 ZOLEN_128X64
-| Controller "st7565", Display "zolen_128x64" | Descirption |
+| Controller "st7565", Display "zolen_128x64" | Description |
 |---|---|
 | U8G2_ST7565_ZOLEN_128X64_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
 | U8G2_ST7565_ZOLEN_128X64_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
@@ -1735,7 +1735,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_ST7565_ZOLEN_128X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
 
 ## ST7565 LM6059
-| Controller "st7565", Display "lm6059" | Descirption |
+| Controller "st7565", Display "lm6059" | Description |
 |---|---|
 | U8G2_ST7565_LM6059_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
 | U8G2_ST7565_LM6059_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
@@ -1757,7 +1757,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_ST7565_LM6059_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
 
 ## ST7565 LX12864
-| Controller "st7565", Display "lx12864" | Descirption |
+| Controller "st7565", Display "lx12864" | Description |
 |---|---|
 | U8G2_ST7565_LX12864_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
 | U8G2_ST7565_LX12864_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
@@ -1779,7 +1779,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_ST7565_LX12864_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
 
 ## ST7565 ERC12864
-| Controller "st7565", Display "erc12864" | Descirption |
+| Controller "st7565", Display "erc12864" | Description |
 |---|---|
 | U8G2_ST7565_ERC12864_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
 | U8G2_ST7565_ERC12864_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
@@ -1801,7 +1801,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_ST7565_ERC12864_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
 
 ## ST7565 NHD_C12864
-| Controller "st7565", Display "nhd_c12864" | Descirption |
+| Controller "st7565", Display "nhd_c12864" | Description |
 |---|---|
 | U8G2_ST7565_NHD_C12864_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
 | U8G2_ST7565_NHD_C12864_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
@@ -1823,7 +1823,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_ST7565_NHD_C12864_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
 
 ## ST7565 JLX12864
-| Controller "st7565", Display "jlx12864" | Descirption |
+| Controller "st7565", Display "jlx12864" | Description |
 |---|---|
 | U8G2_ST7565_JLX12864_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
 | U8G2_ST7565_JLX12864_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
@@ -1845,7 +1845,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_ST7565_JLX12864_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
 
 ## ST7565 NHD_C12832
-| Controller "st7565", Display "nhd_c12832" | Descirption |
+| Controller "st7565", Display "nhd_c12832" | Description |
 |---|---|
 | U8G2_ST7565_NHD_C12832_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
 | U8G2_ST7565_NHD_C12832_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
@@ -1867,7 +1867,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_ST7565_NHD_C12832_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 512 bytes |
 
 ## UC1601 128X32
-| Controller "uc1601", Display "128x32" | Descirption |
+| Controller "uc1601", Display "128x32" | Description |
 |---|---|
 | U8G2_UC1601_128X32_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
 | U8G2_UC1601_128X32_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
@@ -1889,7 +1889,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_UC1601_128X32_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 512 bytes |
 
 ## UC1601 128X32
-| Controller "uc1601", Display "128x32" | Descirption |
+| Controller "uc1601", Display "128x32" | Description |
 |---|---|
 | U8G2_UC1601_128X32_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 128 bytes |
 | U8G2_UC1601_128X32_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 256 bytes |
@@ -1902,7 +1902,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_UC1601_128X32_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 512 bytes |
 
 ## ST7565 EA_DOGM132
-| Controller "st7565", Display "ea_dogm132" | Descirption |
+| Controller "st7565", Display "ea_dogm132" | Description |
 |---|---|
 | U8G2_ST7565_EA_DOGM132_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 136 bytes |
 | U8G2_ST7565_EA_DOGM132_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 272 bytes |
@@ -1924,7 +1924,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_ST7565_EA_DOGM132_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 544 bytes |
 
 ## ST7567 PI_132X64
-| Controller "st7567", Display "pi_132x64" | Descirption |
+| Controller "st7567", Display "pi_132x64" | Description |
 |---|---|
 | U8G2_ST7567_PI_132X64_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 136 bytes |
 | U8G2_ST7567_PI_132X64_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 272 bytes |
@@ -1943,7 +1943,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_ST7567_PI_132X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1088 bytes |
 
 ## ST7567 JLX12864
-| Controller "st7567", Display "jlx12864" | Descirption |
+| Controller "st7567", Display "jlx12864" | Description |
 |---|---|
 | U8G2_ST7567_JLX12864_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
 | U8G2_ST7567_JLX12864_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
@@ -2000,7 +2000,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_ST7567_ENH_DG128064I_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
 
 ## ST7588 JLX12864
-| Controller "st7588", Display "jlx12864" | Descirption |
+| Controller "st7588", Display "jlx12864" | Description |
 |---|---|
 | U8G2_ST7588_JLX12864_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
 | U8G2_ST7588_JLX12864_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
@@ -2022,7 +2022,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_ST7588_JLX12864_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
 
 ## ST7588 JLX12864
-| Controller "st7588", Display "jlx12864" | Descirption |
+| Controller "st7588", Display "jlx12864" | Description |
 |---|---|
 | U8G2_ST7588_JLX12864_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 128 bytes |
 | U8G2_ST7588_JLX12864_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 256 bytes |
@@ -2035,7 +2035,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_ST7588_JLX12864_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 1024 bytes |
 
 ## ST75256 JLX256128
-| Controller "st75256", Display "jlx256128" | Descirption |
+| Controller "st75256", Display "jlx256128" | Description |
 |---|---|
 | U8G2_ST75256_JLX256128_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
 | U8G2_ST75256_JLX256128_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 512 bytes |
@@ -2057,7 +2057,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_ST75256_JLX256128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 4096 bytes |
 
 ## ST75256 JLX256128
-| Controller "st75256", Display "jlx256128" | Descirption |
+| Controller "st75256", Display "jlx256128" | Description |
 |---|---|
 | U8G2_ST75256_JLX256128_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 256 bytes |
 | U8G2_ST75256_JLX256128_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 512 bytes |
@@ -2070,7 +2070,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_ST75256_JLX256128_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 4096 bytes |
 
 ## ST75256 JLX256160
-| Controller "st75256", Display "jlx256160" | Descirption |
+| Controller "st75256", Display "jlx256160" | Description |
 |---|---|
 | U8G2_ST75256_JLX256160_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
 | U8G2_ST75256_JLX256160_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 512 bytes |
@@ -2092,7 +2092,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_ST75256_JLX256160_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 5120 bytes |
 
 ## ST75256 JLX256160
-| Controller "st75256", Display "jlx256160" | Descirption |
+| Controller "st75256", Display "jlx256160" | Description |
 |---|---|
 | U8G2_ST75256_JLX256160_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 256 bytes |
 | U8G2_ST75256_JLX256160_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 512 bytes |
@@ -2105,7 +2105,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_ST75256_JLX256160_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 5120 bytes |
 
 ## ST75256 JLX240160
-| Controller "st75256", Display "jlx240160" | Descirption |
+| Controller "st75256", Display "jlx240160" | Description |
 |---|---|
 | U8G2_ST75256_JLX240160_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 240 bytes |
 | U8G2_ST75256_JLX240160_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 480 bytes |
@@ -2127,7 +2127,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_ST75256_JLX240160_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 4800 bytes |
 
 ## ST75256 JLX240160
-| Controller "st75256", Display "jlx240160" | Descirption |
+| Controller "st75256", Display "jlx240160" | Description |
 |---|---|
 | U8G2_ST75256_JLX240160_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 240 bytes |
 | U8G2_ST75256_JLX240160_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 480 bytes |
@@ -2140,7 +2140,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_ST75256_JLX240160_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 4800 bytes |
 
 ## ST75256 JLX25664
-| Controller "st75256", Display "jlx25664" | Descirption |
+| Controller "st75256", Display "jlx25664" | Description |
 |---|---|
 | U8G2_ST75256_JLX25664_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
 | U8G2_ST75256_JLX25664_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 512 bytes |
@@ -2162,7 +2162,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_ST75256_JLX25664_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 2048 bytes |
 
 ## ST75256 JLX25664
-| Controller "st75256", Display "jlx25664" | Descirption |
+| Controller "st75256", Display "jlx25664" | Description |
 |---|---|
 | U8G2_ST75256_JLX25664_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 256 bytes |
 | U8G2_ST75256_JLX25664_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 512 bytes |
@@ -2175,7 +2175,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_ST75256_JLX25664_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 2048 bytes |
 
 ## ST75256 JLX172104
-| Controller "st75256", Display "jlx172104" | Descirption |
+| Controller "st75256", Display "jlx172104" | Description |
 |---|---|
 | U8G2_ST75256_JLX172104_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 176 bytes |
 | U8G2_ST75256_JLX172104_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 352 bytes |
@@ -2197,7 +2197,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_ST75256_JLX172104_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 2288 bytes |
 
 ## ST75256 JLX172104
-| Controller "st75256", Display "jlx172104" | Descirption |
+| Controller "st75256", Display "jlx172104" | Description |
 |---|---|
 | U8G2_ST75256_JLX172104_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 176 bytes |
 | U8G2_ST75256_JLX172104_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 352 bytes |
@@ -2210,7 +2210,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_ST75256_JLX172104_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 2288 bytes |
 
 ## NT7534 TG12864R
-| Controller "nt7534", Display "tg12864r" | Descirption |
+| Controller "nt7534", Display "tg12864r" | Description |
 |---|---|
 | U8G2_NT7534_TG12864R_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
 | U8G2_NT7534_TG12864R_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
@@ -2229,7 +2229,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_NT7534_TG12864R_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
 
 ## IST3020 ERC19264
-| Controller "ist3020", Display "erc19264" | Descirption |
+| Controller "ist3020", Display "erc19264" | Description |
 |---|---|
 | U8G2_IST3020_ERC19264_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 192 bytes |
 | U8G2_IST3020_ERC19264_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 384 bytes |
@@ -2248,84 +2248,84 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_IST3020_ERC19264_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1536 bytes |
 
 ## SBN1661 122X32
-| Controller "sbn1661", Display "122x32" | Descirption |
+| Controller "sbn1661", Display "122x32" | Description |
 |---|---|
 | U8G2_SBN1661_122X32_1(rotation, d0, d1, d2, d3, d4, d5, d6, d7, dc, e1, e2, reset) | page buffer, size = 128 bytes |
 | U8G2_SBN1661_122X32_2(rotation, d0, d1, d2, d3, d4, d5, d6, d7, dc, e1, e2, reset) | page buffer, size = 256 bytes |
 | U8G2_SBN1661_122X32_F(rotation, d0, d1, d2, d3, d4, d5, d6, d7, dc, e1, e2, reset) | full framebuffer, size = 512 bytes |
 
 ## SED1520 122X32
-| Controller "sed1520", Display "122x32" | Descirption |
+| Controller "sed1520", Display "122x32" | Description |
 |---|---|
 | U8G2_SED1520_122X32_1(rotation, d0, d1, d2, d3, d4, d5, d6, d7, dc, e1, e2, reset) | page buffer, size = 128 bytes |
 | U8G2_SED1520_122X32_2(rotation, d0, d1, d2, d3, d4, d5, d6, d7, dc, e1, e2, reset) | page buffer, size = 256 bytes |
 | U8G2_SED1520_122X32_F(rotation, d0, d1, d2, d3, d4, d5, d6, d7, dc, e1, e2, reset) | full framebuffer, size = 512 bytes |
 
 ## KS0108 128X64
-| Controller "ks0108", Display "128x64" | Descirption |
+| Controller "ks0108", Display "128x64" | Description |
 |---|---|
 | U8G2_KS0108_128X64_1(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, dc, cs0, cs1, cs2 [, reset]) | page buffer, size = 128 bytes |
 | U8G2_KS0108_128X64_2(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, dc, cs0, cs1, cs2 [, reset]) | page buffer, size = 256 bytes |
 | U8G2_KS0108_128X64_F(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, dc, cs0, cs1, cs2 [, reset]) | full framebuffer, size = 1024 bytes |
 
 ## KS0108 ERM19264
-| Controller "ks0108", Display "erm19264" | Descirption |
+| Controller "ks0108", Display "erm19264" | Description |
 |---|---|
 | U8G2_KS0108_ERM19264_1(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, dc, cs0, cs1, cs2 [, reset]) | page buffer, size = 192 bytes |
 | U8G2_KS0108_ERM19264_2(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, dc, cs0, cs1, cs2 [, reset]) | page buffer, size = 384 bytes |
 | U8G2_KS0108_ERM19264_F(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, dc, cs0, cs1, cs2 [, reset]) | full framebuffer, size = 1536 bytes |
 
 ## LC7981 160X80
-| Controller "lc7981", Display "160x80" | Descirption |
+| Controller "lc7981", Display "160x80" | Description |
 |---|---|
 | U8G2_LC7981_160X80_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 160 bytes |
 | U8G2_LC7981_160X80_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 320 bytes |
 | U8G2_LC7981_160X80_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1600 bytes |
 
 ## LC7981 160X160
-| Controller "lc7981", Display "160x160" | Descirption |
+| Controller "lc7981", Display "160x160" | Description |
 |---|---|
 | U8G2_LC7981_160X160_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 160 bytes |
 | U8G2_LC7981_160X160_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 320 bytes |
 | U8G2_LC7981_160X160_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 3200 bytes |
 
 ## LC7981 240X128
-| Controller "lc7981", Display "240x128" | Descirption |
+| Controller "lc7981", Display "240x128" | Description |
 |---|---|
 | U8G2_LC7981_240X128_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 240 bytes |
 | U8G2_LC7981_240X128_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 480 bytes |
 | U8G2_LC7981_240X128_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 3840 bytes |
 
 ## T6963 240X128
-| Controller "t6963", Display "240x128" | Descirption |
+| Controller "t6963", Display "240x128" | Description |
 |---|---|
 | U8G2_T6963_240X128_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 240 bytes |
 | U8G2_T6963_240X128_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 480 bytes |
 | U8G2_T6963_240X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 3840 bytes |
 
 ## T6963 240X64
-| Controller "t6963", Display "240x64" | Descirption |
+| Controller "t6963", Display "240x64" | Description |
 |---|---|
 | U8G2_T6963_240X64_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 240 bytes |
 | U8G2_T6963_240X64_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 480 bytes |
 | U8G2_T6963_240X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1920 bytes |
 
 ## T6963 256X64
-| Controller "t6963", Display "256x64" | Descirption |
+| Controller "t6963", Display "256x64" | Description |
 |---|---|
 | U8G2_T6963_256X64_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 256 bytes |
 | U8G2_T6963_256X64_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 512 bytes |
 | U8G2_T6963_256X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 2048 bytes |
 
 ## T6963 128X64
-| Controller "t6963", Display "128x64" | Descirption |
+| Controller "t6963", Display "128x64" | Description |
 |---|---|
 | U8G2_T6963_128X64_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 128 bytes |
 | U8G2_T6963_128X64_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 256 bytes |
 | U8G2_T6963_128X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
 
 ## SSD1322 NHD_256X64
-| Controller "ssd1322", Display "nhd_256x64" | Descirption |
+| Controller "ssd1322", Display "nhd_256x64" | Description |
 |---|---|
 | U8G2_SSD1322_NHD_256X64_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
 | U8G2_SSD1322_NHD_256X64_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 512 bytes |
@@ -2347,7 +2347,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1322_NHD_256X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 2048 bytes |
 
 ## SSD1322 NHD_128X64
-| Controller "ssd1322", Display "nhd_128x64" | Descirption |
+| Controller "ssd1322", Display "nhd_128x64" | Description |
 |---|---|
 | U8G2_SSD1322_NHD_128X64_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
 | U8G2_SSD1322_NHD_128X64_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
@@ -2369,7 +2369,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1322_NHD_128X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
 
 ## SSD1606 172X72
-| Controller "ssd1606", Display "172x72" | Descirption |
+| Controller "ssd1606", Display "172x72" | Description |
 |---|---|
 | U8G2_SSD1606_172X72_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 176 bytes |
 | U8G2_SSD1606_172X72_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 352 bytes |
@@ -2385,7 +2385,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1606_172X72_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) | full framebuffer, size = 1584 bytes |
 
 ## SSD1607 200X200
-| Controller "ssd1607", Display "200x200" | Descirption |
+| Controller "ssd1607", Display "200x200" | Description |
 |---|---|
 | U8G2_SSD1607_200X200_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 200 bytes |
 | U8G2_SSD1607_200X200_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 400 bytes |
@@ -2401,7 +2401,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1607_200X200_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) | full framebuffer, size = 5000 bytes |
 
 ## SSD1607 GD_200X200
-| Controller "ssd1607", Display "gd_200x200" | Descirption |
+| Controller "ssd1607", Display "gd_200x200" | Description |
 |---|---|
 | U8G2_SSD1607_GD_200X200_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 200 bytes |
 | U8G2_SSD1607_GD_200X200_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 400 bytes |
@@ -2417,7 +2417,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1607_GD_200X200_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) | full framebuffer, size = 5000 bytes |
 
 ## IL3820 296X128
-| Controller "il3820", Display "296x128" | Descirption |
+| Controller "il3820", Display "296x128" | Description |
 |---|---|
 | U8G2_IL3820_296X128_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 296 bytes |
 | U8G2_IL3820_296X128_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 592 bytes |
@@ -2433,7 +2433,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_IL3820_296X128_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) | full framebuffer, size = 4736 bytes |
 
 ## IL3820 V2_296X128
-| Controller "il3820", Display "v2_296x128" | Descirption |
+| Controller "il3820", Display "v2_296x128" | Description |
 |---|---|
 | U8G2_IL3820_V2_296X128_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 296 bytes |
 | U8G2_IL3820_V2_296X128_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 592 bytes |
@@ -2449,7 +2449,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_IL3820_V2_296X128_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) | full framebuffer, size = 4736 bytes |
 
 ## SED1330 240X128
-| Controller "sed1330", Display "240x128" | Descirption |
+| Controller "sed1330", Display "240x128" | Description |
 |---|---|
 | U8G2_SED1330_240X128_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 240 bytes |
 | U8G2_SED1330_240X128_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 480 bytes |
@@ -2459,7 +2459,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SED1330_240X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 3840 bytes |
 
 ## RA8835 NHD_240X128
-| Controller "ra8835", Display "nhd_240x128" | Descirption |
+| Controller "ra8835", Display "nhd_240x128" | Description |
 |---|---|
 | U8G2_RA8835_NHD_240X128_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 240 bytes |
 | U8G2_RA8835_NHD_240X128_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 480 bytes |
@@ -2469,7 +2469,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_RA8835_NHD_240X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 3840 bytes |
 
 ## RA8835 320X240
-| Controller "ra8835", Display "320x240" | Descirption |
+| Controller "ra8835", Display "320x240" | Description |
 |---|---|
 | U8G2_RA8835_320X240_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 320 bytes |
 | U8G2_RA8835_320X240_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 640 bytes |
@@ -2479,7 +2479,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_RA8835_320X240_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 9600 bytes |
 
 ## MAX7219 32X8
-| Controller "max7219", Display "32x8" | Descirption |
+| Controller "max7219", Display "32x8" | Description |
 |---|---|
 | U8G2_MAX7219_32X8_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 32 bytes |
 | U8G2_MAX7219_32X8_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 64 bytes |
@@ -2492,7 +2492,7 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_MAX7219_32X8_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 32 bytes |
 
 ## A2PRINTER 384X240
-| Controller "a2printer", Display "384x240" | Descirption |
+| Controller "a2printer", Display "384x240" | Description |
 |---|---|
 
 # Links
