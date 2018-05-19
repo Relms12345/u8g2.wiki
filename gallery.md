@@ -1,7 +1,7 @@
 
 [tocstart]: # (toc start)
 
-  * [19 May 2018:  ST7657 Transparent LCD ENH-DG128064](#19-may-2018--st7657-transparent-lcd-enhdg128064)
+  * [19 May 2018:  ST7657 Transparent LCD ENH DG128064](#19-may-2018--st7657-transparent-lcd-enh-dg128064)
   * [13 Apr 2018:  SH1122 256x64 OLED](#13-apr-2018--sh1122-256x64-oled)
   * [2 Feb 2018:  HX1230 96x68](#2-feb-2018--hx1230-96x68)
   * [11 Dec 2017:  ESP32 and SSD1306 OLED](#11-dec-2017--esp32-and-ssd1306-oled)
@@ -48,7 +48,7 @@
 
 [tocend]: # (toc end)
 
-# 19 May 2018:  ST7657 Transparent LCD ENH-DG128064
+# 19 May 2018:  ST7657 Transparent LCD ENH DG128064
 
 ![img/st7567_enh_dg128064.jpg](img/st7567_enh_dg128064.jpg)
 
