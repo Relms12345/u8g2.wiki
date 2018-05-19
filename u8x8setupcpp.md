@@ -956,6 +956,24 @@ The following communication protocols are supported:
 | U8X8_ST7567_JLX12864_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7567_JLX12864_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
+## ST7567 ENH_DG128064
+| Controller "st7567", Display "enh_dg128064" |
+|---|
+| U8X8_ST7567_ENH_DG128064_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_ST7567_ENH_DG128064_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7567_ENH_DG128064_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7567_ENH_DG128064_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_ST7567_ENH_DG128064_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## ST7567 ENH_DG128064I
+| Controller "st7567", Display "enh_dg128064i" |
+|---|
+| U8X8_ST7567_ENH_DG128064I_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_ST7567_ENH_DG128064I_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7567_ENH_DG128064I_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7567_ENH_DG128064I_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_ST7567_ENH_DG128064I_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
 ## ST7588 JLX12864
 | Controller "st7588", Display "jlx12864" |
 |---|

@@ -47,6 +47,29 @@
 
 [tocend]: # (toc end)
 
+
+# 19 May 2018:  ST7657 Transparent LCD ENH-DG128064
+
+The ENH-DG128064 is one of the rare transparent LCDs available for the Maker
+community ([http://www.geekdisplay.com/arduino-lcd-display/9-128x64-transparent-lcd-module.html](http://www.geekdisplay.com/arduino-lcd-display/9-128x64-transparent-lcd-module.html)).
+Support will be added with v2.23.
+ * The description is limited on the shop itself, but I got all the required information from the friendly shop owner: The pins on the flex cable 
+are 1: CS, 2: Reset, 3: DC, 4: Clock, 5: Data, 6: 3.0V (!), 7: Ground, 8: V0, 9: XV0, 10: VG, 11 & 12: Not connected.
+ * The display requires 3.0V, I added a linear voltage regulator to get the 3.0V out of the 5V from the Arduino board.
+ * The HC4050 level shifter is also driven by the 3.0V (lower part of the picture)
+ * The voltage generator of the ST7657 can work without external caps, but to avoid ghost lines, I strongly recommend 2x 0.1uF caps between VG and Ground and between XV0 and V0 pins.
+
+This is the constructor for the above picture (FlipMode is set to 1):
+```
+U8G2_ST7567_ENH_DG128064_1_4W_SW_SPI u8g2(U8G2_R0, /* clock=*/ 13, /* data=*/ 11, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8); 
+```
+
+If you look through the LCD from the back side, use either `U8G2_MIRROR` or the special "inverse" constructor:
+```
+U8G2_ST7567_ENH_DG128064I_1_4W_SW_SPI u8g2(U8G2_R0, /* clock=*/ 13, /* data=*/ 11, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8); 
+```
+
+
 # 13 Apr 2018:  SH1122 256x64 OLED
 
 ![img/sh1122_256x64.jpg](img/sh1122_256x64.jpg)
