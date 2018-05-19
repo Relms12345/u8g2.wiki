@@ -58,7 +58,7 @@ community ([http://www.geekdisplay.com/arduino-lcd-display/9-128x64-transparent-
 Support will be added with v2.23.
  * The description is limited on the shop itself, but I got all the required information from the friendly shop owner: The pins on the flex cable 
 are 1: CS, 2: Reset, 3: DC, 4: Clock, 5: Data, 6: 3.0V (!), 7: Ground, 8: V0, 9: XV0, 10: VG, 11 & 12: Not connected.
- * The pins on the flex cable have a distence of 0.8mm to each other.
+ * The pins on the flex cable have a distance of 0.8mm to each other.
  * The display requires 3.0V, I added a linear voltage regulator to get the 3.0V out of the 5V from the Arduino board.
  * The HC4050 level shifter is also driven by the 3.0V (lower part of the picture)
  * The voltage generator of the ST7657 can work without external caps, but to avoid ghost lines, I strongly recommend 2x 0.1uF caps between VG and Ground and between XV0 and V0 pins.
