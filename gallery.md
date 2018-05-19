@@ -56,7 +56,7 @@
 The ENH-DG128064 is one of the rare transparent LCDs available for the Maker
 community ([http://www.geekdisplay.com/arduino-lcd-display/9-128x64-transparent-lcd-module.html](http://www.geekdisplay.com/arduino-lcd-display/9-128x64-transparent-lcd-module.html)).
 
- * The description is limited on the shop itself, but I got all the required information from the friendly shop owner: The pins on the flex cable 
+ * The description is limited, but I got all the required information from the friendly shop owner: The pins on the flex cable 
 are 1: CS, 2: Reset, 3: DC, 4: Clock, 5: Data, 6: 3.0V (!), 7: Ground, 8: V0, 9: XV0, 10: VG, 11 & 12: Not connected.
  * The pins on the flex cable have a distance of 0.8mm to each other.
  * The display requires 3.0V, I added a linear voltage regulator to get the 3.0V out of the 5V from the Arduino board.
