@@ -9,7 +9,7 @@
   * [U8g2 Startup](#u8g2-startup)
   * [System specific U8g2 ports](#system-specific-u8g2-ports)
     * [Atmel SAM](#atmel-sam)
-    * [Atmel AVR](#atmel-avr-atmega328p)
+    * [Atmel AVR](#atmel-avr)
     * [STM32](#stm32)
     * [ESP32 ESP-IDF](#esp32-espidf)
     * [PSoC4200M/CY8CKIT-044](#psoc4200mcy8ckit044)
