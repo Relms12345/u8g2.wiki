@@ -9,7 +9,7 @@
   * [U8g2 Startup](#u8g2-startup)
   * [System specific U8g2 ports](#system-specific-u8g2-ports)
     * [Atmel SAM](#atmel-sam)
-    * [Atmel AVR (ATMega328p)](#atmel-avr-atmega328p)
+    * [Atmel AVR](#atmel-avr)
     * [STM32](#stm32)
     * [ESP32 ESP-IDF](#esp32-espidf)
     * [PSoC4200M/CY8CKIT-044](#psoc4200mcy8ckit044)
@@ -234,9 +234,14 @@ is complete, but you may find some additional hints.
 
 Discussion: https://github.com/olikraus/u8g2/issues/117
 
-## Atmel AVR (ATMega328p)
+## Atmel AVR
 
-Example GPIO and Delay function: https://github.com/olikraus/u8g2/issues/175
+Examples:
+
+* Hardware SPI (fast)
+  * AT90USB128, but easily portable to other AVRs: https://github.com/olikraus/u8g2/pull/623/commits/1c8ec634ccd6a2ec8d45c9b7afdde9e57c489773
+* Software SPI (slow)
+  * ATMega328p SPI https://github.com/olikraus/u8g2/issues/175
 
 ## STM32
 
