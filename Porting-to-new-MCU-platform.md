@@ -230,9 +230,9 @@ ways to use the I2C subsystem:
 1. Start-Send-End Interface, which usually contains three function calls. A popular example is the Arduino Wire library.
 2. Transfer Interface, which is one function call for the transfer of the I2C data.
 
-The following code is an example for the Start-Send-End Interface.
+The code below is an example for the Start-Send-End Interface.
 It shows the U8g2 implementation for the Arduino Environment.
-The follwing functions will be called:
+The following functions will be called:
  
   * `Wire.begin()`: Init the I2C interface.
   * `Wire.beginTransmission()`: Provide the I2C address and start the transfer.
