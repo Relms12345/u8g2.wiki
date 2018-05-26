@@ -6,6 +6,8 @@
     * [Template for the GPIO and Delay callback](#template-for-the-gpio-and-delay-callback)
     * [Notes ](#notes-)
   * [Communication Callback (e.g. u8x8_byte_hw_i2c)](#communication-callback-eg-u8x8_byte_hw_i2c)
+    * [Hardware SPI Communication](#hardware-spi-communication)
+    * [Hardware I2C Communication ](#hardware-i2c-communication-)
   * [U8g2 Startup](#u8g2-startup)
   * [System specific U8g2 ports](#system-specific-u8g2-ports)
     * [Atmel SAM](#atmel-sam)
@@ -169,6 +171,8 @@ The HW interface function needs to handle message from the rest of the system. T
 | U8X8_MSG_BYTE_SEND | Send one or more bytes, located at `arg_ptr`, `arg_int` contains the number of bytes.   |
 | U8X8_MSG_BYTE_END_TRANSFER |  Unselect the device. Use the CS level from here: `u8x8->display_info->chip_disable_level`. |
 
+## Hardware SPI Communication
+
 The following code lists a typical SPI implementation. The messages are translated
 to calls to the Arduino SPI library.
 
@@ -218,6 +222,100 @@ extern "C" uint8_t u8x8_byte_arduino_hw_spi(u8x8_t *u8x8, uint8_t msg, uint8_t a
 
 ```
 
+## Hardware I2C Communication 
+
+Hardware abstraction layers for a microcontroller may provide the following
+ways to use the I2C subsystem:
+
+1. Start-Send-End Interface, which usually contains three function calls. A popular example is the Arduino Wire library.
+2. Transfer Interface, which is one function call for the transfer of the I2C data.
+
+The following code is an example for the Start-Send-End Interface.
+It shows the U8g2 implementation for the Arduino Environment.
+The follwing functions will be called:
+ 
+  * `Wire.begin()`: Init the I2C interface.
+  * `Wire.beginTransmission()`: Provide the I2C address and start the transfer.
+  * `Wire.write()`: Send some data.
+  * `Wire.endTransmission()`: Finish I2C communication.
+  
+```
+uint8_t u8x8_byte_arduino_hw_i2c(u8x8_t *u8x8, uint8_t msg, uint8_t arg_int, void *arg_ptr)
+{
+  switch(msg)
+  {
+    case U8X8_MSG_BYTE_SEND:
+      Wire.write((uint8_t *)arg_ptr, (int)arg_int);
+      break;
+    case U8X8_MSG_BYTE_INIT:
+      Wire.begin();
+      break;
+    case U8X8_MSG_BYTE_SET_DC:
+      break;
+    case U8X8_MSG_BYTE_START_TRANSFER:
+      if ( u8x8->display_info->i2c_bus_clock_100kHz >= 4 )
+      {
+	Wire.setClock(400000L); 
+      }
+      Wire.beginTransmission(u8x8_GetI2CAddress(u8x8)>>1);
+      break;
+    case U8X8_MSG_BYTE_END_TRANSFER:
+      Wire.endTransmission();
+      break;
+    default:
+      return 0;
+  }
+  return 1;
+}
+```
+On other systems you may only have one transfer function. Let us assume the
+following prototype:
+
+```
+void i2c_transfer(uint8_t adr, uint8_t cnt, uint8_t *ptr);
+```
+
+ * `adr`: I2C address (0..127)
+ * `cnt`: Number of bytes, which should be sent
+ * `ptr`: Pointer to a memory area, which contains the values to be sent
+
+The byte callback procedure could look like this:
+```
+uint8_t u8x8_byte_i2c(u8x8_t *u8x8, uint8_t msg, uint8_t arg_int, void *arg_ptr)
+{
+  static uint8_t buffer[32];		/* u8g2/u8x8 will never send more than 32 bytes between START_TRANSFER and END_TRANSFER */
+  static uint8_t buf_idx;
+  uint8_t *data;
+ 
+  switch(msg)
+  {
+    case U8X8_MSG_BYTE_SEND:
+      data = (uint8_t *)arg_ptr;      
+      while( arg_int > 0 )
+      {
+	buffer[buf_idx++] = *data;
+	data++;
+	arg_int--;
+      }      
+      break;
+    case U8X8_MSG_BYTE_INIT:
+      /* add your custom code to init i2c subsystem */
+      break;
+    case U8X8_MSG_BYTE_SET_DC:
+      /* ignored for i2c */
+      break;
+    case U8X8_MSG_BYTE_START_TRANSFER:
+      buf_idx = 0;
+      break;
+    case U8X8_MSG_BYTE_END_TRANSFER:
+      i2c_transfer(u8x8_GetI2CAddress(u8x8) >> 1, buf_idx, buffer);
+      break;
+    default:
+      return 0;
+  }
+  return 1;
+}
+```
 
 # U8g2 Startup
 
