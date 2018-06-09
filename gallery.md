@@ -1,6 +1,7 @@
 
 [tocstart]: # (toc start)
 
+  * [9 June 2018:  Step by Step Instructions for Atmel Studio 7](#9-june-2018--step-by-step-instructions-for-atmel-studio-7)
   * [19 May 2018:  ST7657 Transparent LCD ENH DG128064](#19-may-2018--st7657-transparent-lcd-enh-dg128064)
   * [13 Apr 2018:  SH1122 256x64 OLED](#13-apr-2018--sh1122-256x64-oled)
   * [2 Feb 2018:  HX1230 96x68](#2-feb-2018--hx1230-96x68)

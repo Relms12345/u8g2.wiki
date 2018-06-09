@@ -1,4 +1,25 @@
 
+[tocstart]: # (toc start)
+
+  * [U8g2 Install Instructions for Atmel Studio 7](#u8g2-install-instructions-for-atmel-studio-7)
+    * [Open Atmel Studio 7](#open-atmel-studio-7)
+    * [Create Solution](#create-solution)
+    * [Select Target Device](#select-target-device)
+    * [Assign main.c](#assign-mainc)
+    * [Open Project Properties](#open-project-properties)
+    * [Add Existing Item](#add-existing-item)
+    * [Add U8g2 ](#add-u8g2-)
+    * [Add Include Path](#add-include-path)
+    * [Add Clock Speed](#add-clock-speed)
+    * [Build](#build)
+    * [AVR mkII ](#avr-mkii-)
+    * [Open Programming Tool](#open-programming-tool)
+    * [Prepare Download](#prepare-download)
+    * [Execute Download](#execute-download)
+    * [Result](#result)
+
+[tocend]: # (toc end)
+
 # U8g2 Install Instructions for Atmel Studio 7
 
 This is a step by step instruction for use of U8g2 with Atmel Studio 7.
