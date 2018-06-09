@@ -93,9 +93,17 @@ Open the Device Programming dialog from the "Tools" menu.
 
 ![012](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_012.png)
 
-## Program 
+## Prepare Download
 
-013: 
-	Select your ISP tool in under "Tool". Select the correct target device and interface. Press "Apply" button.
-	Read the device signature from your target controller by pressing the "Read" button.
-	Goto "Production file" tab and select the generated .elf file as a "production file"
+1. Select your ISP tool in under "Tool". 
+2. Select the correct target device and interface. Press "Apply" button.
+3. Read the device signature from your target controller by pressing the "Read" button.
+4. Goto "Production file" tab and select the generated .elf file as a "production file"
+
+![013](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_013.png)
+
+## Execute Download
+
+Check the "Flash" checkbox and press the "Program" button.
+
+![014](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_014.png)
