@@ -48,6 +48,13 @@
 
 [tocend]: # (toc end)
 
+# 9 June 2018:  Step by Step Instructions for Atmel Studio 7
+
+![img/st7565_dogm132_avr.jpg](img/st7565_dogm132_avr.jpg)
+
+I have created a step by step guideline for the use of U8g2 with Atmel Studio 7:
+[https://github.com/olikraus/u8g2/wiki/u8g2as7](https://github.com/olikraus/u8g2/wiki/u8g2as7)
+
 # 19 May 2018:  ST7657 Transparent LCD ENH DG128064
 
 ![img/st7567_enh_dg128064.jpg](img/st7567_enh_dg128064.jpg)
