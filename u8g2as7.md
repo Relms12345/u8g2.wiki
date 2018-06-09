@@ -14,7 +14,7 @@
 
 ## Select Target Device
 
-![003](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_002.png)
+![003](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_003.png)
 
 ## Assign main.c
 
@@ -29,5 +29,5 @@ software emulated SPI.
 * Change the pin numbers according to your project
 * Change the setup procedure according to your display (select from here https://github.com/olikraus/u8g2/wiki/u8g2setupc)
 
-![004](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_002.png)
+![004](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_004.png)
 
