@@ -31,3 +31,17 @@ software emulated SPI.
 
 ![004](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_004.png)
 
+## Open Project Properties
+
+![005](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_005.png)
+
+## Add Existing Item
+
+![006](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_006.png)
+
+## Add U8g2 
+
+* Mark all files in u8g2/csrc folder
+* Add the selected items (press "Add")
+
+![007](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_007.png)
