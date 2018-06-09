@@ -33,9 +33,13 @@ software emulated SPI.
 
 ## Open Project Properties
 
+Menu "Project", Submenu "u8g2_test Properties"
+
 ![005](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_005.png)
 
 ## Add Existing Item
+
+Menu "Project", Submenu "Add Existing Item..."
 
 ![006](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_006.png)
 
