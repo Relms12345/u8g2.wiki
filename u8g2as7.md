@@ -1,6 +1,8 @@
 
 # U8g2 Install Instructions for Atmel Studio 7
 
+This is a step by step instruction for use of U8g2 with Atmel Studio 7.
+
 ## Open Atmel Studio 7
 
 ![001](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_001.png)
