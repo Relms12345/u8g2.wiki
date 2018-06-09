@@ -65,7 +65,7 @@ Menu "Project", Submenu "Add Existing Item..."
 
 ![008](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_008.png)
 
-## Add Include Path
+## Add Clock Speed
 1. Select the project
 2. Locate Toolchain tab
 3. Select "All Configurations"
