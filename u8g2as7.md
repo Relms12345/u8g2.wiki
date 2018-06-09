@@ -107,3 +107,7 @@ Open the Device Programming dialog from the "Tools" menu.
 Check the "Flash" checkbox and press the "Program" button.
 
 ![014](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_014.png)
+
+## Result
+
+![img/st7565_dogm132_avr.jpg](img/st7565_dogm132_avr.jpg)
