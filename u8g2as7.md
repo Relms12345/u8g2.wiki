@@ -76,13 +76,26 @@ Menu "Project", Submenu "Add Existing Item..."
 
 ## Build
 
-![010](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_010.png)
-
 Build the complete project: Menu "Build", Submenu "Build Solution"
+
+![010](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_010.png)
 
 ## AVR mkII 
 
 On my own Windows 10 environment, it was required to install a different usb driver for the AVRISP mkII.
+Download Zadig from here: https://zadig.akeo.ie
 
 ![011](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_011.png)
 
+## Open Programming Tool
+
+Open the Device Programming dialog from the "Tools" menu.
+
+![012](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_012.png)
+
+## Program 
+
+013: 
+	Select your ISP tool in under "Tool". Select the correct target device and interface. Press "Apply" button.
+	Read the device signature from your target controller by pressing the "Read" button.
+	Goto "Production file" tab and select the generated .elf file as a "production file"
