@@ -59,6 +59,30 @@ Menu "Project", Submenu "Add Existing Item..."
 4. Select AVR/GNU C Compiler/Directories
 5. Press the green plus icon
 6. Add ".." as relative include path
-7. Press "Ok".
+7. Press "OK".
 
 ![008](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_008.png)
+
+## Add Include Path
+1. Select the project
+2. Locate Toolchain tab
+3. Select "All Configurations"
+4. Select AVR/GNU C Compiler/Symbols
+5. Press the green plus icon
+6. Add the target frequency of your controller (here: "F_CPU=8000000")
+7. Press "OK".
+
+![009](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_009.png)
+
+## Build
+
+![010](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_010.png)
+
+Build the complete project: Menu "Build", Submenu "Build Solution"
+
+## AVR mkII 
+
+On my own Windows 10 environment, it was required to install a different usb driver for the AVRISP mkII.
+
+![011](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_011.png)
+
