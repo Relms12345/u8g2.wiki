@@ -6,7 +6,28 @@
 ![001](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_001.png)
 
 ## Create Solution
-* create a new gcc c executable project
-* enter a useful name and solution name
+* Create a new gcc c executable project
+* Enter a project "Name" 
+* Enter a "Solution Name"
 
 ![002](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_002.png)
+
+## Select Target Device
+
+![003](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_002.png)
+
+## Assign main.c
+
+A template main.c will be created as part of the new solution.
+Replace the content of this main.c with the content from here:
+
+https://github.com/olikraus/u8g2/blob/master/sys/avr/atmega328/main.c
+
+This example code is valid for a SPI display and will implement 
+software emulated SPI.
+
+* Change the pin numbers according to your project
+* Change the setup procedure according to your display (select from here https://github.com/olikraus/u8g2/wiki/u8g2setupc)
+
+![004](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_002.png)
+
