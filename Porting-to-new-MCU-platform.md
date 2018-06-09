@@ -336,6 +336,7 @@ Discussion: https://github.com/olikraus/u8g2/issues/117
 
 Examples:
 
+* Step by step instructions with Atmel Studio 7: https://github.com/olikraus/u8g2/wiki/u8g2as7
 * Hardware SPI (fast)
   * AT90USB128, but easily portable to other AVRs: https://github.com/olikraus/u8g2/tree/master/sys/avr
 * Software SPI (slow)
