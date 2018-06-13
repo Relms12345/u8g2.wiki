@@ -136,6 +136,7 @@
     * [T6963 240X64](#t6963-240x64)
     * [T6963 256X64](#t6963-256x64)
     * [T6963 128X64](#t6963-128x64)
+    * [T6963 160X80](#t6963-160x80)
     * [SSD1322 NHD_256X64](#ssd1322-nhd_256x64)
     * [SSD1322 NHD_128X64](#ssd1322-nhd_128x64)
     * [SSD1606 172X72](#ssd1606-172x72)
@@ -147,6 +148,7 @@
     * [RA8835 NHD_240X128](#ra8835-nhd_240x128)
     * [RA8835 320X240](#ra8835-320x240)
     * [MAX7219 32X8](#max7219-32x8)
+    * [MAX7219 8X8](#max7219-8x8)
     * [A2PRINTER 384X240](#a2printer-384x240)
   * [Links](#links)
 
@@ -2363,6 +2365,13 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_T6963_128X64_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 256 bytes |
 | U8G2_T6963_128X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
 
+## T6963 160X80
+| Controller "t6963", Display "160x80" | Descirption |
+|---|---|
+| U8G2_T6963_160X80_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 160 bytes |
+| U8G2_T6963_160X80_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 320 bytes |
+| U8G2_T6963_160X80_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1600 bytes |
+
 ## SSD1322 NHD_256X64
 | Controller "ssd1322", Display "nhd_256x64" | Descirption |
 |---|---|
@@ -2529,6 +2538,19 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_MAX7219_32X8_1_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 32 bytes |
 | U8G2_MAX7219_32X8_2_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 64 bytes |
 | U8G2_MAX7219_32X8_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 32 bytes |
+
+## MAX7219 8X8
+| Controller "max7219", Display "8x8" | Descirption |
+|---|---|
+| U8G2_MAX7219_8X8_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 8 bytes |
+| U8G2_MAX7219_8X8_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 16 bytes |
+| U8G2_MAX7219_8X8_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | full framebuffer, size = 8 bytes |
+| U8G2_MAX7219_8X8_1_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 8 bytes |
+| U8G2_MAX7219_8X8_2_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 16 bytes |
+| U8G2_MAX7219_8X8_F_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 8 bytes |
+| U8G2_MAX7219_8X8_1_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 8 bytes |
+| U8G2_MAX7219_8X8_2_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 16 bytes |
+| U8G2_MAX7219_8X8_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 8 bytes |
 
 ## A2PRINTER 384X240
 | Controller "a2printer", Display "384x240" | Descirption |
