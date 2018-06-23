@@ -53,7 +53,9 @@
     * [SSD1326 ER_256X32](#ssd1326-er_256x32)
     * [SSD1327 SEEED_96X96](#ssd1327-seeed_96x96)
     * [SSD1327 SEEED_96X96](#ssd1327-seeed_96x96)
+    * [SSD1327 EA_W128128](#ssd1327-ea_w128128)
     * [SSD1327 MIDAS_128X128](#ssd1327-midas_128x128)
+    * [SSD1327 EA_W128128](#ssd1327-ea_w128128)
     * [SSD1327 MIDAS_128X128](#ssd1327-midas_128x128)
     * [SSD1329 128X96_NONAME](#ssd1329-128x96_noname)
     * [UC1701 EA_DOGS102](#uc1701-ea_dogs102)
@@ -498,6 +500,14 @@
 | u8x8_Setup(u8x8_d_ssd1327_seeed_96x96, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8_d_ssd1327_seeed_96x96, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 
+## SSD1327 EA_W128128
+| Controller "ssd1327", Display "ea_w128128" |
+|---|
+| u8x8_Setup(u8x8_d_ssd1327_ea_w128128, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1327_ea_w128128, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1327_ea_w128128, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1327_ea_w128128, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
 ## SSD1327 MIDAS_128X128
 | Controller "ssd1327", Display "midas_128x128" |
 |---|
@@ -505,6 +515,13 @@
 | u8x8_Setup(u8x8_d_ssd1327_midas_128x128, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
 | u8x8_Setup(u8x8_d_ssd1327_midas_128x128, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8_d_ssd1327_midas_128x128, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
+## SSD1327 EA_W128128
+| Controller "ssd1327", Display "ea_w128128" |
+|---|
+| u8x8_Setup(u8x8_d_ssd1327_ea_w128128, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1327_ea_w128128, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1327_ea_w128128, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 
 ## SSD1327 MIDAS_128X128
 | Controller "ssd1327", Display "midas_128x128" |

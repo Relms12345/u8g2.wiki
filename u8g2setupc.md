@@ -55,7 +55,9 @@
     * [SSD1326 ER_256X32](#ssd1326-er_256x32)
     * [SSD1327 SEEED_96X96](#ssd1327-seeed_96x96)
     * [SSD1327 SEEED_96X96](#ssd1327-seeed_96x96)
+    * [SSD1327 EA_W128128](#ssd1327-ea_w128128)
     * [SSD1327 MIDAS_128X128](#ssd1327-midas_128x128)
+    * [SSD1327 EA_W128128](#ssd1327-ea_w128128)
     * [SSD1327 MIDAS_128X128](#ssd1327-midas_128x128)
     * [SSD1329 128X96_NONAME](#ssd1329-128x96_noname)
     * [LD7032 60X32](#ld7032-60x32)
@@ -126,6 +128,7 @@
     * [LC7981 160X80](#lc7981-160x80)
     * [LC7981 160X160](#lc7981-160x160)
     * [LC7981 240X128](#lc7981-240x128)
+    * [LC7981 240X64](#lc7981-240x64)
     * [T6963 240X128](#t6963-240x128)
     * [T6963 240X64](#t6963-240x64)
     * [T6963 256X64](#t6963-256x64)
@@ -938,6 +941,22 @@ The last argument is discussed here: [Porting-to-new-MCU-platform](Porting-to-ne
 | u8g2_Setup_ssd1327_i2c_seeed_96x96_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 192 bytes |
 | u8g2_Setup_ssd1327_i2c_seeed_96x96_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 1152 bytes |
 
+## SSD1327 EA_W128128
+| Controller "ssd1327", Display "ea_w128128" | Descirption |
+|---|---|
+| u8g2_Setup_ssd1327_ea_w128128_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1327_ea_w128128_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1327_ea_w128128_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 2048 bytes |
+| u8g2_Setup_ssd1327_ea_w128128_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1327_ea_w128128_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1327_ea_w128128_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 2048 bytes |
+| u8g2_Setup_ssd1327_ea_w128128_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1327_ea_w128128_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1327_ea_w128128_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | full framebuffer, size = 2048 bytes |
+| u8g2_Setup_ssd1327_ea_w128128_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1327_ea_w128128_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1327_ea_w128128_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 2048 bytes |
+
 ## SSD1327 MIDAS_128X128
 | Controller "ssd1327", Display "midas_128x128" | Descirption |
 |---|---|
@@ -953,6 +972,19 @@ The last argument is discussed here: [Porting-to-new-MCU-platform](Porting-to-ne
 | u8g2_Setup_ssd1327_midas_128x128_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 128 bytes |
 | u8g2_Setup_ssd1327_midas_128x128_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 256 bytes |
 | u8g2_Setup_ssd1327_midas_128x128_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 2048 bytes |
+
+## SSD1327 EA_W128128
+| Controller "ssd1327", Display "ea_w128128" | Descirption |
+|---|---|
+| u8g2_Setup_ssd1327_i2c_ea_w128128_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1327_i2c_ea_w128128_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1327_i2c_ea_w128128_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | full framebuffer, size = 2048 bytes |
+| u8g2_Setup_ssd1327_i2c_ea_w128128_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1327_i2c_ea_w128128_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1327_i2c_ea_w128128_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 2048 bytes |
+| u8g2_Setup_ssd1327_i2c_ea_w128128_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1327_i2c_ea_w128128_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1327_i2c_ea_w128128_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 2048 bytes |
 
 ## SSD1327 MIDAS_128X128
 | Controller "ssd1327", Display "midas_128x128" | Descirption |
@@ -1854,6 +1886,13 @@ The last argument is discussed here: [Porting-to-new-MCU-platform](Porting-to-ne
 | u8g2_Setup_lc7981_240x128_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 240 bytes |
 | u8g2_Setup_lc7981_240x128_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 480 bytes |
 | u8g2_Setup_lc7981_240x128_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | full framebuffer, size = 3840 bytes |
+
+## LC7981 240X64
+| Controller "lc7981", Display "240x64" | Descirption |
+|---|---|
+| u8g2_Setup_lc7981_240x64_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 240 bytes |
+| u8g2_Setup_lc7981_240x64_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 480 bytes |
+| u8g2_Setup_lc7981_240x64_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | full framebuffer, size = 1920 bytes |
 
 ## T6963 240X128
 | Controller "t6963", Display "240x128" | Descirption |

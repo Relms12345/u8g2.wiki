@@ -56,7 +56,9 @@
     * [SSD1326 ER_256X32](#ssd1326-er_256x32)
     * [SSD1327 SEEED_96X96](#ssd1327-seeed_96x96)
     * [SSD1327 SEEED_96X96](#ssd1327-seeed_96x96)
+    * [SSD1327 EA_W128128](#ssd1327-ea_w128128)
     * [SSD1327 MIDAS_128X128](#ssd1327-midas_128x128)
+    * [SSD1327 EA_W128128](#ssd1327-ea_w128128)
     * [SSD1327 MIDAS_128X128](#ssd1327-midas_128x128)
     * [SSD1329 128X96_NONAME](#ssd1329-128x96_noname)
     * [UC1701 EA_DOGS102](#uc1701-ea_dogs102)
@@ -626,6 +628,16 @@ The following communication protocols are supported:
 | U8X8_SSD1327_SEEED_96X96_HW_I2C([reset [, clock, data]]) |
 | U8X8_SSD1327_SEEED_96X96_2ND_HW_I2C([reset]) |
 
+## SSD1327 EA_W128128
+| Controller "ssd1327", Display "ea_w128128" |
+|---|
+| U8X8_SSD1327_EA_W128128_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1327_EA_W128128_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1327_EA_W128128_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1327_EA_W128128_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1327_EA_W128128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1327_EA_W128128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
 ## SSD1327 MIDAS_128X128
 | Controller "ssd1327", Display "midas_128x128" |
 |---|
@@ -635,6 +647,13 @@ The following communication protocols are supported:
 | U8X8_SSD1327_MIDAS_128X128_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_SSD1327_MIDAS_128X128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1327_MIDAS_128X128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SSD1327 EA_W128128
+| Controller "ssd1327", Display "ea_w128128" |
+|---|
+| U8X8_SSD1327_EA_W128128_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SSD1327_EA_W128128_HW_I2C([reset [, clock, data]]) |
+| U8X8_SSD1327_EA_W128128_2ND_HW_I2C([reset]) |
 
 ## SSD1327 MIDAS_128X128
 | Controller "ssd1327", Display "midas_128x128" |
