@@ -15,6 +15,7 @@
     * [STM32](#stm32)
     * [ESP32 ESP-IDF](#esp32-espidf)
     * [PSoC4200M/CY8CKIT-044](#psoc4200mcy8ckit044)
+    * [Raspberry Pi](#raspberry-pi)
 
 [tocend]: # (toc end)
 
@@ -357,3 +358,9 @@ Video: https://www.youtube.com/watch?v=MipOGBStBbI
 ## PSoC4200M/CY8CKIT-044
 
 External link: [https://iotexpert.com/2017/02/01/pinball-driving-oled-using-u8g2-library/](https://iotexpert.com/2017/02/01/pinball-driving-oled-using-u8g2-library/)
+
+## Raspberry Pi
+
+Discussion: https://github.com/olikraus/u8g2/issues/457
+
+Code: https://github.com/ribasco/u8g2-rpi-demo
