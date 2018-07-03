@@ -1060,7 +1060,7 @@ to an e-Paper/e-Ink device.
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
   * **Returns:** -
-  * **Note:** Actually this procedure will sent the current page to the display. 
+  * **Note:** Actually this procedure will send the current page to the display. 
 This means, the content of the [internal pixel buffer](u8g2reference#getbufferptr)
 will be placed in the tile row given by the [current page position](u8g2reference#getpagecurrtilerow).
 This means, that this procedure could be used for partial
