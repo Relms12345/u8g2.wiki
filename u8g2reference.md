@@ -69,8 +69,8 @@
     * [getBufferPtr](#getbufferptr)
     * [getBufferTileHeight](#getbuffertileheight)
     * [getBufferTileWidth](#getbuffertilewidth)
-    * [getPageCurrTileRow](#getpagecurrtilerow)
-    * [setPageCurrTileRow](#setpagecurrtilerow)
+    * [getBufferCurrTileRow](#getbuffercurrtilerow)
+    * [setBufferCurrTileRow](#setbuffercurrtilerow)
 
 [tocend]: # (toc end)
 
@@ -788,7 +788,7 @@ The advantage is lesser RAM consumption compared to a full frame buffer in RAM, 
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
   * **Returns:** -
-  * **Note:** This procedure sets the [current page position](u8g2reference#getpagecurrtilerow) to zero.
+  * **Note:** This procedure sets the [current page position](u8g2reference#getBufferCurrTileRow) to zero.
   * **See also:** [nextPage](u8g2reference#nextpage)
   * **Example:**
 ```  
@@ -1008,7 +1008,7 @@ to an e-Paper/e-Ink device after completion of the loop (just before returning 0
     * `u8g2`: A pointer to the u8g2 structure.
   * **Returns:** 0, once the loop is completed (all data transfered to the display).
   * **Note:** This procedure adds the [height](u8g2reference#getbuffertileheight) (in tile rows) of the 
-  current buffer to the [current page position](u8g2reference#getpagecurrtilerow).
+  current buffer to the [current page position](u8g2reference#getBufferCurrTileRow).
   * **See also:** [firstpage](u8g2reference#firstpage)
   * **Example:**
 ```  
@@ -1062,7 +1062,7 @@ to an e-Paper/e-Ink device.
   * **Returns:** -
   * **Note:** Actually this procedure will send the current page to the display. 
 This means, the content of the [internal pixel buffer](u8g2reference#getbufferptr)
-will be placed in the tile row given by the [current page position](u8g2reference#getpagecurrtilerow).
+will be placed in the tile row given by the [current page position](u8g2reference#getBufferCurrTileRow).
 This means, that this procedure could be used for partial
 updates on paged devices (constructor with buffer option "1" or "2").
 However, this will only work for LCDs. It 
@@ -1682,14 +1682,14 @@ uint8_t u8g2_GetBufferTileWidth(u8g2_t *u8g2)
   * **Returns:** The width of the buffer in tiles.
   * **See also:** [getBufferPtr](u8g2reference#getbufferptr), [getBufferTileHeight](u8g2reference#getbuffertileheight)
 
-## getPageCurrTileRow
+## getBufferCurrTileRow
   * **C++/Arduino Prototype:**
 ```
-uint8_t U8G2::getPageCurrTileRow(void)
+uint8_t U8G2::getBufferCurrTileRow(void)
 ```
   * **C Prototype:**
 ```
-uint8_t u8g2_GetPageCurrTileRow(u8g2_t *u8g2)
+uint8_t u8g2_getBufferCurrTileRow(u8g2_t *u8g2)
 ```
   * **Description:** Return the intended position for the content of the pixel buffer  (page)
 on the target display. If it is assumed, that the buffer will be placed at the
@@ -1702,14 +1702,14 @@ pixel buffer at the target position.
   * **See also:** [getBufferPtr](u8g2reference#getbufferptr).
 
 
-## setPageCurrTileRow
+## setBufferCurrTileRow
   * **C++/Arduino Prototype:**
 ```
-void U8G2::setPageCurrTileRow(uint8_t  row)
+void U8G2::setBufferCurrTileRow(uint8_t  row)
 ```
   * **C Prototype:**
 ```
-void u8g2_SetPageCurrTileRow(u8g2_t *u8g2, uint8_t  row)
+void u8g2_setBufferCurrTileRow(u8g2_t *u8g2, uint8_t  row)
 ```
   * **Description:** Set the position of the pixel buffer for the [sendBuffer](u8g2reference#sendbuffer) command.
   * **Arguments:**
