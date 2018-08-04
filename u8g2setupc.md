@@ -107,6 +107,8 @@
     * [ST7567 JLX12864](#st7567-jlx12864)
     * [ST7567 ENH_DG128064](#st7567-enh_dg128064)
     * [ST7567 ENH_DG128064I](#st7567-enh_dg128064i)
+    * [ST7586S S028HN118A](#st7586s-s028hn118a)
+    * [ST7586S ERC240160](#st7586s-erc240160)
     * [ST7588 JLX12864](#st7588-jlx12864)
     * [ST7588 JLX12864](#st7588-jlx12864)
     * [ST75256 JLX256128](#st75256-jlx256128)
@@ -1637,6 +1639,29 @@ The last argument is discussed here: [Porting-to-new-MCU-platform](Porting-to-ne
 | u8g2_Setup_st7567_enh_dg128064i_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 128 bytes |
 | u8g2_Setup_st7567_enh_dg128064i_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 256 bytes |
 | u8g2_Setup_st7567_enh_dg128064i_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 1024 bytes |
+
+## ST7586S S028HN118A
+| Controller "st7586s", Display "s028hn118a" | Descirption |
+|---|---|
+| u8g2_Setup_st7586s_s028hn118a_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 384 bytes |
+| u8g2_Setup_st7586s_s028hn118a_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 768 bytes |
+| u8g2_Setup_st7586s_s028hn118a_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 6528 bytes |
+
+## ST7586S ERC240160
+| Controller "st7586s", Display "erc240160" | Descirption |
+|---|---|
+| u8g2_Setup_st7586s_erc240160_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 240 bytes |
+| u8g2_Setup_st7586s_erc240160_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 480 bytes |
+| u8g2_Setup_st7586s_erc240160_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 4800 bytes |
+| u8g2_Setup_st7586s_erc240160_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 240 bytes |
+| u8g2_Setup_st7586s_erc240160_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 480 bytes |
+| u8g2_Setup_st7586s_erc240160_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 4800 bytes |
+| u8g2_Setup_st7586s_erc240160_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 240 bytes |
+| u8g2_Setup_st7586s_erc240160_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 480 bytes |
+| u8g2_Setup_st7586s_erc240160_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | full framebuffer, size = 4800 bytes |
+| u8g2_Setup_st7586s_erc240160_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 240 bytes |
+| u8g2_Setup_st7586s_erc240160_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 480 bytes |
+| u8g2_Setup_st7586s_erc240160_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 4800 bytes |
 
 ## ST7588 JLX12864
 | Controller "st7588", Display "jlx12864" | Descirption |

@@ -113,6 +113,8 @@
     * [ST7567 JLX12864](#st7567-jlx12864)
     * [ST7567 ENH_DG128064](#st7567-enh_dg128064)
     * [ST7567 ENH_DG128064I](#st7567-enh_dg128064i)
+    * [ST7586S S028HN118A](#st7586s-s028hn118a)
+    * [ST7586S ERC240160](#st7586s-erc240160)
     * [ST7588 JLX12864](#st7588-jlx12864)
     * [ST7588 JLX12864](#st7588-jlx12864)
     * [ST75256 JLX256128](#st75256-jlx256128)
@@ -2077,6 +2079,41 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_ST7567_ENH_DG128064I_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 128 bytes |
 | U8G2_ST7567_ENH_DG128064I_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 256 bytes |
 | U8G2_ST7567_ENH_DG128064I_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 1024 bytes |
+
+## ST7586S S028HN118A
+| Controller "st7586s", Display "s028hn118a" | Descirption |
+|---|---|
+| U8G2_ST7586S_S028HN118A_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 384 bytes |
+| U8G2_ST7586S_S028HN118A_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 768 bytes |
+| U8G2_ST7586S_S028HN118A_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | full framebuffer, size = 6528 bytes |
+| U8G2_ST7586S_S028HN118A_1_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 384 bytes |
+| U8G2_ST7586S_S028HN118A_2_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 768 bytes |
+| U8G2_ST7586S_S028HN118A_F_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 6528 bytes |
+| U8G2_ST7586S_S028HN118A_1_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 384 bytes |
+| U8G2_ST7586S_S028HN118A_2_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 768 bytes |
+| U8G2_ST7586S_S028HN118A_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 6528 bytes |
+
+## ST7586S ERC240160
+| Controller "st7586s", Display "erc240160" | Descirption |
+|---|---|
+| U8G2_ST7586S_ERC240160_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 240 bytes |
+| U8G2_ST7586S_ERC240160_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 480 bytes |
+| U8G2_ST7586S_ERC240160_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | full framebuffer, size = 4800 bytes |
+| U8G2_ST7586S_ERC240160_1_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 240 bytes |
+| U8G2_ST7586S_ERC240160_2_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 480 bytes |
+| U8G2_ST7586S_ERC240160_F_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 4800 bytes |
+| U8G2_ST7586S_ERC240160_1_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 240 bytes |
+| U8G2_ST7586S_ERC240160_2_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 480 bytes |
+| U8G2_ST7586S_ERC240160_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 4800 bytes |
+| U8G2_ST7586S_ERC240160_1_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 240 bytes |
+| U8G2_ST7586S_ERC240160_2_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 480 bytes |
+| U8G2_ST7586S_ERC240160_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) | full framebuffer, size = 4800 bytes |
+| U8G2_ST7586S_ERC240160_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 240 bytes |
+| U8G2_ST7586S_ERC240160_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 480 bytes |
+| U8G2_ST7586S_ERC240160_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 4800 bytes |
+| U8G2_ST7586S_ERC240160_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 240 bytes |
+| U8G2_ST7586S_ERC240160_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 480 bytes |
+| U8G2_ST7586S_ERC240160_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 4800 bytes |
 
 ## ST7588 JLX12864
 | Controller "st7588", Display "jlx12864" | Descirption |
