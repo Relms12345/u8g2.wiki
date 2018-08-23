@@ -192,6 +192,17 @@ The following communication protocols are supported:
 | `8080` | 8-bit parallel interface, 8080 protocol |
 
 
+The hardware I2C  allows pin remapping for some controller types. The optional
+pin numbers are listed after the reset pin:
+`..._HW_I2C([reset [, clock, data]])`.
+Use `U8X8_PIN_NONE` if the reset input of the display is not connected.
+
+This might be confusing, because the software emulated I2C constructor lists 
+the required clock and data line before the reset pin:
+`..._SW_I2C(clock,  data [,  reset])`
+
+
+
 ## Wiring
 
 
@@ -576,6 +587,22 @@ The following communication protocols are supported:
 | U8X8_SSD1309_128X64_NONAME0_SW_I2C(clock,  data [,  reset]) |
 | U8X8_SSD1309_128X64_NONAME0_HW_I2C([reset [, clock, data]]) |
 | U8X8_SSD1309_128X64_NONAME0_2ND_HW_I2C([reset]) |
+
+## SSD1317 96X96
+| Controller "ssd1317", Display "96x96" |
+|---|
+| U8X8_SSD1317_96X96_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1317_96X96_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1317_96X96_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1317_96X96_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1317_96X96_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SSD1317 96X96
+| Controller "ssd1317", Display "96x96" |
+|---|
+| U8X8_SSD1317_96X96_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SSD1317_96X96_HW_I2C([reset [, clock, data]]) |
+| U8X8_SSD1317_96X96_2ND_HW_I2C([reset]) |
 
 ## SSD1325 NHD_128X64
 | Controller "ssd1325", Display "nhd_128x64" |
@@ -1013,6 +1040,22 @@ The following communication protocols are supported:
 | U8X8_ST7567_ENH_DG128064I_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7567_ENH_DG128064I_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7567_ENH_DG128064I_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## ST7567 64X32
+| Controller "st7567", Display "64x32" |
+|---|
+| U8X8_ST7567_64X32_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_ST7567_64X32_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7567_64X32_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7567_64X32_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_ST7567_64X32_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## ST7567 64X32
+| Controller "st7567", Display "64x32" |
+|---|
+| U8X8_ST7567_64X32_SW_I2C(clock,  data [,  reset]) |
+| U8X8_ST7567_64X32_HW_I2C([reset [, clock, data]]) |
+| U8X8_ST7567_64X32_2ND_HW_I2C([reset]) |
 
 ## ST7588 JLX12864
 | Controller "st7588", Display "jlx12864" |
