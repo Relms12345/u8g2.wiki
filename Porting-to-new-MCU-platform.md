@@ -31,6 +31,8 @@ These functions are both used as callbacks by the U8G2/U8X8 library. They are se
 
 Writing a u8x8 byte communication callback is only required, if you want to use exisitung uC communication interfaces (I2C, SPI, etc). Several "bitbanging" communication callback procedures are already available (see below).
 
+Important: U8g2 defaults to 8 bit mode, which means that the display size is limited to 240x240 pixel. 
+Activate 16 bit mode for larger displays (see https://github.com/olikraus/u8g2/blob/master/doc/faq.txt).
 
 # The "uC specific" GPIO and Delay callback
 The "uC specific" GPIO and Delay callback function (in fact all of the HAL function) function must conform with the function prototype:
