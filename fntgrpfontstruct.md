@@ -31,6 +31,21 @@
   * [HaxrCorp 4089](#haxrcorp-4089)
     * [Reference](#reference)
     * [Copyright](#copyright)
+  * [Bubble](#bubble)
+    * [Reference](#reference)
+    * [Copyright](#copyright)
+  * [Cardimon pixel](#cardimon-pixel)
+    * [Reference](#reference)
+    * [Copyright](#copyright)
+  * [Maniac](#maniac)
+    * [Reference](#reference)
+    * [Copyright](#copyright)
+  * [LucasArts SCUMM - Subtitle - Roman Outline](#lucasarts-scumm--subtitle--roman-outline)
+    * [Reference](#reference)
+    * [Copyright](#copyright)
+  * [LucasArts SCUMM - Subtitle - Roman](#lucasarts-scumm--subtitle--roman)
+    * [Reference](#reference)
+    * [Copyright](#copyright)
   * [Font Details](#font-details)
     * [amstrad_cpc_extended](#amstrad_cpc_extended)
     * [baby](#baby)
@@ -42,6 +57,11 @@
     * [robot_de_niro](#robot_de_niro)
     * [trixel_square](#trixel_square)
     * [haxrcorp4089](#haxrcorp4089)
+    * [bubble](#bubble)
+    * [cardimon_pixel](#cardimon_pixel)
+    * [maniac](#maniac)
+    * [lucasarts_scumm_subtitle_o](#lucasarts_scumm_subtitle_o)
+    * [lucasarts_scumm_subtitle_r](#lucasarts_scumm_subtitle_r)
 
 [tocend]: # (toc end)
 
@@ -194,6 +214,81 @@ under a Creative Commons Attribution Share Alike
 license (http://creativecommons.org/licenses/by-sa/3.0/).
 
 
+# Bubble
+
+## Reference
+
+Link: https://fontstruct.com/fontstructions/show/1533797/bubble-100
+
+## Copyright
+
+The FontStruction “Bubble”
+(https://fontstruct.com/fontstructions/show/1533797) by “Omegaville” is
+licensed under a Creative Commons Attribution Share Alike license
+(http://creativecommons.org/licenses/by-sa/3.0/).
+
+
+# Cardimon pixel
+
+## Reference
+
+Link: https://fontstruct.com/fontstructions/show/1266554/cardimon-pixel
+
+## Copyright
+
+The FontStruction “Cardimon pixel”
+(https://fontstruct.com/fontstructions/show/1266554) by “helenadejuan” is
+licensed under a Creative Commons Attribution Share Alike license
+(http://creativecommons.org/licenses/by-sa/3.0/).
+
+
+# Maniac
+
+## Reference
+
+Link: https://fontstruct.com/fontstructions/show/604350/maniac_2
+
+## Copyright
+
+The FontStruction “Maniac”
+(https://fontstruct.com/fontstructions/show/604350) by “D-Sheep” is licensed
+under a Creative Commons Attribution Share Alike license
+(http://creativecommons.org/licenses/by-sa/3.0/).
+
+
+# LucasArts SCUMM - Subtitle - Roman Outline
+
+## Reference
+
+Link: https://fontstruct.com/fontstructions/show/786126/lucasarts-scumm-subtitle-roman-outline
+
+## Copyright
+
+The FontStruction “LucasArts SCUMM - Subtitle - Roman Outline”
+(https://fontstruct.com/fontstructions/show/786126) by “Goatmeal” is
+licensed under a Creative Commons Attribution Non-commercial Share Alike license
+(http://creativecommons.org/licenses/by-nc-sa/3.0/).
+“LucasArts SCUMM - Subtitle - Roman Outline” was originally cloned (copied)
+from the FontStruction “LucasArts SCUMM - Subtitle - Roman”
+(https://fontstruct.com/fontstructions/show/778619) by “Goatmeal”, which is
+licensed under a Creative Commons Attribution Non-commercial Share Alike license
+(http://creativecommons.org/licenses/by-nc-sa/3.0/).
+
+
+# LucasArts SCUMM - Subtitle - Roman
+
+## Reference
+
+Link: https://fontstruct.com/fontstructions/show/778619/lucasarts-scumm-subtitle-roman
+
+## Copyright
+
+The FontStruction “LucasArts SCUMM - Subtitle - Roman”
+(https://fontstruct.com/fontstructions/show/778619) by “Goatmeal” is
+licensed under a Creative Commons Attribution Non-commercial Share Alike license
+(http://creativecommons.org/licenses/by-nc-sa/3.0/).
+
+
 # Font Details
 
 
@@ -252,3 +347,28 @@ license (http://creativecommons.org/licenses/by-sa/3.0/).
 ![fntpic/u8g2_font_haxrcorp4089_tn.png](fntpic/u8g2_font_haxrcorp4089_tn.png)
 
 ![fntpic/u8g2_font_haxrcorp4089_t_cyrillic.png](fntpic/u8g2_font_haxrcorp4089_t_cyrillic.png)
+
+## bubble
+![fntpic/u8g2_font_bubble_tr.png](fntpic/u8g2_font_bubble_tr.png)
+![fntpic/u8g2_font_bubble_tn.png](fntpic/u8g2_font_bubble_tn.png)
+
+## cardimon_pixel
+![fntpic/u8g2_font_cardimon_pixel_tf.png](fntpic/u8g2_font_cardimon_pixel_tf.png)
+![fntpic/u8g2_font_cardimon_pixel_tr.png](fntpic/u8g2_font_cardimon_pixel_tr.png)
+![fntpic/u8g2_font_cardimon_pixel_tn.png](fntpic/u8g2_font_cardimon_pixel_tn.png)
+
+## maniac
+![fntpic/u8g2_font_maniac_tf.png](fntpic/u8g2_font_maniac_tf.png)
+![fntpic/u8g2_font_maniac_tr.png](fntpic/u8g2_font_maniac_tr.png)
+![fntpic/u8g2_font_maniac_tn.png](fntpic/u8g2_font_maniac_tn.png)
+![fntpic/u8g2_font_maniac_te.png](fntpic/u8g2_font_maniac_te.png)
+
+## lucasarts_scumm_subtitle_o
+![fntpic/u8g2_font_lucasarts_scumm_subtitle_o_tf.png](fntpic/u8g2_font_lucasarts_scumm_subtitle_o_tf.png)
+![fntpic/u8g2_font_lucasarts_scumm_subtitle_o_tr.png](fntpic/u8g2_font_lucasarts_scumm_subtitle_o_tr.png)
+![fntpic/u8g2_font_lucasarts_scumm_subtitle_o_tn.png](fntpic/u8g2_font_lucasarts_scumm_subtitle_o_tn.png)
+
+## lucasarts_scumm_subtitle_r
+![fntpic/u8g2_font_lucasarts_scumm_subtitle_r_tf.png](fntpic/u8g2_font_lucasarts_scumm_subtitle_r_tf.png)
+![fntpic/u8g2_font_lucasarts_scumm_subtitle_r_tr.png](fntpic/u8g2_font_lucasarts_scumm_subtitle_r_tr.png)
+![fntpic/u8g2_font_lucasarts_scumm_subtitle_r_tn.png](fntpic/u8g2_font_lucasarts_scumm_subtitle_r_tn.png)

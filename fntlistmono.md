@@ -715,6 +715,8 @@
 
 ## 42 Pixel Height
 
+![fntpic/u8g2_font_7Segments_26x42_mn_short.png](fntpic/u8g2_font_7Segments_26x42_mn_short.png) u8g2_font_7Segments_26x42_mn  [U8glib](fntgrpu8g)
+
 ![fntpic/u8g2_font_inr42_mf_short.png](fntpic/u8g2_font_inr42_mf_short.png) u8g2_font_inr42_mf  [Inconsolata](fntgrpinconsolata)
 
 ![fntpic/u8g2_font_inr42_mr_short.png](fntpic/u8g2_font_inr42_mr_short.png) u8g2_font_inr42_mr  [Inconsolata](fntgrpinconsolata)

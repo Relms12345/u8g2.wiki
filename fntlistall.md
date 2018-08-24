@@ -1475,6 +1475,12 @@
 
 ![fntpic/u8g2_font_timR12_tn_short.png](fntpic/u8g2_font_timR12_tn_short.png) u8g2_font_timR12_tn  [Adobe X11](fntgrpadobex11)
 
+![fntpic/u8g2_font_lucasarts_scumm_subtitle_r_tf_short.png](fntpic/u8g2_font_lucasarts_scumm_subtitle_r_tf_short.png) u8g2_font_lucasarts_scumm_subtitle_r_tf  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8g2_font_lucasarts_scumm_subtitle_r_tr_short.png](fntpic/u8g2_font_lucasarts_scumm_subtitle_r_tr_short.png) u8g2_font_lucasarts_scumm_subtitle_r_tr  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8g2_font_lucasarts_scumm_subtitle_r_tn_short.png](fntpic/u8g2_font_lucasarts_scumm_subtitle_r_tn_short.png) u8g2_font_lucasarts_scumm_subtitle_r_tn  [Fontstruct](fntgrpfontstruct)
+
 ![fntpic/u8g2_font_fub11_tf_short.png](fntpic/u8g2_font_fub11_tf_short.png) u8g2_font_fub11_tf  [Free Universal](fntgrpfreeuniversal)
 
 ![fntpic/u8g2_font_fub11_tr_short.png](fntpic/u8g2_font_fub11_tr_short.png) u8g2_font_fub11_tr  [Free Universal](fntgrpfreeuniversal)
@@ -1613,6 +1619,12 @@
 ![fntpic/u8g2_font_ncenR12_tn_short.png](fntpic/u8g2_font_ncenR12_tn_short.png) u8g2_font_ncenR12_tn  [Adobe X11](fntgrpadobex11)
 
 ![fntpic/u8g2_font_ncenR12_te_short.png](fntpic/u8g2_font_ncenR12_te_short.png) u8g2_font_ncenR12_te  [Adobe X11](fntgrpadobex11)
+
+![fntpic/u8g2_font_lucasarts_scumm_subtitle_o_tf_short.png](fntpic/u8g2_font_lucasarts_scumm_subtitle_o_tf_short.png) u8g2_font_lucasarts_scumm_subtitle_o_tf  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8g2_font_lucasarts_scumm_subtitle_o_tr_short.png](fntpic/u8g2_font_lucasarts_scumm_subtitle_o_tr_short.png) u8g2_font_lucasarts_scumm_subtitle_o_tr  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8g2_font_lucasarts_scumm_subtitle_o_tn_short.png](fntpic/u8g2_font_lucasarts_scumm_subtitle_o_tn_short.png) u8g2_font_lucasarts_scumm_subtitle_o_tn  [Fontstruct](fntgrpfontstruct)
 
 
 ## 13 Pixel Height
@@ -1976,6 +1988,10 @@
 
 ![fntpic/u8g2_font_ncenR18_te_short.png](fntpic/u8g2_font_ncenR18_te_short.png) u8g2_font_ncenR18_te  [Adobe X11](fntgrpadobex11)
 
+![fntpic/u8g2_font_bubble_tr_short.png](fntpic/u8g2_font_bubble_tr_short.png) u8g2_font_bubble_tr  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8g2_font_bubble_tn_short.png](fntpic/u8g2_font_bubble_tn_short.png) u8g2_font_bubble_tn  [Fontstruct](fntgrpfontstruct)
+
 ![fntpic/u8g2_font_osb18_tf_short.png](fntpic/u8g2_font_osb18_tf_short.png) u8g2_font_osb18_tf  [Old Standard](fntgrpoldstandard)
 
 ![fntpic/u8g2_font_osb18_tr_short.png](fntpic/u8g2_font_osb18_tr_short.png) u8g2_font_osb18_tr  [Old Standard](fntgrpoldstandard)
@@ -2137,6 +2153,14 @@
 
 ![fntpic/u8g2_font_timR24_tn_short.png](fntpic/u8g2_font_timR24_tn_short.png) u8g2_font_timR24_tn  [Adobe X11](fntgrpadobex11)
 
+![fntpic/u8g2_font_maniac_tf_short.png](fntpic/u8g2_font_maniac_tf_short.png) u8g2_font_maniac_tf  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8g2_font_maniac_tr_short.png](fntpic/u8g2_font_maniac_tr_short.png) u8g2_font_maniac_tr  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8g2_font_maniac_tn_short.png](fntpic/u8g2_font_maniac_tn_short.png) u8g2_font_maniac_tn  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8g2_font_maniac_te_short.png](fntpic/u8g2_font_maniac_te_short.png) u8g2_font_maniac_te  [Fontstruct](fntgrpfontstruct)
+
 
 ## 24 Pixel Height
 
@@ -2264,6 +2288,12 @@
 
 
 ## 29 Pixel Height
+
+![fntpic/u8g2_font_cardimon_pixel_tf_short.png](fntpic/u8g2_font_cardimon_pixel_tf_short.png) u8g2_font_cardimon_pixel_tf  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8g2_font_cardimon_pixel_tr_short.png](fntpic/u8g2_font_cardimon_pixel_tr_short.png) u8g2_font_cardimon_pixel_tr  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8g2_font_cardimon_pixel_tn_short.png](fntpic/u8g2_font_cardimon_pixel_tn_short.png) u8g2_font_cardimon_pixel_tn  [Fontstruct](fntgrpfontstruct)
 
 ![fntpic/u8g2_font_osb29_tf_short.png](fntpic/u8g2_font_osb29_tf_short.png) u8g2_font_osb29_tf  [Old Standard](fntgrpoldstandard)
 
@@ -2445,6 +2475,8 @@
 
 
 ## 42 Pixel Height
+
+![fntpic/u8g2_font_7Segments_26x42_mn_short.png](fntpic/u8g2_font_7Segments_26x42_mn_short.png) u8g2_font_7Segments_26x42_mn  [U8glib](fntgrpu8g)
 
 ![fntpic/u8g2_font_open_iconic_arrow_6x_t_short.png](fntpic/u8g2_font_open_iconic_arrow_6x_t_short.png) u8g2_font_open_iconic_arrow_6x_t  [Open Iconic](fntgrpiconic)
 
