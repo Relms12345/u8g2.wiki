@@ -45,7 +45,7 @@
 
 [Tom-Thumb](fntgrptomthumb): Very small monospaced font.
 
-[U8g](fntgrpu8g): Very small font. Includes icons.
+[U8g](fntgrpu8g): Fonts for the u8g and u8g2 projects.
 
 [Unifont](fntgrpunifont): GNU Unifont with support for many languages.
 
