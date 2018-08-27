@@ -16,6 +16,7 @@
     * [ESP32 ESP-IDF](#esp32-espidf)
     * [PSoC4200M/CY8CKIT-044](#psoc4200mcy8ckit044)
     * [Raspberry Pi](#raspberry-pi)
+    * [Arm Linux](#arm-linux)
 
 [tocend]: # (toc end)
 
