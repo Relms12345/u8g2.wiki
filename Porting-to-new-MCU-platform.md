@@ -16,7 +16,8 @@
     * [ESP32 ESP-IDF](#esp32-espidf)
     * [PSoC4200M/CY8CKIT-044](#psoc4200mcy8ckit044)
     * [Raspberry Pi](#raspberry-pi)
-    * [Arm Linux](#arm-linux)
+    * [Arm Linux](#arm-linux) 
+    * [RT Thread](#rt-thread)
 
 [tocend]: # (toc end)
 
@@ -371,3 +372,7 @@ Code: https://github.com/ribasco/u8g2-rpi-demo
 ## Arm Linux
 
 Code: https://github.com/wuhanstudio/u8g2-arm-linux
+
+## RT Thread
+
+Code: https://github.com/wuhanstudio/rt-u8g2
