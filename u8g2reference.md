@@ -214,7 +214,7 @@ Other procedures like [sendBuffer](u8g2reference#sendbuffer) and [nextPage](u8g2
   * **Returns:** -
   * **Notes:** 
     * This command can be used with all constructors (`_F_`, `_1_`, `_2_`).  
-    * Do not use this command within the picture loop.     
+    * Do not use this command within the picture loop (between [firstPage](u8g2reference#firstpage) and [nextPage](u8g2reference#nextpage)).     
   * **See also:** [begin](u8g2reference#begin)
 
 ## disableUTF8Print
