@@ -1165,7 +1165,7 @@ the complete window.
     * `y1`: Lower edge +1 of the visible area.
   * **Returns:** -
   * **See also:** [setMaxClipWindow](u8g2reference#setMaxClipWindow)
-  * **Example:** -
+  * **Example:**
 ```
 u8g2.setClipWindow(10, 10, 85, 30);
 u8g2.setDrawColor(1);
