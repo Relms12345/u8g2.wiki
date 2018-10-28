@@ -78,9 +78,9 @@ the feature name. It is disabled if the `#define` is put into comments.
 By default all the above features are enabled. The following table gives an idea on the
 flash memory reduction, if one or more features are disabled:
 
-| Flash | Reduction | Description |
+| Flash | Reduction | Disabled Feature |
 |----------|----------------|-------------|
-|   8732	|    				|	default, all active |
+|   8732	|    				|	default, all features active |
 |   8500	|   	    -2.65%	|	no `U8G2_WITH_CLIP_WINDOW_SUPPORT` |
 |   8316	|   	    -4.76%	|	no `U8G2_WITH_FONT_ROTATION` |
 |   8606	|   -1.44%	 |	no `U8G2_WITH_UNICODE` |
