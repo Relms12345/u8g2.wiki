@@ -55,12 +55,12 @@ Sometimes speed is not critical or some features are not required. In those
 cases, the user can disable such features in [`u8g2.h`](https://github.com/olikraus/u8g2/blob/master/csrc/u8g2.h):
 
 Search for `u8g2.h` on your local drive.
-For the Arduino Environment, `u8g2.h` should be the subfolder
+For the Arduino Environment, `u8g2.h` should be in the subfolder
 `libraries/U8g2_Arduino/src/clib` of your Arduino custom library folder.
-The location of this structure might be different on operating system and Arduino IDE.
+
+The location of this custom library folder might be different on operating system and Arduino IDE.
 It might be `C:\Users\<name>\AppData\Local\Arduino15\` on Windows OS or 
 `~/Arduino/Libraries` for Unix based systems.
-
 Some other pathes are mentioned [on the Arduino library hacking page](https://www.arduino.cc/en/hacking/libraries).
 
 
