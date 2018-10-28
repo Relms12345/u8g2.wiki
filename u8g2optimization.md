@@ -81,10 +81,10 @@ flash memory reduction, if one or more features are disabled:
 | Flash | Reduction | Description |
 |----------|----------------|-------------|
 |   8732	|    				|	default, all active |
-|   8500	|    -232,	    -2.65%	|	no `U8G2_WITH_CLIP_WINDOW_SUPPORT` |
-|   8316	|    -416,	    -4.76%	|	no `U8G2_WITH_FONT_ROTATION` |
-|   8606	|    -126,	    -1.44%	 |	no `U8G2_WITH_UNICODE` |
-|   8692	|    -40,	    -0.45%	|	no `U8G2_WITH_INTERSECTION` |
-|   8328	|    -404,	    -4.62%	 | 	no `U8G2_WITH_INTERSECTION`  no `U8G2_WITH_CLIP_WINDOW_SUPPORT` |
-|   8718	|    -14,	    -4.86%	|	no `U8G2_WITH_HVLINE_SPEED_OPTIMIZATION` |
-|   8026	|    -706,	    -8.08%	|	no `U8G2_WITH_FONT_ROTATION`   no `U8G2_WITH_INTERSECTION`  no `U8G2_WITH_CLIP_WINDOW_SUPPORT` |
+|   8500	|   	    -2.65%	|	no `U8G2_WITH_CLIP_WINDOW_SUPPORT` |
+|   8316	|   	    -4.76%	|	no `U8G2_WITH_FONT_ROTATION` |
+|   8606	|   -1.44%	 |	no `U8G2_WITH_UNICODE` |
+|   8692	|   -0.45%	|	no `U8G2_WITH_INTERSECTION` |
+|   8328	|       -4.62%	 | 	no `U8G2_WITH_INTERSECTION`  no `U8G2_WITH_CLIP_WINDOW_SUPPORT` |
+|   8718	|   -4.86%	|	no `U8G2_WITH_HVLINE_SPEED_OPTIMIZATION` |
+|   8026	|       -8.08%	|	no `U8G2_WITH_FONT_ROTATION`   no `U8G2_WITH_INTERSECTION`  no `U8G2_WITH_CLIP_WINDOW_SUPPORT` |
