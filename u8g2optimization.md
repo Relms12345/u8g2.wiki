@@ -64,7 +64,7 @@ It might be `C:\Users\<name>\AppData\Local\Arduino15\` on Windows OS or
 Some other pathes are mentioned [on the Arduino library hacking page](https://www.arduino.cc/en/hacking/libraries).
 
 All features names start with `U8G2_WITH_`. A feature is enabled with a `#define` of
-the feature name. It is disabled if the `#define` is put in comments.
+the feature name. It is disabled if the `#define` is put into comments.
 
 | Feature Name  | Description |
 |-------------|-----------|
@@ -74,3 +74,17 @@ the feature name. It is disabled if the `#define` is put in comments.
 | `U8G2_WITH_FONT_ROTATION` | Enables string output to all four directions. If disabled, strings can be written only from left to right. |
 | `U8G2_WITH_UNICODE` | Enables support for Unicode Basic Multilingual Plane. |
 
+
+By default all the above features are enabled. The following table gives an idea on the
+flash memory reduction, if one or more features are disabled:
+
+| Flash | Reduction | Description |
+|----------|----------------|-------------|
+|   8732	|    				|	default, all active |
+|   8500	|    -232,	    -2.65%	|	no `U8G2_WITH_CLIP_WINDOW_SUPPORT` |
+|   8316	|    -416,	    -4.76%	|	no `U8G2_WITH_FONT_ROTATION` |
+|   8606	|    -126,	    -1.44%	 |	no `U8G2_WITH_UNICODE` |
+|   8692	|    -40,	    -0.45%	|	no `U8G2_WITH_INTERSECTION` |
+|   8328	|    -404,	    -4.62%	 | 	no `U8G2_WITH_INTERSECTION`  no `U8G2_WITH_CLIP_WINDOW_SUPPORT` |
+|   8718	|    -14,	    -4.86%	|	no `U8G2_WITH_HVLINE_SPEED_OPTIMIZATION` |
+|   8026	|    -706,	    -8.08%	|	no `U8G2_WITH_FONT_ROTATION`   no `U8G2_WITH_INTERSECTION`  no `U8G2_WITH_CLIP_WINDOW_SUPPORT` |
