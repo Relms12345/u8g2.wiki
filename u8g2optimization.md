@@ -88,3 +88,8 @@ flash memory reduction, if one or more features are disabled:
 |   8328	|       -4.62%	 | 	no `U8G2_WITH_INTERSECTION`  no `U8G2_WITH_CLIP_WINDOW_SUPPORT` |
 |   8718	|   -4.86%	|	no `U8G2_WITH_HVLINE_SPEED_OPTIMIZATION` |
 |   8026	|       -8.08%	|	no `U8G2_WITH_FONT_ROTATION`   no `U8G2_WITH_INTERSECTION`  no `U8G2_WITH_CLIP_WINDOW_SUPPORT` |
+
+Numbers are derived from:
+ * Arduino 1.84, U8g2 2.23, Arduino Uno
+ * U8G2_SSD1306_128X64_NONAME_1_4W_HW_SPI
+
