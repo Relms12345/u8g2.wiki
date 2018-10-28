@@ -1,4 +1,12 @@
 
+[tocstart]: # (toc start)
+
+  * [RAM Optimization](#ram-optimization)
+  * [Flash Memory Optimization](#flash-memory-optimization)
+    * [Font Optimization](#font-optimization)
+    * [U8g2 Feature Selection](#u8g2-feature-selection)
+
+[tocend]: # (toc end)
 
 # RAM Optimization
 
