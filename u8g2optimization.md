@@ -63,4 +63,14 @@ It might be `C:\Users\<name>\AppData\Local\Arduino15\` on Windows OS or
 `~/Arduino/Libraries` for Unix based systems.
 Some other pathes are mentioned [on the Arduino library hacking page](https://www.arduino.cc/en/hacking/libraries).
 
+All features names start with `U8G2_WITH_`. A feature is enabled with a `#define` of
+the feature name. It is disabled if the `#define` is put in comments.
+
+| Feature Name  | Description |
+|-------------|-----------|
+| `U8G2_WITH_HVLINE_SPEED_OPTIMIZATION` | Enables speed optimation for pixel buffer writes. |
+| `U8G2_WITH_INTERSECTION` | Enables speed optimation by early intersection tests for high level graphics primitives. |
+| `U8G2_WITH_CLIP_WINDOW_SUPPORT` | Enables support for a custom clip window. If disabled, clipping will happen only against the display boundaries. |
+| `U8G2_WITH_FONT_ROTATION` | Enables string output to all four directions. If disabled, strings can be written only from left to right. |
+| `U8G2_WITH_UNICODE` | Enables support for Unicode Basic Multilingual Plane. |
 
