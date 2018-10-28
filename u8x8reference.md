@@ -18,6 +18,7 @@
     * [initDisplay](#initdisplay)
     * [print](#print)
     * [refreshDisplay](#refreshdisplay)
+    * [setBusClock](#setbusclock)
     * [setContrast](#setcontrast)
     * [setCursor](#setcursor)
     * [setFlipMode](#setflipmode)
@@ -416,6 +417,17 @@ This is only required for e-Paper/e-Ink devices.
     * `u8x8`: A pointer to the u8x8 structure.
   * **Returns:** -
   * **See also:** -
+
+## setBusClock
+  * **C++/Arduino Prototype:**
+```
+void U8X8::setBusClock(uint32_t clock_speed);
+```
+  * **Description:** Arduino environment only: Assign the bus clock speed (frequency)
+for I2C and SPI. Default values will be used if this function is not called.
+  * **Arguments:**
+    * `clock_speed`: I2C or SPI bus clock frequency (in Hz)
+  * **Returns:** -
 
 ## setContrast
   * **C++ Prototype:**

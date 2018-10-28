@@ -44,6 +44,7 @@
     * [sendBuffer](#sendbuffer)
     * [setAutoPageClear](#setautopageclear)
     * [setBitmapMode](#setbitmapmode)
+    * [setBusClock](#setbusclock)
     * [setClipWindow](#setclipwindow)
     * [setContrast](#setcontrast)
     * [setCursor](#setcursor)
@@ -1145,6 +1146,17 @@ u8g2.drawXBM(4,3, u8g2_logo_97x51_width, u8g2_logo_97x51_height,  u8g2_logo_97x5
 u8g2.drawXBM(12,11, u8g2_logo_97x51_width, u8g2_logo_97x51_height,  u8g2_logo_97x51_bits);
 ```
 ![ref/u8g2_hello_world.png](ref/u8g2_bitmap_transparent.png)
+
+## setBusClock
+  * **C++/Arduino Prototype:**
+```
+void U8G2::setBusClock(uint32_t clock_speed);
+```
+  * **Description:** Arduino environment only: Assign the bus clock speed (frequency)
+for I2C and SPI. Default values will be used if this function is not called.
+  * **Arguments:**
+    * `clock_speed`: I2C or SPI bus clock frequency (in Hz)
+  * **Returns:** -
 
 ## setClipWindow
   * **C++/Arduino Prototype:**
