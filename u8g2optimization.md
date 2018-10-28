@@ -31,12 +31,12 @@ of the fonts.
 | u8g2_xxx_xn | Numbers and some extra glyphs for date and time printing are included |
 | u8g2_xxx_x_something | Special selection of glyphs. See the font picture for details. |
 
-For example if only a number needs to be displayed with a huge font,
+For example if only a number needs to be displayed with a font,
 then the font should contain only numbers. In such a case, it is better to
-select a `n` font, which will almost only contain numbers.
+select a `n` font to avoid the allocation of unneeded chars in the flash memory.
 
 Each font picture also includes the number of bytes, occupied by the font in 
-flash memory (upper right part of the picture):
+flash memory (upper part of the picture, third line):
 
 ![fntpic/u8g2_font_4x6_tr.png](fntpic/u8g2_font_4x6_tr.png)
 
