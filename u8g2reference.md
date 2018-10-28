@@ -44,6 +44,7 @@
     * [sendBuffer](#sendbuffer)
     * [setAutoPageClear](#setautopageclear)
     * [setBitmapMode](#setbitmapmode)
+    * [setClipWindow](#setclipwindow)
     * [setContrast](#setcontrast)
     * [setCursor](#setcursor)
     * [setDisplayRotation](#setdisplayrotation)
@@ -60,6 +61,7 @@
     * [setFontRefHeightExtendedText](#setfontrefheightextendedtext)
     * [setFontRefHeightText](#setfontrefheighttext)
     * [setI2CAddress](#seti2caddress)
+    * [setMaxClipWindow](#setmaxclipwindow)
     * [setPowerSave](#setpowersave)
     * [userInterfaceInputValue](#userinterfaceinputvalue)
     * [userInterfaceMessage](#userinterfacemessage)
@@ -1155,7 +1157,7 @@ void u8g2_SetClipWindow(u8g2_t *u8g2, u8g2_uint_t x0, u8g2_uint_t y0, u8g2_uint_
 ```
   * **Description:** Restricts all graphics output to the specified range.
 The range is defined from `x0` (included) to `x1` (excluded) and `y0` (included) to `y1` (excluded).
-Use [setMaxClipWindow](u8g2reference#setMaxClipWindow) to restore writing to
+Use [setMaxClipWindow](u8g2reference#setmaxclipwindow) to restore writing to
 the complete window. 
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
@@ -1164,7 +1166,7 @@ the complete window.
     * `x1`: Right edge +1 of the visible area.
     * `y1`: Lower edge +1 of the visible area.
   * **Returns:** -
-  * **See also:** [setMaxClipWindow](u8g2reference#setMaxClipWindow)
+  * **See also:** [setMaxClipWindow](u8g2reference#setmaxclipwindow)
   * **Example:**
 ```
 u8g2.setClipWindow(10, 10, 85, 30);
@@ -1521,6 +1523,22 @@ to a different address. Call this procedure before [begin()](u8g2reference#begin
   * **Returns:** -
   * **See also:** [begin](u8g2reference#begin) 
   * **Note:** This procedure is available with U8g2 v2.6.x
+
+## setMaxClipWindow
+  * **C++/Arduino Prototype:**
+```
+void U8G2::setMaxClipWindow(void)
+```
+  * **C Prototype:**
+```
+void u8g2_SetMaxClipWindow(u8g2_t *u8g2);
+```
+  * **Description:** Removes the effect of [setClipWindow](u8g2reference#setclipwindow).
+Graphics is written to the complete display.
+  * **Arguments:**
+    * `u8g2`: A pointer to the u8g2 structure.
+  * **Returns:** -
+  * **See also:** [setClipWindow](u8g2reference#setclipwindow) 
 
 ## setPowerSave
   * **C++/Arduino Prototype:**
