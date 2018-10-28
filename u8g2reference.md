@@ -1409,7 +1409,7 @@ void u8g2_SetFontMode(u8g2_t *u8g2, uint8_t is_transparent);
   * **Description:** Defines, whether the glyph and string drawing functions will
 write the background color (mode 0/solid, `is_transparent = 0`) or 
 not (mode 1/transparent, `is_transparent = 1`). 
-Default mode is 1 (background color of the characters is not changed).
+Default mode is 0 (background color of the characters is overwritten).
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
     * `is_transparent`: Enable (1) or disable (0) transparent mode.
