@@ -231,12 +231,28 @@ the required clock and data line before the reset pin:
 | U8X8_SSD1305_128X32_NONAME_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1305_128X32_NONAME_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
+## SSD1305 128X32_ADAFRUIT
+| Controller "ssd1305", Display "128x32_adafruit" |
+|---|
+| U8X8_SSD1305_128X32_ADAFRUIT_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1305_128X32_ADAFRUIT_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1305_128X32_ADAFRUIT_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1305_128X32_ADAFRUIT_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1305_128X32_ADAFRUIT_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
 ## SSD1305 128X32_NONAME
 | Controller "ssd1305", Display "128x32_noname" |
 |---|
 | U8X8_SSD1305_128X32_NONAME_SW_I2C(clock,  data [,  reset]) |
 | U8X8_SSD1305_128X32_NONAME_HW_I2C([reset [, clock, data]]) |
 | U8X8_SSD1305_128X32_NONAME_2ND_HW_I2C([reset]) |
+
+## SSD1305 128X32_ADAFRUIT
+| Controller "ssd1305", Display "128x32_adafruit" |
+|---|
+| U8X8_SSD1305_128X32_ADAFRUIT_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SSD1305_128X32_ADAFRUIT_HW_I2C([reset [, clock, data]]) |
+| U8X8_SSD1305_128X32_ADAFRUIT_2ND_HW_I2C([reset]) |
 
 ## SSD1305 128X64_ADAFRUIT
 | Controller "ssd1305", Display "128x64_adafruit" |
@@ -624,6 +640,23 @@ the required clock and data line before the reset pin:
 | U8X8_SSD1325_NHD_128X64_SW_I2C(clock,  data [,  reset]) |
 | U8X8_SSD1325_NHD_128X64_HW_I2C([reset [, clock, data]]) |
 | U8X8_SSD1325_NHD_128X64_2ND_HW_I2C([reset]) |
+
+## SSD0323 OS128064
+| Controller "ssd0323", Display "os128064" |
+|---|
+| U8X8_SSD0323_OS128064_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD0323_OS128064_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD0323_OS128064_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD0323_OS128064_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD0323_OS128064_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD0323_OS128064_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SSD0323 OS128064
+| Controller "ssd0323", Display "os128064" |
+|---|
+| U8X8_SSD0323_OS128064_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SSD0323_OS128064_HW_I2C([reset [, clock, data]]) |
+| U8X8_SSD0323_OS128064_2ND_HW_I2C([reset]) |
 
 ## SSD1326 ER_256X32
 | Controller "ssd1326", Display "er_256x32" |

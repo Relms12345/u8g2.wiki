@@ -140,12 +140,26 @@
 | u8x8_Setup(u8x8_d_ssd1305_128x32_noname, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8_d_ssd1305_128x32_noname, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
 
+## SSD1305 128X32_ADAFRUIT
+| Controller "ssd1305", Display "128x32_adafruit" |
+|---|
+| u8x8_Setup(u8x8_d_ssd1305_128x32_adafruit, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1305_128x32_adafruit, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1305_128x32_adafruit, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
 ## SSD1305 128X32_NONAME
 | Controller "ssd1305", Display "128x32_noname" |
 |---|
 | u8x8_Setup(u8x8_d_ssd1305_128x32_noname, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
 | u8x8_Setup(u8x8_d_ssd1305_128x32_noname, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8_d_ssd1305_128x32_noname, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+
+## SSD1305 128X32_ADAFRUIT
+| Controller "ssd1305", Display "128x32_adafruit" |
+|---|
+| u8x8_Setup(u8x8_d_ssd1305_128x32_adafruit, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1305_128x32_adafruit, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1305_128x32_adafruit, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 
 ## SSD1305 128X64_ADAFRUIT
 | Controller "ssd1305", Display "128x64_adafruit" |
@@ -487,6 +501,21 @@
 | u8x8_Setup(u8x8_d_ssd1325_nhd_128x64, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
 | u8x8_Setup(u8x8_d_ssd1325_nhd_128x64, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8_d_ssd1325_nhd_128x64, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+
+## SSD0323 OS128064
+| Controller "ssd0323", Display "os128064" |
+|---|
+| u8x8_Setup(u8x8_d_ssd0323_os128064, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_ssd0323_os128064, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_ssd0323_os128064, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_ssd0323_os128064, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
+## SSD0323 OS128064
+| Controller "ssd0323", Display "os128064" |
+|---|
+| u8x8_Setup(u8x8_d_ssd0323_os128064, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_ssd0323_os128064, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_ssd0323_os128064, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 
 ## SSD1326 ER_256X32
 | Controller "ssd1326", Display "er_256x32" |
