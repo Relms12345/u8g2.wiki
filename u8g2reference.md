@@ -1144,6 +1144,35 @@ u8g2.drawXBM(12,11, u8g2_logo_97x51_width, u8g2_logo_97x51_height,  u8g2_logo_97
 ```
 ![ref/u8g2_hello_world.png](ref/u8g2_bitmap_transparent.png)
 
+## setClipWindow
+  * **C++/Arduino Prototype:**
+```
+void U8G2::setClipWindow(u8g2_uint_t x0, u8g2_uint_t y0, u8g2_uint_t x1, u8g2_uint_t y1 );
+```
+  * **C Prototype:**
+```
+void u8g2_SetClipWindow(u8g2_t *u8g2, u8g2_uint_t x0, u8g2_uint_t y0, u8g2_uint_t x1, u8g2_uint_t y1 );
+```
+  * **Description:** Restricts all graphics output to the specified range.
+The range is defined from `x0` (included) to `x1` (excluded) and `y0` (included) to `y1` (excluded).
+Use [setMaxClipWindow](u8g2reference#setMaxClipWindow) to restore writing to
+the complete window. 
+  * **Arguments:**
+    * `u8g2`: A pointer to the u8g2 structure.
+    * `x0`: Left edge of the visible area.
+    * `y0`: Upper edge of the visible area.
+    * `x1`: Right edge +1 of the visible area.
+    * `y1`: Lower edge +1 of the visible area.
+  * **Returns:** -
+  * **See also:** [setMaxClipWindow](u8g2reference#setMaxClipWindow)
+  * **Example:** -
+```
+u8g2.setClipWindow(10, 10, 85, 30);
+u8g2.setDrawColor(1);
+u8g2.drawStr(3, 32, "U8g2");
+```
+![ref/u8g2_clip_window.png](ref/u8g2_clip_window.png)
+
 
 ## setContrast
   * **C++/Arduino Prototype:**
