@@ -40,6 +40,11 @@ flash memory (upper part of the picture, third line):
 
 ![fntpic/u8g2_font_4x6_tr.png](fntpic/u8g2_font_4x6_tr.png)
 
-These pictures are available on the [font group](fntgrp) pages.
+These pictures are available on the [font group](fntgrp) pages for each font.
+
+If there is no proper set, you can always create your own custom font with
+exactly those characters, which are required for your 
+project (see [FAQ](https://github.com/olikraus/u8g2/blob/master/doc/faq.txt))
 
 See also: [setFont](u8g2reference#setfont)
+
