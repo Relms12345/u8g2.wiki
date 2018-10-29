@@ -925,6 +925,14 @@
 | u8x8_Setup(u8x8_d_st75256_jlx256160, u8x8_cad_011, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8_d_st75256_jlx256160, u8x8_cad_011, u8x8_byte_8bit_8080mode, uC specific) |
 
+## ST75256 JLX256160_ALT
+| Controller "st75256", Display "jlx256160_alt" |
+|---|
+| u8x8_Setup(u8x8_d_st75256_jlx256160_alt, u8x8_cad_011, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st75256_jlx256160_alt, u8x8_cad_011, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st75256_jlx256160_alt, u8x8_cad_011, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_st75256_jlx256160_alt, u8x8_cad_011, u8x8_byte_8bit_8080mode, uC specific) |
+
 ## ST75256 JLX256160
 | Controller "st75256", Display "jlx256160" |
 |---|

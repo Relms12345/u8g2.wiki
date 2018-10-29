@@ -1142,6 +1142,16 @@ the required clock and data line before the reset pin:
 | U8X8_ST75256_JLX256160_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST75256_JLX256160_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
+## ST75256 JLX256160_ALT
+| Controller "st75256", Display "jlx256160_alt" |
+|---|
+| U8X8_ST75256_JLX256160_ALT_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_ST75256_JLX256160_ALT_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST75256_JLX256160_ALT_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST75256_JLX256160_ALT_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST75256_JLX256160_ALT_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_ST75256_JLX256160_ALT_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
 ## ST75256 JLX256160
 | Controller "st75256", Display "jlx256160" |
 |---|
