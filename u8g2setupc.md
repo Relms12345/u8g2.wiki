@@ -1187,6 +1187,13 @@ The last argument is discussed here: [Porting-to-new-MCU-platform](Porting-to-ne
 | u8g2_Setup_ls027b7dh01_400x240_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 800 bytes |
 | u8g2_Setup_ls027b7dh01_400x240_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 12000 bytes |
 
+## LS013B7DH05 144X168
+| Controller "ls013b7dh05", Display "144x168" | Descirption |
+|---|---|
+| u8g2_Setup_ls013b7dh05_144x168_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 144 bytes |
+| u8g2_Setup_ls013b7dh05_144x168_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 288 bytes |
+| u8g2_Setup_ls013b7dh05_144x168_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 3024 bytes |
+
 ## UC1701 EA_DOGS102
 | Controller "uc1701", Display "ea_dogs102" | Descirption |
 |---|---|

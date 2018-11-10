@@ -37,6 +37,9 @@ freedoomr25n: Contributed to u8glib, ported to u8g2. Copyright: Feel free to do 
 ## emoticons21
 ![fntpic/u8g2_font_emoticons21_tr.png](fntpic/u8g2_font_emoticons21_tr.png)
 
+## battery19
+![fntpic/u8g2_font_battery19_tn.png](fntpic/u8g2_font_battery19_tn.png)
+
 ## freedoomr10
 ![fntpic/u8g2_font_freedoomr10_tu.png](fntpic/u8g2_font_freedoomr10_tu.png)
 

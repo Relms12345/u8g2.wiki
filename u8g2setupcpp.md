@@ -1487,6 +1487,19 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_LS027B7DH01_400X240_2_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 800 bytes |
 | U8G2_LS027B7DH01_400X240_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 12000 bytes |
 
+## LS013B7DH05 144X168
+| Controller "ls013b7dh05", Display "144x168" | Descirption |
+|---|---|
+| U8G2_LS013B7DH05_144X168_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 144 bytes |
+| U8G2_LS013B7DH05_144X168_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 288 bytes |
+| U8G2_LS013B7DH05_144X168_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | full framebuffer, size = 3024 bytes |
+| U8G2_LS013B7DH05_144X168_1_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 144 bytes |
+| U8G2_LS013B7DH05_144X168_2_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 288 bytes |
+| U8G2_LS013B7DH05_144X168_F_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 3024 bytes |
+| U8G2_LS013B7DH05_144X168_1_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 144 bytes |
+| U8G2_LS013B7DH05_144X168_2_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 288 bytes |
+| U8G2_LS013B7DH05_144X168_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 3024 bytes |
+
 ## UC1701 EA_DOGS102
 | Controller "uc1701", Display "ea_dogs102" | Descirption |
 |---|---|
