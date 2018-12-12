@@ -351,6 +351,8 @@ Examples:
 
 Discussion: https://github.com/olikraus/u8g2/issues/179
 
+External Blog: https://elastic-notes.blogspot.com/2018/10/u8g2-library-usage-with-stm32-mcu.html
+
 ## ESP32 ESP-IDF
 
 Discussion: https://github.com/olikraus/u8g2/issues/187
