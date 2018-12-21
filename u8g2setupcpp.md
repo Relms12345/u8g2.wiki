@@ -82,6 +82,7 @@
     * [ST7920 128X64](#st7920-128x64)
     * [LS013B7DH03 128X128](#ls013b7dh03-128x128)
     * [LS027B7DH01 400X240](#ls027b7dh01-400x240)
+    * [LS013B7DH05 144X168](#ls013b7dh05-144x168)
     * [UC1701 EA_DOGS102](#uc1701-ea_dogs102)
     * [UC1701 MINI12864](#uc1701-mini12864)
     * [PCD8544 84X48](#pcd8544-84x48)
@@ -129,6 +130,7 @@
     * [ST75256 JLX256128](#st75256-jlx256128)
     * [ST75256 JLX256128](#st75256-jlx256128)
     * [ST75256 JLX256160](#st75256-jlx256160)
+    * [ST75256 JLX256160_ALT](#st75256-jlx256160_alt)
     * [ST75256 JLX256160](#st75256-jlx256160)
     * [ST75256 JLX240160](#st75256-jlx240160)
     * [ST75256 JLX240160](#st75256-jlx240160)
@@ -1436,6 +1438,9 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_ST7920_192X32_1_HW_SPI(rotation, cs [, reset]) | page buffer, size = 192 bytes |
 | U8G2_ST7920_192X32_2_HW_SPI(rotation, cs [, reset]) | page buffer, size = 384 bytes |
 | U8G2_ST7920_192X32_F_HW_SPI(rotation, cs [, reset]) | full framebuffer, size = 768 bytes |
+| U8G2_ST7920_192X32_1_2ND_HW_SPI(rotation, cs [, reset]) | page buffer, size = 192 bytes |
+| U8G2_ST7920_192X32_2_2ND_HW_SPI(rotation, cs [, reset]) | page buffer, size = 384 bytes |
+| U8G2_ST7920_192X32_F_2ND_HW_SPI(rotation, cs [, reset]) | full framebuffer, size = 768 bytes |
 
 ## ST7920 128X64
 | Controller "st7920", Display "128x64" | Descirption |
@@ -1460,6 +1465,9 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_ST7920_128X64_1_HW_SPI(rotation, cs [, reset]) | page buffer, size = 128 bytes |
 | U8G2_ST7920_128X64_2_HW_SPI(rotation, cs [, reset]) | page buffer, size = 256 bytes |
 | U8G2_ST7920_128X64_F_HW_SPI(rotation, cs [, reset]) | full framebuffer, size = 1024 bytes |
+| U8G2_ST7920_128X64_1_2ND_HW_SPI(rotation, cs [, reset]) | page buffer, size = 128 bytes |
+| U8G2_ST7920_128X64_2_2ND_HW_SPI(rotation, cs [, reset]) | page buffer, size = 256 bytes |
+| U8G2_ST7920_128X64_F_2ND_HW_SPI(rotation, cs [, reset]) | full framebuffer, size = 1024 bytes |
 
 ## LS013B7DH03 128X128
 | Controller "ls013b7dh03", Display "128x128" | Descirption |

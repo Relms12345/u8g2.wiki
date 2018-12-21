@@ -76,6 +76,7 @@
     * [ST7920 128X64](#st7920-128x64)
     * [LS013B7DH03 128X128](#ls013b7dh03-128x128)
     * [LS027B7DH01 400X240](#ls027b7dh01-400x240)
+    * [LS013B7DH05 144X168](#ls013b7dh05-144x168)
     * [UC1701 EA_DOGS102](#uc1701-ea_dogs102)
     * [UC1701 MINI12864](#uc1701-mini12864)
     * [PCD8544 84X48](#pcd8544-84x48)
@@ -123,6 +124,7 @@
     * [ST75256 JLX256128](#st75256-jlx256128)
     * [ST75256 JLX256128](#st75256-jlx256128)
     * [ST75256 JLX256160](#st75256-jlx256160)
+    * [ST75256 JLX256160_ALT](#st75256-jlx256160_alt)
     * [ST75256 JLX256160](#st75256-jlx256160)
     * [ST75256 JLX240160](#st75256-jlx240160)
     * [ST75256 JLX240160](#st75256-jlx240160)
@@ -1148,6 +1150,9 @@ The last argument is discussed here: [Porting-to-new-MCU-platform](Porting-to-ne
 | u8g2_Setup_st7920_s_192x32_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 192 bytes |
 | u8g2_Setup_st7920_s_192x32_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 384 bytes |
 | u8g2_Setup_st7920_s_192x32_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 768 bytes |
+| u8g2_Setup_st7920_s_192x32_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 192 bytes |
+| u8g2_Setup_st7920_s_192x32_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 384 bytes |
+| u8g2_Setup_st7920_s_192x32_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 768 bytes |
 
 ## ST7920 128X64
 | Controller "st7920", Display "128x64" | Descirption |
@@ -1169,6 +1174,9 @@ The last argument is discussed here: [Porting-to-new-MCU-platform](Porting-to-ne
 | u8g2_Setup_st7920_s_128x64_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 128 bytes |
 | u8g2_Setup_st7920_s_128x64_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 256 bytes |
 | u8g2_Setup_st7920_s_128x64_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 1024 bytes |
+| u8g2_Setup_st7920_s_128x64_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_st7920_s_128x64_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_st7920_s_128x64_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 1024 bytes |
 | u8g2_Setup_st7920_s_128x64_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 128 bytes |
 | u8g2_Setup_st7920_s_128x64_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 256 bytes |
 | u8g2_Setup_st7920_s_128x64_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 1024 bytes |
