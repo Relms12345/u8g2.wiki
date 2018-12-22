@@ -1807,4 +1807,4 @@ u8g2.sendBuffer();
 ```
  ![ref/u8g2_tile_row.png](ref/u8g2_tile_row.png)
 
-
+ * **Example 2:** See here: [UpdatePartly/UpdatePartly.ino](https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8g2_page_buffer/UpdatePartly/UpdatePartly.ino)
