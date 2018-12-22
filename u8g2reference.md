@@ -1774,7 +1774,8 @@ void U8G2::setBufferCurrTileRow(uint8_t  row)
 ```
 void u8g2_setBufferCurrTileRow(u8g2_t *u8g2, uint8_t  row)
 ```
-  * **Description:** Set the position of the pixel buffer for the [sendBuffer](u8g2reference#sendbuffer) command.
+  * **Description:** Set the position of the pixel buffer for the [sendBuffer](u8g2reference#sendbuffer) command 
+   and also sets the area into which all the graphics commands write.
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
     * `row`: Location for the pixel buffer on the display. `row` is the "tile" position and must be multiplied with 8 to get the pixel position.
