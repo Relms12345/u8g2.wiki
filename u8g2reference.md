@@ -1790,12 +1790,11 @@ void u8g2_setBufferCurrTileRow(u8g2_t *u8g2, uint8_t  row)
   in the buffer. With `row = 0` pixel with y values from 0 to 7 will be visible.
   Note that the lower letter `g` is not visible visible: The lower part of the lower 
   letter `g` is placed at pixel line y=8.
-  Once the buffer is filled, the buffer content is sent to  row 2 (linse 16 ... 23) 
+  Once the buffer is filled, the buffer content is sent to  row 2 (linse 16..23) 
   and tile row 4 (lines 32..39). Especially the buffer is not sent to row 0, so
-  the text does not appear in the lines 0 ... 7.
+  the text does not appear in the lines 0..7.
   
-  
-  ``` 
+``` 
 u8g2.setBufferCurrTileRow(0);       // let y=0 be the topmost row of the buffer
 u8g2.clearBuffer();
 u8g2.setFont(u8g2_font_helvB08_tr);
