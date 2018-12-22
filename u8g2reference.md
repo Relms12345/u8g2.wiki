@@ -1154,7 +1154,7 @@ void U8G2::setBusClock(uint32_t clock_speed);
 ```
   * **Description:** Arduino environment only: Assign the bus clock speed (frequency)
 for I2C and SPI. Default values will be used if this function is not called. This command
-must be placed before [u8g2.begin()](u8g2reference#begin).
+must be placed before the first call to [u8g2.begin()](u8g2reference#begin) or [u8g2.initDisplay()](u8g2reference#initdisplay).
   * **Arguments:**
     * `clock_speed`: I2C or SPI bus clock frequency (in Hz)
   * **Returns:** -
