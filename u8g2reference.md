@@ -1783,5 +1783,17 @@ void u8g2_setBufferCurrTileRow(u8g2_t *u8g2, uint8_t  row)
   * **Note:** Never use this command inside of the [firstPage](u8g2reference#firstpage)/[nextPage](u8g2reference#nextpage) loop. It may cause an infinite loop if the current position is modified.
   * **See also:** [getBufferPtr](u8g2reference#getbufferptr), [sendBuffer](u8g2reference#sendbuffer).
 
+  * **Example:**
+``` 
+u8g2.setBufferCurrTileRow(&u8g2, 0);       // let y=0 be the topmost row of the buffer
+u8g2.setFont(&u8g2, u8g2_font_helvB08_tr);
+u8g2.drawStr(&u8g2, 2, 8, "abcdefg");
+
+u8g2.setBufferCurrTileRow(&u8g2, 2);	// write the buffer to tile tile row 2 (y=16) on the display
+u8g2.sendBuffer(&u8g2);
+u8g2.setBufferCurrTileRow(&u8g2, 4);	// write the same buffer to tile row 4 (y=32) on the display
+u8g2.sendBuffer(&u8g2);
+```
+ ![ref/u8g2_tile_row.png](ref/u8g2_tile_row.png)
 
 
