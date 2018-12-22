@@ -1783,16 +1783,29 @@ void u8g2_setBufferCurrTileRow(u8g2_t *u8g2, uint8_t  row)
   * **Note:** Never use this command inside of the [firstPage](u8g2reference#firstpage)/[nextPage](u8g2reference#nextpage) loop. It may cause an infinite loop if the current position is modified.
   * **See also:** [getBufferPtr](u8g2reference#getbufferptr), [sendBuffer](u8g2reference#sendbuffer).
 
-  * **Example:**
+  * **Example:** The examples shows how to update single tile rows (8 pixel height) on 
+   on the display and how to copy this row multiple times to different row positions.
+  The example also assumes, that the page hight is 8 pixel (`_1_` constructor).
+  In the first part, `setBufferCurrTileRow` is used to define which y values are placed
+  in the buffer. With `row = 0` pixel with y values from 0 to 7 will be visible.
+  Note that the lower letter `g` is not visible visible: The lower part of the lower 
+  letter `g` is placed at pixel line y=8.
+  
+  Once the buffer is filled, the buffer content is sent to  row 2 (linse 16 ... 23) 
+  and tile row 4 (lines 32..39). Especially the buffer is not sent to row 0, so
+  the text does not appear in the lines 0 ... 7.
+  
+  
 ``` 
-u8g2.setBufferCurrTileRow(&u8g2, 0);       // let y=0 be the topmost row of the buffer
-u8g2.setFont(&u8g2, u8g2_font_helvB08_tr);
-u8g2.drawStr(&u8g2, 2, 8, "abcdefg");
+u8g2.setBufferCurrTileRow(0);       // let y=0 be the topmost row of the buffer
+u8g2.clearBuffer();
+u8g2.setFont(u8g2_font_helvB08_tr);
+u8g2.drawStr(2, 8, "abcdefg");
 
-u8g2.setBufferCurrTileRow(&u8g2, 2);	// write the buffer to tile tile row 2 (y=16) on the display
-u8g2.sendBuffer(&u8g2);
-u8g2.setBufferCurrTileRow(&u8g2, 4);	// write the same buffer to tile row 4 (y=32) on the display
-u8g2.sendBuffer(&u8g2);
+u8g2.setBufferCurrTileRow(2);	// write the buffer to tile row 2 (y=16) on the display
+u8g2.sendBuffer();
+u8g2.setBufferCurrTileRow(4);	// write the same buffer to tile row 4 (y=32) on the display
+u8g2.sendBuffer();
 ```
  ![ref/u8g2_tile_row.png](ref/u8g2_tile_row.png)
 
