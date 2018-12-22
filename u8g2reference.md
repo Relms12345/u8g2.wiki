@@ -1784,7 +1784,7 @@ void u8g2_setBufferCurrTileRow(u8g2_t *u8g2, uint8_t  row)
   * **See also:** [getBufferPtr](u8g2reference#getbufferptr), [sendBuffer](u8g2reference#sendbuffer).
 
   * **Example:** The examples shows how to update single tile rows (8 pixel height) on 
-   on the display and how to copy this row multiple times to different row positions.
+  the display and how to copy this row multiple times to different row positions.
   The example also assumes, that the page hight is 8 pixel (`_1_` constructor).
   In the first part, `setBufferCurrTileRow` is used to define which y values are placed
   in the buffer. With `row = 0` pixel with y values from 0 to 7 will be visible.
@@ -1795,7 +1795,7 @@ void u8g2_setBufferCurrTileRow(u8g2_t *u8g2, uint8_t  row)
   the text does not appear in the lines 0 ... 7.
   
   
-``` 
+  ``` 
 u8g2.setBufferCurrTileRow(0);       // let y=0 be the topmost row of the buffer
 u8g2.clearBuffer();
 u8g2.setFont(u8g2_font_helvB08_tr);
