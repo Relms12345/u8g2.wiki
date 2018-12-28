@@ -1305,7 +1305,7 @@ by [drawCircle](u8g2reference#drawcircle), [drawDisc](u8g2reference#drawdisc), [
 u8g2.setFontMode(1);  /* activate transparent font mode */
 u8g2.setDrawColor(1); /* color 1 for the box */
 u8g2.drawBox(22, 2, 35, 50);
-u8g2.setFont(u8g2.font_ncenB14_tf);
+u8g2.setFont(u8g2_font_ncenB14_tf);
 u8g2.setDrawColor(0);
 u8g2.drawStr(5, 18, "abcd");
 u8g2.setDrawColor(1);
