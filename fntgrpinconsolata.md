@@ -19,6 +19,9 @@
     * [inr53](#inr53)
     * [inr57](#inr57)
     * [inr62](#inr62)
+    * [inr21_2x4](#inr21_2x4)
+    * [inr33_3x6](#inr33_3x6)
+    * [inr46_4x8](#inr46_4x8)
     * [inb16](#inb16)
     * [inb19](#inb19)
     * [inb21](#inb21)
@@ -33,6 +36,9 @@
     * [inb53](#inb53)
     * [inb57](#inb57)
     * [inb63](#inb63)
+    * [inb21_2x4](#inb21_2x4)
+    * [inb33_3x6](#inb33_3x6)
+    * [inb46_4x8](#inb46_4x8)
 
 [tocend]: # (toc end)
 
@@ -131,6 +137,21 @@ Inconsolata LGC is licensed under SIL OFL.
 ## inr62
 ![fntpic/u8g2_font_inr62_mn.png](fntpic/u8g2_font_inr62_mn.png)
 
+## inr21_2x4
+![fntpic/u8x8_font_inr21_2x4_f.png](fntpic/u8x8_font_inr21_2x4_f.png)
+![fntpic/u8x8_font_inr21_2x4_r.png](fntpic/u8x8_font_inr21_2x4_r.png)
+![fntpic/u8x8_font_inr21_2x4_n.png](fntpic/u8x8_font_inr21_2x4_n.png)
+
+## inr33_3x6
+![fntpic/u8x8_font_inr33_3x6_f.png](fntpic/u8x8_font_inr33_3x6_f.png)
+![fntpic/u8x8_font_inr33_3x6_r.png](fntpic/u8x8_font_inr33_3x6_r.png)
+![fntpic/u8x8_font_inr33_3x6_n.png](fntpic/u8x8_font_inr33_3x6_n.png)
+
+## inr46_4x8
+![fntpic/u8x8_font_inr46_4x8_f.png](fntpic/u8x8_font_inr46_4x8_f.png)
+![fntpic/u8x8_font_inr46_4x8_r.png](fntpic/u8x8_font_inr46_4x8_r.png)
+![fntpic/u8x8_font_inr46_4x8_n.png](fntpic/u8x8_font_inr46_4x8_n.png)
+
 ## inb16
 ![fntpic/u8g2_font_inb16_mf.png](fntpic/u8g2_font_inb16_mf.png)
 ![fntpic/u8g2_font_inb16_mr.png](fntpic/u8g2_font_inb16_mr.png)
@@ -196,3 +217,18 @@ Inconsolata LGC is licensed under SIL OFL.
 
 ## inb63
 ![fntpic/u8g2_font_inb63_mn.png](fntpic/u8g2_font_inb63_mn.png)
+
+## inb21_2x4
+![fntpic/u8x8_font_inb21_2x4_f.png](fntpic/u8x8_font_inb21_2x4_f.png)
+![fntpic/u8x8_font_inb21_2x4_r.png](fntpic/u8x8_font_inb21_2x4_r.png)
+![fntpic/u8x8_font_inb21_2x4_n.png](fntpic/u8x8_font_inb21_2x4_n.png)
+
+## inb33_3x6
+![fntpic/u8x8_font_inb33_3x6_f.png](fntpic/u8x8_font_inb33_3x6_f.png)
+![fntpic/u8x8_font_inb33_3x6_r.png](fntpic/u8x8_font_inb33_3x6_r.png)
+![fntpic/u8x8_font_inb33_3x6_n.png](fntpic/u8x8_font_inb33_3x6_n.png)
+
+## inb46_4x8
+![fntpic/u8x8_font_inb46_4x8_f.png](fntpic/u8x8_font_inb46_4x8_f.png)
+![fntpic/u8x8_font_inb46_4x8_r.png](fntpic/u8x8_font_inb46_4x8_r.png)
+![fntpic/u8x8_font_inb46_4x8_n.png](fntpic/u8x8_font_inb46_4x8_n.png)

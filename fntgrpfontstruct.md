@@ -62,6 +62,8 @@
     * [maniac](#maniac)
     * [lucasarts_scumm_subtitle_o](#lucasarts_scumm_subtitle_o)
     * [lucasarts_scumm_subtitle_r](#lucasarts_scumm_subtitle_r)
+    * [lucasarts_scumm_subtitle_o_2x2](#lucasarts_scumm_subtitle_o_2x2)
+    * [lucasarts_scumm_subtitle_r_2x2](#lucasarts_scumm_subtitle_r_2x2)
 
 [tocend]: # (toc end)
 
@@ -372,3 +374,13 @@ licensed under a Creative Commons Attribution Non-commercial Share Alike license
 ![fntpic/u8g2_font_lucasarts_scumm_subtitle_r_tf.png](fntpic/u8g2_font_lucasarts_scumm_subtitle_r_tf.png)
 ![fntpic/u8g2_font_lucasarts_scumm_subtitle_r_tr.png](fntpic/u8g2_font_lucasarts_scumm_subtitle_r_tr.png)
 ![fntpic/u8g2_font_lucasarts_scumm_subtitle_r_tn.png](fntpic/u8g2_font_lucasarts_scumm_subtitle_r_tn.png)
+
+## lucasarts_scumm_subtitle_o_2x2
+![fntpic/u8x8_font_lucasarts_scumm_subtitle_o_2x2_f.png](fntpic/u8x8_font_lucasarts_scumm_subtitle_o_2x2_f.png)
+![fntpic/u8x8_font_lucasarts_scumm_subtitle_o_2x2_r.png](fntpic/u8x8_font_lucasarts_scumm_subtitle_o_2x2_r.png)
+![fntpic/u8x8_font_lucasarts_scumm_subtitle_o_2x2_n.png](fntpic/u8x8_font_lucasarts_scumm_subtitle_o_2x2_n.png)
+
+## lucasarts_scumm_subtitle_r_2x2
+![fntpic/u8x8_font_lucasarts_scumm_subtitle_r_2x2_f.png](fntpic/u8x8_font_lucasarts_scumm_subtitle_r_2x2_f.png)
+![fntpic/u8x8_font_lucasarts_scumm_subtitle_r_2x2_r.png](fntpic/u8x8_font_lucasarts_scumm_subtitle_r_2x2_r.png)
+![fntpic/u8x8_font_lucasarts_scumm_subtitle_r_2x2_n.png](fntpic/u8x8_font_lucasarts_scumm_subtitle_r_2x2_n.png)

@@ -36,6 +36,12 @@
     * [open_iconic_thing_2x](#open_iconic_thing_2x)
     * [open_iconic_weather_2x](#open_iconic_weather_2x)
     * [open_iconic_www_2x](#open_iconic_www_2x)
+    * [open_iconic_arrow_2x2](#open_iconic_arrow_2x2)
+    * [open_iconic_check_2x2](#open_iconic_check_2x2)
+    * [open_iconic_embedded_2x2](#open_iconic_embedded_2x2)
+    * [open_iconic_play_2x2](#open_iconic_play_2x2)
+    * [open_iconic_thing_2x2](#open_iconic_thing_2x2)
+    * [open_iconic_weather_2x2](#open_iconic_weather_2x2)
     * [open_iconic_all_4x](#open_iconic_all_4x)
     * [open_iconic_app_4x](#open_iconic_app_4x)
     * [open_iconic_arrow_4x](#open_iconic_arrow_4x)
@@ -51,6 +57,12 @@
     * [open_iconic_thing_4x](#open_iconic_thing_4x)
     * [open_iconic_weather_4x](#open_iconic_weather_4x)
     * [open_iconic_www_4x](#open_iconic_www_4x)
+    * [open_iconic_arrow_4x4](#open_iconic_arrow_4x4)
+    * [open_iconic_check_4x4](#open_iconic_check_4x4)
+    * [open_iconic_embedded_4x4](#open_iconic_embedded_4x4)
+    * [open_iconic_play_4x4](#open_iconic_play_4x4)
+    * [open_iconic_thing_4x4](#open_iconic_thing_4x4)
+    * [open_iconic_weather_4x4](#open_iconic_weather_4x4)
     * [open_iconic_all_6x](#open_iconic_all_6x)
     * [open_iconic_app_6x](#open_iconic_app_6x)
     * [open_iconic_arrow_6x](#open_iconic_arrow_6x)
@@ -81,6 +93,12 @@
     * [open_iconic_thing_8x](#open_iconic_thing_8x)
     * [open_iconic_weather_8x](#open_iconic_weather_8x)
     * [open_iconic_www_8x](#open_iconic_www_8x)
+    * [open_iconic_arrow_8x8](#open_iconic_arrow_8x8)
+    * [open_iconic_check_8x8](#open_iconic_check_8x8)
+    * [open_iconic_embedded_8x8](#open_iconic_embedded_8x8)
+    * [open_iconic_play_8x8](#open_iconic_play_8x8)
+    * [open_iconic_thing_8x8](#open_iconic_thing_8x8)
+    * [open_iconic_weather_8x8](#open_iconic_weather_8x8)
 
 [tocend]: # (toc end)
 
@@ -225,6 +243,24 @@ Open Iconic Icons are available under the SIL OPEN FONT LICENSE ([https://github
 ## open_iconic_www_2x
 ![fntpic/u8g2_font_open_iconic_www_2x_t.png](fntpic/u8g2_font_open_iconic_www_2x_t.png)
 
+## open_iconic_arrow_2x2
+![fntpic/u8x8_font_open_iconic_arrow_2x2.png](fntpic/u8x8_font_open_iconic_arrow_2x2.png)
+
+## open_iconic_check_2x2
+![fntpic/u8x8_font_open_iconic_check_2x2.png](fntpic/u8x8_font_open_iconic_check_2x2.png)
+
+## open_iconic_embedded_2x2
+![fntpic/u8x8_font_open_iconic_embedded_2x2.png](fntpic/u8x8_font_open_iconic_embedded_2x2.png)
+
+## open_iconic_play_2x2
+![fntpic/u8x8_font_open_iconic_play_2x2.png](fntpic/u8x8_font_open_iconic_play_2x2.png)
+
+## open_iconic_thing_2x2
+![fntpic/u8x8_font_open_iconic_thing_2x2.png](fntpic/u8x8_font_open_iconic_thing_2x2.png)
+
+## open_iconic_weather_2x2
+![fntpic/u8x8_font_open_iconic_weather_2x2.png](fntpic/u8x8_font_open_iconic_weather_2x2.png)
+
 ## open_iconic_all_4x
 ![fntpic/u8g2_font_open_iconic_all_4x_t.png](fntpic/u8g2_font_open_iconic_all_4x_t.png)
 
@@ -269,6 +305,24 @@ Open Iconic Icons are available under the SIL OPEN FONT LICENSE ([https://github
 
 ## open_iconic_www_4x
 ![fntpic/u8g2_font_open_iconic_www_4x_t.png](fntpic/u8g2_font_open_iconic_www_4x_t.png)
+
+## open_iconic_arrow_4x4
+![fntpic/u8x8_font_open_iconic_arrow_4x4.png](fntpic/u8x8_font_open_iconic_arrow_4x4.png)
+
+## open_iconic_check_4x4
+![fntpic/u8x8_font_open_iconic_check_4x4.png](fntpic/u8x8_font_open_iconic_check_4x4.png)
+
+## open_iconic_embedded_4x4
+![fntpic/u8x8_font_open_iconic_embedded_4x4.png](fntpic/u8x8_font_open_iconic_embedded_4x4.png)
+
+## open_iconic_play_4x4
+![fntpic/u8x8_font_open_iconic_play_4x4.png](fntpic/u8x8_font_open_iconic_play_4x4.png)
+
+## open_iconic_thing_4x4
+![fntpic/u8x8_font_open_iconic_thing_4x4.png](fntpic/u8x8_font_open_iconic_thing_4x4.png)
+
+## open_iconic_weather_4x4
+![fntpic/u8x8_font_open_iconic_weather_4x4.png](fntpic/u8x8_font_open_iconic_weather_4x4.png)
 
 ## open_iconic_all_6x
 ![fntpic/u8g2_font_open_iconic_all_6x_t.png](fntpic/u8g2_font_open_iconic_all_6x_t.png)
@@ -359,3 +413,21 @@ Open Iconic Icons are available under the SIL OPEN FONT LICENSE ([https://github
 
 ## open_iconic_www_8x
 ![fntpic/u8g2_font_open_iconic_www_8x_t.png](fntpic/u8g2_font_open_iconic_www_8x_t.png)
+
+## open_iconic_arrow_8x8
+![fntpic/u8x8_font_open_iconic_arrow_8x8.png](fntpic/u8x8_font_open_iconic_arrow_8x8.png)
+
+## open_iconic_check_8x8
+![fntpic/u8x8_font_open_iconic_check_8x8.png](fntpic/u8x8_font_open_iconic_check_8x8.png)
+
+## open_iconic_embedded_8x8
+![fntpic/u8x8_font_open_iconic_embedded_8x8.png](fntpic/u8x8_font_open_iconic_embedded_8x8.png)
+
+## open_iconic_play_8x8
+![fntpic/u8x8_font_open_iconic_play_8x8.png](fntpic/u8x8_font_open_iconic_play_8x8.png)
+
+## open_iconic_thing_8x8
+![fntpic/u8x8_font_open_iconic_thing_8x8.png](fntpic/u8x8_font_open_iconic_thing_8x8.png)
+
+## open_iconic_weather_8x8
+![fntpic/u8x8_font_open_iconic_weather_8x8.png](fntpic/u8x8_font_open_iconic_weather_8x8.png)

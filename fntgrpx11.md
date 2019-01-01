@@ -27,6 +27,10 @@
     * [9x18](#9x18)
     * [9x18B](#9x18b)
     * [10x20](#10x20)
+    * [8x13_1x2](#8x13_1x2)
+    * [8x13B_1x2](#8x13b_1x2)
+    * [7x14_1x2](#7x14_1x2)
+    * [7x14B_1x2](#7x14b_1x2)
 
 [tocend]: # (toc end)
 
@@ -310,3 +314,23 @@ Copyright string from the font file: "Public domain font.  Share and enjoy." or 
 ![fntpic/u8g2_font_10x20_t_cyrillic.png](fntpic/u8g2_font_10x20_t_cyrillic.png)
 
 ![fntpic/u8g2_font_10x20_t_arabic.png](fntpic/u8g2_font_10x20_t_arabic.png)
+
+## 8x13_1x2
+![fntpic/u8x8_font_8x13_1x2_f.png](fntpic/u8x8_font_8x13_1x2_f.png)
+![fntpic/u8x8_font_8x13_1x2_r.png](fntpic/u8x8_font_8x13_1x2_r.png)
+![fntpic/u8x8_font_8x13_1x2_n.png](fntpic/u8x8_font_8x13_1x2_n.png)
+
+## 8x13B_1x2
+![fntpic/u8x8_font_8x13B_1x2_f.png](fntpic/u8x8_font_8x13B_1x2_f.png)
+![fntpic/u8x8_font_8x13B_1x2_r.png](fntpic/u8x8_font_8x13B_1x2_r.png)
+![fntpic/u8x8_font_8x13B_1x2_n.png](fntpic/u8x8_font_8x13B_1x2_n.png)
+
+## 7x14_1x2
+![fntpic/u8x8_font_7x14_1x2_f.png](fntpic/u8x8_font_7x14_1x2_f.png)
+![fntpic/u8x8_font_7x14_1x2_r.png](fntpic/u8x8_font_7x14_1x2_r.png)
+![fntpic/u8x8_font_7x14_1x2_n.png](fntpic/u8x8_font_7x14_1x2_n.png)
+
+## 7x14B_1x2
+![fntpic/u8x8_font_7x14B_1x2_f.png](fntpic/u8x8_font_7x14B_1x2_f.png)
+![fntpic/u8x8_font_7x14B_1x2_r.png](fntpic/u8x8_font_7x14B_1x2_r.png)
+![fntpic/u8x8_font_7x14B_1x2_n.png](fntpic/u8x8_font_7x14B_1x2_n.png)

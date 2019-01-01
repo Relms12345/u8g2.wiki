@@ -22,6 +22,7 @@
     * [rosencrantz_nbp](#rosencrantz_nbp)
     * [guildenstern_nbp](#guildenstern_nbp)
     * [astragal_nbp](#astragal_nbp)
+    * [shylock_nbp_1x2](#shylock_nbp_1x2)
 
 [tocend]: # (toc end)
 
@@ -204,3 +205,8 @@ Note: "rosencrantz-nbp" includes "guildenstern-nbp".
 ![fntpic/u8g2_font_astragal_nbp_tf.png](fntpic/u8g2_font_astragal_nbp_tf.png)
 ![fntpic/u8g2_font_astragal_nbp_tr.png](fntpic/u8g2_font_astragal_nbp_tr.png)
 ![fntpic/u8g2_font_astragal_nbp_tn.png](fntpic/u8g2_font_astragal_nbp_tn.png)
+
+## shylock_nbp_1x2
+![fntpic/u8x8_font_shylock_nbp_1x2_f.png](fntpic/u8x8_font_shylock_nbp_1x2_f.png)
+![fntpic/u8x8_font_shylock_nbp_1x2_r.png](fntpic/u8x8_font_shylock_nbp_1x2_r.png)
+![fntpic/u8x8_font_shylock_nbp_1x2_n.png](fntpic/u8x8_font_shylock_nbp_1x2_n.png)

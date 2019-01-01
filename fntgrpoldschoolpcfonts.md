@@ -11,6 +11,8 @@
     * [pxplusibmvga8](#pxplusibmvga8)
     * [px437wyse700a](#px437wyse700a)
     * [px437wyse700b](#px437wyse700b)
+    * [px437wyse700a_2x2](#px437wyse700a_2x2)
+    * [px437wyse700b_2x2](#px437wyse700b_2x2)
 
 [tocend]: # (toc end)
 
@@ -122,3 +124,13 @@ From http://int10h.org/oldschool-pc-fonts/readme/#legal_stuff :
 ![fntpic/u8g2_font_px437wyse700b_mf.png](fntpic/u8g2_font_px437wyse700b_mf.png)
 ![fntpic/u8g2_font_px437wyse700b_mr.png](fntpic/u8g2_font_px437wyse700b_mr.png)
 ![fntpic/u8g2_font_px437wyse700b_mn.png](fntpic/u8g2_font_px437wyse700b_mn.png)
+
+## px437wyse700a_2x2
+![fntpic/u8x8_font_px437wyse700a_2x2_f.png](fntpic/u8x8_font_px437wyse700a_2x2_f.png)
+![fntpic/u8x8_font_px437wyse700a_2x2_r.png](fntpic/u8x8_font_px437wyse700a_2x2_r.png)
+![fntpic/u8x8_font_px437wyse700a_2x2_n.png](fntpic/u8x8_font_px437wyse700a_2x2_n.png)
+
+## px437wyse700b_2x2
+![fntpic/u8x8_font_px437wyse700b_2x2_f.png](fntpic/u8x8_font_px437wyse700b_2x2_f.png)
+![fntpic/u8x8_font_px437wyse700b_2x2_r.png](fntpic/u8x8_font_px437wyse700b_2x2_r.png)
+![fntpic/u8x8_font_px437wyse700b_2x2_n.png](fntpic/u8x8_font_px437wyse700b_2x2_n.png)

@@ -16,6 +16,10 @@
     * [courR14](#courr14)
     * [courR18](#courr18)
     * [courR24](#courr24)
+    * [courB18_2x3](#courb18_2x3)
+    * [courR18_2x3](#courr18_2x3)
+    * [courB24_3x4](#courb24_3x4)
+    * [courR24_3x4](#courr24_3x4)
     * [helvB08](#helvb08)
     * [helvB10](#helvb10)
     * [helvB12](#helvb12)
@@ -150,6 +154,26 @@ Font Copyright Statement: "Copyright (c) 1984, 1987 Adobe Systems Incorporated. 
 ![fntpic/u8g2_font_courR24_tf.png](fntpic/u8g2_font_courR24_tf.png)
 ![fntpic/u8g2_font_courR24_tr.png](fntpic/u8g2_font_courR24_tr.png)
 ![fntpic/u8g2_font_courR24_tn.png](fntpic/u8g2_font_courR24_tn.png)
+
+## courB18_2x3
+![fntpic/u8x8_font_courB18_2x3_f.png](fntpic/u8x8_font_courB18_2x3_f.png)
+![fntpic/u8x8_font_courB18_2x3_r.png](fntpic/u8x8_font_courB18_2x3_r.png)
+![fntpic/u8x8_font_courB18_2x3_n.png](fntpic/u8x8_font_courB18_2x3_n.png)
+
+## courR18_2x3
+![fntpic/u8x8_font_courR18_2x3_f.png](fntpic/u8x8_font_courR18_2x3_f.png)
+![fntpic/u8x8_font_courR18_2x3_r.png](fntpic/u8x8_font_courR18_2x3_r.png)
+![fntpic/u8x8_font_courR18_2x3_n.png](fntpic/u8x8_font_courR18_2x3_n.png)
+
+## courB24_3x4
+![fntpic/u8x8_font_courB24_3x4_f.png](fntpic/u8x8_font_courB24_3x4_f.png)
+![fntpic/u8x8_font_courB24_3x4_r.png](fntpic/u8x8_font_courB24_3x4_r.png)
+![fntpic/u8x8_font_courB24_3x4_n.png](fntpic/u8x8_font_courB24_3x4_n.png)
+
+## courR24_3x4
+![fntpic/u8x8_font_courR24_3x4_f.png](fntpic/u8x8_font_courR24_3x4_f.png)
+![fntpic/u8x8_font_courR24_3x4_r.png](fntpic/u8x8_font_courR24_3x4_r.png)
+![fntpic/u8x8_font_courR24_3x4_n.png](fntpic/u8x8_font_courR24_3x4_n.png)
 
 ## helvB08
 ![fntpic/u8g2_font_helvB08_tf.png](fntpic/u8g2_font_helvB08_tf.png)
