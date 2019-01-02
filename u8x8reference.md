@@ -134,11 +134,13 @@ void u8x8_ClearLine(u8x8_t *u8x8, uint8_t row);
   * **C++ Prototype:**
 ```
 void U8X8::drawGlyph(uint8_t x, uint8_t y, uint8_t encoding)
+void U8X8::draw1x2Glyph(uint8_t x, uint8_t y, uint8_t encoding)
 void U8X8::draw2x2Glyph(uint8_t x, uint8_t y, uint8_t encoding)
 ```
   * **C Prototype:**
 ```
 void u8x8_DrawGlyph(u8x8_t *u8x8, uint8_t x, uint8_t y, uint8_t encoding);
+void u8x8_Draw1x2Glyph(u8x8_t *u8x8, uint8_t x, uint8_t y, uint8_t encoding);
 void u8x8_Draw2x2Glyph(u8x8_t *u8x8, uint8_t x, uint8_t y, uint8_t encoding);
 ```
   * **Description:** Draw a single character. 
@@ -146,13 +148,17 @@ The character is placed in column `x` and row `y`.
 A graphics display with 128x64 pixel has 16 colums and 8 rows. For such a display suitable
 values for `x` are 0 to 15. In u8x8 a font may contain up to
 255 characters.
-The `2x2` variant draws double sized glyphs.
+The `1x2` and `2x2` variants scale up glyphs in y and x/y directions.
   * **Arguments:**
     * `u8x8`: A pointer to the u8x8 structure.
     * `x`, `y`: Column/row position of the character on the display.
     * `s`:  Text.
   * **Returns:** -
-  * **See also:** [setFont](u8x8reference#setfont) 
+  * **Note:** Version 2.25.x supports large fonts (larger than 8x8 pixel). The width and
+height of each glyph is a multiple of 8. These large fonts include `?x?` in the 
+font name (1x2, 2x3, etc). The actual pixel size will be 8 times the `?x?` values, e.g. 
+the chars of a 2x3 font will have a size of 16x24 pixel.
+  * **See also:** [setFont](u8x8reference#setfont)   
   * **Example:**
 ```
 u8x8.setFont(u8x8_font_amstrad_cpc_extended_r);
@@ -188,6 +194,10 @@ The `2x2` variant draws double sized glyphs.
     * `x`, `y`: Column/row position of the first character.
     * `s`:  Text.
   * **Returns:** -
+  * **Note:** Version 2.25.x supports large fonts (larger than 8x8 pixel). The width and
+height of each glyph is a multiple of 8. These large fonts include `?x?` in the 
+font name (1x2, 2x3, etc). The actual pixel size will be 8 times the `?x?` values, e.g. 
+the chars of a 2x3 font will have a size of 16x24 pixel.
   * **See also:** [setFont](u8x8reference#setfont) [drawUTF8](u8x8reference#drawutf8)
   * **Example:**
 ```
