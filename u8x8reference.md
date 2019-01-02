@@ -236,6 +236,16 @@ u8x8.draw2x2String(1, 3, "U8x8");
 ![ref/u8x8_2x2.png](ref/u8x8_2x2.png)
 
 
+2x2 scale up vs. 2x2 font:
+```
+u8x8.setFont(u8x8_font_amstrad_cpc_extended_r);
+u8x8.draw2x2String(1, 1, "U8x8");
+u8x8.setFont(u8x8_font_px437wyse700b_2x2_r);
+u8x8.drawString(1, 3, "U8x8");
+```
+![ref/u8x8_font_2x2.png](ref/u8x8_font_2x2.png)
+
+
 ## drawTile
   * **C++ Prototype:**
 ```
