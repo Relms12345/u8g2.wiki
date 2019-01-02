@@ -53,6 +53,10 @@ All available constructors are listed in the [setup guide](u8x8setupcpp).
 
 # Reference
 
+Version 2.25.x will include a new U8x8 font format to support fonts with bigger glyphs. 
+Each glyph still has to fit into the 8x8 pixel grid and must be monospaced (all glyphs of
+the font will have the same width).
+
 ## begin
   * **C++ Prototype:**
 ```
