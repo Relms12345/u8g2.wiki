@@ -1593,11 +1593,11 @@ Only the specified area is copied from the internal buffer to the display.
 The are has to be specified in tiles. One tile is a 8x8 pixel area. To get the pixel
 value, multiply the tile value with 8.
 
-The three member functions `sendBuffer`, `updateDisplay` and `updateDisplayArea` 
+  The three member functions `sendBuffer`, `updateDisplay` and `updateDisplayArea` 
 are designed for the full buffer mode (constructor with `_F_` in the name). 
 `sendBuffer` and `updateDisplay` can be used in page mode also.
 
-Differences between `sendBuffer`, `updateDisplay` and `updateDisplayArea`:
+  Differences between `sendBuffer`, `updateDisplay` and `updateDisplayArea`:
 
 | Behavior/Feature | `sendBuffer` | `updateDisplay` | `updateDisplayArea` |
 |------|------|------|------|
