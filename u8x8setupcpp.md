@@ -455,12 +455,29 @@ the required clock and data line before the reset pin:
 | U8X8_SH1107_128X128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SH1107_128X128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
+## SH1107 PIMORONI_128X128
+| Controller "sh1107", Display "pimoroni_128x128" |
+|---|
+| U8X8_SH1107_PIMORONI_128X128_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SH1107_PIMORONI_128X128_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SH1107_PIMORONI_128X128_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SH1107_PIMORONI_128X128_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SH1107_PIMORONI_128X128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SH1107_PIMORONI_128X128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
 ## SH1107 128X128
 | Controller "sh1107", Display "128x128" |
 |---|
 | U8X8_SH1107_128X128_SW_I2C(clock,  data [,  reset]) |
 | U8X8_SH1107_128X128_HW_I2C([reset [, clock, data]]) |
 | U8X8_SH1107_128X128_2ND_HW_I2C([reset]) |
+
+## SH1107 PIMORONI_128X128
+| Controller "sh1107", Display "pimoroni_128x128" |
+|---|
+| U8X8_SH1107_PIMORONI_128X128_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SH1107_PIMORONI_128X128_HW_I2C([reset [, clock, data]]) |
+| U8X8_SH1107_PIMORONI_128X128_2ND_HW_I2C([reset]) |
 
 ## SH1108 160X160
 | Controller "sh1108", Display "160x160" |
@@ -489,12 +506,29 @@ the required clock and data line before the reset pin:
 | U8X8_SSD1306_128X32_UNIVISION_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1306_128X32_UNIVISION_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
+## SSD1306 128X32_WINSTAR
+| Controller "ssd1306", Display "128x32_winstar" |
+|---|
+| U8X8_SSD1306_128X32_WINSTAR_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1306_128X32_WINSTAR_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1306_128X32_WINSTAR_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1306_128X32_WINSTAR_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1306_128X32_WINSTAR_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1306_128X32_WINSTAR_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
 ## SSD1306 128X32_UNIVISION
 | Controller "ssd1306", Display "128x32_univision" |
 |---|
 | U8X8_SSD1306_128X32_UNIVISION_SW_I2C(clock,  data [,  reset]) |
 | U8X8_SSD1306_128X32_UNIVISION_HW_I2C([reset [, clock, data]]) |
 | U8X8_SSD1306_128X32_UNIVISION_2ND_HW_I2C([reset]) |
+
+## SSD1306 128X32_WINSTAR
+| Controller "ssd1306", Display "128x32_winstar" |
+|---|
+| U8X8_SSD1306_128X32_WINSTAR_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SSD1306_128X32_WINSTAR_HW_I2C([reset [, clock, data]]) |
+| U8X8_SSD1306_128X32_WINSTAR_2ND_HW_I2C([reset]) |
 
 ## SSD1306 64X48_ER
 | Controller "ssd1306", Display "64x48_er" |
