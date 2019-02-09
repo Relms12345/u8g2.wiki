@@ -1076,7 +1076,7 @@ However, this will only work for LCDs. It
 will **not** work with most e-Paper/e-Ink devices because of the buffer switch 
 in the display controller. Conclusion: Use this command only together with full
 buffer constructors. It will then work with all LCDs and e-Paper/e-Ink devices.
-  * **See also:** [clearBuffer](u8g2reference#clearbuffer)
+  * **See also:** [clearBuffer](u8g2reference#clearbuffer), [updateDisplay](u8g2reference#updateDisplay) 
   * **Example:**
 ```
 void loop(void) {
@@ -1593,7 +1593,10 @@ Only the specified area is copied from the internal buffer to the display.
 The are has to be specified in tiles. One tile is a 8x8 pixel area. To get the pixel
 value, multiply the tile value with 8. The three member functions `sendBuffer`, `updateDisplay` and `updateDisplayArea` 
 are designed for the full buffer mode (constructor with `_F_` in the name). 
-`sendBuffer` and `updateDisplay` can be used in page mode also. Differences between `sendBuffer`, `updateDisplay` and `updateDisplayArea`:
+`sendBuffer` and `updateDisplay` can be used in page mode also. 
+If `updateDisplay` is used together with ePaper displays, ensure that a proper
+refresh sequence is send to the display.
+Differences between `sendBuffer`, `updateDisplay` and `updateDisplayArea`:
 
 | Behavior/Feature | `sendBuffer` | `updateDisplay` | `updateDisplayArea` |
 |------|------|------|------|
