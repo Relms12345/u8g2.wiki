@@ -26,18 +26,18 @@ This is a step by step instruction for use of U8g2 with Atmel Studio 7.
 
 ## Open Atmel Studio 7
 
-![001](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_001.png)
+![001](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/as7/as7_001.png)
 
 ## Create Solution
 * Create a new gcc c executable project
 * Enter a project "Name" 
 * Enter a "Solution Name"
 
-![002](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_002.png)
+![002](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/as7/as7_002.png)
 
 ## Select Target Device
 
-![003](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_003.png)
+![003](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/as7/as7_003.png)
 
 ## Assign main.c
 
@@ -52,20 +52,20 @@ software emulated SPI.
 * Change the pin numbers according to your project
 * Change the setup procedure according to your display (select from here https://github.com/olikraus/u8g2/wiki/u8g2setupc)
 
-![004](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_004.png)
+![004](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/as7/as7_004.png)
 
 ## Open Project Properties
 
 Menu "Project", Submenu "u8g2_test Properties"
 
 
-![005](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_005.png)
+![005](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/as7/as7_005.png)
 
 ## Add Existing Item
 
 Menu "Project", Submenu "Add Existing Item..."
 
-![006](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_006.png)
+![006](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/as7/as7_006.png)
 
 ## Add U8g2 
 * Download the u8g2 master zip file: https://github.com/olikraus/u8g2/archive/master.zip
@@ -73,7 +73,7 @@ Menu "Project", Submenu "Add Existing Item..."
 * Mark all files in "csrc" folder
 * Add the selected items (press "Add")
 
-![007](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_007.png)
+![007](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/as7/as7_007.png)
 
 ## Add Include Path
 1. Select the project
@@ -84,7 +84,7 @@ Menu "Project", Submenu "Add Existing Item..."
 6. Add ".." as relative include path
 7. Press "OK".
 
-![008](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_008.png)
+![008](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/as7/as7_008.png)
 
 ## Add Clock Speed
 1. Select the project
@@ -95,26 +95,26 @@ Menu "Project", Submenu "Add Existing Item..."
 6. Add the target frequency of your controller (here: "F_CPU=8000000")
 7. Press "OK".
 
-![009](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_009.png)
+![009](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/as7/as7_009.png)
 
 ## Build
 
 Build the complete project: Menu "Build", Submenu "Build Solution"
 
-![010](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_010.png)
+![010](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/as7/as7_010.png)
 
 ## AVR mkII 
 
 On my own Windows 10 environment, it was required to install a different usb driver for the AVRISP mkII.
 Download Zadig from here: https://zadig.akeo.ie
 
-![011](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_011.png)
+![011](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/as7/as7_011.png)
 
 ## Open Programming Tool
 
 Open the Device Programming dialog from the "Tools" menu.
 
-![012](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_012.png)
+![012](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/as7/as7_012.png)
 
 ## Prepare Download
 
@@ -123,13 +123,13 @@ Open the Device Programming dialog from the "Tools" menu.
 3. Read the device signature from your target controller by pressing the "Read" button.
 4. Goto "Production file" tab and select the generated .elf file as a "production file"
 
-![013](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_013.png)
+![013](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/as7/as7_013.png)
 
 ## Execute Download
 
 Check the "Flash" checkbox and press the "Program" button.
 
-![014](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/atmega328/info/as7_014.png)
+![014](https://raw.githubusercontent.com/olikraus/u8g2/master/sys/avr/as7/as7_014.png)
 
 ## Result
 
