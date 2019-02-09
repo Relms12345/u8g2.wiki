@@ -1591,13 +1591,9 @@ The member `updateDisplay()` function is almost identical to `sendBuffer()`.
 Member function `updateDisplayArea()` will update the specified rectangle area:
 Only the specified area is copied from the internal buffer to the display. 
 The are has to be specified in tiles. One tile is a 8x8 pixel area. To get the pixel
-value, multiply the tile value with 8.
-
-  The three member functions `sendBuffer`, `updateDisplay` and `updateDisplayArea` 
+value, multiply the tile value with 8. The three member functions `sendBuffer`, `updateDisplay` and `updateDisplayArea` 
 are designed for the full buffer mode (constructor with `_F_` in the name). 
-`sendBuffer` and `updateDisplay` can be used in page mode also.
-
-  Differences between `sendBuffer`, `updateDisplay` and `updateDisplayArea`:
+`sendBuffer` and `updateDisplay` can be used in page mode also. Differences between `sendBuffer`, `updateDisplay` and `updateDisplayArea`:
 
 | Behavior/Feature | `sendBuffer` | `updateDisplay` | `updateDisplayArea` |
 |------|------|------|------|
@@ -1611,6 +1607,7 @@ are designed for the full buffer mode (constructor with `_F_` in the name).
     * `tx`, `ty`: Upper left corner of the area, given as tile position.
     * `tw`, `th`: Width and height of the area in tiles.
   * **Returns:** -
+  * **Example:** https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8g2_full_buffer/UpdateArea/UpdateArea.ino
   * **See also:** [sendBuffer](u8g2reference#sendBuffer) 
 
 
