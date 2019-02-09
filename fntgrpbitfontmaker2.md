@@ -10,33 +10,45 @@ Fonts will be available with U8g2 v2.25.
 # Copyright
 
 
-Bauhaus2015 by GilesBooth	
-http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=2048
+Adventurer
+http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=195
 license : (Creative Commons Attribution)
 
-ChiKareGo2 by GilesBooth	
-http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=3780
-license : (Creative Commons Attribution)
-
-ChiKareGo by GilesBooth	
-http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=3778
-license : (Creative Commons Attribution)
-
-FindersKeepers by GilesBooth	
-http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=3809
-license : (Creative Commons Attribution)
-
-SirClive by GilesBooth	
-http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=2051
+BracketedBabies by EmbeePyonPon	
+http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=70
 license : (Public Domain)
 
-SirClivetheBold by GilesBooth	
-http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=2058
+Cosmonazis Serif by HYPYRYL	
+http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=1746
+license : (Creative Commons Attribution)
+
+Frikativ by DominikKrotscheck	
+http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=550
 license : (Public Domain)
 
-WindyCity by GilesBooth	
-http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=3777
-license : (Creative Commons Attribution)
+FancyPixels by ClockworkPrince	
+http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=3287
+license : (Creative Commons NonCommercial)
+
+HEAVYBOTTOM by Madameberry	
+http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=2348
+license : (Public Domain)
+
+IconQuadPix by ravee de 
+http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=244
+license : (Creative Commons NonCommercial)
+
+LastApprenticeBold by AlexanderZaytsev	
+http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=1323
+license : (Creative Commons NonCommercial)
+
+LastApprenticeThin by AlexanderZaytsev	
+http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=1324
+license : (Creative Commons NonCommercial)
+
+Tallpix	
+http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=235
+license : (Public Domain)
 
 
 # Font Pictures
