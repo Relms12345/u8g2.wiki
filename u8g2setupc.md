@@ -920,6 +920,64 @@ The last argument is discussed here: [Porting-to-new-MCU-platform](Porting-to-ne
 | u8g2_Setup_ssd1317_i2c_96x96_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 192 bytes |
 | u8g2_Setup_ssd1317_i2c_96x96_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 1152 bytes |
 
+## SSD1318 128X96
+| Controller "ssd1318", Display "128x96" | Descirption |
+|---|---|
+| u8g2_Setup_ssd1318_128x96_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1318_128x96_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1318_128x96_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 1536 bytes |
+| u8g2_Setup_ssd1318_128x96_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1318_128x96_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1318_128x96_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 1536 bytes |
+| u8g2_Setup_ssd1318_128x96_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1318_128x96_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1318_128x96_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | full framebuffer, size = 1536 bytes |
+| u8g2_Setup_ssd1318_128x96_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1318_128x96_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1318_128x96_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 1536 bytes |
+
+## SSD1318 128X96_XCP
+| Controller "ssd1318", Display "128x96_xcp" | Descirption |
+|---|---|
+| u8g2_Setup_ssd1318_128x96_xcp_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1318_128x96_xcp_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1318_128x96_xcp_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 1536 bytes |
+| u8g2_Setup_ssd1318_128x96_xcp_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1318_128x96_xcp_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1318_128x96_xcp_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 1536 bytes |
+| u8g2_Setup_ssd1318_128x96_xcp_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1318_128x96_xcp_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1318_128x96_xcp_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | full framebuffer, size = 1536 bytes |
+| u8g2_Setup_ssd1318_128x96_xcp_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1318_128x96_xcp_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1318_128x96_xcp_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 1536 bytes |
+
+## SSD1318 128X96
+| Controller "ssd1318", Display "128x96" | Descirption |
+|---|---|
+| u8g2_Setup_ssd1318_i2c_128x96_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1318_i2c_128x96_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1318_i2c_128x96_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | full framebuffer, size = 1536 bytes |
+| u8g2_Setup_ssd1318_i2c_128x96_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1318_i2c_128x96_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1318_i2c_128x96_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 1536 bytes |
+| u8g2_Setup_ssd1318_i2c_128x96_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1318_i2c_128x96_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1318_i2c_128x96_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 1536 bytes |
+
+## SSD1318 128X96_XCP
+| Controller "ssd1318", Display "128x96_xcp" | Descirption |
+|---|---|
+| u8g2_Setup_ssd1318_i2c_128x96_xcp_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1318_i2c_128x96_xcp_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1318_i2c_128x96_xcp_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | full framebuffer, size = 1536 bytes |
+| u8g2_Setup_ssd1318_i2c_128x96_xcp_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1318_i2c_128x96_xcp_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1318_i2c_128x96_xcp_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 1536 bytes |
+| u8g2_Setup_ssd1318_i2c_128x96_xcp_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1318_i2c_128x96_xcp_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1318_i2c_128x96_xcp_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 1536 bytes |
+
 ## SSD1325 NHD_128X64
 | Controller "ssd1325", Display "nhd_128x64" | Descirption |
 |---|---|
@@ -1608,6 +1666,22 @@ The last argument is discussed here: [Porting-to-new-MCU-platform](Porting-to-ne
 | u8g2_Setup_st7565_erc12864_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 256 bytes |
 | u8g2_Setup_st7565_erc12864_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 1024 bytes |
 
+## ST7565 ERC12864_ALT
+| Controller "st7565", Display "erc12864_alt" | Descirption |
+|---|---|
+| u8g2_Setup_st7565_erc12864_alt_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_st7565_erc12864_alt_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_st7565_erc12864_alt_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 1024 bytes |
+| u8g2_Setup_st7565_erc12864_alt_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_st7565_erc12864_alt_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_st7565_erc12864_alt_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 1024 bytes |
+| u8g2_Setup_st7565_erc12864_alt_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_st7565_erc12864_alt_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_st7565_erc12864_alt_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | full framebuffer, size = 1024 bytes |
+| u8g2_Setup_st7565_erc12864_alt_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_st7565_erc12864_alt_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_st7565_erc12864_alt_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 1024 bytes |
+
 ## ST7565 NHD_C12864
 | Controller "st7565", Display "nhd_c12864" | Descirption |
 |---|---|
@@ -1992,6 +2066,35 @@ The last argument is discussed here: [Porting-to-new-MCU-platform](Porting-to-ne
 | u8g2_Setup_st75256_i2c_jlx172104_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 352 bytes |
 | u8g2_Setup_st75256_i2c_jlx172104_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 2288 bytes |
 
+## ST75256 JLX19296
+| Controller "st75256", Display "jlx19296" | Descirption |
+|---|---|
+| u8g2_Setup_st75256_jlx19296_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 192 bytes |
+| u8g2_Setup_st75256_jlx19296_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 384 bytes |
+| u8g2_Setup_st75256_jlx19296_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 2304 bytes |
+| u8g2_Setup_st75256_jlx19296_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 192 bytes |
+| u8g2_Setup_st75256_jlx19296_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 384 bytes |
+| u8g2_Setup_st75256_jlx19296_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 2304 bytes |
+| u8g2_Setup_st75256_jlx19296_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 192 bytes |
+| u8g2_Setup_st75256_jlx19296_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 384 bytes |
+| u8g2_Setup_st75256_jlx19296_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | full framebuffer, size = 2304 bytes |
+| u8g2_Setup_st75256_jlx19296_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 192 bytes |
+| u8g2_Setup_st75256_jlx19296_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 384 bytes |
+| u8g2_Setup_st75256_jlx19296_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 2304 bytes |
+
+## ST75256 JLX19296
+| Controller "st75256", Display "jlx19296" | Descirption |
+|---|---|
+| u8g2_Setup_st75256_i2c_jlx19296_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 192 bytes |
+| u8g2_Setup_st75256_i2c_jlx19296_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 384 bytes |
+| u8g2_Setup_st75256_i2c_jlx19296_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | full framebuffer, size = 2304 bytes |
+| u8g2_Setup_st75256_i2c_jlx19296_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 192 bytes |
+| u8g2_Setup_st75256_i2c_jlx19296_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 384 bytes |
+| u8g2_Setup_st75256_i2c_jlx19296_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 2304 bytes |
+| u8g2_Setup_st75256_i2c_jlx19296_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 192 bytes |
+| u8g2_Setup_st75256_i2c_jlx19296_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 384 bytes |
+| u8g2_Setup_st75256_i2c_jlx19296_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 2304 bytes |
+
 ## NT7534 TG12864R
 | Controller "nt7534", Display "tg12864r" | Descirption |
 |---|---|
@@ -2102,6 +2205,13 @@ The last argument is discussed here: [Porting-to-new-MCU-platform](Porting-to-ne
 | u8g2_Setup_t6963_128x64_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 256 bytes |
 | u8g2_Setup_t6963_128x64_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 1024 bytes |
 
+## T6963 128X64_ALT
+| Controller "t6963", Display "128x64_alt" | Descirption |
+|---|---|
+| u8g2_Setup_t6963_128x64_alt_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_t6963_128x64_alt_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_t6963_128x64_alt_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 1024 bytes |
+
 ## T6963 160X80
 | Controller "t6963", Display "160x80" | Descirption |
 |---|---|
@@ -2170,6 +2280,16 @@ The last argument is discussed here: [Porting-to-new-MCU-platform](Porting-to-ne
 | u8g2_Setup_ssd1607_gd_200x200_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 200 bytes |
 | u8g2_Setup_ssd1607_gd_200x200_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 400 bytes |
 | u8g2_Setup_ssd1607_gd_200x200_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 5000 bytes |
+
+## SSD1607 WS_200X200
+| Controller "ssd1607", Display "ws_200x200" | Descirption |
+|---|---|
+| u8g2_Setup_ssd1607_ws_200x200_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 200 bytes |
+| u8g2_Setup_ssd1607_ws_200x200_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 400 bytes |
+| u8g2_Setup_ssd1607_ws_200x200_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 5000 bytes |
+| u8g2_Setup_ssd1607_ws_200x200_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 200 bytes |
+| u8g2_Setup_ssd1607_ws_200x200_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 400 bytes |
+| u8g2_Setup_ssd1607_ws_200x200_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 5000 bytes |
 
 ## IL3820 296X128
 | Controller "il3820", Display "296x128" | Descirption |

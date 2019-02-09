@@ -629,6 +629,40 @@ the required clock and data line before the reset pin:
 | U8X8_SSD1317_96X96_HW_I2C([reset [, clock, data]]) |
 | U8X8_SSD1317_96X96_2ND_HW_I2C([reset]) |
 
+## SSD1318 128X96
+| Controller "ssd1318", Display "128x96" |
+|---|
+| U8X8_SSD1318_128X96_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1318_128X96_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1318_128X96_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1318_128X96_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1318_128X96_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1318_128X96_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SSD1318 128X96_XCP
+| Controller "ssd1318", Display "128x96_xcp" |
+|---|
+| U8X8_SSD1318_128X96_XCP_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1318_128X96_XCP_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1318_128X96_XCP_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1318_128X96_XCP_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1318_128X96_XCP_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1318_128X96_XCP_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SSD1318 128X96
+| Controller "ssd1318", Display "128x96" |
+|---|
+| U8X8_SSD1318_128X96_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SSD1318_128X96_HW_I2C([reset [, clock, data]]) |
+| U8X8_SSD1318_128X96_2ND_HW_I2C([reset]) |
+
+## SSD1318 128X96_XCP
+| Controller "ssd1318", Display "128x96_xcp" |
+|---|
+| U8X8_SSD1318_128X96_XCP_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SSD1318_128X96_XCP_HW_I2C([reset [, clock, data]]) |
+| U8X8_SSD1318_128X96_XCP_2ND_HW_I2C([reset]) |
+
 ## SSD1325 NHD_128X64
 | Controller "ssd1325", Display "nhd_128x64" |
 |---|
@@ -990,6 +1024,16 @@ the required clock and data line before the reset pin:
 | U8X8_ST7565_ERC12864_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7565_ERC12864_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
+## ST7565 ERC12864_ALT
+| Controller "st7565", Display "erc12864_alt" |
+|---|
+| U8X8_ST7565_ERC12864_ALT_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_ST7565_ERC12864_ALT_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7565_ERC12864_ALT_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7565_ERC12864_ALT_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST7565_ERC12864_ALT_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_ST7565_ERC12864_ALT_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
 ## ST7565 NHD_C12864
 | Controller "st7565", Display "nhd_c12864" |
 |---|
@@ -1211,6 +1255,23 @@ the required clock and data line before the reset pin:
 | U8X8_ST75256_JLX172104_HW_I2C([reset [, clock, data]]) |
 | U8X8_ST75256_JLX172104_2ND_HW_I2C([reset]) |
 
+## ST75256 JLX19296
+| Controller "st75256", Display "jlx19296" |
+|---|
+| U8X8_ST75256_JLX19296_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_ST75256_JLX19296_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST75256_JLX19296_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST75256_JLX19296_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST75256_JLX19296_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_ST75256_JLX19296_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## ST75256 JLX19296
+| Controller "st75256", Display "jlx19296" |
+|---|
+| U8X8_ST75256_JLX19296_SW_I2C(clock,  data [,  reset]) |
+| U8X8_ST75256_JLX19296_HW_I2C([reset [, clock, data]]) |
+| U8X8_ST75256_JLX19296_2ND_HW_I2C([reset]) |
+
 ## NT7534 TG12864R
 | Controller "nt7534", Display "tg12864r" |
 |---|
@@ -1292,6 +1353,14 @@ the required clock and data line before the reset pin:
 | U8X8_SSD1607_GD_200X200_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1607_GD_200X200_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1607_GD_200X200_3W_SW_SPI(clock, data, cs [, reset]) |
+
+## SSD1607 WS_200X200
+| Controller "ssd1607", Display "ws_200x200" |
+|---|
+| U8X8_SSD1607_WS_200X200_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1607_WS_200X200_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1607_WS_200X200_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1607_WS_200X200_3W_SW_SPI(clock, data, cs [, reset]) |
 
 ## IL3820 296X128
 | Controller "il3820", Display "296x128" |

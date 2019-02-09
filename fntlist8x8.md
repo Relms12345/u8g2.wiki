@@ -1,10 +1,3 @@
-
-[tocstart]: # (toc start)
-
-  * [Fonts for U8x8](#fonts-for-u8x8)
-
-[tocend]: # (toc end)
-
 # Fonts for U8x8
 
 ![fntpic/u8x8_font_amstrad_cpc_extended_f_short.png](fntpic/u8x8_font_amstrad_cpc_extended_f_short.png) u8x8_font_amstrad_cpc_extended_f  [Fontstruct](fntgrpfontstruct)
@@ -92,12 +85,6 @@
 ![fntpic/u8x8_font_profont29_2x3_r_short.png](fntpic/u8x8_font_profont29_2x3_r_short.png) u8x8_font_profont29_2x3_r  [Profont](fntgrpprofont)
 
 ![fntpic/u8x8_font_profont29_2x3_n_short.png](fntpic/u8x8_font_profont29_2x3_n_short.png) u8x8_font_profont29_2x3_n  [Profont](fntgrpprofont)
-
-![fntpic/u8x8_font_shylock_nbp_1x2_f_short.png](fntpic/u8x8_font_shylock_nbp_1x2_f_short.png) u8x8_font_shylock_nbp_1x2_f  [NBP](fntgrpnbp)
-
-![fntpic/u8x8_font_shylock_nbp_1x2_r_short.png](fntpic/u8x8_font_shylock_nbp_1x2_r_short.png) u8x8_font_shylock_nbp_1x2_r  [NBP](fntgrpnbp)
-
-![fntpic/u8x8_font_shylock_nbp_1x2_n_short.png](fntpic/u8x8_font_shylock_nbp_1x2_n_short.png) u8x8_font_shylock_nbp_1x2_n  [NBP](fntgrpnbp)
 
 ![fntpic/u8x8_font_artossans8_r_short.png](fntpic/u8x8_font_artossans8_r_short.png) u8x8_font_artossans8_r  [Open Game Art](fntgrpopengameart)
 

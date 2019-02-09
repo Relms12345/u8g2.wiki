@@ -13,7 +13,13 @@
 
 [Adobe X11](fntgrpadobex11): Serif and sans serf fonts of different types and sizes.
 
+[Angel](fntgrpangel)
+
+[bitfontmaker2](fntgrpbitfontmaker2)
+
 [Codeman38](fntgrpcodeman38): 8x8 pixel fonts.
+
+[ChristinaAntoinetteNeofotistou](fntgrpchristinaneofotistou)
 
 [Crox](fntgrpcrox): Cyrillic fonts.
 
@@ -21,13 +27,27 @@
 
 [Efont](fntgrpefont): Japanese Font.
 
+[Extant](fntgrpextant)
+
 [Fontstruct](fntgrpfontstruct):  Bitmap fonts from fontstruct.com.
 
 [Free Universal](fntgrpfreeuniversal): "Free Universal" font, different sizes.
 
+[Geoff](fntgrpgeoff)
+
+[GilesBooth](fntgrpgilesBooth)
+
 [Inconsolata](fntgrpinconsolata): "Inconsolata" font, different sizes.
 
+[JapanYoshi](fntgrpjapanyoshi)
+
+[JayWright](fntgrpjaywright)
+
+[JosephKnightcom](fntgrpjosephknightcom)
+
 [Logisoso](fntgrplogisoso):  "Logisoso" font, different sizes.
+
+[MistressEllipsis](fntgrpmistressellipsis)
 
 [NBP](fntgrpnbp): Bitmap fonts from font author Nate547.
 
@@ -44,6 +64,8 @@
 [Thai Fonts](fntgrptlwg)
 
 [Tom-Thumb](fntgrptomthumb): Very small monospaced font.
+
+[tulamide](fntgrptulamide)
 
 [U8g](fntgrpu8g): Fonts for the u8g and u8g2 projects.
 
