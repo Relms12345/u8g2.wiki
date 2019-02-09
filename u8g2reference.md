@@ -64,6 +64,8 @@
     * [setI2CAddress](#seti2caddress)
     * [setMaxClipWindow](#setmaxclipwindow)
     * [setPowerSave](#setpowersave)
+    * [updateDisplay](#updatedisplay)
+    * [updateDisplayArea](#updatedisplayarea)
     * [userInterfaceInputValue](#userinterfaceinputvalue)
     * [userInterfaceMessage](#userinterfacemessage)
     * [userInterfaceSelectionList](#userinterfaceselectionlist)

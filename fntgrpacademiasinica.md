@@ -1,4 +1,13 @@
 
+[tocstart]: # (toc start)
+
+  * [Reference](#reference)
+  * [Copyright](#copyright)
+  * [Font Details](#font-details)
+    * [gb16st](#gb16st)
+    * [gb24st](#gb24st)
+
+[tocend]: # (toc end)
 
 # Reference
 
