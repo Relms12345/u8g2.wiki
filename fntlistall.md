@@ -1840,8 +1840,6 @@
 
 ![fntpic/u8g2_font_twelvedings_t_all_short.png](fntpic/u8g2_font_twelvedings_t_all_short.png) u8g2_font_twelvedings_t_all  [Geoff](fntgrpgeoff)
 
-![fntpic/u8g2_font_cosmonazisserif_tr_short.png](fntpic/u8g2_font_cosmonazisserif_tr_short.png) u8g2_font_cosmonazisserif_tr  [bitfontmaker2](fntgrpbitfontmaker2)
-
 ![fntpic/u8g2_font_heavybottom_tr_short.png](fntpic/u8g2_font_heavybottom_tr_short.png) u8g2_font_heavybottom_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 
 ![fntpic/u8g2_font_iconquadpix_m_all_short.png](fntpic/u8g2_font_iconquadpix_m_all_short.png) u8g2_font_iconquadpix_m_all  [bitfontmaker2](fntgrpbitfontmaker2)
