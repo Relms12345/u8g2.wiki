@@ -79,8 +79,6 @@ license : (Public Domain)
 ## bracketedbabies
 ![fntpic/u8g2_font_bracketedbabies_tr.png](fntpic/u8g2_font_bracketedbabies_tr.png)
 
-## cosmonazisserif
-![fntpic/u8g2_font_cosmonazisserif_tr.png](fntpic/u8g2_font_cosmonazisserif_tr.png)
 
 ## frikativ
 ![fntpic/u8g2_font_frikativ_tf.png](fntpic/u8g2_font_frikativ_tf.png)
