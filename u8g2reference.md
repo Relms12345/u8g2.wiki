@@ -1588,14 +1588,14 @@ void U8G2::updateDisplayArea(uint8_t  tx, uint8_t ty, uint8_t tw, uint8_t th)
 void u8g2_UpdateDisplay(u8g2_t *u8g2)
 void u8g2_UpdateDisplayArea(u8g2_t *u8g2, uint8_t  tx, uint8_t ty, uint8_t tw, uint8_t th)
 ```
-  * **Description:** Updates all or specified rectangle area of the display.
+  * **Description:** Updates all or the specified rectangle area of the display.
 The member `updateDisplay()` function is almost identical to `sendBuffer()`. 
 Member function `updateDisplayArea()` will update the specified rectangle area:
 Only the specified area is copied from the internal buffer to the display. 
-The are has to be specified in tiles. One tile is a 8x8 pixel area. To get the pixel
+The area has to be specified in tiles. One tile is a 8x8 pixel area. To get the pixel
 value, multiply the tile value with 8. The three member functions `sendBuffer`, `updateDisplay` and `updateDisplayArea` 
 are designed for the full buffer mode (constructor with `_F_` in the name). 
-`sendBuffer` and `updateDisplay` can be used in page mode also. 
+However `sendBuffer` and `updateDisplay` can be used in page mode also. 
 If `updateDisplay` is used together with ePaper displays, ensure that a proper
 refresh sequence is send to the display.
 Differences between `sendBuffer`, `updateDisplay` and `updateDisplayArea`:
