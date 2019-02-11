@@ -44,7 +44,7 @@ This is a step by step instruction for use of U8g2 with Atmel Studio 7.
 A template main.c will be created as part of the new solution.
 Replace the content of this main.c with the content from here:
 
-https://github.com/olikraus/u8g2/blob/master/sys/avr/atmega328/main.c
+https://github.com/olikraus/u8g2/blob/master/sys/avr/as7/main.c
 
 This example code is valid for a SPI display and will implement 
 software emulated SPI.
