@@ -1616,7 +1616,7 @@ Differences between `sendBuffer`, `updateDisplay` and `updateDisplayArea`:
     There is no overflow check. The area must fully fit into the display area. Especially
     the following conditions must be true:
     `tx+tw <=  getBufferTileWidth()` and `ty+th <=  getBufferTileHeight()`.
-  * **Note 2:** `setClipWindow` vs `updateDisplayArea` both may generate similar visual effects, however...
+  * **Note 2:** `setClipWindow` vs `updateDisplayArea`: Both may generate similar visual effects, however...
     * `setClipWindow`
       * Pixel coordinates
       * Used within the firstPage/nextPage loop
