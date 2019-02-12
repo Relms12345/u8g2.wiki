@@ -1631,7 +1631,7 @@ Differences between `sendBuffer`, `updateDisplay` and `updateDisplayArea`:
       * Performance increase due to lesser lesser data transfer to the display      
   * **Note 3:** More discussion happend here: https://github.com/olikraus/u8g2/issues/736
   * **Example:** https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8g2_full_buffer/UpdateArea/UpdateArea.ino
-  * **See also:** [sendBuffer](u8g2reference#sendBuffer), [getBufferTileHeight](u8g2reference#getbuffertileheight), [getBufferTileWidth](u8g2reference#getbuffertilewidth)
+  * **See also:** [sendBuffer](u8g2reference#sendBuffer), [getBufferTileHeight](u8g2reference#getbuffertileheight), [getBufferTileWidth](u8g2reference#getbuffertilewidth), [setClipWindow](u8g2reference#setclipwindow)
 
 
 ## userInterfaceInputValue
