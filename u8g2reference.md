@@ -1609,11 +1609,28 @@ Differences between `sendBuffer`, `updateDisplay` and `updateDisplayArea`:
 
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
-    * `tx`, `ty`: Upper left corner of the area, given as tile position.
-    * `tw`, `th`: Width and height of the area in tiles.
+    * `tx`, `ty`: Upper left corner of the area, given as tile position. 
+    * `tw`, `th`: Width and height of the area in tiles. 
   * **Returns:** -
+  * **Note 1:**  Range for `tx`: `0..getBufferTileWidth()-1` and for `ty`:  `0..getBufferTileHeight()-1`.
+    There is no overflow check. The area must fully fit into the display area. Especially
+    the following conditions must be true:
+    `tx+tw <=  getBufferTileWidth()` and `ty+th <=  getBufferTileHeight()`.
+  * **Note 2:** `setClipWindow` vs `updateDisplayArea` both may generate similar visual effects, however...
+    * `setClipWindow`
+      * Pixel coordinates
+      * Used within the firstPage/nextPage loop
+      * Valid for full and page buffer mode
+      * Will limit the number of pixel drawn into the buffer
+      * Performance increase due to lesser pixel painting
+    * `updateDisplayArea`
+      * Tile coordinates
+      * Must be used outside the firstPage/nextPage loop 
+      * Valid only for full mode
+      * Will limit the data transfer to the display
+      * Performance increase due to lesser lesser data transfer to the display      
   * **Example:** https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8g2_full_buffer/UpdateArea/UpdateArea.ino
-  * **See also:** [sendBuffer](u8g2reference#sendBuffer) 
+  * **See also:** [sendBuffer](u8g2reference#sendBuffer), [getBufferTileHeight](u8g2reference#getbuffertileheight), [getBufferTileWidth](u8g2reference#getbuffertilewidth)
 
 
 ## userInterfaceInputValue
