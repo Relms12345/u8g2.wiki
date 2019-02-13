@@ -1593,7 +1593,7 @@ The member `updateDisplay()` function is almost identical to `sendBuffer()`.
 Member function `updateDisplayArea()` will update the specified rectangle area:
 Only the specified area is copied from the internal buffer to the display. 
 The area has to be specified in tiles. One tile is a 8x8 pixel area. To get the pixel
-value, multiply the tile value with 8. The three member functions `sendBuffer`, `updateDisplay` and `updateDisplayArea` 
+value, multiply the tile value with 8 (for `U8G2_R0`). The tile coordinates are independent from the applied rotation in the U8g2 constructor but have the same orientation as `U8G2_R0`. For other rotations the calculation between pixel value tile position is more complicated. The three member functions `sendBuffer`, `updateDisplay` and `updateDisplayArea` 
 are designed for the full buffer mode (constructor with `_F_` in the name). 
 However `sendBuffer` and `updateDisplay` can be used in page mode also. 
 If `updateDisplay` is used together with ePaper displays, ensure that a proper
@@ -1623,12 +1623,16 @@ Differences between `sendBuffer`, `updateDisplay` and `updateDisplayArea`:
       * Valid for full and page buffer mode
       * Will limit the number of pixel drawn into the buffer
       * Performance increase due to lesser pixel painting
+      * Will work with any rotation command in the constructor
+      * Will work with any setting for `u8g2.setFlipMode()`
     * `updateDisplayArea`
       * Tile coordinates
       * Must be used outside the firstPage/nextPage loop 
       * Valid only for full mode
       * Will limit the data transfer to the display
       * Performance increase due to lesser lesser data transfer to the display      
+      * Will work with any rotation command in the constructor, but requires more complicated calculation for the tile coordinates if the rotation is not `U8G2_R0`.
+      * Will work with any setting for `u8g2.setFlipMode()`
   * **Note 3:** More discussion happend here: https://github.com/olikraus/u8g2/issues/736
   * **Example:** https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8g2_full_buffer/UpdateArea/UpdateArea.ino
   * **See also:** [sendBuffer](u8g2reference#sendBuffer), [getBufferTileHeight](u8g2reference#getbuffertileheight), [getBufferTileWidth](u8g2reference#getbuffertilewidth), [setClipWindow](u8g2reference#setclipwindow)
