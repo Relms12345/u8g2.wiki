@@ -12,6 +12,7 @@
 ## Language Fonts
 
 [Adobe X11](fntgrpadobex11): Serif and sans serf fonts of different types and sizes.
+![word_cloud/fntgrpadobex11_word_cloud.png](fntgrpadobex11_word_cloud.png)
 
 [Angel](fntgrpangel)
 
@@ -85,3 +86,4 @@
 [Open Iconic](fntgrpiconic): Large number of icons with different sizes.
 
 [Academia Sinica](fntgrpacademiasinica)
+![word_cloud/fntgrpacademiasinica_word_cloud.png](fntgrpacademiasinica_word_cloud.png)

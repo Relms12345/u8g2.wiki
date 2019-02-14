@@ -1,22 +1,4 @@
 
-[tocstart]: # (toc start)
-
-  * [Reference](#reference)
-  * [Copyright](#copyright)
-  * [Font Pictures](#font-pictures)
-    * [adventurer](#adventurer)
-    * [bracketedbabies](#bracketedbabies)
-    * [cosmonazisserif](#cosmonazisserif)
-    * [frikativ](#frikativ)
-    * [fancypixels](#fancypixels)
-    * [heavybottom](#heavybottom)
-    * [iconquadpix](#iconquadpix)
-    * [lastapprenticebold](#lastapprenticebold)
-    * [lastapprenticethin](#lastapprenticethin)
-    * [tallpix](#tallpix)
-
-[tocend]: # (toc end)
-
 # Reference
 
 This page contains fonts from http://www.pentacom.jp/pentacom/bitfontmaker2/gallery
@@ -78,7 +60,6 @@ license : (Public Domain)
 
 ## bracketedbabies
 ![fntpic/u8g2_font_bracketedbabies_tr.png](fntpic/u8g2_font_bracketedbabies_tr.png)
-
 
 ## frikativ
 ![fntpic/u8g2_font_frikativ_tf.png](fntpic/u8g2_font_frikativ_tf.png)
