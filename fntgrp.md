@@ -12,7 +12,7 @@
 ## Language Fonts
 
 [Adobe X11](fntgrpadobex11): Serif and sans serf fonts of different types and sizes.
-![word_cloud/fntgrpadobex11_word_cloud.png](fntgrpadobex11_word_cloud.png)
+![fntgrpadobex11_word_cloud.png](word_cloud/fntgrpadobex11_word_cloud.png)
 
 [Angel](fntgrpangel)
 
