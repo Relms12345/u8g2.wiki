@@ -9,8 +9,7 @@
 
 # Font Groups
 
-Each U8g2 font is part of a group. Groups are listed below together with a word cloud with
-some examples of the fonts within that group.
+Each U8g2 font is part of a group. Groups are listed below together with a word cloud of the included fonts.
 Click on the group name to see all details to the fonts.
 
 ## Language Fonts
