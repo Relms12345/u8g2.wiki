@@ -96,6 +96,24 @@ Open Iconic Icons are available under the SIL OPEN FONT LICENSE ([https://github
 ## open_iconic_www_1x
 ![fntpic/u8g2_font_open_iconic_www_1x_t.png](fntpic/u8g2_font_open_iconic_www_1x_t.png)
 
+## open_iconic_arrow_1x1
+![fntpic/u8x8_font_open_iconic_arrow_1x1.png](fntpic/u8x8_font_open_iconic_arrow_1x1.png)
+
+## open_iconic_check_1x1
+![fntpic/u8x8_font_open_iconic_check_1x1.png](fntpic/u8x8_font_open_iconic_check_1x1.png)
+
+## open_iconic_embedded_1x1
+![fntpic/u8x8_font_open_iconic_embedded_1x1.png](fntpic/u8x8_font_open_iconic_embedded_1x1.png)
+
+## open_iconic_play_1x1
+![fntpic/u8x8_font_open_iconic_play_1x1.png](fntpic/u8x8_font_open_iconic_play_1x1.png)
+
+## open_iconic_thing_1x1
+![fntpic/u8x8_font_open_iconic_thing_1x1.png](fntpic/u8x8_font_open_iconic_thing_1x1.png)
+
+## open_iconic_weather_1x1
+![fntpic/u8x8_font_open_iconic_weather_1x1.png](fntpic/u8x8_font_open_iconic_weather_1x1.png)
+
 ## open_iconic_all_2x
 ![fntpic/u8g2_font_open_iconic_all_2x_t.png](fntpic/u8g2_font_open_iconic_all_2x_t.png)
 

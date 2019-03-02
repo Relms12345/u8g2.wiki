@@ -1,10 +1,3 @@
-
-[tocstart]: # (toc start)
-
-  * [Fonts for U8x8](#fonts-for-u8x8)
-
-[tocend]: # (toc end)
-
 # Fonts for U8x8
 
 ![fntpic/u8x8_font_amstrad_cpc_extended_f_short.png](fntpic/u8x8_font_amstrad_cpc_extended_f_short.png) u8x8_font_amstrad_cpc_extended_f  [Fontstruct](fntgrpfontstruct)
@@ -50,6 +43,18 @@
 ![fntpic/u8x8_font_7x14B_1x2_r_short.png](fntpic/u8x8_font_7x14B_1x2_r_short.png) u8x8_font_7x14B_1x2_r  [X11](fntgrpx11)
 
 ![fntpic/u8x8_font_7x14B_1x2_n_short.png](fntpic/u8x8_font_7x14B_1x2_n_short.png) u8x8_font_7x14B_1x2_n  [X11](fntgrpx11)
+
+![fntpic/u8x8_font_open_iconic_arrow_1x1_short.png](fntpic/u8x8_font_open_iconic_arrow_1x1_short.png) u8x8_font_open_iconic_arrow_1x1  [Open Iconic](fntgrpiconic)
+
+![fntpic/u8x8_font_open_iconic_check_1x1_short.png](fntpic/u8x8_font_open_iconic_check_1x1_short.png) u8x8_font_open_iconic_check_1x1  [Open Iconic](fntgrpiconic)
+
+![fntpic/u8x8_font_open_iconic_embedded_1x1_short.png](fntpic/u8x8_font_open_iconic_embedded_1x1_short.png) u8x8_font_open_iconic_embedded_1x1  [Open Iconic](fntgrpiconic)
+
+![fntpic/u8x8_font_open_iconic_play_1x1_short.png](fntpic/u8x8_font_open_iconic_play_1x1_short.png) u8x8_font_open_iconic_play_1x1  [Open Iconic](fntgrpiconic)
+
+![fntpic/u8x8_font_open_iconic_thing_1x1_short.png](fntpic/u8x8_font_open_iconic_thing_1x1_short.png) u8x8_font_open_iconic_thing_1x1  [Open Iconic](fntgrpiconic)
+
+![fntpic/u8x8_font_open_iconic_weather_1x1_short.png](fntpic/u8x8_font_open_iconic_weather_1x1_short.png) u8x8_font_open_iconic_weather_1x1  [Open Iconic](fntgrpiconic)
 
 ![fntpic/u8x8_font_open_iconic_arrow_2x2_short.png](fntpic/u8x8_font_open_iconic_arrow_2x2_short.png) u8x8_font_open_iconic_arrow_2x2  [Open Iconic](fntgrpiconic)
 
