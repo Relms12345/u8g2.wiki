@@ -340,11 +340,11 @@ Discussion: https://github.com/olikraus/u8g2/issues/117
 ## Atmel AVR
 
 * If you're using [avr-libc](https://www.nongnu.org/avr-libc/) (and avr-binutils, avr-gcc):
-  * [sys/avr/lib](https://github.com/olikraus/u8g2/tree/master/sys/avr/lib) contains common code that should work on several uCs:
+  * [sys/avr/lib](https://github.com/olikraus/u8g2/tree/master/sys/avr/avr-libc/lib) contains common code that should work on several uCs:
     * Busy loop delays.
     * Hardware SPI implementation.
     * TODO: Hardware SPI.
-  * Please refer to the [README](https://github.com/olikraus/u8g2/blob/master/sys/avr/README) and the examples there to learn how to use it.
+  * Please refer to the [README](https://github.com/olikraus/u8g2/blob/master/sys/avr/avr-libc/README) and the examples there to learn how to use it.
 
 * If you're using Atmel Studio:
   * Detailed instructions here https://github.com/olikraus/u8g2/wiki/u8g2as7.
