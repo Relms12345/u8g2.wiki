@@ -352,7 +352,7 @@ Discussion: https://github.com/olikraus/u8g2/issues/117
 
 ## STM32
 
-Discussion: https://github.com/olikraus/u8g2/issues/179
+Discussions: https://github.com/olikraus/u8g2/issues/179, https://github.com/olikraus/u8g2/issues/840
 
 External Blog: https://elastic-notes.blogspot.com/2018/10/u8g2-library-usage-with-stm32-mcu.html
 
