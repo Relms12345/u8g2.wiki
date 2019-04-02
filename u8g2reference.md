@@ -822,7 +822,7 @@ int8_t u8g_GetAscent(u8g_t *u8g)
 This value depends on the current reference height (see [setFontRefHeightAll](u8g2reference#setfontrefheightall)).
   * **Arguments:**
     * `u8g2` : Pointer to the `u8g2` structure (C interface only).
-  * **Returns:**The ascent of the current font.
+  * **Returns:** The ascent of the current font.
   * **See also:** [setFont](u8g2reference#setfont) [getDescent](u8g2reference#getdescent) [setFontRefHeightAll](u8g2reference#setfontrefheightall)
   * **Example:** In the picture below, the ascent is 18 and the descent value is -5 (minus 5!).
 ![ref/u8g2_ascent_descent.png](ref/u8g2_ascent_descent.png)
@@ -840,7 +840,7 @@ int8_t u8g2_GetDescent(u8g2_t *u8g2)
 This value depends on the current reference height (see [setFontRefHeightAll](u8g2reference#setfontrefheightall)).
   * **Arguments:**
     * `u8g2` : Pointer to the `u8g2` structure (C interface only).
-  * **Returns:**The descent of the current font.
+  * **Returns:** The descent of the current font.
   * **See also:** [setFont](u8g2reference#setfont) [getDescent](u8g2reference#getdescent) [setFontRefHeightAll](u8g2reference#setfontrefheightall)
   * **Example:** In the picture below, the ascent is 18 and the descent value is -5 (minus 5!).
 ![ref/u8g2_ascent_descent.png](ref/u8g2_ascent_descent.png)
