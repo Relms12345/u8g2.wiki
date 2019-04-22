@@ -31,8 +31,10 @@
     * [SH1107 SEEED_96X96](#sh1107-seeed_96x96)
     * [SH1107 128X128](#sh1107-128x128)
     * [SH1107 PIMORONI_128X128](#sh1107-pimoroni_128x128)
+    * [SH1107 SEEED_128X128](#sh1107-seeed_128x128)
     * [SH1107 128X128](#sh1107-128x128)
     * [SH1107 PIMORONI_128X128](#sh1107-pimoroni_128x128)
+    * [SH1107 SEEED_128X128](#sh1107-seeed_128x128)
     * [SH1108 160X160](#sh1108-160x160)
     * [SH1108 160X160](#sh1108-160x160)
     * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
@@ -358,19 +360,34 @@
 | u8x8_Setup(u8x8_d_sh1107_pimoroni_128x128, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8_d_sh1107_pimoroni_128x128, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
 
+## SH1107 SEEED_128X128
+| Controller "sh1107", Display "seeed_128x128" |
+|---|
+| u8x8_Setup(u8x8_d_sh1107_seeed_128x128, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_sh1107_seeed_128x128, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_sh1107_seeed_128x128, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_sh1107_seeed_128x128, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
 ## SH1107 128X128
 | Controller "sh1107", Display "128x128" |
 |---|
-| u8x8_Setup(u8x8_d_sh1107_128x128, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
-| u8x8_Setup(u8x8_d_sh1107_128x128, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
-| u8x8_Setup(u8x8_d_sh1107_128x128, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_sh1107_128x128, u8x8_cad_ssd13xx_fast_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_sh1107_128x128, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_sh1107_128x128, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
 
 ## SH1107 PIMORONI_128X128
 | Controller "sh1107", Display "pimoroni_128x128" |
 |---|
-| u8x8_Setup(u8x8_d_sh1107_pimoroni_128x128, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
-| u8x8_Setup(u8x8_d_sh1107_pimoroni_128x128, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
-| u8x8_Setup(u8x8_d_sh1107_pimoroni_128x128, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_sh1107_pimoroni_128x128, u8x8_cad_ssd13xx_fast_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_sh1107_pimoroni_128x128, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_sh1107_pimoroni_128x128, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
+
+## SH1107 SEEED_128X128
+| Controller "sh1107", Display "seeed_128x128" |
+|---|
+| u8x8_Setup(u8x8_d_sh1107_seeed_128x128, u8x8_cad_ssd13xx_fast_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_sh1107_seeed_128x128, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_sh1107_seeed_128x128, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
 
 ## SH1108 160X160
 | Controller "sh1108", Display "160x160" |

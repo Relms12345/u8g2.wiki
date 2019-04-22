@@ -37,8 +37,10 @@
     * [SH1107 SEEED_96X96](#sh1107-seeed_96x96)
     * [SH1107 128X128](#sh1107-128x128)
     * [SH1107 PIMORONI_128X128](#sh1107-pimoroni_128x128)
+    * [SH1107 SEEED_128X128](#sh1107-seeed_128x128)
     * [SH1107 128X128](#sh1107-128x128)
     * [SH1107 PIMORONI_128X128](#sh1107-pimoroni_128x128)
+    * [SH1107 SEEED_128X128](#sh1107-seeed_128x128)
     * [SH1108 160X160](#sh1108-160x160)
     * [SH1108 160X160](#sh1108-160x160)
     * [SH1122 256X64](#sh1122-256x64)
@@ -806,6 +808,28 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SH1107_PIMORONI_128X128_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 256 bytes |
 | U8G2_SH1107_PIMORONI_128X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 2048 bytes |
 
+## SH1107 SEEED_128X128
+| Controller "sh1107", Display "seeed_128x128" | Descirption |
+|---|---|
+| U8G2_SH1107_SEEED_128X128_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 128 bytes |
+| U8G2_SH1107_SEEED_128X128_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_SH1107_SEEED_128X128_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | full framebuffer, size = 2048 bytes |
+| U8G2_SH1107_SEEED_128X128_1_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 128 bytes |
+| U8G2_SH1107_SEEED_128X128_2_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_SH1107_SEEED_128X128_F_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 2048 bytes |
+| U8G2_SH1107_SEEED_128X128_1_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 128 bytes |
+| U8G2_SH1107_SEEED_128X128_2_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_SH1107_SEEED_128X128_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 2048 bytes |
+| U8G2_SH1107_SEEED_128X128_1_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 128 bytes |
+| U8G2_SH1107_SEEED_128X128_2_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 256 bytes |
+| U8G2_SH1107_SEEED_128X128_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) | full framebuffer, size = 2048 bytes |
+| U8G2_SH1107_SEEED_128X128_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 128 bytes |
+| U8G2_SH1107_SEEED_128X128_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_SH1107_SEEED_128X128_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 2048 bytes |
+| U8G2_SH1107_SEEED_128X128_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 128 bytes |
+| U8G2_SH1107_SEEED_128X128_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 256 bytes |
+| U8G2_SH1107_SEEED_128X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 2048 bytes |
+
 ## SH1107 128X128
 | Controller "sh1107", Display "128x128" | Descirption |
 |---|---|
@@ -831,6 +855,19 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SH1107_PIMORONI_128X128_1_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 128 bytes |
 | U8G2_SH1107_PIMORONI_128X128_2_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 256 bytes |
 | U8G2_SH1107_PIMORONI_128X128_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 2048 bytes |
+
+## SH1107 SEEED_128X128
+| Controller "sh1107", Display "seeed_128x128" | Descirption |
+|---|---|
+| U8G2_SH1107_SEEED_128X128_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 128 bytes |
+| U8G2_SH1107_SEEED_128X128_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 256 bytes |
+| U8G2_SH1107_SEEED_128X128_F_SW_I2C(rotation, clock,  data [,  reset]) | full framebuffer, size = 2048 bytes |
+| U8G2_SH1107_SEEED_128X128_1_HW_I2C(rotation, [reset [, clock, data]]) | page buffer, size = 128 bytes |
+| U8G2_SH1107_SEEED_128X128_2_HW_I2C(rotation, [reset [, clock, data]]) | page buffer, size = 256 bytes |
+| U8G2_SH1107_SEEED_128X128_F_HW_I2C(rotation, [reset [, clock, data]]) | full framebuffer, size = 2048 bytes |
+| U8G2_SH1107_SEEED_128X128_1_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 128 bytes |
+| U8G2_SH1107_SEEED_128X128_2_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 256 bytes |
+| U8G2_SH1107_SEEED_128X128_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 2048 bytes |
 
 ## SH1108 160X160
 | Controller "sh1108", Display "160x160" | Descirption |

@@ -31,8 +31,10 @@
     * [SH1107 SEEED_96X96](#sh1107-seeed_96x96)
     * [SH1107 128X128](#sh1107-128x128)
     * [SH1107 PIMORONI_128X128](#sh1107-pimoroni_128x128)
+    * [SH1107 SEEED_128X128](#sh1107-seeed_128x128)
     * [SH1107 128X128](#sh1107-128x128)
     * [SH1107 PIMORONI_128X128](#sh1107-pimoroni_128x128)
+    * [SH1107 SEEED_128X128](#sh1107-seeed_128x128)
     * [SH1108 160X160](#sh1108-160x160)
     * [SH1108 160X160](#sh1108-160x160)
     * [SH1122 256X64](#sh1122-256x64)
@@ -626,6 +628,22 @@ The last argument is discussed here: [Porting-to-new-MCU-platform](Porting-to-ne
 | u8g2_Setup_sh1107_pimoroni_128x128_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 256 bytes |
 | u8g2_Setup_sh1107_pimoroni_128x128_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 2048 bytes |
 
+## SH1107 SEEED_128X128
+| Controller "sh1107", Display "seeed_128x128" | Descirption |
+|---|---|
+| u8g2_Setup_sh1107_seeed_128x128_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_sh1107_seeed_128x128_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_sh1107_seeed_128x128_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 2048 bytes |
+| u8g2_Setup_sh1107_seeed_128x128_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_sh1107_seeed_128x128_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_sh1107_seeed_128x128_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 2048 bytes |
+| u8g2_Setup_sh1107_seeed_128x128_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_sh1107_seeed_128x128_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_sh1107_seeed_128x128_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | full framebuffer, size = 2048 bytes |
+| u8g2_Setup_sh1107_seeed_128x128_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_sh1107_seeed_128x128_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_sh1107_seeed_128x128_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 2048 bytes |
+
 ## SH1107 128X128
 | Controller "sh1107", Display "128x128" | Descirption |
 |---|---|
@@ -651,6 +669,19 @@ The last argument is discussed here: [Porting-to-new-MCU-platform](Porting-to-ne
 | u8g2_Setup_sh1107_i2c_pimoroni_128x128_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 128 bytes |
 | u8g2_Setup_sh1107_i2c_pimoroni_128x128_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 256 bytes |
 | u8g2_Setup_sh1107_i2c_pimoroni_128x128_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 2048 bytes |
+
+## SH1107 SEEED_128X128
+| Controller "sh1107", Display "seeed_128x128" | Descirption |
+|---|---|
+| u8g2_Setup_sh1107_i2c_seeed_128x128_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_sh1107_i2c_seeed_128x128_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_sh1107_i2c_seeed_128x128_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | full framebuffer, size = 2048 bytes |
+| u8g2_Setup_sh1107_i2c_seeed_128x128_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_sh1107_i2c_seeed_128x128_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_sh1107_i2c_seeed_128x128_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 2048 bytes |
+| u8g2_Setup_sh1107_i2c_seeed_128x128_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_sh1107_i2c_seeed_128x128_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_sh1107_i2c_seeed_128x128_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 2048 bytes |
 
 ## SH1108 160X160
 | Controller "sh1108", Display "160x160" | Descirption |
