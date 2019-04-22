@@ -55,7 +55,7 @@
 ![img/sh1107_128x128.jpg](img/sh1107_128x128.jpg)
 
 This is the newer version (128x128 instead of 96x96 pixel) of the quadratic 
- [https://www.seeedstudio.com/catalog/product/view/id/161/](Grove OLED).
+ [Grove OLED](https://www.seeedstudio.com/catalog/product/view/id/161/).
 Although the pixel size is bigger, the performance is still more than doubled 
 compared to the older 96x96 display.
 
@@ -65,7 +65,7 @@ This is the U8g2 constructor for this display will be available with v2.26:
 U8G2_SH1107_SEEED_128X128_1_HW_I2C u8g2(U8G2_R0, /* reset=*/ U8X8_PIN_NONE);
 ```
 
-Thanks to [https://www.seeedstudio.com/](seeedstudio.com) for supporting this project.
+Thanks to [seeedstudio.com](https://www.seeedstudio.com/) for supporting this project.
 
 
 
