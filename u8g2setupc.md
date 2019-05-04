@@ -109,6 +109,9 @@
     * [UC1611 EA_DOGXL240](#uc1611-ea_dogxl240)
     * [UC1611 EW50850](#uc1611-ew50850)
     * [UC1611 EW50850](#uc1611-ew50850)
+    * [UC1611 CG160160](#uc1611-cg160160)
+    * [UC1611 CG160160](#uc1611-cg160160)
+    * [ST7511 AVD_320X240](#st7511-avd_320x240)
     * [ST7565 EA_DOGM128](#st7565-ea_dogm128)
     * [ST7565 64128N](#st7565-64128n)
     * [ST7565 ZOLEN_128X64](#st7565-zolen_128x64)
@@ -1671,6 +1674,51 @@ The last argument is discussed here: [Porting-to-new-MCU-platform](Porting-to-ne
 | u8g2_Setup_uc1611_i2c_ew50850_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 240 bytes |
 | u8g2_Setup_uc1611_i2c_ew50850_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 480 bytes |
 | u8g2_Setup_uc1611_i2c_ew50850_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 4800 bytes |
+
+## UC1611 CG160160
+| Controller "uc1611", Display "cg160160" | Descirption |
+|---|---|
+| u8g2_Setup_uc1611_cg160160_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 160 bytes |
+| u8g2_Setup_uc1611_cg160160_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 320 bytes |
+| u8g2_Setup_uc1611_cg160160_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 3200 bytes |
+| u8g2_Setup_uc1611_cg160160_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 160 bytes |
+| u8g2_Setup_uc1611_cg160160_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 320 bytes |
+| u8g2_Setup_uc1611_cg160160_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 3200 bytes |
+| u8g2_Setup_uc1611_cg160160_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 160 bytes |
+| u8g2_Setup_uc1611_cg160160_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 320 bytes |
+| u8g2_Setup_uc1611_cg160160_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | full framebuffer, size = 3200 bytes |
+| u8g2_Setup_uc1611_cg160160_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 160 bytes |
+| u8g2_Setup_uc1611_cg160160_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 320 bytes |
+| u8g2_Setup_uc1611_cg160160_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 3200 bytes |
+
+## UC1611 CG160160
+| Controller "uc1611", Display "cg160160" | Descirption |
+|---|---|
+| u8g2_Setup_uc1611_i2c_cg160160_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 160 bytes |
+| u8g2_Setup_uc1611_i2c_cg160160_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 320 bytes |
+| u8g2_Setup_uc1611_i2c_cg160160_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | full framebuffer, size = 3200 bytes |
+| u8g2_Setup_uc1611_i2c_cg160160_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 160 bytes |
+| u8g2_Setup_uc1611_i2c_cg160160_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 320 bytes |
+| u8g2_Setup_uc1611_i2c_cg160160_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 3200 bytes |
+| u8g2_Setup_uc1611_i2c_cg160160_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 160 bytes |
+| u8g2_Setup_uc1611_i2c_cg160160_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 320 bytes |
+| u8g2_Setup_uc1611_i2c_cg160160_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 3200 bytes |
+
+## ST7511 AVD_320X240
+| Controller "st7511", Display "avd_320x240" | Descirption |
+|---|---|
+| u8g2_Setup_st7511_avd_320x240_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 320 bytes |
+| u8g2_Setup_st7511_avd_320x240_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 640 bytes |
+| u8g2_Setup_st7511_avd_320x240_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 9600 bytes |
+| u8g2_Setup_st7511_avd_320x240_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 320 bytes |
+| u8g2_Setup_st7511_avd_320x240_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 640 bytes |
+| u8g2_Setup_st7511_avd_320x240_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 9600 bytes |
+| u8g2_Setup_st7511_avd_320x240_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 320 bytes |
+| u8g2_Setup_st7511_avd_320x240_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 640 bytes |
+| u8g2_Setup_st7511_avd_320x240_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | full framebuffer, size = 9600 bytes |
+| u8g2_Setup_st7511_avd_320x240_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 320 bytes |
+| u8g2_Setup_st7511_avd_320x240_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 640 bytes |
+| u8g2_Setup_st7511_avd_320x240_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 9600 bytes |
 
 ## ST7565 EA_DOGM128
 | Controller "st7565", Display "ea_dogm128" | Descirption |

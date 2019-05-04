@@ -96,6 +96,9 @@
     * [UC1611 EA_DOGXL240](#uc1611-ea_dogxl240)
     * [UC1611 EW50850](#uc1611-ew50850)
     * [UC1611 EW50850](#uc1611-ew50850)
+    * [UC1611 CG160160](#uc1611-cg160160)
+    * [UC1611 CG160160](#uc1611-cg160160)
+    * [ST7511 AVD_320X240](#st7511-avd_320x240)
     * [ST7565 EA_DOGM128](#st7565-ea_dogm128)
     * [ST7565 64128N](#st7565-64128n)
     * [ST7565 ZOLEN_128X64](#st7565-zolen_128x64)
@@ -325,9 +328,9 @@
 ## SH1107 64X128
 | Controller "sh1107", Display "64x128" |
 |---|
-| u8x8_Setup(u8x8_d_sh1107_64x128, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
-| u8x8_Setup(u8x8_d_sh1107_64x128, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
-| u8x8_Setup(u8x8_d_sh1107_64x128, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_sh1107_64x128, u8x8_cad_ssd13xx_fast_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_sh1107_64x128, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_sh1107_64x128, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
 
 ## SH1107 SEEED_96X96
 | Controller "sh1107", Display "seeed_96x96" |
@@ -340,9 +343,9 @@
 ## SH1107 SEEED_96X96
 | Controller "sh1107", Display "seeed_96x96" |
 |---|
-| u8x8_Setup(u8x8_d_sh1107_seeed_96x96, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
-| u8x8_Setup(u8x8_d_sh1107_seeed_96x96, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
-| u8x8_Setup(u8x8_d_sh1107_seeed_96x96, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_sh1107_seeed_96x96, u8x8_cad_ssd13xx_fast_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_sh1107_seeed_96x96, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_sh1107_seeed_96x96, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
 
 ## SH1107 128X128
 | Controller "sh1107", Display "128x128" |
@@ -839,6 +842,29 @@
 | u8x8_Setup(u8x8_d_uc1611_ew50850, u8x8_cad_uc16xx_i2c, u8x8_byte_sw_i2c, uC specific) |
 | u8x8_Setup(u8x8_d_uc1611_ew50850, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8_d_uc1611_ew50850, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
+
+## UC1611 CG160160
+| Controller "uc1611", Display "cg160160" |
+|---|
+| u8x8_Setup(u8x8_d_uc1611_cg160160, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_uc1611_cg160160, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_uc1611_cg160160, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_uc1611_cg160160, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
+## UC1611 CG160160
+| Controller "uc1611", Display "cg160160" |
+|---|
+| u8x8_Setup(u8x8_d_uc1611_cg160160, u8x8_cad_uc16xx_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_uc1611_cg160160, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_uc1611_cg160160, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
+
+## ST7511 AVD_320X240
+| Controller "st7511", Display "avd_320x240" |
+|---|
+| u8x8_Setup(u8x8_d_st7511_avd_320x240, u8x8_cad_011, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st7511_avd_320x240, u8x8_cad_011, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st7511_avd_320x240, u8x8_cad_011, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_st7511_avd_320x240, u8x8_cad_011, u8x8_byte_8bit_8080mode, uC specific) |
 
 ## ST7565 EA_DOGM128
 | Controller "st7565", Display "ea_dogm128" |

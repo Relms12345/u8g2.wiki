@@ -99,6 +99,9 @@
     * [UC1611 EA_DOGXL240](#uc1611-ea_dogxl240)
     * [UC1611 EW50850](#uc1611-ew50850)
     * [UC1611 EW50850](#uc1611-ew50850)
+    * [UC1611 CG160160](#uc1611-cg160160)
+    * [UC1611 CG160160](#uc1611-cg160160)
+    * [ST7511 AVD_320X240](#st7511-avd_320x240)
     * [ST7565 EA_DOGM128](#st7565-ea_dogm128)
     * [ST7565 64128N](#st7565-64128n)
     * [ST7565 ZOLEN_128X64](#st7565-zolen_128x64)
@@ -1028,6 +1031,33 @@ the required clock and data line before the reset pin:
 | U8X8_UC1611_EW50850_SW_I2C(clock,  data [,  reset]) |
 | U8X8_UC1611_EW50850_HW_I2C([reset [, clock, data]]) |
 | U8X8_UC1611_EW50850_2ND_HW_I2C([reset]) |
+
+## UC1611 CG160160
+| Controller "uc1611", Display "cg160160" |
+|---|
+| U8X8_UC1611_CG160160_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_UC1611_CG160160_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1611_CG160160_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1611_CG160160_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_UC1611_CG160160_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_UC1611_CG160160_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## UC1611 CG160160
+| Controller "uc1611", Display "cg160160" |
+|---|
+| U8X8_UC1611_CG160160_SW_I2C(clock,  data [,  reset]) |
+| U8X8_UC1611_CG160160_HW_I2C([reset [, clock, data]]) |
+| U8X8_UC1611_CG160160_2ND_HW_I2C([reset]) |
+
+## ST7511 AVD_320X240
+| Controller "st7511", Display "avd_320x240" |
+|---|
+| U8X8_ST7511_AVD_320X240_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_ST7511_AVD_320X240_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7511_AVD_320X240_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7511_AVD_320X240_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST7511_AVD_320X240_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_ST7511_AVD_320X240_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
 ## ST7565 EA_DOGM128
 | Controller "st7565", Display "ea_dogm128" |
