@@ -71,6 +71,7 @@
     * [SSD1327 SEEED_96X96](#ssd1327-seeed_96x96)
     * [SSD1327 EA_W128128](#ssd1327-ea_w128128)
     * [SSD1327 MIDAS_128X128](#ssd1327-midas_128x128)
+    * [SSD1327 WS_128X128](#ssd1327-ws_128x128)
     * [SSD1327 EA_W128128](#ssd1327-ea_w128128)
     * [SSD1327 MIDAS_128X128](#ssd1327-midas_128x128)
     * [SSD1329 128X96_NONAME](#ssd1329-128x96_noname)
@@ -121,7 +122,9 @@
     * [ST7588 JLX12864](#st7588-jlx12864)
     * [ST7588 JLX12864](#st7588-jlx12864)
     * [ST75256 JLX256128](#st75256-jlx256128)
+    * [ST75256 WO256X128](#st75256-wo256x128)
     * [ST75256 JLX256128](#st75256-jlx256128)
+    * [ST75256 WO256X128](#st75256-wo256x128)
     * [ST75256 JLX256160](#st75256-jlx256160)
     * [ST75256 JLX256160_ALT](#st75256-jlx256160_alt)
     * [ST75256 JLX256160](#st75256-jlx256160)
@@ -660,6 +663,14 @@
 | u8x8_Setup(u8x8_d_ssd1327_midas_128x128, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8_d_ssd1327_midas_128x128, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
 
+## SSD1327 WS_128X128
+| Controller "ssd1327", Display "ws_128x128" |
+|---|
+| u8x8_Setup(u8x8_d_ssd1327_ws_128x128, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1327_ws_128x128, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1327_ws_128x128, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1327_ws_128x128, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
 ## SSD1327 EA_W128128
 | Controller "ssd1327", Display "ea_w128128" |
 |---|
@@ -1034,12 +1045,27 @@
 | u8x8_Setup(u8x8_d_st75256_jlx256128, u8x8_cad_011, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8_d_st75256_jlx256128, u8x8_cad_011, u8x8_byte_8bit_8080mode, uC specific) |
 
+## ST75256 WO256X128
+| Controller "st75256", Display "wo256x128" |
+|---|
+| u8x8_Setup(u8x8_d_st75256_wo256x128, u8x8_cad_011, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st75256_wo256x128, u8x8_cad_011, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st75256_wo256x128, u8x8_cad_011, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_st75256_wo256x128, u8x8_cad_011, u8x8_byte_8bit_8080mode, uC specific) |
+
 ## ST75256 JLX256128
 | Controller "st75256", Display "jlx256128" |
 |---|
 | u8x8_Setup(u8x8_d_st75256_jlx256128, u8x8_cad_st75256_i2c, u8x8_byte_sw_i2c, uC specific) |
 | u8x8_Setup(u8x8_d_st75256_jlx256128, u8x8_cad_st75256_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8_d_st75256_jlx256128, u8x8_cad_st75256_i2c, uc specific, uC specific) |
+
+## ST75256 WO256X128
+| Controller "st75256", Display "wo256x128" |
+|---|
+| u8x8_Setup(u8x8_d_st75256_wo256x128, u8x8_cad_st75256_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_st75256_wo256x128, u8x8_cad_st75256_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_st75256_wo256x128, u8x8_cad_st75256_i2c, uc specific, uC specific) |
 
 ## ST75256 JLX256160
 | Controller "st75256", Display "jlx256160" |

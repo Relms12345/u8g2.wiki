@@ -74,6 +74,7 @@
     * [SSD1327 SEEED_96X96](#ssd1327-seeed_96x96)
     * [SSD1327 EA_W128128](#ssd1327-ea_w128128)
     * [SSD1327 MIDAS_128X128](#ssd1327-midas_128x128)
+    * [SSD1327 WS_128X128](#ssd1327-ws_128x128)
     * [SSD1327 EA_W128128](#ssd1327-ea_w128128)
     * [SSD1327 MIDAS_128X128](#ssd1327-midas_128x128)
     * [SSD1329 128X96_NONAME](#ssd1329-128x96_noname)
@@ -124,7 +125,9 @@
     * [ST7588 JLX12864](#st7588-jlx12864)
     * [ST7588 JLX12864](#st7588-jlx12864)
     * [ST75256 JLX256128](#st75256-jlx256128)
+    * [ST75256 WO256X128](#st75256-wo256x128)
     * [ST75256 JLX256128](#st75256-jlx256128)
+    * [ST75256 WO256X128](#st75256-wo256x128)
     * [ST75256 JLX256160](#st75256-jlx256160)
     * [ST75256 JLX256160_ALT](#st75256-jlx256160_alt)
     * [ST75256 JLX256160](#st75256-jlx256160)
@@ -819,6 +822,16 @@ the required clock and data line before the reset pin:
 | U8X8_SSD1327_MIDAS_128X128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1327_MIDAS_128X128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
+## SSD1327 WS_128X128
+| Controller "ssd1327", Display "ws_128x128" |
+|---|
+| U8X8_SSD1327_WS_128X128_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1327_WS_128X128_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1327_WS_128X128_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1327_WS_128X128_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1327_WS_128X128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1327_WS_128X128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
 ## SSD1327 EA_W128128
 | Controller "ssd1327", Display "ea_w128128" |
 |---|
@@ -1265,12 +1278,29 @@ the required clock and data line before the reset pin:
 | U8X8_ST75256_JLX256128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST75256_JLX256128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
+## ST75256 WO256X128
+| Controller "st75256", Display "wo256x128" |
+|---|
+| U8X8_ST75256_WO256X128_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_ST75256_WO256X128_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST75256_WO256X128_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST75256_WO256X128_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST75256_WO256X128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_ST75256_WO256X128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
 ## ST75256 JLX256128
 | Controller "st75256", Display "jlx256128" |
 |---|
 | U8X8_ST75256_JLX256128_SW_I2C(clock,  data [,  reset]) |
 | U8X8_ST75256_JLX256128_HW_I2C([reset [, clock, data]]) |
 | U8X8_ST75256_JLX256128_2ND_HW_I2C([reset]) |
+
+## ST75256 WO256X128
+| Controller "st75256", Display "wo256x128" |
+|---|
+| U8X8_ST75256_WO256X128_SW_I2C(clock,  data [,  reset]) |
+| U8X8_ST75256_WO256X128_HW_I2C([reset [, clock, data]]) |
+| U8X8_ST75256_WO256X128_2ND_HW_I2C([reset]) |
 
 ## ST75256 JLX256160
 | Controller "st75256", Display "jlx256160" |
