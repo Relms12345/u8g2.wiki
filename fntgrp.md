@@ -106,6 +106,10 @@ Click on the group name to see all details to the fonts.
 
 ![fntgrpopengameart_word_cloud.png](word_cloud/fntgrpopengameart_word_cloud.png)
 
+[Pentacom](fntgrppentacom)
+
+![fntgrppentacom_word_cloud.png](word_cloud/fntgrppentacom_word_cloud.png)
+
 [Persian](fntgrppersian): Serveral fonts for Persian languages
 
 ![fntgrppersian_word_cloud.png](word_cloud/fntgrppersian_word_cloud.png)
