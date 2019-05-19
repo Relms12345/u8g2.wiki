@@ -82,6 +82,7 @@
     * [SSD1327 WS_128X128](#ssd1327-ws_128x128)
     * [SSD1327 EA_W128128](#ssd1327-ea_w128128)
     * [SSD1327 MIDAS_128X128](#ssd1327-midas_128x128)
+    * [SSD1327 WS_128X128](#ssd1327-ws_128x128)
     * [SSD1329 128X96_NONAME](#ssd1329-128x96_noname)
     * [LD7032 60X32](#ld7032-60x32)
     * [LD7032 60X32](#ld7032-60x32)
@@ -1587,6 +1588,19 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1327_MIDAS_128X128_1_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 128 bytes |
 | U8G2_SSD1327_MIDAS_128X128_2_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 256 bytes |
 | U8G2_SSD1327_MIDAS_128X128_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 2048 bytes |
+
+## SSD1327 WS_128X128
+| Controller "ssd1327", Display "ws_128x128" | Descirption |
+|---|---|
+| U8G2_SSD1327_WS_128X128_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 128 bytes |
+| U8G2_SSD1327_WS_128X128_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 256 bytes |
+| U8G2_SSD1327_WS_128X128_F_SW_I2C(rotation, clock,  data [,  reset]) | full framebuffer, size = 2048 bytes |
+| U8G2_SSD1327_WS_128X128_1_HW_I2C(rotation, [reset [, clock, data]]) | page buffer, size = 128 bytes |
+| U8G2_SSD1327_WS_128X128_2_HW_I2C(rotation, [reset [, clock, data]]) | page buffer, size = 256 bytes |
+| U8G2_SSD1327_WS_128X128_F_HW_I2C(rotation, [reset [, clock, data]]) | full framebuffer, size = 2048 bytes |
+| U8G2_SSD1327_WS_128X128_1_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 128 bytes |
+| U8G2_SSD1327_WS_128X128_2_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 256 bytes |
+| U8G2_SSD1327_WS_128X128_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 2048 bytes |
 
 ## SSD1329 128X96_NONAME
 | Controller "ssd1329", Display "128x96_noname" | Descirption |

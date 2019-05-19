@@ -76,6 +76,7 @@
     * [SSD1327 WS_128X128](#ssd1327-ws_128x128)
     * [SSD1327 EA_W128128](#ssd1327-ea_w128128)
     * [SSD1327 MIDAS_128X128](#ssd1327-midas_128x128)
+    * [SSD1327 WS_128X128](#ssd1327-ws_128x128)
     * [SSD1329 128X96_NONAME](#ssd1329-128x96_noname)
     * [LD7032 60X32](#ld7032-60x32)
     * [LD7032 60X32](#ld7032-60x32)
@@ -1275,6 +1276,19 @@ The last argument is discussed here: [Porting-to-new-MCU-platform](Porting-to-ne
 | u8g2_Setup_ssd1327_i2c_midas_128x128_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 128 bytes |
 | u8g2_Setup_ssd1327_i2c_midas_128x128_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 256 bytes |
 | u8g2_Setup_ssd1327_i2c_midas_128x128_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 2048 bytes |
+
+## SSD1327 WS_128X128
+| Controller "ssd1327", Display "ws_128x128" | Descirption |
+|---|---|
+| u8g2_Setup_ssd1327_i2c_ws_128x128_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1327_i2c_ws_128x128_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1327_i2c_ws_128x128_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | full framebuffer, size = 2048 bytes |
+| u8g2_Setup_ssd1327_i2c_ws_128x128_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1327_i2c_ws_128x128_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1327_i2c_ws_128x128_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 2048 bytes |
+| u8g2_Setup_ssd1327_i2c_ws_128x128_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 128 bytes |
+| u8g2_Setup_ssd1327_i2c_ws_128x128_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_ssd1327_i2c_ws_128x128_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 2048 bytes |
 
 ## SSD1329 128X96_NONAME
 | Controller "ssd1329", Display "128x96_noname" | Descirption |

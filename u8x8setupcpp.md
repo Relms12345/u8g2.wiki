@@ -77,6 +77,7 @@
     * [SSD1327 WS_128X128](#ssd1327-ws_128x128)
     * [SSD1327 EA_W128128](#ssd1327-ea_w128128)
     * [SSD1327 MIDAS_128X128](#ssd1327-midas_128x128)
+    * [SSD1327 WS_128X128](#ssd1327-ws_128x128)
     * [SSD1329 128X96_NONAME](#ssd1329-128x96_noname)
     * [UC1701 EA_DOGS102](#uc1701-ea_dogs102)
     * [UC1701 MINI12864](#uc1701-mini12864)
@@ -845,6 +846,13 @@ the required clock and data line before the reset pin:
 | U8X8_SSD1327_MIDAS_128X128_SW_I2C(clock,  data [,  reset]) |
 | U8X8_SSD1327_MIDAS_128X128_HW_I2C([reset [, clock, data]]) |
 | U8X8_SSD1327_MIDAS_128X128_2ND_HW_I2C([reset]) |
+
+## SSD1327 WS_128X128
+| Controller "ssd1327", Display "ws_128x128" |
+|---|
+| U8X8_SSD1327_WS_128X128_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SSD1327_WS_128X128_HW_I2C([reset [, clock, data]]) |
+| U8X8_SSD1327_WS_128X128_2ND_HW_I2C([reset]) |
 
 ## SSD1329 128X96_NONAME
 | Controller "ssd1329", Display "128x96_noname" |
