@@ -1,6 +1,7 @@
 
 [tocstart]: # (toc start)
 
+  * [19 May 2019: ESP8266 Hardware SPI and ST7920 Display](#19-may-2019-esp8266-hardware-spi-and-st7920-display)
   * [22 Apr 2019:  SH1107 128x128 Seeed Studio OLED](#22-apr-2019--sh1107-128x128-seeed-studio-oled)
   * [9 June 2018:  Step by Step Instructions for Atmel Studio 7](#9-june-2018--step-by-step-instructions-for-atmel-studio-7)
   * [19 May 2018:  ST7657 Transparent LCD ENH DG128064](#19-may-2018--st7657-transparent-lcd-enh-dg128064)
@@ -49,6 +50,28 @@
   * [3 Dec 2015: SSD1306 Test board](#3-dec-2015-ssd1306-test-board)
 
 [tocend]: # (toc end)
+
+# 19 May 2019: ESP8266 Hardware SPI and ST7920 Display
+
+![img/st7920_esp8266.jpg](img/st7920_esp8266.jpg)
+
+A long pending issue is no resolved in the latest version of the ESP8266 board software.
+The correct SPI modes are now supported and the ST7920 display finally works out
+of the box in hardware SPI mode (https://github.com/olikraus/u8g2/issues/53).
+
+In the picture a Adafruit Feather ESP8266 board drives a ST7920 128x64 display (via 
+74HC07 level shifter). 
+
+```
+U8G2_ST7920_128X64_1_HW_SPI u8g2(U8G2_R0, /* CS=*/ 15, /* reset=*/ 16);
+```
+
+Corresponding SW SPI setup is this:
+```
+U8G2_ST7920_128X64_1_SW_SPI u8g2(U8G2_R0, /* clock=*/ 14, /* data=*/ 13, /* CS=*/ 15, /* reset=*/ 16);
+```
+
+
 
 # 22 Apr 2019:  SH1107 128x128 Seeed Studio OLED
 
