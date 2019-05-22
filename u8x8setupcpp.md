@@ -105,6 +105,7 @@
     * [UC1611 CG160160](#uc1611-cg160160)
     * [ST7511 AVD_320X240](#st7511-avd_320x240)
     * [ST7565 EA_DOGM128](#st7565-ea_dogm128)
+    * [ST7565 LM6063](#st7565-lm6063)
     * [ST7565 64128N](#st7565-64128n)
     * [ST7565 ZOLEN_128X64](#st7565-zolen_128x64)
     * [ST7565 LM6059](#st7565-lm6059)
@@ -1089,6 +1090,16 @@ the required clock and data line before the reset pin:
 | U8X8_ST7565_EA_DOGM128_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_ST7565_EA_DOGM128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7565_EA_DOGM128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## ST7565 LM6063
+| Controller "st7565", Display "lm6063" |
+|---|
+| U8X8_ST7565_LM6063_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_ST7565_LM6063_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7565_LM6063_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7565_LM6063_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST7565_LM6063_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_ST7565_LM6063_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
 ## ST7565 64128N
 | Controller "st7565", Display "64128n" |
