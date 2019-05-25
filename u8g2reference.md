@@ -1854,11 +1854,11 @@ void u8g2_setBufferCurrTileRow(u8g2_t *u8g2, uint8_t  row)
   The example also assumes, that the page hight is 8 pixel (`_1_` constructor).
   In the first part, `setBufferCurrTileRow` is used to define which y values are placed
   in the buffer. With `row = 0` pixel with y values from 0 to 7 will be visible.
-  Note that the lower letter `g` is not visible visible: The lower part of the lower 
+  Note that the lower letter `g` is not visible : The lower part of the lower 
   letter `g` is placed at pixel line y=8.
-  Once the buffer is filled, the buffer content is sent to  row 2 (linse 16..23) 
-  and tile row 4 (lines 32..39). Especially the buffer is not sent to row 0, so
-  the text does not appear in the lines 0..7.
+  Once the buffer is filled, the buffer content is sent to  row 2 (pixel lines 16..23) 
+  and tile row 4 (pixel lines 32..39). Especially the buffer is not sent to row 0, so
+  the text does not appear in the lines 0..7 (although drawStr has placed it there).
   
 ``` 
 u8g2.setBufferCurrTileRow(0);       // let y=0 be the topmost row of the buffer
