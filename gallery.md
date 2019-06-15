@@ -1,6 +1,7 @@
 
 [tocstart]: # (toc start)
 
+  * [15 Jun 2019:  ST75320 JLX320240 LCD](#15-jun-2019--st75320-jlx320240-lcd)
   * [19 May 2019: ESP8266 Hardware SPI and ST7920 Display](#19-may-2019-esp8266-hardware-spi-and-st7920-display)
   * [22 Apr 2019:  SH1107 128x128 Seeed Studio OLED](#22-apr-2019--sh1107-128x128-seeed-studio-oled)
   * [9 June 2018:  Step by Step Instructions for Atmel Studio 7](#9-june-2018--step-by-step-instructions-for-atmel-studio-7)
@@ -51,6 +52,24 @@
 
 [tocend]: # (toc end)
 
+# 15 Jun 2019:  ST75320 JLX320240 LCD
+
+![img/st75320.jpg](st75320.jpg)
+
+There is now support for the ST75320 controller. This JLX 320x240 display has a 
+huge resoltion: The usual u8g2 logo seems to be very small in the upper left corner.
+In the picture, the display is driven by an Arduino Uno: I had to reduce the backlight 
+so that the Uno is still able to drive the LCD Backlight.
+
+Constructor:
+```
+U8G2_ST75320_JLX320240_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
+```
+
+Remember to activate U8g2 16 bit mode.
+
+
+
 # 19 May 2019: ESP8266 Hardware SPI and ST7920 Display
 
 ![img/st7920_esp8266.jpg](img/st7920_esp8266.jpg)
@@ -70,22 +89,6 @@ Corresponding SW SPI setup is this:
 ```
 U8G2_ST7920_128X64_1_SW_SPI u8g2(U8G2_R0, /* clock=*/ 14, /* data=*/ 13, /* CS=*/ 15, /* reset=*/ 16);
 ```
-
-# 15 Jun 2019:  ST75320 JLX320240 LCD
-
-![img/st75320.jpg](st75320.jpg)
-
-There is now support for the ST75320 controller. This JLX 320x240 display has a 
-huge resoltion: The usual u8g2 logo seems to be very small in the upper left corner.
-In the picture, the display is driven by an Arduino Uno: I had to reduce the backlight 
-so that the Uno is still able to drive the LCD Backlight.
-
-Constructor:
-```
-U8G2_ST75320_JLX320240_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
-```
-
-Remember to activate U8g2 16 bit mode.
 
 
 # 22 Apr 2019:  SH1107 128x128 Seeed Studio OLED
