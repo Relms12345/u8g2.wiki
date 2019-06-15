@@ -55,6 +55,8 @@
     * [SSD1309 128X64_NONAME2](#ssd1309-128x64_noname2)
     * [SSD1309 128X64_NONAME0](#ssd1309-128x64_noname0)
     * [SSD1309 128X64_NONAME0](#ssd1309-128x64_noname0)
+    * [SSD1316 128X32](#ssd1316-128x32)
+    * [SSD1316 128X32](#ssd1316-128x32)
     * [SSD1317 96X96](#ssd1317-96x96)
     * [SSD1317 96X96](#ssd1317-96x96)
     * [SSD1318 128X96](#ssd1318-128x96)
@@ -138,6 +140,8 @@
     * [ST75256 JLX172104](#st75256-jlx172104)
     * [ST75256 JLX19296](#st75256-jlx19296)
     * [ST75256 JLX19296](#st75256-jlx19296)
+    * [ST75320 JLX320240](#st75320-jlx320240)
+    * [ST75320 JLX320240](#st75320-jlx320240)
     * [NT7534 TG12864R](#nt7534-tg12864r)
     * [IST3020 ERC19264](#ist3020-erc19264)
     * [SBN1661 122X32](#sbn1661-122x32)
@@ -544,6 +548,20 @@
 | u8x8_Setup(u8x8_d_ssd1309_128x64_noname0, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
 | u8x8_Setup(u8x8_d_ssd1309_128x64_noname0, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8_d_ssd1309_128x64_noname0, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+
+## SSD1316 128X32
+| Controller "ssd1316", Display "128x32" |
+|---|
+| u8x8_Setup(u8x8_d_ssd1316_128x32, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1316_128x32, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1316_128x32, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
+## SSD1316 128X32
+| Controller "ssd1316", Display "128x32" |
+|---|
+| u8x8_Setup(u8x8_d_ssd1316_128x32, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1316_128x32, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1316_128x32, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 
 ## SSD1317 96X96
 | Controller "ssd1317", Display "96x96" |
@@ -1166,6 +1184,21 @@
 | u8x8_Setup(u8x8_d_st75256_jlx19296, u8x8_cad_st75256_i2c, u8x8_byte_sw_i2c, uC specific) |
 | u8x8_Setup(u8x8_d_st75256_jlx19296, u8x8_cad_st75256_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8_d_st75256_jlx19296, u8x8_cad_st75256_i2c, uc specific, uC specific) |
+
+## ST75320 JLX320240
+| Controller "st75320", Display "jlx320240" |
+|---|
+| u8x8_Setup(u8x8_d_st75320_jlx320240, u8x8_cad_011, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st75320_jlx320240, u8x8_cad_011, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st75320_jlx320240, u8x8_cad_011, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_st75320_jlx320240, u8x8_cad_011, u8x8_byte_8bit_8080mode, uC specific) |
+
+## ST75320 JLX320240
+| Controller "st75320", Display "jlx320240" |
+|---|
+| u8x8_Setup(u8x8_d_st75320_jlx320240, u8x8_cad_st75256_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_st75320_jlx320240, u8x8_cad_st75256_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_st75320_jlx320240, u8x8_cad_st75256_i2c, uc specific, uC specific) |
 
 ## NT7534 TG12864R
 | Controller "nt7534", Display "tg12864r" |

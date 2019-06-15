@@ -58,6 +58,8 @@
     * [SSD1309 128X64_NONAME2](#ssd1309-128x64_noname2)
     * [SSD1309 128X64_NONAME0](#ssd1309-128x64_noname0)
     * [SSD1309 128X64_NONAME0](#ssd1309-128x64_noname0)
+    * [SSD1316 128X32](#ssd1316-128x32)
+    * [SSD1316 128X32](#ssd1316-128x32)
     * [SSD1317 96X96](#ssd1317-96x96)
     * [SSD1317 96X96](#ssd1317-96x96)
     * [SSD1318 128X96](#ssd1318-128x96)
@@ -141,6 +143,8 @@
     * [ST75256 JLX172104](#st75256-jlx172104)
     * [ST75256 JLX19296](#st75256-jlx19296)
     * [ST75256 JLX19296](#st75256-jlx19296)
+    * [ST75320 JLX320240](#st75320-jlx320240)
+    * [ST75320 JLX320240](#st75320-jlx320240)
     * [NT7534 TG12864R](#nt7534-tg12864r)
     * [IST3020 ERC19264](#ist3020-erc19264)
     * [SBN1661 122X32](#sbn1661-122x32)
@@ -685,6 +689,22 @@ the required clock and data line before the reset pin:
 | U8X8_SSD1309_128X64_NONAME0_SW_I2C(clock,  data [,  reset]) |
 | U8X8_SSD1309_128X64_NONAME0_HW_I2C([reset [, clock, data]]) |
 | U8X8_SSD1309_128X64_NONAME0_2ND_HW_I2C([reset]) |
+
+## SSD1316 128X32
+| Controller "ssd1316", Display "128x32" |
+|---|
+| U8X8_SSD1316_128X32_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1316_128X32_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1316_128X32_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1316_128X32_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1316_128X32_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SSD1316 128X32
+| Controller "ssd1316", Display "128x32" |
+|---|
+| U8X8_SSD1316_128X32_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SSD1316_128X32_HW_I2C([reset [, clock, data]]) |
+| U8X8_SSD1316_128X32_2ND_HW_I2C([reset]) |
 
 ## SSD1317 96X96
 | Controller "ssd1317", Display "96x96" |
@@ -1415,6 +1435,23 @@ the required clock and data line before the reset pin:
 | U8X8_ST75256_JLX19296_SW_I2C(clock,  data [,  reset]) |
 | U8X8_ST75256_JLX19296_HW_I2C([reset [, clock, data]]) |
 | U8X8_ST75256_JLX19296_2ND_HW_I2C([reset]) |
+
+## ST75320 JLX320240
+| Controller "st75320", Display "jlx320240" |
+|---|
+| U8X8_ST75320_JLX320240_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_ST75320_JLX320240_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST75320_JLX320240_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST75320_JLX320240_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST75320_JLX320240_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_ST75320_JLX320240_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## ST75320 JLX320240
+| Controller "st75320", Display "jlx320240" |
+|---|
+| U8X8_ST75320_JLX320240_SW_I2C(clock,  data [,  reset]) |
+| U8X8_ST75320_JLX320240_HW_I2C([reset [, clock, data]]) |
+| U8X8_ST75320_JLX320240_2ND_HW_I2C([reset]) |
 
 ## NT7534 TG12864R
 | Controller "nt7534", Display "tg12864r" |
