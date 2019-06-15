@@ -1,7 +1,6 @@
 
 [tocstart]: # (toc start)
 
-  * [15 Jun 2019:  ST75320 JLX320240 LCD](#15-jun-2019--st75320-jlx320240-lcd)
   * [19 May 2019: ESP8266 Hardware SPI and ST7920 Display](#19-may-2019-esp8266-hardware-spi-and-st7920-display)
   * [22 Apr 2019:  SH1107 128x128 Seeed Studio OLED](#22-apr-2019--sh1107-128x128-seeed-studio-oled)
   * [9 June 2018:  Step by Step Instructions for Atmel Studio 7](#9-june-2018--step-by-step-instructions-for-atmel-studio-7)
@@ -54,7 +53,7 @@
 
 # 15 Jun 2019:  ST75320 JLX320240 LCD
 
-![img/st75320.jpg](st75320.jpg)
+![img/st75320.jpg](img/st75320.jpg)
 
 There is now support for the ST75320 controller. This JLX 320x240 display has a 
 huge resoltion: The usual u8g2 logo seems to be very small in the upper left corner.
