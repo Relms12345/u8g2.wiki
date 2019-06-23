@@ -133,8 +133,11 @@
     * [ST75256 JLX256128](#st75256-jlx256128)
     * [ST75256 WO256X128](#st75256-wo256x128)
     * [ST75256 JLX256160](#st75256-jlx256160)
+    * [ST75256 JLX256160M](#st75256-jlx256160m)
     * [ST75256 JLX256160_ALT](#st75256-jlx256160_alt)
     * [ST75256 JLX256160](#st75256-jlx256160)
+    * [ST75256 JLX256160M](#st75256-jlx256160m)
+    * [ST75256 JLX256160_ALT](#st75256-jlx256160_alt)
     * [ST75256 JLX240160](#st75256-jlx240160)
     * [ST75256 JLX240160](#st75256-jlx240160)
     * [ST75256 JLX25664](#st75256-jlx25664)
@@ -1351,6 +1354,16 @@ the required clock and data line before the reset pin:
 | U8X8_ST75256_JLX256160_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST75256_JLX256160_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
+## ST75256 JLX256160M
+| Controller "st75256", Display "jlx256160m" |
+|---|
+| U8X8_ST75256_JLX256160M_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_ST75256_JLX256160M_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST75256_JLX256160M_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST75256_JLX256160M_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST75256_JLX256160M_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_ST75256_JLX256160M_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
 ## ST75256 JLX256160_ALT
 | Controller "st75256", Display "jlx256160_alt" |
 |---|
@@ -1367,6 +1380,20 @@ the required clock and data line before the reset pin:
 | U8X8_ST75256_JLX256160_SW_I2C(clock,  data [,  reset]) |
 | U8X8_ST75256_JLX256160_HW_I2C([reset [, clock, data]]) |
 | U8X8_ST75256_JLX256160_2ND_HW_I2C([reset]) |
+
+## ST75256 JLX256160M
+| Controller "st75256", Display "jlx256160m" |
+|---|
+| U8X8_ST75256_JLX256160M_SW_I2C(clock,  data [,  reset]) |
+| U8X8_ST75256_JLX256160M_HW_I2C([reset [, clock, data]]) |
+| U8X8_ST75256_JLX256160M_2ND_HW_I2C([reset]) |
+
+## ST75256 JLX256160_ALT
+| Controller "st75256", Display "jlx256160_alt" |
+|---|
+| U8X8_ST75256_JLX256160_ALT_SW_I2C(clock,  data [,  reset]) |
+| U8X8_ST75256_JLX256160_ALT_HW_I2C([reset [, clock, data]]) |
+| U8X8_ST75256_JLX256160_ALT_2ND_HW_I2C([reset]) |
 
 ## ST75256 JLX240160
 | Controller "st75256", Display "jlx240160" |

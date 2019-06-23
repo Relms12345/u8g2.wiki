@@ -145,8 +145,11 @@
     * [ST75256 JLX256128](#st75256-jlx256128)
     * [ST75256 WO256X128](#st75256-wo256x128)
     * [ST75256 JLX256160](#st75256-jlx256160)
+    * [ST75256 JLX256160M](#st75256-jlx256160m)
     * [ST75256 JLX256160_ALT](#st75256-jlx256160_alt)
     * [ST75256 JLX256160](#st75256-jlx256160)
+    * [ST75256 JLX256160M](#st75256-jlx256160m)
+    * [ST75256 JLX256160_ALT](#st75256-jlx256160_alt)
     * [ST75256 JLX240160](#st75256-jlx240160)
     * [ST75256 JLX240160](#st75256-jlx240160)
     * [ST75256 JLX25664](#st75256-jlx25664)
@@ -2209,6 +2212,22 @@ The last argument is discussed here: [Porting-to-new-MCU-platform](Porting-to-ne
 | u8g2_Setup_st75256_jlx256160_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 512 bytes |
 | u8g2_Setup_st75256_jlx256160_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 5120 bytes |
 
+## ST75256 JLX256160M
+| Controller "st75256", Display "jlx256160m" | Descirption |
+|---|---|
+| u8g2_Setup_st75256_jlx256160m_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_st75256_jlx256160m_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 512 bytes |
+| u8g2_Setup_st75256_jlx256160m_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 5120 bytes |
+| u8g2_Setup_st75256_jlx256160m_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_st75256_jlx256160m_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 512 bytes |
+| u8g2_Setup_st75256_jlx256160m_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 5120 bytes |
+| u8g2_Setup_st75256_jlx256160m_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_st75256_jlx256160m_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 512 bytes |
+| u8g2_Setup_st75256_jlx256160m_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | full framebuffer, size = 5120 bytes |
+| u8g2_Setup_st75256_jlx256160m_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_st75256_jlx256160m_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 512 bytes |
+| u8g2_Setup_st75256_jlx256160m_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 5120 bytes |
+
 ## ST75256 JLX256160_ALT
 | Controller "st75256", Display "jlx256160_alt" | Descirption |
 |---|---|
@@ -2237,6 +2256,32 @@ The last argument is discussed here: [Porting-to-new-MCU-platform](Porting-to-ne
 | u8g2_Setup_st75256_i2c_jlx256160_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 256 bytes |
 | u8g2_Setup_st75256_i2c_jlx256160_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 512 bytes |
 | u8g2_Setup_st75256_i2c_jlx256160_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 5120 bytes |
+
+## ST75256 JLX256160M
+| Controller "st75256", Display "jlx256160m" | Descirption |
+|---|---|
+| u8g2_Setup_st75256_i2c_jlx256160m_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_st75256_i2c_jlx256160m_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 512 bytes |
+| u8g2_Setup_st75256_i2c_jlx256160m_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | full framebuffer, size = 5120 bytes |
+| u8g2_Setup_st75256_i2c_jlx256160m_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_st75256_i2c_jlx256160m_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 512 bytes |
+| u8g2_Setup_st75256_i2c_jlx256160m_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 5120 bytes |
+| u8g2_Setup_st75256_i2c_jlx256160m_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_st75256_i2c_jlx256160m_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 512 bytes |
+| u8g2_Setup_st75256_i2c_jlx256160m_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 5120 bytes |
+
+## ST75256 JLX256160_ALT
+| Controller "st75256", Display "jlx256160_alt" | Descirption |
+|---|---|
+| u8g2_Setup_st75256_i2c_jlx256160_alt_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_st75256_i2c_jlx256160_alt_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 512 bytes |
+| u8g2_Setup_st75256_i2c_jlx256160_alt_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | full framebuffer, size = 5120 bytes |
+| u8g2_Setup_st75256_i2c_jlx256160_alt_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_st75256_i2c_jlx256160_alt_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 512 bytes |
+| u8g2_Setup_st75256_i2c_jlx256160_alt_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 5120 bytes |
+| u8g2_Setup_st75256_i2c_jlx256160_alt_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 256 bytes |
+| u8g2_Setup_st75256_i2c_jlx256160_alt_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 512 bytes |
+| u8g2_Setup_st75256_i2c_jlx256160_alt_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 5120 bytes |
 
 ## ST75256 JLX240160
 | Controller "st75256", Display "jlx240160" | Descirption |
