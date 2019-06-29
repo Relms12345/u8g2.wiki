@@ -1,4 +1,15 @@
 
+[tocstart]: # (toc start)
+
+  * [Reference](#reference)
+  * [Copyright](#copyright)
+  * [Font Pictures](#font-pictures)
+    * [cupcakemetoyourleader](#cupcakemetoyourleader)
+    * [oldwizard](#oldwizard)
+    * [squirrel](#squirrel)
+
+[tocend]: # (toc end)
+
 # Reference
 
 This page contains fonts from http://www.pentacom.jp/pentacom/bitfontmaker2/gallery
