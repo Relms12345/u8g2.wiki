@@ -1,20 +1,18 @@
 
-[tocstart]: # (toc start)
 
-  * [Reference](#reference)
-  * [Copyright](#copyright)
-  * [Font Details](#font-details)
-    * [unifont](#unifont)
-
-[tocend]: # (toc end)
 
 # Reference
 
 Name: **GNU Unifont**
 
-Download location: [ftp://ftp.gnu.org/gnu/unifont/unifont-7.0.06/](ftp://ftp.gnu.org/gnu/unifont/unifont-7.0.06/)
+Unifont version updated to 12.1.02 in U8g2 version 2.26. 
+
+Download location: [ftp://ftp.gnu.org/gnu/unifont/unifont-12.1.02/](ftp://ftp.gnu.org/gnu/unifont/unifont-12.1.02/)
 
 The Unifont project page is here: https://savannah.gnu.org/projects/unifont.
+
+Note: Plane 1 fonts added with U8g2 version 2.26. All plane 1 glyphs are mapped into
+ASCII range, starting with 0x20.
 
 # Copyright
 
@@ -30,6 +28,10 @@ GNU Font Embedding Exception: http://www.gnu.org/licenses/gpl-faq.html#FontExcep
 
 
 ## unifont
+![fntpic/u8g2_font_unifont_tf.png](fntpic/u8g2_font_unifont_tf.png)
+![fntpic/u8g2_font_unifont_tr.png](fntpic/u8g2_font_unifont_tr.png)
+![fntpic/u8g2_font_unifont_te.png](fntpic/u8g2_font_unifont_te.png)
+
 ![fntpic/u8g2_font_unifont_t_latin.png](fntpic/u8g2_font_unifont_t_latin.png)
 
 ![fntpic/u8g2_font_unifont_t_extended.png](fntpic/u8g2_font_unifont_t_extended.png)
@@ -52,6 +54,20 @@ GNU Font Embedding Exception: http://www.gnu.org/licenses/gpl-faq.html#FontExcep
 
 ![fntpic/u8g2_font_unifont_t_arabic.png](fntpic/u8g2_font_unifont_t_arabic.png)
 
+![fntpic/u8g2_font_unifont_t_symbols.png](fntpic/u8g2_font_unifont_t_symbols.png)
+
+![fntpic/u8g2_font_unifont_h_symbols.png](fntpic/u8g2_font_unifont_h_symbols.png)
+
+![fntpic/u8g2_font_unifont_t_emoticons.png](fntpic/u8g2_font_unifont_t_emoticons.png)
+
+![fntpic/u8g2_font_unifont_t_animals.png](fntpic/u8g2_font_unifont_t_animals.png)
+
+![fntpic/u8g2_font_unifont_t_domino.png](fntpic/u8g2_font_unifont_t_domino.png)
+
+![fntpic/u8g2_font_unifont_t_cards.png](fntpic/u8g2_font_unifont_t_cards.png)
+
+![fntpic/u8g2_font_unifont_t_weather.png](fntpic/u8g2_font_unifont_t_weather.png)
+
 ![fntpic/u8g2_font_unifont_t_chinese1.png](fntpic/u8g2_font_unifont_t_chinese1.png)
 
 ![fntpic/u8g2_font_unifont_t_chinese2.png](fntpic/u8g2_font_unifont_t_chinese2.png)
@@ -71,7 +87,3 @@ GNU Font Embedding Exception: http://www.gnu.org/licenses/gpl-faq.html#FontExcep
 ![fntpic/u8g2_font_unifont_t_vietnamese1.png](fntpic/u8g2_font_unifont_t_vietnamese1.png)
 
 ![fntpic/u8g2_font_unifont_t_vietnamese2.png](fntpic/u8g2_font_unifont_t_vietnamese2.png)
-
-![fntpic/u8g2_font_unifont_t_symbols.png](fntpic/u8g2_font_unifont_t_symbols.png)
-
-![fntpic/u8g2_font_unifont_h_symbols.png](fntpic/u8g2_font_unifont_h_symbols.png)
