@@ -1102,7 +1102,7 @@ transfered as a sequence of bytes. Each byte has a special meaning:
     * Command byte (`c`): Commands for the controller. Usually this byte will activate or deactivate a feature in the display controller.
     * Argument (`a`):  Some commands require extra information. A command byte then
 requires a certain number or arguments.
-    * Pixel data ('d'): Instructs the display controller to interpret the byte as pixel data, 
+    * Pixel data (`d`): Instructs the display controller to interpret the byte as pixel data, 
 which has to be written to the display memory. In some cases, pixel data require
 a special command also.
   * **Arguments:**
