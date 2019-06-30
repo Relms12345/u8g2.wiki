@@ -42,6 +42,7 @@
     * [nextPage](#nextpage)
     * [print](#print)
     * [sendBuffer](#sendbuffer)
+    * [sendF](#sendf)
     * [setAutoPageClear](#setautopageclear)
     * [setBitmapMode](#setbitmapmode)
     * [setBusClock](#setbusclock)
@@ -1086,6 +1087,34 @@ void loop(void) {
   // ... write something to the buffer 
   u8g2.sendBuffer();
   delay(1000);
+```
+
+
+## sendF
+  * **C++/Arduino Prototype:**
+```
+void U8G2::sendF(const char *fmt, ...)    
+```
+  * **Description:** Send special commands to the display controller. These commands
+are specified in the datasheet of the display controller. U8g2 just provides an interface 
+(There is no support on the functionality for these commands). The information is
+transfered as a sequence of bytes. Each byte has a special meaning:
+    * Command byte (`c`): Commands for the controller. Usually this byte will activate or deactivate a feature in the display controller.
+    * Argument (`a`):  Some commands require extra information. A command byte then
+requires a certain number or arguments.
+    * Pixel data ('d'): Instructs the display controller to interpret the byte as pixel data, 
+which has to be written to the display memory. In some cases, pixel data require
+a special command also.
+  * **Arguments:**
+    * `fmt`: A sequence (string) of `c`, `a` or `d`.
+  * **Returns:** -
+  * **Example 1:** Enable display color inversion on many displays: 
+```
+  u8g2.sendF("c", 0x0a7);
+```
+  * **Example 2:** Activate hardware scroll to the left on a SSD1306 display
+```
+  u8g2.sendF("caaaaaac", 0x027, 0, 3, 0, 7, 0, 255, 0x2f);
 ```
 
 ## setAutoPageClear
