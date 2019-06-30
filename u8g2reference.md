@@ -1107,12 +1107,14 @@ which has to be written to the display memory. In some cases, pixel data require
 a special command also.
   * **Arguments:**
     * `fmt`: A sequence (string) of `c`, `a` or `d`.
+    * `...`: A sequence of bytes, separated by comma, one byte per char in the `fmt` string.
+      The byte will be interpreted accordingly to the char at the same position of the `fmt` string.
   * **Returns:** -
-  * **Example 1:** Enable display color inversion on many displays: 
+  * **Example 1:** Send a single command byte: Enable display color inversion on many displays: 
 ```
   u8g2.sendF("c", 0x0a7);
 ```
-  * **Example 2:** Activate hardware scroll to the left on a SSD1306 display
+  * **Example 2:** Send multiple commands with arguments: Activate hardware scroll to the left on a SSD1306 display
 ```
   u8g2.sendF("caaaaaac", 0x027, 0, 3, 0, 7, 0, 255, 0x2f);
 ```
