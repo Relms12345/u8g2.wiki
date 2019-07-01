@@ -57,7 +57,7 @@
 ![img/st75320.jpg](img/st75320.jpg)
 
 There is now support for the ST75320 controller. This JLX 320x240 display has a 
-huge resoltion: The usual u8g2 logo seems to be very small in the upper left corner.
+huge resolution: The usual u8g2 logo seems to be very small in the upper left corner.
 In the picture, the display is driven by an Arduino Uno: I had to reduce the backlight 
 so that the Uno is still able to drive the LCD Backlight.
 
