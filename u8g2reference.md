@@ -1659,9 +1659,9 @@ Differences between `sendBuffer`, `updateDisplay` and `updateDisplayArea`:
     * `updateDisplayArea`
       * Tile coordinates
       * Must be used outside the firstPage/nextPage loop 
-      * Valid only for full mode
+      * Valid only for full buffer mode
       * Will limit the data transfer to the display
-      * Performance increase due to lesser lesser data transfer to the display      
+      * Performance increase due to lesser data transfer to the display      
       * Will work with any rotation command in the constructor, but requires more complicated calculation for the tile coordinates if the rotation is not `U8G2_R0`.
       * Will work with any setting for `u8g2.setFlipMode()`
   * **Note 3:** More discussion happend here: https://github.com/olikraus/u8g2/issues/736
