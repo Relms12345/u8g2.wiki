@@ -52,6 +52,16 @@
 
 [tocend]: # (toc end)
 
+# 10 Jul 2019: MAX32620FTHR with SSD1306
+
+![img/max32620fthr_ssd1306.png](img/max32620fthr_ssd1306.png)
+
+The is Arduino support for the MAX32620FTHR 
+controller (https://github.com/MaximIntegratedMicros/arduino-max326xx).
+The Arduino HAL for this controller works with U8g2 as seen in the picture above 
+(thanks to MagSem for the picture).
+
+
 # 15 Jun 2019:  ST75320 JLX320240 LCD
 
 ![img/st75320.jpg](img/st75320.jpg)
