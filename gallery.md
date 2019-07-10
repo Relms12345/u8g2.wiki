@@ -1,7 +1,6 @@
 
 [tocstart]: # (toc start)
 
-  * [10 Jul 2019: MAX32620FTHR with SSD1306](#10-jul-2019-max32620fthr-with-ssd1306)
   * [15 Jun 2019:  ST75320 JLX320240 LCD](#15-jun-2019--st75320-jlx320240-lcd)
   * [19 May 2019: ESP8266 Hardware SPI and ST7920 Display](#19-may-2019-esp8266-hardware-spi-and-st7920-display)
   * [22 Apr 2019:  SH1107 128x128 Seeed Studio OLED](#22-apr-2019--sh1107-128x128-seeed-studio-oled)
@@ -57,8 +56,8 @@
 
 ![img/max32620fthr_ssd1306.png](img/max32620fthr_ssd1306.png)
 
-The is Arduino support for the MAX32620FTHR 
-controller (https://github.com/MaximIntegratedMicros/arduino-max326xx).
+Maxim supports the MAX32620FTHR 
+controller with a suitable Arduino Board Software (https://github.com/MaximIntegratedMicros/arduino-max326xx).
 The Arduino HAL for this controller works with U8g2 as seen in the picture above 
 (thanks to MagSem for the picture).
 
