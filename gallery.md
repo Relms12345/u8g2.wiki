@@ -85,7 +85,7 @@ Remember to activate U8g2 16 bit mode.
 
 ![img/st7920_esp8266.jpg](img/st7920_esp8266.jpg)
 
-A long pending issue is no resolved in the latest version of the ESP8266 board software.
+A long pending issue is now resolved in the latest version of the ESP8266 board software.
 The correct SPI modes are now supported and the ST7920 display finally works out
 of the box in hardware SPI mode (https://github.com/olikraus/u8g2/issues/53).
 
