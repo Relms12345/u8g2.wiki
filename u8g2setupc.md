@@ -2,6 +2,7 @@
 [tocstart]: # (toc start)
 
   * [Introduction](#introduction)
+    * [Using dynamically allocated page buffers](#using-dynamically-allocated-page-buffers)
   * [Setup Function Reference](#setup-function-reference)
     * [SSD1305 128X32_NONAME](#ssd1305-128x32_noname)
     * [SSD1305 128X32_ADAFRUIT](#ssd1305-128x32_adafruit)
@@ -206,6 +207,7 @@ u8g2_Setup_ssd1306_i2c_128x64_noname_2(&u8g2, U8G2_R0, u8x8_byte_sw_i2c, u8x8_gp
 u8g2_InitDisplay(&u8g2); // send init sequence to the display, display is in sleep mode after this,
 u8g2_SetPowerSave(&u8g2, 0); // wake up display
 ```
+
 All available setup procedure are listed in the rest of the document. Each setup 
 procedure requires four arguments:
 
@@ -240,6 +242,41 @@ the SPI interface with a display which does not support SPI.
 
 The last argument is discussed here: [Porting-to-new-MCU-platform](Porting-to-new-MCU-platform)
 
+## Using dynamically allocated page buffers
+To use dynamically allocated page buffers, a slightly modified setup sequence must be followed and the following line must be uncommented in _u8g2.h_: `//#define U8G2_USE_DYNAMIC_ALLOC`.
+
+The corresponding setup sequence could look as follows:
+
+```
+u8g2_t u8g2; // a structure which will contain all the data for one display
+uint8_t *buf; // the pointer to a dynamically allocated page buffer
+...
+u8g2_Setup_ssd1306_i2c_128x64_noname_2(&u8g2, U8G2_R0, u8x8_byte_sw_i2c, u8x8_gpio_and_delay_lpc11u3x);  // init u8g2 structure
+buf = (uint8_t *)malloc(u8g2_GetBufferSize(&u8g2)); // dynamically allocate a buffer of the required size
+u8g2_SetBufferPtr(&u8g2, buf); // set the internal page buffer pointer to the newly allocated page buffer
+u8g2_InitDisplay(&u8g2); // send init sequence to the display, display is in sleep mode after this,
+u8g2_SetPowerSave(&u8g2, 0); // wake up display
+```
+
+Using dynamically allocated buffers disables static buffer allocation, thus, the pointer to the dynamically allocated buffer must be set directly after calling the setup procedure.
+
+You will have to increase the stack space by `u8g2_getBufferSize` bytes. To get this value, you may either run your project and have this value printed via a serial port or you may look into the definition of the setup u8g2_Setup_* function in _u8g2_d_setup.c_. The function will contain a line similar to the following:
+
+<pre>
+...
+buf = <b>u8g2_m_16_4_1(&tile_buf_height);</b>
+...
+</pre>
+
+When looking into _u8g2_d_memory.c_, you will find the definition of the highlighted function:
+
+<pre>
+...
+static uint8_t buf[<b>128</b>];
+...
+</pre>
+
+The buffer size to be allocated in this example is emphasized.
 
 # Setup Function Reference
 
