@@ -72,6 +72,8 @@
     * [userInterfaceSelectionList](#userinterfaceselectionlist)
   * [Direct Access Buffer API](#direct-access-buffer-api)
     * [Memory structure for controller with U8x8 support](#memory-structure-for-controller-with-u8x8-support)
+    * [getBufferSize](#getbuffersize)
+    * [setBufferPtr](#setbufferptr)
     * [getBufferPtr](#getbufferptr)
     * [getBufferTileHeight](#getbuffertileheight)
     * [getBufferTileWidth](#getbuffertilewidth)
@@ -1790,6 +1792,45 @@ by multiplying the tile row and tile column with 8 to get the x and y position.
  * A "page" is a memory buffer which corresponds to a specific tile row on the display.
  * A "page" has a current top row position.
 
+## getBufferSize
+  * **C++/Arduino Prototype:**
+```
+uint16_t *U8G2::getBufferSize()
+```
+  * **C Prototype:**
+```
+uint16_t u8g2_GetBufferSize(u8g2_t *u8g2)
+```
+  * **Description:** Return the size of the page buffer that is required for the currently display type.
+The return value is equivalent to 8 * [u8g2.getBufferTileHeight()](u8g2reference#getbuffertileheight) * [u8g2.getBufferTileWidth()](u8g2reference#getbuffertilewidth). 
+  * **Arguments:**
+    * `u8g2`: A pointer to the u8g2 structure.
+  * **Returns:** The size of the page buffer
+  * **See also:** [getBufferTileHeight](u8g2reference#getbuffertileheight), [getBufferTileWidth](u8g2reference#getbuffertilewidth)
+
+
+## setBufferPtr
+  * **C++/Arduino Prototype:**
+```
+void *U8G2::setBufferPtr(uint8_t *buf)
+```
+  * **C Prototype:**
+```
+void u8g2_SetBufferPtr(u8g2_t *u8g2, uint8_t *buf)
+```
+  * **Description:** Set the address of the start of the buffer.
+This is also the address of the leftmost tile of the current page (Byte 0 in the above 
+memory structure).
+The total memory size of the buffer is 
+8 * [u8g2.getBufferTileHeight()](u8g2reference#getbuffertileheight) * [u8g2.getBufferTileWidth()](u8g2reference#getbuffertilewidth). 
+The size may also be received by calling [u8g2.getBufferSize()](u8g2reference#getbuffersize).
+The Buffer can be erased with [u8g2.clearBuffer()](u8g2reference#clearbuffer).
+  * **Arguments:**
+    * `u8g2`: A pointer to the u8g2 structure.
+    * `buf`: A pointer to the start of the internal page buffer.
+  * **Returns:** -
+  * **See also:** [getBufferTileHeight](u8g2reference#getbuffertileheight), [getBufferTileWidth](u8g2reference#getbuffertilewidth), [clearBuffer](u8g2reference#clearbuffer), 
+[getBufferSize](u8g2reference#getbuffersize)
 
 ## getBufferPtr
   * **C++/Arduino Prototype:**
@@ -1805,11 +1846,13 @@ This is a also the address of the leftmost tile of the current page (Byte 0 in t
 memory structure).
 The total memory size of the buffer 
 is 8 * [u8g2.getBufferTileHeight()](u8g2reference#getbuffertileheight) * [u8g2.getBufferTileWidth()](u8g2reference#getbuffertilewidth).
+The size may also be received by calling [u8g2.getBufferSize()](u8g2reference#getbuffersize).
 The buffer can be erased with [u8g2.clearBuffer()](u8g2reference#clearbuffer).
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
   * **Returns:** Address of the internal page buffer.
-  * **See also:** [getBufferTileHeight](u8g2reference#getbuffertileheight), [getBufferTileWidth](u8g2reference#getbuffertilewidth), [clearBuffer](u8g2reference#clearbuffer) 
+  * **See also:** [getBufferTileHeight](u8g2reference#getbuffertileheight), [getBufferTileWidth](u8g2reference#getbuffertilewidth), [clearBuffer](u8g2reference#clearbuffer), 
+[getBufferSize](u8g2reference#getbuffersize)
 
 ## getBufferTileHeight
   * **C++/Arduino Prototype:**
