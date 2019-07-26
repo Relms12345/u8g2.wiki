@@ -8,6 +8,7 @@
     * [Rotation](#rotation)
     * [Wiring](#wiring)
     * [16 Bit Mode](#16-bit-mode)
+    * [Using dynamically allocated page buffers](#using-dynamically-allocated-page-buffers)
   * [Constructor Reference](#constructor-reference)
     * [SSD1305 128X32_NONAME](#ssd1305-128x32_noname)
     * [SSD1305 128X32_ADAFRUIT](#ssd1305-128x32_adafruit)
@@ -234,7 +235,25 @@ void loop(void) {
 }
 ```
 
+## Using dynamically allocated page buffers
 
+When using dynamic memory allocation, the function *U8G2::begin() will be disabled.
+
+For this reason, the `setup()` function must have the following in place of the *U8G2::begin() function:
+
+```
+uint8_t *buf;
+
+void setup(void) {
+  buf = (uint8_t *)malloc(u8g2.getBufferSize());
+  u8g2.setBufferPtr(buf);
+  u8g2.initDisplay();
+  u8g2.clearDisplay();
+  u8g2.setPowerState(0);
+}
+```
+
+Refer to the C setup documentation for further information.
 
 ## Constructor Name
 
