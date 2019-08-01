@@ -260,7 +260,7 @@ u8g2_SetPowerSave(&u8g2, 0); // wake up display
 
 Using dynamically allocated buffers disables static buffer allocation, thus, the pointer to the dynamically allocated buffer must be set directly after calling the setup procedure.
 
-You will have to increase the stack space by `u8g2_getBufferSize` bytes. To get this value, you may either run your project and have this value printed via a serial port or you may look into the definition of the setup u8g2_Setup_* function in _u8g2_d_setup.c_. The function will contain a line similar to the following:
+You will have to increase the heap space by `u8g2_getBufferSize` bytes. To get this value, you may either run your project and have this value printed via a serial port or you may look into the definition of the setup u8g2_Setup_* function in _u8g2_d_setup.c_. The function will contain a line similar to the following:
 
 <pre>
 ...
