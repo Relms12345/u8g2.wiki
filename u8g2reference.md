@@ -1194,6 +1194,12 @@ must be placed before the first call to [u8g2.begin()](u8g2reference#begin) or [
     * `clock_speed`: I2C or SPI bus clock frequency (in Hz)
   * **Returns:** -
   * **See also:** [begin](u8g2reference#begin)
+  * **Note:** Default bus speed values allow reliable use of the most slowest displays.
+On the other side a specific display may support higher bus clock speed. For example
+the SSD1327 defaults to 100KHz for I2C, but seems to support 400KHz in many cases.
+It is a good idea to test higher bus clock values in the current application. For I2C use 
+"u8g2.setBusClock(200000);"  or "u8g2.setBusClock(400000);". For SPI try values
+between "u8g2.setBusClock(1000000);" and "u8g2.setBusClock(8000000);".
 
 ## setClipWindow
   * **C++/Arduino Prototype:**
