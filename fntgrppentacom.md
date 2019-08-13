@@ -1,19 +1,4 @@
 
-[tocstart]: # (toc start)
-
-  * [Reference](#reference)
-  * [Copyright](#copyright)
-  * [Font Pictures](#font-pictures)
-    * [HelvetiPixel](#helvetipixel)
-    * [TimesNewPixel](#timesnewpixel)
-    * [BitTypeWriter](#bittypewriter)
-    * [Georgia7px](#georgia7px)
-    * [Wizzard](#wizzard)
-    * [HelvetiPixelOutline](#helvetipixeloutline)
-    * [Untitled16PixelSansSerifBitmap](#untitled16pixelsansserifbitmap)
-
-[tocend]: # (toc end)
-
 # Reference
 
 This page contains fonts from http://www.pentacom.jp/pentacom/bitfontmaker2/gallery

@@ -1,12 +1,5 @@
 
-[tocstart]: # (toc start)
 
-  * [Reference](#reference)
-  * [Copyright](#copyright)
-  * [Font Details](#font-details)
-    * [unifont](#unifont)
-
-[tocend]: # (toc end)
 
 # Reference
 
@@ -42,6 +35,30 @@ GNU Font Embedding Exception: http://www.gnu.org/licenses/gpl-faq.html#FontExcep
 ![fntpic/u8g2_font_unifont_t_latin.png](fntpic/u8g2_font_unifont_t_latin.png)
 
 ![fntpic/u8g2_font_unifont_t_extended.png](fntpic/u8g2_font_unifont_t_extended.png)
+
+![fntpic/u8g2_font_unifont_t_72_73.png](fntpic/u8g2_font_unifont_t_72_73.png)
+
+![fntpic/u8g2_font_unifont_t_0_72_73.png](fntpic/u8g2_font_unifont_t_0_72_73.png)
+
+![fntpic/u8g2_font_unifont_t_75.png](fntpic/u8g2_font_unifont_t_75.png)
+
+![fntpic/u8g2_font_unifont_t_0_75.png](fntpic/u8g2_font_unifont_t_0_75.png)
+
+![fntpic/u8g2_font_unifont_t_76.png](fntpic/u8g2_font_unifont_t_76.png)
+
+![fntpic/u8g2_font_unifont_t_0_76.png](fntpic/u8g2_font_unifont_t_0_76.png)
+
+![fntpic/u8g2_font_unifont_t_77.png](fntpic/u8g2_font_unifont_t_77.png)
+
+![fntpic/u8g2_font_unifont_t_0_77.png](fntpic/u8g2_font_unifont_t_0_77.png)
+
+![fntpic/u8g2_font_unifont_t_78_79.png](fntpic/u8g2_font_unifont_t_78_79.png)
+
+![fntpic/u8g2_font_unifont_t_0_78_79.png](fntpic/u8g2_font_unifont_t_0_78_79.png)
+
+![fntpic/u8g2_font_unifont_t_86.png](fntpic/u8g2_font_unifont_t_86.png)
+
+![fntpic/u8g2_font_unifont_t_0_86.png](fntpic/u8g2_font_unifont_t_0_86.png)
 
 ![fntpic/u8g2_font_unifont_t_greek.png](fntpic/u8g2_font_unifont_t_greek.png)
 
