@@ -1793,6 +1793,7 @@ display image U8G2 must be used in full buffer
 mode (Constructor with `_F_`, see also [sendbuffer](u8g2reference#sendbuffer). 
 There are two internal memory architectures. Depending on the controller type, 
 a different screenshot procedure is required:
+
 | Procedure | Format | Display Controller |
 |---------|---------|---------|
 |writeBufferPBM2 | Portable Bitmap | SH1122, LD7032, ST7920, ST7986, LC7981, T6963, SED1330, RA8835, MAX7219, LS0xx |
