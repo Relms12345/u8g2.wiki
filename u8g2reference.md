@@ -1783,8 +1783,8 @@ void u8g2_WriteBufferXBM2(u8g2_t *u8g2, void (*out)(const char *s))
   * **Description:** Writes the content of the u8g2 buffer to the specified object (Arduino/C++)
 or callback function (plain C interface). This function can be used to implement
 a screenshot/screencapture feature.
-The output format is XBM (https://en.wikipedia.org/wiki/X_BitMap) or 
-PBM (https://en.wikipedia.org/wiki/Netpbm_format). Both formats are plain
+The output format is [XBM](https://en.wikipedia.org/wiki/X_BitMap) or 
+[PBM](https://en.wikipedia.org/wiki/Netpbm_format). Both formats are plain
 ASCII image descriptions: If the image is written to a destination terminal (for
 example the Serial Monitor of the Arduino IDE), just copy 
 the output into a text file with the extensions ".xbm" or ".pbm".
@@ -1803,7 +1803,8 @@ a different screenshot procedure is required:
 
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
-    * `is_enable`: Enable (1) or disable (0) power save mode for the display.
+    * `p`: Object derived from the Arduino Print class (for example ["Serial"](https://www.arduino.cc/reference/en/language/functions/communication/serial/) for output to the Arduino Serial Monitor).
+    * `out`: A C function which will receive a `'\0'` termanted string. This function should redirect the image description to a connected terminal.
   * **Returns:** -
   * **See also:** [begin](u8g2reference#begin) 
   * **Note 1:** These procedures will only work in U8G2 full buffer mode (constructor with `_F_`)
