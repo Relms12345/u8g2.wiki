@@ -1790,7 +1790,7 @@ example the Serial Monitor of the Arduino IDE), just copy
 the output into a text file with the extensions ".xbm" or ".pbm".
 This command writes content the current memory. To get output the complete
 display image U8G2 must be used in full buffer 
-mode (Constructor with `_F_`, see also [sendbuffer](u8g2reference#sendbuffer). 
+mode (Constructor with `_F_`, see also [sendbuffer](u8g2reference#sendbuffer)). 
 There are two internal memory architectures. Depending on the controller type, 
 a different screenshot procedure is required:
 
