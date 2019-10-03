@@ -70,6 +70,10 @@
     * [userInterfaceInputValue](#userinterfaceinputvalue)
     * [userInterfaceMessage](#userinterfacemessage)
     * [userInterfaceSelectionList](#userinterfaceselectionlist)
+    * [writeBufferPBM](#writebufferpbm)
+    * [writeBufferPBM2](#writebufferpbm2)
+    * [writeBufferXBM](#writebufferxbm)
+    * [writeBufferXBM2](#writebufferxbm2)
   * [Direct Access Buffer API](#direct-access-buffer-api)
     * [Memory structure for controller with U8x8 support](#memory-structure-for-controller-with-u8x8-support)
     * [getBufferSize](#getbuffersize)
@@ -1755,6 +1759,54 @@ uint8_t u8g2_UserInterfaceSelectionList(u8g2_t *u8g2, const char *title, uint8_t
 u8g2.userInterfaceSelectionList("Title", 2, "abcdef\nghijkl\nmnopqr");
 ```
  ![ref/u8g2_pos_center.png](ref/u8g2_selection_list.png)
+
+
+
+## writeBufferPBM
+## writeBufferPBM2
+## writeBufferXBM
+## writeBufferXBM2
+  * **C++/Arduino Prototype:**
+```
+void U8G2::writeBufferPBM(Print &p)
+void U8G2::writeBufferPBM2(Print &p)
+void U8G2::writeBufferXBM(Print &p)
+void U8G2::writeBufferXBM2(Print &p)
+```
+  * **C Prototype:**
+```
+void u8g2_WriteBufferPBM(u8g2_t *u8g2, void (*out)(const char *s))
+void u8g2_WriteBufferXBM(u8g2_t *u8g2, void (*out)(const char *s))
+void u8g2_WriteBufferPBM2(u8g2_t *u8g2, void (*out)(const char *s))
+void u8g2_WriteBufferXBM2(u8g2_t *u8g2, void (*out)(const char *s))
+```
+  * **Description:** Writes the content of the u8g2 buffer to the specified object (Arduino/C++)
+or callback function (plain C interface). This function can be used to implement
+a screenshot/screencapture feature.
+The output format is XBM (https://en.wikipedia.org/wiki/X_BitMap) or 
+PBM (https://en.wikipedia.org/wiki/Netpbm_format). Both formats are plain
+ASCII image descriptions: If the image is written to a destination terminal (for
+example the Serial Monitor of the Arduino IDE), just copy 
+the output into a text file with the extensions ".xbm" or ".pbm".
+This command writes content the current memory. To get output the complete
+display image U8G2 must be used in full buffer 
+mode (Constructor with `_F_`, see also [sendbuffer](u8g2reference#sendbuffer). 
+There are two internal memory architectures. Depending on the controller type, 
+a different screenshot procedure is required:
+| Procedure | Format | Display Controller |
+|---------|---------|---------|
+|writeBufferPBM2 | Portable Bitmap | SH1122, LD7032, ST7920, ST7986, LC7981, T6963, SED1330, RA8835, MAX7219, LS0xx |
+|writeBufferXBM2 | X Bitmap | SH1122, LD7032, ST7920, ST7986, LC7981, T6963, SED1330, RA8835, MAX7219, LS0xx |
+|writeBufferPBM | Portable Bitmap | All other controller not mentioned above |
+|writeBufferXBM | X Bitmap | All other controller not mentioned above |
+
+  * **Arguments:**
+    * `u8g2`: A pointer to the u8g2 structure.
+    * `is_enable`: Enable (1) or disable (0) power save mode for the display.
+  * **Returns:** -
+  * **See also:** [begin](u8g2reference#begin) 
+  * **Note:** This procedure will only work in U8G2 full buffer mode (constructor with `_F_`)
+  * **Example:** [full_buffer/ScreenShot.ino](https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8g2_full_buffer/ScreenShot/ScreenShot.ino)
 
 
 # Direct Access Buffer API

@@ -1,4 +1,21 @@
 
+[tocstart]: # (toc start)
+
+  * [Reference](#reference)
+  * [Copyright](#copyright)
+  * [Font Pictures](#font-pictures)
+    * [adventurer](#adventurer)
+    * [bracketedbabies](#bracketedbabies)
+    * [frikativ](#frikativ)
+    * [fancypixels](#fancypixels)
+    * [heavybottom](#heavybottom)
+    * [iconquadpix](#iconquadpix)
+    * [lastapprenticebold](#lastapprenticebold)
+    * [lastapprenticethin](#lastapprenticethin)
+    * [tallpix](#tallpix)
+
+[tocend]: # (toc end)
+
 # Reference
 
 This page contains fonts from http://www.pentacom.jp/pentacom/bitfontmaker2/gallery

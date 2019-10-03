@@ -103,6 +103,8 @@
     * [UC1611 CG160160](#uc1611-cg160160)
     * [UC1611 CG160160](#uc1611-cg160160)
     * [ST7511 AVD_320X240](#st7511-avd_320x240)
+    * [ST7528 NHD_C160100](#st7528-nhd_c160100)
+    * [ST7528 NHD_C160100](#st7528-nhd_c160100)
     * [ST7565 EA_DOGM128](#st7565-ea_dogm128)
     * [ST7565 LM6063](#st7565-lm6063)
     * [ST7565 64128N](#st7565-64128n)
@@ -147,6 +149,7 @@
     * [ST75320 JLX320240](#st75320-jlx320240)
     * [NT7534 TG12864R](#nt7534-tg12864r)
     * [IST3020 ERC19264](#ist3020-erc19264)
+    * [IST7920 128X128](#ist7920-128x128)
     * [SBN1661 122X32](#sbn1661-122x32)
     * [SED1520 122X32](#sed1520-122x32)
     * [KS0108 128X64](#ks0108-128x64)
@@ -907,6 +910,20 @@
 | u8x8_Setup(u8x8_d_st7511_avd_320x240, u8x8_cad_011, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8_d_st7511_avd_320x240, u8x8_cad_011, u8x8_byte_8bit_8080mode, uC specific) |
 
+## ST7528 NHD_C160100
+| Controller "st7528", Display "nhd_c160100" |
+|---|
+| u8x8_Setup(u8x8_d_st7528_nhd_c160100, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st7528_nhd_c160100, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_st7528_nhd_c160100, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
+## ST7528 NHD_C160100
+| Controller "st7528", Display "nhd_c160100" |
+|---|
+| u8x8_Setup(u8x8_d_st7528_nhd_c160100, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_st7528_nhd_c160100, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_st7528_nhd_c160100, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+
 ## ST7565 EA_DOGM128
 | Controller "st7565", Display "ea_dogm128" |
 |---|
@@ -1238,6 +1255,13 @@
 | u8x8_Setup(u8x8_d_ist3020_erc19264, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
 | u8x8_Setup(u8x8_d_ist3020_erc19264, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8_d_ist3020_erc19264, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
+## IST7920 128X128
+| Controller "ist7920", Display "128x128" |
+|---|
+| u8x8_Setup(u8x8_d_ist7920_128x128, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_ist7920_128x128, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_ist7920_128x128, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
 
 ## SBN1661 122X32
 | Controller "sbn1661", Display "122x32" |
