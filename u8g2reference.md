@@ -1805,7 +1805,8 @@ a different screenshot procedure is required:
     * `is_enable`: Enable (1) or disable (0) power save mode for the display.
   * **Returns:** -
   * **See also:** [begin](u8g2reference#begin) 
-  * **Note:** This procedure will only work in U8G2 full buffer mode (constructor with `_F_`)
+  * **Note 1:** These procedures will only work in U8G2 full buffer mode (constructor with `_F_`)
+  * **Note 2:** Available with version 2.27.x
   * **Example:** [full_buffer/ScreenShot.ino](https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8g2_full_buffer/ScreenShot/ScreenShot.ino)
 
 
