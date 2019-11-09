@@ -22,6 +22,15 @@
     * [inr21_2x4](#inr21_2x4)
     * [inr33_3x6](#inr33_3x6)
     * [inr46_4x8](#inr46_4x8)
+    * [inr24](#inr24)
+    * [inr27](#inr27)
+    * [inr30](#inr30)
+    * [inr33](#inr33)
+    * [inr38](#inr38)
+    * [inr42](#inr42)
+    * [inr46](#inr46)
+    * [inr49](#inr49)
+    * [inr53](#inr53)
     * [inb16](#inb16)
     * [inb19](#inb19)
     * [inb21](#inb21)
@@ -151,6 +160,33 @@ Inconsolata LGC is licensed under SIL OFL.
 ![fntpic/u8x8_font_inr46_4x8_f.png](fntpic/u8x8_font_inr46_4x8_f.png)
 ![fntpic/u8x8_font_inr46_4x8_r.png](fntpic/u8x8_font_inr46_4x8_r.png)
 ![fntpic/u8x8_font_inr46_4x8_n.png](fntpic/u8x8_font_inr46_4x8_n.png)
+
+## inr24
+![fntpic/u8g2_font_inr24_t_cyrillic.png](fntpic/u8g2_font_inr24_t_cyrillic.png)
+
+## inr27
+![fntpic/u8g2_font_inr27_t_cyrillic.png](fntpic/u8g2_font_inr27_t_cyrillic.png)
+
+## inr30
+![fntpic/u8g2_font_inr30_t_cyrillic.png](fntpic/u8g2_font_inr30_t_cyrillic.png)
+
+## inr33
+![fntpic/u8g2_font_inr33_t_cyrillic.png](fntpic/u8g2_font_inr33_t_cyrillic.png)
+
+## inr38
+![fntpic/u8g2_font_inr38_t_cyrillic.png](fntpic/u8g2_font_inr38_t_cyrillic.png)
+
+## inr42
+![fntpic/u8g2_font_inr42_t_cyrillic.png](fntpic/u8g2_font_inr42_t_cyrillic.png)
+
+## inr46
+![fntpic/u8g2_font_inr46_t_cyrillic.png](fntpic/u8g2_font_inr46_t_cyrillic.png)
+
+## inr49
+![fntpic/u8g2_font_inr49_t_cyrillic.png](fntpic/u8g2_font_inr49_t_cyrillic.png)
+
+## inr53
+![fntpic/u8g2_font_inr53_t_cyrillic.png](fntpic/u8g2_font_inr53_t_cyrillic.png)
 
 ## inb16
 ![fntpic/u8g2_font_inb16_mf.png](fntpic/u8g2_font_inb16_mf.png)
