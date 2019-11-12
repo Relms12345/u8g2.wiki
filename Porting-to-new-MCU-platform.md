@@ -356,6 +356,9 @@ Discussions: https://github.com/olikraus/u8g2/issues/179, https://github.com/oli
 
 External Blog: https://elastic-notes.blogspot.com/2018/10/u8g2-library-usage-with-stm32-mcu.html
 
+U8g2 Template for the STM32F103: https://github.com/nikola-v/u8g2_template_stm32f103c8t6
+
+
 ## ESP32 ESP-IDF
 
 Discussion: https://github.com/olikraus/u8g2/issues/187
