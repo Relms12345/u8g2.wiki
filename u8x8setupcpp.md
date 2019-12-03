@@ -18,6 +18,8 @@
     * [SSD1306 128X64_NONAME](#ssd1306-128x64_noname)
     * [SSD1306 128X64_VCOMH0](#ssd1306-128x64_vcomh0)
     * [SSD1306 128X64_ALT0](#ssd1306-128x64_alt0)
+    * [SSD1306 72X40_ER](#ssd1306-72x40_er)
+    * [SSD1306 72X40_ER](#ssd1306-72x40_er)
     * [SH1106 128X64_NONAME](#sh1106-128x64_noname)
     * [SH1106 128X64_VCOMH0](#sh1106-128x64_vcomh0)
     * [SH1106 128X64_WINSTAR](#sh1106-128x64_winstar)
@@ -72,6 +74,8 @@
     * [SSD0323 OS128064](#ssd0323-os128064)
     * [SSD1326 ER_256X32](#ssd1326-er_256x32)
     * [SSD1326 ER_256X32](#ssd1326-er_256x32)
+    * [SSD1327 WS_96X64](#ssd1327-ws_96x64)
+    * [SSD1327 WS_96X64](#ssd1327-ws_96x64)
     * [SSD1327 SEEED_96X96](#ssd1327-seeed_96x96)
     * [SSD1327 SEEED_96X96](#ssd1327-seeed_96x96)
     * [SSD1327 EA_W128128](#ssd1327-ea_w128128)
@@ -357,6 +361,23 @@ the required clock and data line before the reset pin:
 | U8X8_SSD1306_128X64_ALT0_SW_I2C(clock,  data [,  reset]) |
 | U8X8_SSD1306_128X64_ALT0_HW_I2C([reset [, clock, data]]) |
 | U8X8_SSD1306_128X64_ALT0_2ND_HW_I2C([reset]) |
+
+## SSD1306 72X40_ER
+| Controller "ssd1306", Display "72x40_er" |
+|---|
+| U8X8_SSD1306_72X40_ER_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1306_72X40_ER_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1306_72X40_ER_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1306_72X40_ER_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1306_72X40_ER_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1306_72X40_ER_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SSD1306 72X40_ER
+| Controller "ssd1306", Display "72x40_er" |
+|---|
+| U8X8_SSD1306_72X40_ER_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SSD1306_72X40_ER_HW_I2C([reset [, clock, data]]) |
+| U8X8_SSD1306_72X40_ER_2ND_HW_I2C([reset]) |
 
 ## SH1106 128X64_NONAME
 | Controller "sh1106", Display "128x64_noname" |
@@ -812,6 +833,23 @@ the required clock and data line before the reset pin:
 | U8X8_SSD1326_ER_256X32_SW_I2C(clock,  data [,  reset]) |
 | U8X8_SSD1326_ER_256X32_HW_I2C([reset [, clock, data]]) |
 | U8X8_SSD1326_ER_256X32_2ND_HW_I2C([reset]) |
+
+## SSD1327 WS_96X64
+| Controller "ssd1327", Display "ws_96x64" |
+|---|
+| U8X8_SSD1327_WS_96X64_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1327_WS_96X64_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1327_WS_96X64_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1327_WS_96X64_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1327_WS_96X64_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1327_WS_96X64_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SSD1327 WS_96X64
+| Controller "ssd1327", Display "ws_96x64" |
+|---|
+| U8X8_SSD1327_WS_96X64_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SSD1327_WS_96X64_HW_I2C([reset [, clock, data]]) |
+| U8X8_SSD1327_WS_96X64_2ND_HW_I2C([reset]) |
 
 ## SSD1327 SEEED_96X96
 | Controller "ssd1327", Display "seeed_96x96" |

@@ -22,6 +22,8 @@
     * [SSD1306 128X64_NONAME](#ssd1306-128x64_noname)
     * [SSD1306 128X64_VCOMH0](#ssd1306-128x64_vcomh0)
     * [SSD1306 128X64_ALT0](#ssd1306-128x64_alt0)
+    * [SSD1306 72X40_ER](#ssd1306-72x40_er)
+    * [SSD1306 72X40_ER](#ssd1306-72x40_er)
     * [SH1106 128X64_NONAME](#sh1106-128x64_noname)
     * [SH1106 128X64_VCOMH0](#sh1106-128x64_vcomh0)
     * [SH1106 128X64_WINSTAR](#sh1106-128x64_winstar)
@@ -78,6 +80,8 @@
     * [SSD0323 OS128064](#ssd0323-os128064)
     * [SSD1326 ER_256X32](#ssd1326-er_256x32)
     * [SSD1326 ER_256X32](#ssd1326-er_256x32)
+    * [SSD1327 WS_96X64](#ssd1327-ws_96x64)
+    * [SSD1327 WS_96X64](#ssd1327-ws_96x64)
     * [SSD1327 SEEED_96X96](#ssd1327-seeed_96x96)
     * [SSD1327 SEEED_96X96](#ssd1327-seeed_96x96)
     * [SSD1327 EA_W128128](#ssd1327-ea_w128128)
@@ -555,6 +559,41 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1306_128X64_ALT0_1_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 128 bytes |
 | U8G2_SSD1306_128X64_ALT0_2_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 256 bytes |
 | U8G2_SSD1306_128X64_ALT0_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 1024 bytes |
+
+## SSD1306 72X40_ER
+| Controller "ssd1306", Display "72x40_er" | Description |
+|---|---|
+| U8G2_SSD1306_72X40_ER_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 72 bytes |
+| U8G2_SSD1306_72X40_ER_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 144 bytes |
+| U8G2_SSD1306_72X40_ER_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | full framebuffer, size = 360 bytes |
+| U8G2_SSD1306_72X40_ER_1_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 72 bytes |
+| U8G2_SSD1306_72X40_ER_2_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 144 bytes |
+| U8G2_SSD1306_72X40_ER_F_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 360 bytes |
+| U8G2_SSD1306_72X40_ER_1_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 72 bytes |
+| U8G2_SSD1306_72X40_ER_2_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 144 bytes |
+| U8G2_SSD1306_72X40_ER_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 360 bytes |
+| U8G2_SSD1306_72X40_ER_1_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 72 bytes |
+| U8G2_SSD1306_72X40_ER_2_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 144 bytes |
+| U8G2_SSD1306_72X40_ER_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) | full framebuffer, size = 360 bytes |
+| U8G2_SSD1306_72X40_ER_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 72 bytes |
+| U8G2_SSD1306_72X40_ER_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 144 bytes |
+| U8G2_SSD1306_72X40_ER_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 360 bytes |
+| U8G2_SSD1306_72X40_ER_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 72 bytes |
+| U8G2_SSD1306_72X40_ER_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 144 bytes |
+| U8G2_SSD1306_72X40_ER_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 360 bytes |
+
+## SSD1306 72X40_ER
+| Controller "ssd1306", Display "72x40_er" | Description |
+|---|---|
+| U8G2_SSD1306_72X40_ER_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 72 bytes |
+| U8G2_SSD1306_72X40_ER_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 144 bytes |
+| U8G2_SSD1306_72X40_ER_F_SW_I2C(rotation, clock,  data [,  reset]) | full framebuffer, size = 360 bytes |
+| U8G2_SSD1306_72X40_ER_1_HW_I2C(rotation, [reset [, clock, data]]) | page buffer, size = 72 bytes |
+| U8G2_SSD1306_72X40_ER_2_HW_I2C(rotation, [reset [, clock, data]]) | page buffer, size = 144 bytes |
+| U8G2_SSD1306_72X40_ER_F_HW_I2C(rotation, [reset [, clock, data]]) | full framebuffer, size = 360 bytes |
+| U8G2_SSD1306_72X40_ER_1_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 72 bytes |
+| U8G2_SSD1306_72X40_ER_2_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 144 bytes |
+| U8G2_SSD1306_72X40_ER_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 360 bytes |
 
 ## SH1106 128X64_NONAME
 | Controller "sh1106", Display "128x64_noname" | Description |
@@ -1523,6 +1562,41 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 | U8G2_SSD1326_ER_256X32_1_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 256 bytes |
 | U8G2_SSD1326_ER_256X32_2_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 512 bytes |
 | U8G2_SSD1326_ER_256X32_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 1024 bytes |
+
+## SSD1327 WS_96X64
+| Controller "ssd1327", Display "ws_96x64" | Description |
+|---|---|
+| U8G2_SSD1327_WS_96X64_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 96 bytes |
+| U8G2_SSD1327_WS_96X64_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | page buffer, size = 192 bytes |
+| U8G2_SSD1327_WS_96X64_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) | full framebuffer, size = 768 bytes |
+| U8G2_SSD1327_WS_96X64_1_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 96 bytes |
+| U8G2_SSD1327_WS_96X64_2_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 192 bytes |
+| U8G2_SSD1327_WS_96X64_F_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 768 bytes |
+| U8G2_SSD1327_WS_96X64_1_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 96 bytes |
+| U8G2_SSD1327_WS_96X64_2_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | page buffer, size = 192 bytes |
+| U8G2_SSD1327_WS_96X64_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) | full framebuffer, size = 768 bytes |
+| U8G2_SSD1327_WS_96X64_1_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 96 bytes |
+| U8G2_SSD1327_WS_96X64_2_3W_SW_SPI(rotation, clock, data, cs [, reset]) | page buffer, size = 192 bytes |
+| U8G2_SSD1327_WS_96X64_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) | full framebuffer, size = 768 bytes |
+| U8G2_SSD1327_WS_96X64_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 96 bytes |
+| U8G2_SSD1327_WS_96X64_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 192 bytes |
+| U8G2_SSD1327_WS_96X64_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 768 bytes |
+| U8G2_SSD1327_WS_96X64_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 96 bytes |
+| U8G2_SSD1327_WS_96X64_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | page buffer, size = 192 bytes |
+| U8G2_SSD1327_WS_96X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) | full framebuffer, size = 768 bytes |
+
+## SSD1327 WS_96X64
+| Controller "ssd1327", Display "ws_96x64" | Description |
+|---|---|
+| U8G2_SSD1327_WS_96X64_1_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 96 bytes |
+| U8G2_SSD1327_WS_96X64_2_SW_I2C(rotation, clock,  data [,  reset]) | page buffer, size = 192 bytes |
+| U8G2_SSD1327_WS_96X64_F_SW_I2C(rotation, clock,  data [,  reset]) | full framebuffer, size = 768 bytes |
+| U8G2_SSD1327_WS_96X64_1_HW_I2C(rotation, [reset [, clock, data]]) | page buffer, size = 96 bytes |
+| U8G2_SSD1327_WS_96X64_2_HW_I2C(rotation, [reset [, clock, data]]) | page buffer, size = 192 bytes |
+| U8G2_SSD1327_WS_96X64_F_HW_I2C(rotation, [reset [, clock, data]]) | full framebuffer, size = 768 bytes |
+| U8G2_SSD1327_WS_96X64_1_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 96 bytes |
+| U8G2_SSD1327_WS_96X64_2_2ND_HW_I2C(rotation, [reset]) | page buffer, size = 192 bytes |
+| U8G2_SSD1327_WS_96X64_F_2ND_HW_I2C(rotation, [reset]) | full framebuffer, size = 768 bytes |
 
 ## SSD1327 SEEED_96X96
 | Controller "ssd1327", Display "seeed_96x96" | Description |

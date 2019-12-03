@@ -16,6 +16,8 @@
     * [SSD1306 128X64_NONAME](#ssd1306-128x64_noname)
     * [SSD1306 128X64_VCOMH0](#ssd1306-128x64_vcomh0)
     * [SSD1306 128X64_ALT0](#ssd1306-128x64_alt0)
+    * [SSD1306 72X40_ER](#ssd1306-72x40_er)
+    * [SSD1306 72X40_ER](#ssd1306-72x40_er)
     * [SH1106 128X64_NONAME](#sh1106-128x64_noname)
     * [SH1106 128X64_VCOMH0](#sh1106-128x64_vcomh0)
     * [SH1106 128X64_WINSTAR](#sh1106-128x64_winstar)
@@ -72,6 +74,8 @@
     * [SSD0323 OS128064](#ssd0323-os128064)
     * [SSD1326 ER_256X32](#ssd1326-er_256x32)
     * [SSD1326 ER_256X32](#ssd1326-er_256x32)
+    * [SSD1327 WS_96X64](#ssd1327-ws_96x64)
+    * [SSD1327 WS_96X64](#ssd1327-ws_96x64)
     * [SSD1327 SEEED_96X96](#ssd1327-seeed_96x96)
     * [SSD1327 SEEED_96X96](#ssd1327-seeed_96x96)
     * [SSD1327 EA_W128128](#ssd1327-ea_w128128)
@@ -447,6 +451,35 @@ The buffer size to be allocated in this example is emphasized.
 | u8g2_Setup_ssd1306_i2c_128x64_alt0_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 128 bytes |
 | u8g2_Setup_ssd1306_i2c_128x64_alt0_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 256 bytes |
 | u8g2_Setup_ssd1306_i2c_128x64_alt0_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 1024 bytes |
+
+## SSD1306 72X40_ER
+| Controller "ssd1306", Display "72x40_er" | Description |
+|---|---|
+| u8g2_Setup_ssd1306_72x40_er_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 72 bytes |
+| u8g2_Setup_ssd1306_72x40_er_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 144 bytes |
+| u8g2_Setup_ssd1306_72x40_er_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 360 bytes |
+| u8g2_Setup_ssd1306_72x40_er_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 72 bytes |
+| u8g2_Setup_ssd1306_72x40_er_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 144 bytes |
+| u8g2_Setup_ssd1306_72x40_er_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 360 bytes |
+| u8g2_Setup_ssd1306_72x40_er_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 72 bytes |
+| u8g2_Setup_ssd1306_72x40_er_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 144 bytes |
+| u8g2_Setup_ssd1306_72x40_er_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | full framebuffer, size = 360 bytes |
+| u8g2_Setup_ssd1306_72x40_er_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 72 bytes |
+| u8g2_Setup_ssd1306_72x40_er_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 144 bytes |
+| u8g2_Setup_ssd1306_72x40_er_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 360 bytes |
+
+## SSD1306 72X40_ER
+| Controller "ssd1306", Display "72x40_er" | Description |
+|---|---|
+| u8g2_Setup_ssd1306_i2c_72x40_er_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 72 bytes |
+| u8g2_Setup_ssd1306_i2c_72x40_er_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 144 bytes |
+| u8g2_Setup_ssd1306_i2c_72x40_er_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | full framebuffer, size = 360 bytes |
+| u8g2_Setup_ssd1306_i2c_72x40_er_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 72 bytes |
+| u8g2_Setup_ssd1306_i2c_72x40_er_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 144 bytes |
+| u8g2_Setup_ssd1306_i2c_72x40_er_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 360 bytes |
+| u8g2_Setup_ssd1306_i2c_72x40_er_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 72 bytes |
+| u8g2_Setup_ssd1306_i2c_72x40_er_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 144 bytes |
+| u8g2_Setup_ssd1306_i2c_72x40_er_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 360 bytes |
 
 ## SH1106 128X64_NONAME
 | Controller "sh1106", Display "128x64_noname" | Description |
@@ -1247,6 +1280,35 @@ The buffer size to be allocated in this example is emphasized.
 | u8g2_Setup_ssd1326_i2c_er_256x32_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 256 bytes |
 | u8g2_Setup_ssd1326_i2c_er_256x32_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 512 bytes |
 | u8g2_Setup_ssd1326_i2c_er_256x32_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 1024 bytes |
+
+## SSD1327 WS_96X64
+| Controller "ssd1327", Display "ws_96x64" | Description |
+|---|---|
+| u8g2_Setup_ssd1327_ws_96x64_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 96 bytes |
+| u8g2_Setup_ssd1327_ws_96x64_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | page buffer, size = 192 bytes |
+| u8g2_Setup_ssd1327_ws_96x64_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) | full framebuffer, size = 768 bytes |
+| u8g2_Setup_ssd1327_ws_96x64_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 96 bytes |
+| u8g2_Setup_ssd1327_ws_96x64_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | page buffer, size = 192 bytes |
+| u8g2_Setup_ssd1327_ws_96x64_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) | full framebuffer, size = 768 bytes |
+| u8g2_Setup_ssd1327_ws_96x64_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 96 bytes |
+| u8g2_Setup_ssd1327_ws_96x64_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | page buffer, size = 192 bytes |
+| u8g2_Setup_ssd1327_ws_96x64_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) | full framebuffer, size = 768 bytes |
+| u8g2_Setup_ssd1327_ws_96x64_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 96 bytes |
+| u8g2_Setup_ssd1327_ws_96x64_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | page buffer, size = 192 bytes |
+| u8g2_Setup_ssd1327_ws_96x64_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) | full framebuffer, size = 768 bytes |
+
+## SSD1327 WS_96X64
+| Controller "ssd1327", Display "ws_96x64" | Description |
+|---|---|
+| u8g2_Setup_ssd1327_i2c_ws_96x64_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 96 bytes |
+| u8g2_Setup_ssd1327_i2c_ws_96x64_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | page buffer, size = 192 bytes |
+| u8g2_Setup_ssd1327_i2c_ws_96x64_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) | full framebuffer, size = 768 bytes |
+| u8g2_Setup_ssd1327_i2c_ws_96x64_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 96 bytes |
+| u8g2_Setup_ssd1327_i2c_ws_96x64_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 192 bytes |
+| u8g2_Setup_ssd1327_i2c_ws_96x64_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 768 bytes |
+| u8g2_Setup_ssd1327_i2c_ws_96x64_1(u8g2, rotation, uC specific, uC specific) | page buffer, size = 96 bytes |
+| u8g2_Setup_ssd1327_i2c_ws_96x64_2(u8g2, rotation, uC specific, uC specific) | page buffer, size = 192 bytes |
+| u8g2_Setup_ssd1327_i2c_ws_96x64_f(u8g2, rotation, uC specific, uC specific) | full framebuffer, size = 768 bytes |
 
 ## SSD1327 SEEED_96X96
 | Controller "ssd1327", Display "seeed_96x96" | Description |
