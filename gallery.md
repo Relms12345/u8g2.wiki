@@ -1,6 +1,7 @@
 
 [tocstart]: # (toc start)
 
+  * [3 Dec 2019: SSD1306 72x40 0.42" OLED](#3-dec-2019-ssd1306-72x40-042-oled)
   * [10 Jul 2019: MAX32620FTHR with SSD1306](#10-jul-2019-max32620fthr-with-ssd1306)
   * [15 Jun 2019:  ST75320 JLX320240 LCD](#15-jun-2019--st75320-jlx320240-lcd)
   * [19 May 2019: ESP8266 Hardware SPI and ST7920 Display](#19-may-2019-esp8266-hardware-spi-and-st7920-display)
@@ -52,6 +53,19 @@
   * [3 Dec 2015: SSD1306 Test board](#3-dec-2015-ssd1306-test-board)
 
 [tocend]: # (toc end)
+
+# 3 Dec 2019: SSD1306 72x40 0.42" OLED
+
+![img/ssd1306_72x40_er.jpg](img/ssd1306_72x40_er.jpg)
+
+Added support for the "East Rising" 0.42" OLED. This display is very small but still
+very bright.
+
+Constructor for this picture:
+```
+U8G2_SSD1306_72X40_ER_1_HW_I2C u8g2(U8G2_R0, /* reset=*/ U8X8_PIN_NONE);
+```
+
 
 # 10 Jul 2019: MAX32620FTHR with SSD1306
 
