@@ -111,10 +111,10 @@ The position within the list is important and indicates the function/purpose
 of the pin.
 
 From the table  [here](u8g2setupcpp#st7920-128x64), the constructor
-has the following template:
+has the following template (with `u8g2` as object name):
 
 ```
-U8G2_ST7920_128X64_1_SW_SPI(rotation, clock, data, cs [, reset])
+U8G2_ST7920_128X64_1_SW_SPI u8g2(rotation, clock, data, cs [, reset])
 ```
 
 After something which is called "rotation", the constructor expects the pin number
@@ -242,7 +242,7 @@ void loop(void) {
 ### Setup
 Use the U8x8 constructor from [here](u8x8setupcpp). For example:
 
-`U8X8_ST7565_EA_DOGM128_4W_SW_SPI(clock, data, cs, dc [, reset])`
+`U8X8_ST7565_EA_DOGM128_4W_SW_SPI u8x8(clock, data, cs, dc [, reset])`
  
 ### Usage
 All draw commands directly write to the display.
