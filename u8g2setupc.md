@@ -84,6 +84,8 @@
     * [SSD1327 EA_W128128](#ssd1327-ea_w128128)
     * [SSD1327 MIDAS_128X128](#ssd1327-midas_128x128)
     * [SSD1327 WS_128X128](#ssd1327-ws_128x128)
+    * [SSD1327 VISIONOX_128X96](#ssd1327-visionox_128x96)
+    * [SSD1327 VISIONOX_128X96](#ssd1327-visionox_128x96)
     * [SSD1329 128X96_NONAME](#ssd1329-128x96_noname)
     * [LD7032 60X32](#ld7032-60x32)
     * [LD7032 60X32](#ld7032-60x32)
@@ -141,6 +143,7 @@
     * [ST7567 JLX12864](#st7567-jlx12864)
     * [ST7567 ENH_DG128064](#st7567-enh_dg128064)
     * [ST7567 ENH_DG128064I](#st7567-enh_dg128064i)
+    * [ST7567 OS12864](#st7567-os12864)
     * [ST7567 64X32](#st7567-64x32)
     * [ST7567 64X32](#st7567-64x32)
     * [ST7586S S028HN118A](#st7586s-s028hn118a)
@@ -1346,6 +1349,33 @@ Controller "ssd1327", Display "ws_128x128"  [Description]
  * u8g2_Setup_ssd1327_i2c_ws_128x128_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 256 bytes]
  * u8g2_Setup_ssd1327_i2c_ws_128x128_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 2048 bytes]
 
+## SSD1327 VISIONOX_128X96
+Controller "ssd1327", Display "visionox_128x96"  [Description]
+ * u8g2_Setup_ssd1327_visionox_128x96_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_ssd1327_visionox_128x96_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_ssd1327_visionox_128x96_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [full framebuffer, size = 1536 bytes]
+ * u8g2_Setup_ssd1327_visionox_128x96_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_ssd1327_visionox_128x96_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_ssd1327_visionox_128x96_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) [full framebuffer, size = 1536 bytes]
+ * u8g2_Setup_ssd1327_visionox_128x96_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_ssd1327_visionox_128x96_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_ssd1327_visionox_128x96_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [full framebuffer, size = 1536 bytes]
+ * u8g2_Setup_ssd1327_visionox_128x96_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_ssd1327_visionox_128x96_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_ssd1327_visionox_128x96_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [full framebuffer, size = 1536 bytes]
+
+## SSD1327 VISIONOX_128X96
+Controller "ssd1327", Display "visionox_128x96"  [Description]
+ * u8g2_Setup_ssd1327_i2c_visionox_128x96_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_ssd1327_i2c_visionox_128x96_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_ssd1327_i2c_visionox_128x96_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) [full framebuffer, size = 1536 bytes]
+ * u8g2_Setup_ssd1327_i2c_visionox_128x96_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_ssd1327_i2c_visionox_128x96_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_ssd1327_i2c_visionox_128x96_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 1536 bytes]
+ * u8g2_Setup_ssd1327_i2c_visionox_128x96_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_ssd1327_i2c_visionox_128x96_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_ssd1327_i2c_visionox_128x96_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 1536 bytes]
+
 ## SSD1329 128X96_NONAME
 Controller "ssd1329", Display "128x96_noname"  [Description]
  * u8g2_Setup_ssd1329_128x96_noname_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 128 bytes]
@@ -2050,6 +2080,18 @@ Controller "st7567", Display "enh_dg128064i"  [Description]
  * u8g2_Setup_st7567_enh_dg128064i_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 128 bytes]
  * u8g2_Setup_st7567_enh_dg128064i_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 256 bytes]
  * u8g2_Setup_st7567_enh_dg128064i_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [full framebuffer, size = 1024 bytes]
+
+## ST7567 OS12864
+Controller "st7567", Display "os12864"  [Description]
+ * u8g2_Setup_st7567_os12864_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_st7567_os12864_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_st7567_os12864_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [full framebuffer, size = 1024 bytes]
+ * u8g2_Setup_st7567_os12864_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_st7567_os12864_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_st7567_os12864_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [full framebuffer, size = 1024 bytes]
+ * u8g2_Setup_st7567_os12864_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_st7567_os12864_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_st7567_os12864_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [full framebuffer, size = 1024 bytes]
 
 ## ST7567 64X32
 Controller "st7567", Display "64x32"  [Description]

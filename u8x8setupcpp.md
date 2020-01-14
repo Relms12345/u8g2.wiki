@@ -84,6 +84,8 @@
     * [SSD1327 EA_W128128](#ssd1327-ea_w128128)
     * [SSD1327 MIDAS_128X128](#ssd1327-midas_128x128)
     * [SSD1327 WS_128X128](#ssd1327-ws_128x128)
+    * [SSD1327 VISIONOX_128X96](#ssd1327-visionox_128x96)
+    * [SSD1327 VISIONOX_128X96](#ssd1327-visionox_128x96)
     * [SSD1329 128X96_NONAME](#ssd1329-128x96_noname)
     * [UC1701 EA_DOGS102](#uc1701-ea_dogs102)
     * [UC1701 MINI12864](#uc1701-mini12864)
@@ -130,6 +132,7 @@
     * [ST7567 JLX12864](#st7567-jlx12864)
     * [ST7567 ENH_DG128064](#st7567-enh_dg128064)
     * [ST7567 ENH_DG128064I](#st7567-enh_dg128064i)
+    * [ST7567 OS12864](#st7567-os12864)
     * [ST7567 64X32](#st7567-64x32)
     * [ST7567 64X32](#st7567-64x32)
     * [ST7588 JLX12864](#st7588-jlx12864)
@@ -919,6 +922,23 @@ the required clock and data line before the reset pin:
 | U8X8_SSD1327_WS_128X128_HW_I2C([reset [, clock, data]]) |
 | U8X8_SSD1327_WS_128X128_2ND_HW_I2C([reset]) |
 
+## SSD1327 VISIONOX_128X96
+| Controller "ssd1327", Display "visionox_128x96" |
+|---|
+| U8X8_SSD1327_VISIONOX_128X96_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1327_VISIONOX_128X96_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1327_VISIONOX_128X96_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1327_VISIONOX_128X96_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1327_VISIONOX_128X96_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1327_VISIONOX_128X96_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SSD1327 VISIONOX_128X96
+| Controller "ssd1327", Display "visionox_128x96" |
+|---|
+| U8X8_SSD1327_VISIONOX_128X96_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SSD1327_VISIONOX_128X96_HW_I2C([reset [, clock, data]]) |
+| U8X8_SSD1327_VISIONOX_128X96_2ND_HW_I2C([reset]) |
+
 ## SSD1329 128X96_NONAME
 | Controller "ssd1329", Display "128x96_noname" |
 |---|
@@ -1333,6 +1353,15 @@ the required clock and data line before the reset pin:
 | U8X8_ST7567_ENH_DG128064I_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7567_ENH_DG128064I_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7567_ENH_DG128064I_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## ST7567 OS12864
+| Controller "st7567", Display "os12864" |
+|---|
+| U8X8_ST7567_OS12864_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_ST7567_OS12864_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7567_OS12864_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7567_OS12864_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_ST7567_OS12864_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
 ## ST7567 64X32
 | Controller "st7567", Display "64x32" |

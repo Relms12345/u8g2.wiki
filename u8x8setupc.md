@@ -81,6 +81,8 @@
     * [SSD1327 EA_W128128](#ssd1327-ea_w128128)
     * [SSD1327 MIDAS_128X128](#ssd1327-midas_128x128)
     * [SSD1327 WS_128X128](#ssd1327-ws_128x128)
+    * [SSD1327 VISIONOX_128X96](#ssd1327-visionox_128x96)
+    * [SSD1327 VISIONOX_128X96](#ssd1327-visionox_128x96)
     * [SSD1329 128X96_NONAME](#ssd1329-128x96_noname)
     * [UC1701 EA_DOGS102](#uc1701-ea_dogs102)
     * [UC1701 MINI12864](#uc1701-mini12864)
@@ -127,6 +129,7 @@
     * [ST7567 JLX12864](#st7567-jlx12864)
     * [ST7567 ENH_DG128064](#st7567-enh_dg128064)
     * [ST7567 ENH_DG128064I](#st7567-enh_dg128064i)
+    * [ST7567 OS12864](#st7567-os12864)
     * [ST7567 64X32](#st7567-64x32)
     * [ST7567 64X32](#st7567-64x32)
     * [ST7588 JLX12864](#st7588-jlx12864)
@@ -752,6 +755,21 @@
 | u8x8_Setup(u8x8_d_ssd1327_ws_128x128, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8_d_ssd1327_ws_128x128, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 
+## SSD1327 VISIONOX_128X96
+| Controller "ssd1327", Display "visionox_128x96" |
+|---|
+| u8x8_Setup(u8x8_d_ssd1327_visionox_128x96, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1327_visionox_128x96, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1327_visionox_128x96, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1327_visionox_128x96, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
+## SSD1327 VISIONOX_128X96
+| Controller "ssd1327", Display "visionox_128x96" |
+|---|
+| u8x8_Setup(u8x8_d_ssd1327_visionox_128x96, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1327_visionox_128x96, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1327_visionox_128x96, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+
 ## SSD1329 128X96_NONAME
 | Controller "ssd1329", Display "128x96_noname" |
 |---|
@@ -1096,6 +1114,13 @@
 | u8x8_Setup(u8x8_d_st7567_enh_dg128064i, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
 | u8x8_Setup(u8x8_d_st7567_enh_dg128064i, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8_d_st7567_enh_dg128064i, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
+## ST7567 OS12864
+| Controller "st7567", Display "os12864" |
+|---|
+| u8x8_Setup(u8x8_d_st7567_os12864, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st7567_os12864, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_st7567_os12864, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
 
 ## ST7567 64X32
 | Controller "st7567", Display "64x32" |
