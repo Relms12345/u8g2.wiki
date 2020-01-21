@@ -91,7 +91,7 @@ Click on the group name to see all details to the fonts.
 
 ![fntgrplogisoso_word_cloud.png](word_cloud/fntgrplogisoso_word_cloud.png)
 
-[Lucida](fntgrplogisoso): "Lucida" font (X11 bitmap font).
+[Lucida](fntgrplucida): "Lucida" font (X11 bitmap font).
 
 ![fntgrplucida_word_cloud.png](word_cloud/fntgrplucida_word_cloud.png)
 
