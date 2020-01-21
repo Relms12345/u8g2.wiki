@@ -24,6 +24,7 @@
     * [Reference](#reference)
     * [Copyright](#copyright)
     * [Author](#author)
+  * [Font Details](#font-details)
     * [nokiafc22](#nokiafc22)
     * [VCR_OSD](#vcr_osd)
     * [Pixellari](#pixellari)
@@ -143,6 +144,8 @@ A really really tiny font! Originally made for my game Pear Quest. Use at your o
 ## Author
 
 rubna
+
+# Font Details
 
 
 
