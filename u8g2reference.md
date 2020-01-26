@@ -1402,7 +1402,7 @@ void U8G2::setFont(const uint8_t *font)
 void u8g2_SetFont(u8g2_t *u8g2, const uint8_t *font);
 ```
   * **Description:** Define a u8g2 font for the glyph and string drawing functions.
-Note: u8x8 font can NOT be used. Available fonts are listed here [here](fntlistall).
+Note: u8x8 font can NOT be used. Available fonts are listed [here](fntlistall).
 The last two characters of the font name define the type and character set for the font:
 
 | Font Name  | Font Type |
