@@ -1101,6 +1101,10 @@ void loop(void) {
 ```
 void U8G2::sendF(const char *fmt, ...)    
 ```
+  * **C Prototype:**
+```
+void u8g2_SendF(u8g2_t * u8g2, const char *fmt, ...)
+```
   * **Description:** Send special commands to the display controller. These commands
 are specified in the datasheet of the display controller. U8g2 just provides an interface 
 (There is no support on the functionality for these commands). The information is
@@ -1116,6 +1120,7 @@ a special command also.
     * `...`: A sequence of bytes, separated by comma, one byte per char in the `fmt` string.
       The byte will be interpreted accordingly to the char at the same position of the `fmt` string.
   * **Returns:** -
+  * **Note:** The C function will be available with v2.27
   * **Example 1:** Send a single command byte: Enable display color inversion on many displays: 
 ```
   u8g2.sendF("c", 0x0a7);
