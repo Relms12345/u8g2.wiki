@@ -321,6 +321,7 @@ the required clock and data line before the reset pin:
 | U8X8_SSD1306_128X64_NONAME_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1306_128X64_NONAME_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1306_128X64_NONAME_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1306_128X64_NONAME_3W_HW_SPI(cs [, reset]) |
 | U8X8_SSD1306_128X64_NONAME_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1306_128X64_NONAME_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -331,6 +332,7 @@ the required clock and data line before the reset pin:
 | U8X8_SSD1306_128X64_VCOMH0_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1306_128X64_VCOMH0_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1306_128X64_VCOMH0_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1306_128X64_VCOMH0_3W_HW_SPI(cs [, reset]) |
 | U8X8_SSD1306_128X64_VCOMH0_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1306_128X64_VCOMH0_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -341,6 +343,7 @@ the required clock and data line before the reset pin:
 | U8X8_SSD1306_128X64_ALT0_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1306_128X64_ALT0_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1306_128X64_ALT0_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1306_128X64_ALT0_3W_HW_SPI(cs [, reset]) |
 | U8X8_SSD1306_128X64_ALT0_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1306_128X64_ALT0_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -372,6 +375,7 @@ the required clock and data line before the reset pin:
 | U8X8_SSD1306_72X40_ER_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1306_72X40_ER_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1306_72X40_ER_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1306_72X40_ER_3W_HW_SPI(cs [, reset]) |
 | U8X8_SSD1306_72X40_ER_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1306_72X40_ER_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -389,6 +393,7 @@ the required clock and data line before the reset pin:
 | U8X8_SH1106_128X64_NONAME_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SH1106_128X64_NONAME_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SH1106_128X64_NONAME_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SH1106_128X64_NONAME_3W_HW_SPI(cs [, reset]) |
 | U8X8_SH1106_128X64_NONAME_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SH1106_128X64_NONAME_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -399,6 +404,7 @@ the required clock and data line before the reset pin:
 | U8X8_SH1106_128X64_VCOMH0_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SH1106_128X64_VCOMH0_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SH1106_128X64_VCOMH0_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SH1106_128X64_VCOMH0_3W_HW_SPI(cs [, reset]) |
 | U8X8_SH1106_128X64_VCOMH0_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SH1106_128X64_VCOMH0_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -409,6 +415,7 @@ the required clock and data line before the reset pin:
 | U8X8_SH1106_128X64_WINSTAR_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SH1106_128X64_WINSTAR_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SH1106_128X64_WINSTAR_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SH1106_128X64_WINSTAR_3W_HW_SPI(cs [, reset]) |
 | U8X8_SH1106_128X64_WINSTAR_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SH1106_128X64_WINSTAR_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -440,6 +447,7 @@ the required clock and data line before the reset pin:
 | U8X8_SH1106_72X40_WISE_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SH1106_72X40_WISE_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SH1106_72X40_WISE_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SH1106_72X40_WISE_3W_HW_SPI(cs [, reset]) |
 | U8X8_SH1106_72X40_WISE_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SH1106_72X40_WISE_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -457,6 +465,7 @@ the required clock and data line before the reset pin:
 | U8X8_SH1106_64X32_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SH1106_64X32_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SH1106_64X32_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SH1106_64X32_3W_HW_SPI(cs [, reset]) |
 | U8X8_SH1106_64X32_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SH1106_64X32_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -474,6 +483,7 @@ the required clock and data line before the reset pin:
 | U8X8_SH1107_64X128_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SH1107_64X128_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SH1107_64X128_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SH1107_64X128_3W_HW_SPI(cs [, reset]) |
 | U8X8_SH1107_64X128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SH1107_64X128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -491,6 +501,7 @@ the required clock and data line before the reset pin:
 | U8X8_SH1107_SEEED_96X96_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SH1107_SEEED_96X96_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SH1107_SEEED_96X96_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SH1107_SEEED_96X96_3W_HW_SPI(cs [, reset]) |
 | U8X8_SH1107_SEEED_96X96_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SH1107_SEEED_96X96_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -508,6 +519,7 @@ the required clock and data line before the reset pin:
 | U8X8_SH1107_128X128_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SH1107_128X128_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SH1107_128X128_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SH1107_128X128_3W_HW_SPI(cs [, reset]) |
 | U8X8_SH1107_128X128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SH1107_128X128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -518,6 +530,7 @@ the required clock and data line before the reset pin:
 | U8X8_SH1107_PIMORONI_128X128_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SH1107_PIMORONI_128X128_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SH1107_PIMORONI_128X128_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SH1107_PIMORONI_128X128_3W_HW_SPI(cs [, reset]) |
 | U8X8_SH1107_PIMORONI_128X128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SH1107_PIMORONI_128X128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -528,6 +541,7 @@ the required clock and data line before the reset pin:
 | U8X8_SH1107_SEEED_128X128_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SH1107_SEEED_128X128_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SH1107_SEEED_128X128_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SH1107_SEEED_128X128_3W_HW_SPI(cs [, reset]) |
 | U8X8_SH1107_SEEED_128X128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SH1107_SEEED_128X128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -559,6 +573,7 @@ the required clock and data line before the reset pin:
 | U8X8_SH1108_160X160_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SH1108_160X160_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SH1108_160X160_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SH1108_160X160_3W_HW_SPI(cs [, reset]) |
 | U8X8_SH1108_160X160_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SH1108_160X160_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -576,6 +591,7 @@ the required clock and data line before the reset pin:
 | U8X8_SSD1306_128X32_UNIVISION_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1306_128X32_UNIVISION_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1306_128X32_UNIVISION_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1306_128X32_UNIVISION_3W_HW_SPI(cs [, reset]) |
 | U8X8_SSD1306_128X32_UNIVISION_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1306_128X32_UNIVISION_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -586,6 +602,7 @@ the required clock and data line before the reset pin:
 | U8X8_SSD1306_128X32_WINSTAR_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1306_128X32_WINSTAR_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1306_128X32_WINSTAR_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1306_128X32_WINSTAR_3W_HW_SPI(cs [, reset]) |
 | U8X8_SSD1306_128X32_WINSTAR_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1306_128X32_WINSTAR_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -610,6 +627,7 @@ the required clock and data line before the reset pin:
 | U8X8_SSD1306_64X48_ER_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1306_64X48_ER_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1306_64X48_ER_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1306_64X48_ER_3W_HW_SPI(cs [, reset]) |
 | U8X8_SSD1306_64X48_ER_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1306_64X48_ER_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -627,6 +645,7 @@ the required clock and data line before the reset pin:
 | U8X8_SSD1306_48X64_WINSTAR_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1306_48X64_WINSTAR_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1306_48X64_WINSTAR_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1306_48X64_WINSTAR_3W_HW_SPI(cs [, reset]) |
 | U8X8_SSD1306_48X64_WINSTAR_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1306_48X64_WINSTAR_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -644,6 +663,7 @@ the required clock and data line before the reset pin:
 | U8X8_SSD1306_64X32_NONAME_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1306_64X32_NONAME_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1306_64X32_NONAME_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1306_64X32_NONAME_3W_HW_SPI(cs [, reset]) |
 | U8X8_SSD1306_64X32_NONAME_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1306_64X32_NONAME_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -654,6 +674,7 @@ the required clock and data line before the reset pin:
 | U8X8_SSD1306_64X32_1F_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1306_64X32_1F_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1306_64X32_1F_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1306_64X32_1F_3W_HW_SPI(cs [, reset]) |
 | U8X8_SSD1306_64X32_1F_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1306_64X32_1F_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -678,6 +699,7 @@ the required clock and data line before the reset pin:
 | U8X8_SSD1306_96X16_ER_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1306_96X16_ER_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1306_96X16_ER_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1306_96X16_ER_3W_HW_SPI(cs [, reset]) |
 | U8X8_SSD1306_96X16_ER_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1306_96X16_ER_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -759,6 +781,7 @@ the required clock and data line before the reset pin:
 | U8X8_SSD1318_128X96_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1318_128X96_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1318_128X96_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1318_128X96_3W_HW_SPI(cs [, reset]) |
 | U8X8_SSD1318_128X96_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1318_128X96_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -769,6 +792,7 @@ the required clock and data line before the reset pin:
 | U8X8_SSD1318_128X96_XCP_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1318_128X96_XCP_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1318_128X96_XCP_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1318_128X96_XCP_3W_HW_SPI(cs [, reset]) |
 | U8X8_SSD1318_128X96_XCP_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1318_128X96_XCP_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -793,6 +817,7 @@ the required clock and data line before the reset pin:
 | U8X8_SSD1325_NHD_128X64_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1325_NHD_128X64_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1325_NHD_128X64_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1325_NHD_128X64_3W_HW_SPI(cs [, reset]) |
 | U8X8_SSD1325_NHD_128X64_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1325_NHD_128X64_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -810,6 +835,7 @@ the required clock and data line before the reset pin:
 | U8X8_SSD0323_OS128064_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD0323_OS128064_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD0323_OS128064_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD0323_OS128064_3W_HW_SPI(cs [, reset]) |
 | U8X8_SSD0323_OS128064_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD0323_OS128064_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -827,6 +853,7 @@ the required clock and data line before the reset pin:
 | U8X8_SSD1326_ER_256X32_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1326_ER_256X32_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1326_ER_256X32_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1326_ER_256X32_3W_HW_SPI(cs [, reset]) |
 | U8X8_SSD1326_ER_256X32_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1326_ER_256X32_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -844,6 +871,7 @@ the required clock and data line before the reset pin:
 | U8X8_SSD1327_WS_96X64_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1327_WS_96X64_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1327_WS_96X64_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1327_WS_96X64_3W_HW_SPI(cs [, reset]) |
 | U8X8_SSD1327_WS_96X64_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1327_WS_96X64_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -861,6 +889,7 @@ the required clock and data line before the reset pin:
 | U8X8_SSD1327_SEEED_96X96_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1327_SEEED_96X96_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1327_SEEED_96X96_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1327_SEEED_96X96_3W_HW_SPI(cs [, reset]) |
 | U8X8_SSD1327_SEEED_96X96_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1327_SEEED_96X96_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -878,6 +907,7 @@ the required clock and data line before the reset pin:
 | U8X8_SSD1327_EA_W128128_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1327_EA_W128128_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1327_EA_W128128_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1327_EA_W128128_3W_HW_SPI(cs [, reset]) |
 | U8X8_SSD1327_EA_W128128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1327_EA_W128128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -888,6 +918,7 @@ the required clock and data line before the reset pin:
 | U8X8_SSD1327_MIDAS_128X128_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1327_MIDAS_128X128_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1327_MIDAS_128X128_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1327_MIDAS_128X128_3W_HW_SPI(cs [, reset]) |
 | U8X8_SSD1327_MIDAS_128X128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1327_MIDAS_128X128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -898,6 +929,7 @@ the required clock and data line before the reset pin:
 | U8X8_SSD1327_WS_128X128_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1327_WS_128X128_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1327_WS_128X128_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1327_WS_128X128_3W_HW_SPI(cs [, reset]) |
 | U8X8_SSD1327_WS_128X128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1327_WS_128X128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -929,6 +961,7 @@ the required clock and data line before the reset pin:
 | U8X8_SSD1327_VISIONOX_128X96_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1327_VISIONOX_128X96_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1327_VISIONOX_128X96_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1327_VISIONOX_128X96_3W_HW_SPI(cs [, reset]) |
 | U8X8_SSD1327_VISIONOX_128X96_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1327_VISIONOX_128X96_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -955,6 +988,7 @@ the required clock and data line before the reset pin:
 | U8X8_UC1701_EA_DOGS102_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1701_EA_DOGS102_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1701_EA_DOGS102_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_UC1701_EA_DOGS102_3W_HW_SPI(cs [, reset]) |
 | U8X8_UC1701_EA_DOGS102_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_UC1701_EA_DOGS102_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -965,6 +999,7 @@ the required clock and data line before the reset pin:
 | U8X8_UC1701_MINI12864_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1701_MINI12864_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1701_MINI12864_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_UC1701_MINI12864_3W_HW_SPI(cs [, reset]) |
 | U8X8_UC1701_MINI12864_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_UC1701_MINI12864_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -975,6 +1010,7 @@ the required clock and data line before the reset pin:
 | U8X8_PCD8544_84X48_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_PCD8544_84X48_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_PCD8544_84X48_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_PCD8544_84X48_3W_HW_SPI(cs [, reset]) |
 
 ## PCF8812 96X65
 | Controller "pcf8812", Display "96x65" |
@@ -983,6 +1019,7 @@ the required clock and data line before the reset pin:
 | U8X8_PCF8812_96X65_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_PCF8812_96X65_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_PCF8812_96X65_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_PCF8812_96X65_3W_HW_SPI(cs [, reset]) |
 
 ## HX1230 96X68
 | Controller "hx1230", Display "96x68" |
@@ -991,6 +1028,7 @@ the required clock and data line before the reset pin:
 | U8X8_HX1230_96X68_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_HX1230_96X68_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_HX1230_96X68_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_HX1230_96X68_3W_HW_SPI(cs [, reset]) |
 
 ## UC1604 JLX19264
 | Controller "uc1604", Display "jlx19264" |
@@ -999,6 +1037,7 @@ the required clock and data line before the reset pin:
 | U8X8_UC1604_JLX19264_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1604_JLX19264_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1604_JLX19264_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_UC1604_JLX19264_3W_HW_SPI(cs [, reset]) |
 | U8X8_UC1604_JLX19264_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_UC1604_JLX19264_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -1016,6 +1055,7 @@ the required clock and data line before the reset pin:
 | U8X8_UC1608_ERC24064_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1608_ERC24064_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1608_ERC24064_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_UC1608_ERC24064_3W_HW_SPI(cs [, reset]) |
 | U8X8_UC1608_ERC24064_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_UC1608_ERC24064_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -1033,6 +1073,7 @@ the required clock and data line before the reset pin:
 | U8X8_UC1608_ERC240120_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1608_ERC240120_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1608_ERC240120_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_UC1608_ERC240120_3W_HW_SPI(cs [, reset]) |
 | U8X8_UC1608_ERC240120_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_UC1608_ERC240120_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -1050,6 +1091,7 @@ the required clock and data line before the reset pin:
 | U8X8_UC1608_240X128_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1608_240X128_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1608_240X128_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_UC1608_240X128_3W_HW_SPI(cs [, reset]) |
 | U8X8_UC1608_240X128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_UC1608_240X128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -1067,6 +1109,7 @@ the required clock and data line before the reset pin:
 | U8X8_UC1638_160X128_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1638_160X128_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1638_160X128_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_UC1638_160X128_3W_HW_SPI(cs [, reset]) |
 | U8X8_UC1638_160X128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_UC1638_160X128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -1077,6 +1120,7 @@ the required clock and data line before the reset pin:
 | U8X8_UC1610_EA_DOGXL160_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1610_EA_DOGXL160_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1610_EA_DOGXL160_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_UC1610_EA_DOGXL160_3W_HW_SPI(cs [, reset]) |
 | U8X8_UC1610_EA_DOGXL160_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_UC1610_EA_DOGXL160_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -1094,6 +1138,7 @@ the required clock and data line before the reset pin:
 | U8X8_UC1611_EA_DOGM240_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1611_EA_DOGM240_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1611_EA_DOGM240_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_UC1611_EA_DOGM240_3W_HW_SPI(cs [, reset]) |
 | U8X8_UC1611_EA_DOGM240_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_UC1611_EA_DOGM240_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -1111,6 +1156,7 @@ the required clock and data line before the reset pin:
 | U8X8_UC1611_EA_DOGXL240_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1611_EA_DOGXL240_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1611_EA_DOGXL240_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_UC1611_EA_DOGXL240_3W_HW_SPI(cs [, reset]) |
 | U8X8_UC1611_EA_DOGXL240_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_UC1611_EA_DOGXL240_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -1128,6 +1174,7 @@ the required clock and data line before the reset pin:
 | U8X8_UC1611_EW50850_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1611_EW50850_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1611_EW50850_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_UC1611_EW50850_3W_HW_SPI(cs [, reset]) |
 | U8X8_UC1611_EW50850_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_UC1611_EW50850_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -1145,6 +1192,7 @@ the required clock and data line before the reset pin:
 | U8X8_UC1611_CG160160_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1611_CG160160_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1611_CG160160_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_UC1611_CG160160_3W_HW_SPI(cs [, reset]) |
 | U8X8_UC1611_CG160160_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_UC1611_CG160160_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -1162,6 +1210,7 @@ the required clock and data line before the reset pin:
 | U8X8_ST7511_AVD_320X240_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7511_AVD_320X240_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7511_AVD_320X240_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST7511_AVD_320X240_3W_HW_SPI(cs [, reset]) |
 | U8X8_ST7511_AVD_320X240_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7511_AVD_320X240_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -1188,6 +1237,7 @@ the required clock and data line before the reset pin:
 | U8X8_ST7565_EA_DOGM128_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7565_EA_DOGM128_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7565_EA_DOGM128_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST7565_EA_DOGM128_3W_HW_SPI(cs [, reset]) |
 | U8X8_ST7565_EA_DOGM128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7565_EA_DOGM128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -1198,6 +1248,7 @@ the required clock and data line before the reset pin:
 | U8X8_ST7565_LM6063_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7565_LM6063_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7565_LM6063_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST7565_LM6063_3W_HW_SPI(cs [, reset]) |
 | U8X8_ST7565_LM6063_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7565_LM6063_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -1208,6 +1259,7 @@ the required clock and data line before the reset pin:
 | U8X8_ST7565_64128N_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7565_64128N_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7565_64128N_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST7565_64128N_3W_HW_SPI(cs [, reset]) |
 | U8X8_ST7565_64128N_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7565_64128N_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -1218,6 +1270,7 @@ the required clock and data line before the reset pin:
 | U8X8_ST7565_ZOLEN_128X64_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7565_ZOLEN_128X64_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7565_ZOLEN_128X64_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST7565_ZOLEN_128X64_3W_HW_SPI(cs [, reset]) |
 | U8X8_ST7565_ZOLEN_128X64_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7565_ZOLEN_128X64_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -1228,6 +1281,7 @@ the required clock and data line before the reset pin:
 | U8X8_ST7565_LM6059_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7565_LM6059_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7565_LM6059_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST7565_LM6059_3W_HW_SPI(cs [, reset]) |
 | U8X8_ST7565_LM6059_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7565_LM6059_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -1238,6 +1292,7 @@ the required clock and data line before the reset pin:
 | U8X8_ST7565_LX12864_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7565_LX12864_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7565_LX12864_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST7565_LX12864_3W_HW_SPI(cs [, reset]) |
 | U8X8_ST7565_LX12864_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7565_LX12864_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -1248,6 +1303,7 @@ the required clock and data line before the reset pin:
 | U8X8_ST7565_ERC12864_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7565_ERC12864_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7565_ERC12864_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST7565_ERC12864_3W_HW_SPI(cs [, reset]) |
 | U8X8_ST7565_ERC12864_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7565_ERC12864_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -1258,6 +1314,7 @@ the required clock and data line before the reset pin:
 | U8X8_ST7565_ERC12864_ALT_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7565_ERC12864_ALT_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7565_ERC12864_ALT_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST7565_ERC12864_ALT_3W_HW_SPI(cs [, reset]) |
 | U8X8_ST7565_ERC12864_ALT_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7565_ERC12864_ALT_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -1268,6 +1325,7 @@ the required clock and data line before the reset pin:
 | U8X8_ST7565_NHD_C12864_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7565_NHD_C12864_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7565_NHD_C12864_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST7565_NHD_C12864_3W_HW_SPI(cs [, reset]) |
 | U8X8_ST7565_NHD_C12864_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7565_NHD_C12864_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -1278,6 +1336,7 @@ the required clock and data line before the reset pin:
 | U8X8_ST7565_JLX12864_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7565_JLX12864_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7565_JLX12864_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST7565_JLX12864_3W_HW_SPI(cs [, reset]) |
 | U8X8_ST7565_JLX12864_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7565_JLX12864_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -1288,6 +1347,7 @@ the required clock and data line before the reset pin:
 | U8X8_ST7565_NHD_C12832_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7565_NHD_C12832_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7565_NHD_C12832_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST7565_NHD_C12832_3W_HW_SPI(cs [, reset]) |
 | U8X8_ST7565_NHD_C12832_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7565_NHD_C12832_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -1298,6 +1358,7 @@ the required clock and data line before the reset pin:
 | U8X8_UC1601_128X32_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1601_128X32_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_UC1601_128X32_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_UC1601_128X32_3W_HW_SPI(cs [, reset]) |
 | U8X8_UC1601_128X32_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_UC1601_128X32_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -1315,6 +1376,7 @@ the required clock and data line before the reset pin:
 | U8X8_ST7565_EA_DOGM132_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7565_EA_DOGM132_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7565_EA_DOGM132_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST7565_EA_DOGM132_3W_HW_SPI(cs [, reset]) |
 | U8X8_ST7565_EA_DOGM132_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7565_EA_DOGM132_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -1386,6 +1448,7 @@ the required clock and data line before the reset pin:
 | U8X8_ST7588_JLX12864_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7588_JLX12864_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST7588_JLX12864_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST7588_JLX12864_3W_HW_SPI(cs [, reset]) |
 | U8X8_ST7588_JLX12864_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7588_JLX12864_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -1403,6 +1466,7 @@ the required clock and data line before the reset pin:
 | U8X8_ST75256_JLX256128_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST75256_JLX256128_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST75256_JLX256128_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST75256_JLX256128_3W_HW_SPI(cs [, reset]) |
 | U8X8_ST75256_JLX256128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST75256_JLX256128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -1413,6 +1477,7 @@ the required clock and data line before the reset pin:
 | U8X8_ST75256_WO256X128_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST75256_WO256X128_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST75256_WO256X128_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST75256_WO256X128_3W_HW_SPI(cs [, reset]) |
 | U8X8_ST75256_WO256X128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST75256_WO256X128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -1437,6 +1502,7 @@ the required clock and data line before the reset pin:
 | U8X8_ST75256_JLX256160_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST75256_JLX256160_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST75256_JLX256160_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST75256_JLX256160_3W_HW_SPI(cs [, reset]) |
 | U8X8_ST75256_JLX256160_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST75256_JLX256160_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -1447,6 +1513,7 @@ the required clock and data line before the reset pin:
 | U8X8_ST75256_JLX256160M_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST75256_JLX256160M_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST75256_JLX256160M_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST75256_JLX256160M_3W_HW_SPI(cs [, reset]) |
 | U8X8_ST75256_JLX256160M_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST75256_JLX256160M_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -1457,6 +1524,7 @@ the required clock and data line before the reset pin:
 | U8X8_ST75256_JLX256160_ALT_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST75256_JLX256160_ALT_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST75256_JLX256160_ALT_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST75256_JLX256160_ALT_3W_HW_SPI(cs [, reset]) |
 | U8X8_ST75256_JLX256160_ALT_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST75256_JLX256160_ALT_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -1488,6 +1556,7 @@ the required clock and data line before the reset pin:
 | U8X8_ST75256_JLX240160_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST75256_JLX240160_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST75256_JLX240160_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST75256_JLX240160_3W_HW_SPI(cs [, reset]) |
 | U8X8_ST75256_JLX240160_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST75256_JLX240160_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -1505,6 +1574,7 @@ the required clock and data line before the reset pin:
 | U8X8_ST75256_JLX25664_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST75256_JLX25664_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST75256_JLX25664_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST75256_JLX25664_3W_HW_SPI(cs [, reset]) |
 | U8X8_ST75256_JLX25664_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST75256_JLX25664_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -1522,6 +1592,7 @@ the required clock and data line before the reset pin:
 | U8X8_ST75256_JLX172104_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST75256_JLX172104_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST75256_JLX172104_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST75256_JLX172104_3W_HW_SPI(cs [, reset]) |
 | U8X8_ST75256_JLX172104_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST75256_JLX172104_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -1539,6 +1610,7 @@ the required clock and data line before the reset pin:
 | U8X8_ST75256_JLX19296_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST75256_JLX19296_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST75256_JLX19296_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST75256_JLX19296_3W_HW_SPI(cs [, reset]) |
 | U8X8_ST75256_JLX19296_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST75256_JLX19296_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -1556,6 +1628,7 @@ the required clock and data line before the reset pin:
 | U8X8_ST75320_JLX320240_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST75320_JLX320240_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_ST75320_JLX320240_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST75320_JLX320240_3W_HW_SPI(cs [, reset]) |
 | U8X8_ST75320_JLX320240_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST75320_JLX320240_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -1620,6 +1693,7 @@ the required clock and data line before the reset pin:
 | U8X8_SSD1322_NHD_256X64_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1322_NHD_256X64_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1322_NHD_256X64_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1322_NHD_256X64_3W_HW_SPI(cs [, reset]) |
 | U8X8_SSD1322_NHD_256X64_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1322_NHD_256X64_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -1630,6 +1704,7 @@ the required clock and data line before the reset pin:
 | U8X8_SSD1322_NHD_128X64_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1322_NHD_128X64_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1322_NHD_128X64_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1322_NHD_128X64_3W_HW_SPI(cs [, reset]) |
 | U8X8_SSD1322_NHD_128X64_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1322_NHD_128X64_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
@@ -1640,6 +1715,7 @@ the required clock and data line before the reset pin:
 | U8X8_SSD1606_172X72_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1606_172X72_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1606_172X72_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1606_172X72_3W_HW_SPI(cs [, reset]) |
 
 ## SSD1607 200X200
 | Controller "ssd1607", Display "200x200" |
@@ -1648,6 +1724,7 @@ the required clock and data line before the reset pin:
 | U8X8_SSD1607_200X200_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1607_200X200_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1607_200X200_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1607_200X200_3W_HW_SPI(cs [, reset]) |
 
 ## SSD1607 GD_200X200
 | Controller "ssd1607", Display "gd_200x200" |
@@ -1656,6 +1733,7 @@ the required clock and data line before the reset pin:
 | U8X8_SSD1607_GD_200X200_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1607_GD_200X200_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1607_GD_200X200_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1607_GD_200X200_3W_HW_SPI(cs [, reset]) |
 
 ## SSD1607 WS_200X200
 | Controller "ssd1607", Display "ws_200x200" |
@@ -1664,6 +1742,7 @@ the required clock and data line before the reset pin:
 | U8X8_SSD1607_WS_200X200_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1607_WS_200X200_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_SSD1607_WS_200X200_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1607_WS_200X200_3W_HW_SPI(cs [, reset]) |
 
 ## IL3820 296X128
 | Controller "il3820", Display "296x128" |
@@ -1672,6 +1751,7 @@ the required clock and data line before the reset pin:
 | U8X8_IL3820_296X128_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_IL3820_296X128_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_IL3820_296X128_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_IL3820_296X128_3W_HW_SPI(cs [, reset]) |
 
 ## IL3820 V2_296X128
 | Controller "il3820", Display "v2_296x128" |
@@ -1680,6 +1760,7 @@ the required clock and data line before the reset pin:
 | U8X8_IL3820_V2_296X128_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_IL3820_V2_296X128_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_IL3820_V2_296X128_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_IL3820_V2_296X128_3W_HW_SPI(cs [, reset]) |
 
 # Links 
  * [U8g2 C Setup](u8g2setupc)
