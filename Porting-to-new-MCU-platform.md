@@ -31,7 +31,7 @@ In order to port the U8G2 library to another MCU platform you need to provide th
 These functions are both used as callbacks by the U8G2/U8X8 library. They are setup when you call the first initialization function e.g.
 `u8x8_Setup(&u8x8, u8x8_d_ssd1306_128x64_noname, u8x8_cad_ssd13xx_i2c, u8x8_byte_hw_i2c, psoc_gpio_and_delay_cb);`
 
-Writing a u8x8 byte communication callback is only required, if you want to use exisitung uC communication interfaces (I2C, SPI, etc). Several "bitbanging" communication callback procedures are already available (see below).
+Writing a u8x8 byte communication callback is only required, if you want to use exisiting uC communication interfaces (I2C, SPI, etc). Several "bitbanging" communication callback procedures are already available (see below).
 
 Important: U8g2 defaults to 8 bit mode, which means that the display size is limited to 240x240 pixel. 
 Activate 16 bit mode for larger displays (see https://github.com/olikraus/u8g2/blob/master/doc/faq.txt).
