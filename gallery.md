@@ -1,7 +1,7 @@
 
 [tocstart]: # (toc start)
 
-  * [29 Mar 2020: SSD1309 128x64 1.56" Transparent OLED](#29-Mar-2020-ssd1309-128x64-156-transparent-oled)
+  * [29 Mar 2020: SSD1309 128x64 1.56" Transparent OLED](#29-mar-2020ssd1309-128x64-156-transparent-oled)
   * [3 Dec 2019: SSD1306 72x40 0.42" OLED](#3-dec-2019-ssd1306-72x40-042-oled)
   * [10 Jul 2019: MAX32620FTHR with SSD1306](#10-jul-2019-max32620fthr-with-ssd1306)
   * [15 Jun 2019:  ST75320 JLX320240 LCD](#15-jun-2019--st75320-jlx320240-lcd)
