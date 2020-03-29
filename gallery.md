@@ -56,13 +56,13 @@
 [tocend]: # (toc end)
 
 # 29 Mar 2020:ssd1309 128x64 1.56 Transparent OLED
-sparkfun Transparent OLED (SSD1309) is OK
+sparkfun Transparent OLED (SSD1309) is OK.
 Transparent Graphical OLED Breakout (Qwiic=I2C) RedBoard Turbo(SAMD21)
 
 Constructor for this picture:
 U8G2_SSD1309_128X64_NONAME0_F_HW_I2C u8g2(U8G2_R0, /* reset=*/U8X8_PIN_NONE, /* clock=*/21, /* data=*/20);
 
-https://imgur.com/gallery/VnoS7io
+[DEMO RUN](https://imgur.com/gallery/VnoS7io)
 
 
 # 3 Dec 2019: SSD1306 72x40 0.42" OLED
