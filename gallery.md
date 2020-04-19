@@ -61,8 +61,8 @@
 
 The UC1617 actually is a 4-level grayscale device, but u8g2 will only use black&white.
 The display is rotated by 90 degree, so better use U8G2_R1.
-Contrast is not good, due to the camera angle and light conditions in my lab. The actual
-contrast when looking from the top is much better.
+Contrast is good, but appears a little bit bad an the above picture due to the camera angle and 
+light conditions in my lab. 
 
 Constructor:
 ```
