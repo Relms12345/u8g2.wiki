@@ -60,9 +60,10 @@
 ![img/uc1617_jlx128128.jpg](img/uc1617_jlx128128.jpg)
 
 The UC1617 actually is a 4-level grayscale device, but u8g2 will only use black&white.
-The display is rotated by 90 degree, so better use U8G2_R1.
+The display has 128x128 pixel and is rotated by 90 degree, so better use U8G2_R1.
 Contrast is good, but appears a little bit bad on the above picture due to the camera angle and 
 light conditions in my lab. 
+
 
 Constructor:
 ```
