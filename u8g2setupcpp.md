@@ -131,6 +131,8 @@
     * [ST7511 AVD_320X240](#st7511-avd_320x240)
     * [ST7528 NHD_C160100](#st7528-nhd_c160100)
     * [ST7528 NHD_C160100](#st7528-nhd_c160100)
+    * [UC1617 JLX128128](#uc1617-jlx128128)
+    * [UC1617 JLX128128](#uc1617-jlx128128)
     * [ST7565 EA_DOGM128](#st7565-ea_dogm128)
     * [ST7565 LM6063](#st7565-lm6063)
     * [ST7565 64128N](#st7565-64128n)
@@ -2084,6 +2086,30 @@ Controller "uc1608", Display "erc24064"  [Description]
  * U8G2_UC1608_ERC24064_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 480 bytes]
  * U8G2_UC1608_ERC24064_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 1920 bytes]
 
+## UC1608 DEM240064
+Controller "uc1608", Display "dem240064"  [Description]
+ * U8G2_UC1608_DEM240064_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) [page buffer, size = 240 bytes]
+ * U8G2_UC1608_DEM240064_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) [page buffer, size = 480 bytes]
+ * U8G2_UC1608_DEM240064_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) [full framebuffer, size = 1920 bytes]
+ * U8G2_UC1608_DEM240064_1_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 240 bytes]
+ * U8G2_UC1608_DEM240064_2_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 480 bytes]
+ * U8G2_UC1608_DEM240064_F_4W_HW_SPI(rotation, cs, dc [, reset]) [full framebuffer, size = 1920 bytes]
+ * U8G2_UC1608_DEM240064_1_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 240 bytes]
+ * U8G2_UC1608_DEM240064_2_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 480 bytes]
+ * U8G2_UC1608_DEM240064_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [full framebuffer, size = 1920 bytes]
+ * U8G2_UC1608_DEM240064_1_3W_SW_SPI(rotation, clock, data, cs [, reset]) [page buffer, size = 240 bytes]
+ * U8G2_UC1608_DEM240064_2_3W_SW_SPI(rotation, clock, data, cs [, reset]) [page buffer, size = 480 bytes]
+ * U8G2_UC1608_DEM240064_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) [full framebuffer, size = 1920 bytes]
+ * U8G2_UC1608_DEM240064_1_3W_HW_SPI(rotation, cs [, reset]) [page buffer, size = 240 bytes]
+ * U8G2_UC1608_DEM240064_2_3W_HW_SPI(rotation, cs [, reset]) [page buffer, size = 480 bytes]
+ * U8G2_UC1608_DEM240064_F_3W_HW_SPI(rotation, cs [, reset]) [full framebuffer, size = 1920 bytes]
+ * U8G2_UC1608_DEM240064_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 240 bytes]
+ * U8G2_UC1608_DEM240064_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 480 bytes]
+ * U8G2_UC1608_DEM240064_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 1920 bytes]
+ * U8G2_UC1608_DEM240064_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 240 bytes]
+ * U8G2_UC1608_DEM240064_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 480 bytes]
+ * U8G2_UC1608_DEM240064_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 1920 bytes]
+
 ## UC1608 ERC24064
 Controller "uc1608", Display "erc24064"  [Description]
  * U8G2_UC1608_ERC24064_1_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 240 bytes]
@@ -2095,6 +2121,18 @@ Controller "uc1608", Display "erc24064"  [Description]
  * U8G2_UC1608_ERC24064_1_2ND_HW_I2C(rotation, [reset]) [page buffer, size = 240 bytes]
  * U8G2_UC1608_ERC24064_2_2ND_HW_I2C(rotation, [reset]) [page buffer, size = 480 bytes]
  * U8G2_UC1608_ERC24064_F_2ND_HW_I2C(rotation, [reset]) [full framebuffer, size = 1920 bytes]
+
+## UC1608 DEM240064
+Controller "uc1608", Display "dem240064"  [Description]
+ * U8G2_UC1608_DEM240064_1_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 240 bytes]
+ * U8G2_UC1608_DEM240064_2_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 480 bytes]
+ * U8G2_UC1608_DEM240064_F_SW_I2C(rotation, clock,  data [,  reset]) [full framebuffer, size = 1920 bytes]
+ * U8G2_UC1608_DEM240064_1_HW_I2C(rotation, [reset [, clock, data]]) [page buffer, size = 240 bytes]
+ * U8G2_UC1608_DEM240064_2_HW_I2C(rotation, [reset [, clock, data]]) [page buffer, size = 480 bytes]
+ * U8G2_UC1608_DEM240064_F_HW_I2C(rotation, [reset [, clock, data]]) [full framebuffer, size = 1920 bytes]
+ * U8G2_UC1608_DEM240064_1_2ND_HW_I2C(rotation, [reset]) [page buffer, size = 240 bytes]
+ * U8G2_UC1608_DEM240064_2_2ND_HW_I2C(rotation, [reset]) [page buffer, size = 480 bytes]
+ * U8G2_UC1608_DEM240064_F_2ND_HW_I2C(rotation, [reset]) [full framebuffer, size = 1920 bytes]
 
 ## UC1608 ERC240120
 Controller "uc1608", Display "erc240120"  [Description]
@@ -2425,6 +2463,36 @@ Controller "st7528", Display "nhd_c160100"  [Description]
  * U8G2_ST7528_NHD_C160100_1_2ND_HW_I2C(rotation, [reset]) [page buffer, size = 160 bytes]
  * U8G2_ST7528_NHD_C160100_2_2ND_HW_I2C(rotation, [reset]) [page buffer, size = 320 bytes]
  * U8G2_ST7528_NHD_C160100_F_2ND_HW_I2C(rotation, [reset]) [full framebuffer, size = 2080 bytes]
+
+## UC1617 JLX128128
+Controller "uc1617", Display "jlx128128"  [Description]
+ * U8G2_UC1617_JLX128128_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) [page buffer, size = 128 bytes]
+ * U8G2_UC1617_JLX128128_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) [page buffer, size = 256 bytes]
+ * U8G2_UC1617_JLX128128_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) [full framebuffer, size = 2048 bytes]
+ * U8G2_UC1617_JLX128128_1_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 128 bytes]
+ * U8G2_UC1617_JLX128128_2_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 256 bytes]
+ * U8G2_UC1617_JLX128128_F_4W_HW_SPI(rotation, cs, dc [, reset]) [full framebuffer, size = 2048 bytes]
+ * U8G2_UC1617_JLX128128_1_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 128 bytes]
+ * U8G2_UC1617_JLX128128_2_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 256 bytes]
+ * U8G2_UC1617_JLX128128_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [full framebuffer, size = 2048 bytes]
+ * U8G2_UC1617_JLX128128_1_3W_SW_SPI(rotation, clock, data, cs [, reset]) [page buffer, size = 128 bytes]
+ * U8G2_UC1617_JLX128128_2_3W_SW_SPI(rotation, clock, data, cs [, reset]) [page buffer, size = 256 bytes]
+ * U8G2_UC1617_JLX128128_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) [full framebuffer, size = 2048 bytes]
+ * U8G2_UC1617_JLX128128_1_3W_HW_SPI(rotation, cs [, reset]) [page buffer, size = 128 bytes]
+ * U8G2_UC1617_JLX128128_2_3W_HW_SPI(rotation, cs [, reset]) [page buffer, size = 256 bytes]
+ * U8G2_UC1617_JLX128128_F_3W_HW_SPI(rotation, cs [, reset]) [full framebuffer, size = 2048 bytes]
+
+## UC1617 JLX128128
+Controller "uc1617", Display "jlx128128"  [Description]
+ * U8G2_UC1617_JLX128128_1_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 128 bytes]
+ * U8G2_UC1617_JLX128128_2_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 256 bytes]
+ * U8G2_UC1617_JLX128128_F_SW_I2C(rotation, clock,  data [,  reset]) [full framebuffer, size = 2048 bytes]
+ * U8G2_UC1617_JLX128128_1_HW_I2C(rotation, [reset [, clock, data]]) [page buffer, size = 128 bytes]
+ * U8G2_UC1617_JLX128128_2_HW_I2C(rotation, [reset [, clock, data]]) [page buffer, size = 256 bytes]
+ * U8G2_UC1617_JLX128128_F_HW_I2C(rotation, [reset [, clock, data]]) [full framebuffer, size = 2048 bytes]
+ * U8G2_UC1617_JLX128128_1_2ND_HW_I2C(rotation, [reset]) [page buffer, size = 128 bytes]
+ * U8G2_UC1617_JLX128128_2_2ND_HW_I2C(rotation, [reset]) [page buffer, size = 256 bytes]
+ * U8G2_UC1617_JLX128128_F_2ND_HW_I2C(rotation, [reset]) [full framebuffer, size = 2048 bytes]
 
 ## ST7565 EA_DOGM128
 Controller "st7565", Display "ea_dogm128"  [Description]
@@ -2858,6 +2926,24 @@ Controller "st7567", Display "64x32"  [Description]
  * U8G2_ST7567_64X32_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 128 bytes]
  * U8G2_ST7567_64X32_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 256 bytes]
 
+## ST7567 HEM6432
+Controller "st7567", Display "hem6432"  [Description]
+ * U8G2_ST7567_HEM6432_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) [page buffer, size = 64 bytes]
+ * U8G2_ST7567_HEM6432_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) [page buffer, size = 128 bytes]
+ * U8G2_ST7567_HEM6432_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) [full framebuffer, size = 256 bytes]
+ * U8G2_ST7567_HEM6432_1_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 64 bytes]
+ * U8G2_ST7567_HEM6432_2_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 128 bytes]
+ * U8G2_ST7567_HEM6432_F_4W_HW_SPI(rotation, cs, dc [, reset]) [full framebuffer, size = 256 bytes]
+ * U8G2_ST7567_HEM6432_1_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 64 bytes]
+ * U8G2_ST7567_HEM6432_2_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 128 bytes]
+ * U8G2_ST7567_HEM6432_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [full framebuffer, size = 256 bytes]
+ * U8G2_ST7567_HEM6432_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 64 bytes]
+ * U8G2_ST7567_HEM6432_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 128 bytes]
+ * U8G2_ST7567_HEM6432_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 256 bytes]
+ * U8G2_ST7567_HEM6432_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 64 bytes]
+ * U8G2_ST7567_HEM6432_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 128 bytes]
+ * U8G2_ST7567_HEM6432_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 256 bytes]
+
 ## ST7567 64X32
 Controller "st7567", Display "64x32"  [Description]
  * U8G2_ST7567_64X32_1_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 64 bytes]
@@ -2869,6 +2955,18 @@ Controller "st7567", Display "64x32"  [Description]
  * U8G2_ST7567_64X32_1_2ND_HW_I2C(rotation, [reset]) [page buffer, size = 64 bytes]
  * U8G2_ST7567_64X32_2_2ND_HW_I2C(rotation, [reset]) [page buffer, size = 128 bytes]
  * U8G2_ST7567_64X32_F_2ND_HW_I2C(rotation, [reset]) [full framebuffer, size = 256 bytes]
+
+## ST7567 HEM6432
+Controller "st7567", Display "hem6432"  [Description]
+ * U8G2_ST7567_HEM6432_1_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 64 bytes]
+ * U8G2_ST7567_HEM6432_2_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 128 bytes]
+ * U8G2_ST7567_HEM6432_F_SW_I2C(rotation, clock,  data [,  reset]) [full framebuffer, size = 256 bytes]
+ * U8G2_ST7567_HEM6432_1_HW_I2C(rotation, [reset [, clock, data]]) [page buffer, size = 64 bytes]
+ * U8G2_ST7567_HEM6432_2_HW_I2C(rotation, [reset [, clock, data]]) [page buffer, size = 128 bytes]
+ * U8G2_ST7567_HEM6432_F_HW_I2C(rotation, [reset [, clock, data]]) [full framebuffer, size = 256 bytes]
+ * U8G2_ST7567_HEM6432_1_2ND_HW_I2C(rotation, [reset]) [page buffer, size = 64 bytes]
+ * U8G2_ST7567_HEM6432_2_2ND_HW_I2C(rotation, [reset]) [page buffer, size = 128 bytes]
+ * U8G2_ST7567_HEM6432_F_2ND_HW_I2C(rotation, [reset]) [full framebuffer, size = 256 bytes]
 
 ## ST7586S S028HN118A
 Controller "st7586s", Display "s028hn118a"  [Description]

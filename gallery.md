@@ -1,7 +1,7 @@
 
 [tocstart]: # (toc start)
 
-  * [29 Mar 2020: SSD1309 128x64 1.51" Transparent OLED](#29-mar-2020ssd1309-128x64-156-transparent-oled)
+  * [29 Mar 2020:SSD1309 128x64 1.56 Transparent OLED](#29-mar-2020ssd1309-128x64-156-transparent-oled)
   * [3 Dec 2019: SSD1306 72x40 0.42" OLED](#3-dec-2019-ssd1306-72x40-042-oled)
   * [10 Jul 2019: MAX32620FTHR with SSD1306](#10-jul-2019-max32620fthr-with-ssd1306)
   * [15 Jun 2019:  ST75320 JLX320240 LCD](#15-jun-2019--st75320-jlx320240-lcd)
@@ -55,7 +55,22 @@
 
 [tocend]: # (toc end)
 
-# 29 Mar 2020:SSD1309 128x64 1.56 Transparent OLED
+# 19 Apr 2020: UC1617 JLX128128
+
+![img/uc1617_jlx128128.jpg](img/uc1617_jlx128128.jpg)
+
+The UC1617 actually is a 4-level grayscale device, but u8g2 will only use black&white.
+The display is rotated by 90 degree, so better use U8G2_R1.
+Contrast is not good, due to the camera angle and light conditions in my lab. The actual
+contrast when looking from the top is much better.
+
+Constructor:
+```
+U8G2_UC1617_JLX128128_1_4W_SW_SPI u8g2(U8G2_R0, /* clock=*/ 13, /* data=*/ 11, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
+```
+
+
+# 29 Mar 2020: SSD1309 128x64 1.56 Transparent OLED
 sparkfun Transparent OLED (SSD1309) is OK.
 Transparent Graphical OLED Breakout (Qwiic=I2C) RedBoard Turbo(SAMD21)
 

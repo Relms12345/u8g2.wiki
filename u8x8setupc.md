@@ -111,6 +111,8 @@
     * [ST7511 AVD_320X240](#st7511-avd_320x240)
     * [ST7528 NHD_C160100](#st7528-nhd_c160100)
     * [ST7528 NHD_C160100](#st7528-nhd_c160100)
+    * [UC1617 JLX128128](#uc1617-jlx128128)
+    * [UC1617 JLX128128](#uc1617-jlx128128)
     * [ST7565 EA_DOGM128](#st7565-ea_dogm128)
     * [ST7565 LM6063](#st7565-lm6063)
     * [ST7565 64128N](#st7565-64128n)
@@ -874,12 +876,28 @@
 | u8x8_Setup(u8x8_d_uc1608_erc24064, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8_d_uc1608_erc24064, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
 
+## UC1608 DEM240064
+| Controller "uc1608", Display "dem240064" |
+|---|
+| u8x8_Setup(u8x8_d_uc1608_dem240064, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_uc1608_dem240064, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_uc1608_dem240064, u8x8_cad_001, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_uc1608_dem240064, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_uc1608_dem240064, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
 ## UC1608 ERC24064
 | Controller "uc1608", Display "erc24064" |
 |---|
 | u8x8_Setup(u8x8_d_uc1608_erc24064, u8x8_cad_uc16xx_i2c, u8x8_byte_sw_i2c, uC specific) |
 | u8x8_Setup(u8x8_d_uc1608_erc24064, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8_d_uc1608_erc24064, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
+
+## UC1608 DEM240064
+| Controller "uc1608", Display "dem240064" |
+|---|
+| u8x8_Setup(u8x8_d_uc1608_dem240064, u8x8_cad_uc16xx_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_uc1608_dem240064, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_uc1608_dem240064, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
 
 ## UC1608 ERC240120
 | Controller "uc1608", Display "erc240120" |
@@ -1024,6 +1042,20 @@
 | u8x8_Setup(u8x8_d_st7528_nhd_c160100, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
 | u8x8_Setup(u8x8_d_st7528_nhd_c160100, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8_d_st7528_nhd_c160100, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+
+## UC1617 JLX128128
+| Controller "uc1617", Display "jlx128128" |
+|---|
+| u8x8_Setup(u8x8_d_uc1617_jlx128128, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_uc1617_jlx128128, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_uc1617_jlx128128, u8x8_cad_001, uc specific, uC specific) |
+
+## UC1617 JLX128128
+| Controller "uc1617", Display "jlx128128" |
+|---|
+| u8x8_Setup(u8x8_d_uc1617_jlx128128, u8x8_cad_uc16xx_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_uc1617_jlx128128, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_uc1617_jlx128128, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
 
 ## ST7565 EA_DOGM128
 | Controller "st7565", Display "ea_dogm128" |
@@ -1191,12 +1223,26 @@
 | u8x8_Setup(u8x8_d_st7567_64x32, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8_d_st7567_64x32, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
 
+## ST7567 HEM6432
+| Controller "st7567", Display "hem6432" |
+|---|
+| u8x8_Setup(u8x8_d_st7567_hem6432, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st7567_hem6432, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_st7567_hem6432, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
 ## ST7567 64X32
 | Controller "st7567", Display "64x32" |
 |---|
 | u8x8_Setup(u8x8_d_st7567_64x32, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
 | u8x8_Setup(u8x8_d_st7567_64x32, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8_d_st7567_64x32, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+
+## ST7567 HEM6432
+| Controller "st7567", Display "hem6432" |
+|---|
+| u8x8_Setup(u8x8_d_st7567_hem6432, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_st7567_hem6432, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_st7567_hem6432, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 
 ## ST7588 JLX12864
 | Controller "st7588", Display "jlx12864" |

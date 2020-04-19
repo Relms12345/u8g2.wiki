@@ -114,6 +114,8 @@
     * [ST7511 AVD_320X240](#st7511-avd_320x240)
     * [ST7528 NHD_C160100](#st7528-nhd_c160100)
     * [ST7528 NHD_C160100](#st7528-nhd_c160100)
+    * [UC1617 JLX128128](#uc1617-jlx128128)
+    * [UC1617 JLX128128](#uc1617-jlx128128)
     * [ST7565 EA_DOGM128](#st7565-ea_dogm128)
     * [ST7565 LM6063](#st7565-lm6063)
     * [ST7565 64128N](#st7565-64128n)
@@ -1059,12 +1061,30 @@ the required clock and data line before the reset pin:
 | U8X8_UC1608_ERC24064_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_UC1608_ERC24064_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
+## UC1608 DEM240064
+| Controller "uc1608", Display "dem240064" |
+|---|
+| U8X8_UC1608_DEM240064_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_UC1608_DEM240064_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1608_DEM240064_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1608_DEM240064_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_UC1608_DEM240064_3W_HW_SPI(cs [, reset]) |
+| U8X8_UC1608_DEM240064_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_UC1608_DEM240064_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
 ## UC1608 ERC24064
 | Controller "uc1608", Display "erc24064" |
 |---|
 | U8X8_UC1608_ERC24064_SW_I2C(clock,  data [,  reset]) |
 | U8X8_UC1608_ERC24064_HW_I2C([reset [, clock, data]]) |
 | U8X8_UC1608_ERC24064_2ND_HW_I2C([reset]) |
+
+## UC1608 DEM240064
+| Controller "uc1608", Display "dem240064" |
+|---|
+| U8X8_UC1608_DEM240064_SW_I2C(clock,  data [,  reset]) |
+| U8X8_UC1608_DEM240064_HW_I2C([reset [, clock, data]]) |
+| U8X8_UC1608_DEM240064_2ND_HW_I2C([reset]) |
 
 ## UC1608 ERC240120
 | Controller "uc1608", Display "erc240120" |
@@ -1229,6 +1249,22 @@ the required clock and data line before the reset pin:
 | U8X8_ST7528_NHD_C160100_SW_I2C(clock,  data [,  reset]) |
 | U8X8_ST7528_NHD_C160100_HW_I2C([reset [, clock, data]]) |
 | U8X8_ST7528_NHD_C160100_2ND_HW_I2C([reset]) |
+
+## UC1617 JLX128128
+| Controller "uc1617", Display "jlx128128" |
+|---|
+| U8X8_UC1617_JLX128128_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_UC1617_JLX128128_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1617_JLX128128_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1617_JLX128128_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_UC1617_JLX128128_3W_HW_SPI(cs [, reset]) |
+
+## UC1617 JLX128128
+| Controller "uc1617", Display "jlx128128" |
+|---|
+| U8X8_UC1617_JLX128128_SW_I2C(clock,  data [,  reset]) |
+| U8X8_UC1617_JLX128128_HW_I2C([reset [, clock, data]]) |
+| U8X8_UC1617_JLX128128_2ND_HW_I2C([reset]) |
 
 ## ST7565 EA_DOGM128
 | Controller "st7565", Display "ea_dogm128" |
@@ -1434,12 +1470,28 @@ the required clock and data line before the reset pin:
 | U8X8_ST7567_64X32_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7567_64X32_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
+## ST7567 HEM6432
+| Controller "st7567", Display "hem6432" |
+|---|
+| U8X8_ST7567_HEM6432_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_ST7567_HEM6432_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7567_HEM6432_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7567_HEM6432_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_ST7567_HEM6432_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
 ## ST7567 64X32
 | Controller "st7567", Display "64x32" |
 |---|
 | U8X8_ST7567_64X32_SW_I2C(clock,  data [,  reset]) |
 | U8X8_ST7567_64X32_HW_I2C([reset [, clock, data]]) |
 | U8X8_ST7567_64X32_2ND_HW_I2C([reset]) |
+
+## ST7567 HEM6432
+| Controller "st7567", Display "hem6432" |
+|---|
+| U8X8_ST7567_HEM6432_SW_I2C(clock,  data [,  reset]) |
+| U8X8_ST7567_HEM6432_HW_I2C([reset [, clock, data]]) |
+| U8X8_ST7567_HEM6432_2ND_HW_I2C([reset]) |
 
 ## ST7588 JLX12864
 | Controller "st7588", Display "jlx12864" |
