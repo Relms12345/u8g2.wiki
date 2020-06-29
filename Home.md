@@ -46,9 +46,10 @@ Code Reference
 Font Reference
 
  * [U8g2 and U8x8 Font Groups](fntgrp)
- * [All U8g2 Fonts](fntlistall)
+ * [All U8g2 Fonts](fntlistall) 
  * [Monospace U8g2 Fonts](fntlistmono)
  * [All U8x8 Fonts](fntlist8x8)
+ * [All U8g2 Fonts (PDF)](https://github.com/olikraus/u8g2/blob/master/doc/u8g2fntlistall.pdf) (might not be up to date, see [here](fntlistall)  for the latest version.)
  
 Other
 
