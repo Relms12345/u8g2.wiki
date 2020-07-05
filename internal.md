@@ -198,6 +198,12 @@ tools/codebuild$ make build
 
 # Release
 
+## PDF Generation
+
+```
+pandoc -f gfm fntlistall.md -t latex -o u8g2fntlistall.pdf
+```
+
 # Arduino IDE
 
 ## Library 
