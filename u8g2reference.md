@@ -1670,11 +1670,11 @@ Differences between `sendBuffer`, `updateDisplay` and `updateDisplayArea`:
   * **Note 1:** `updateDisplay()` will work for all display controllers. 
     `updateDisplayArea()` will **not** work for the following controllers: 
     SH1122, LD7032, ST7920, ST7986, LC7981, T6963, SED1330, RA8835, MAX7219, LS0xx
-  * **Note 1:**  Range for `tx`: `0..getBufferTileWidth()-1` and for `ty`:  `0..getBufferTileHeight()-1`.
+  * **Note 2:**  Range for `tx`: `0..getBufferTileWidth()-1` and for `ty`:  `0..getBufferTileHeight()-1`.
     There is no overflow check. The area must fully fit into the display area. Especially
     the following conditions must be true:
     `tx+tw <=  getBufferTileWidth()` and `ty+th <=  getBufferTileHeight()`.
-  * **Note 2:** `setClipWindow` vs `updateDisplayArea`: Both may generate similar visual effects, however...
+  * **Note 3:** `setClipWindow` vs `updateDisplayArea`: Both may generate similar visual effects, however...
     * `setClipWindow`
       * Pixel coordinates
       * Used within the firstPage/nextPage loop
@@ -1691,7 +1691,7 @@ Differences between `sendBuffer`, `updateDisplay` and `updateDisplayArea`:
       * Performance increase due to lesser data transfer to the display      
       * Will work with any rotation command in the constructor, but requires more complicated calculation for the tile coordinates if the rotation is not `U8G2_R0`.
       * Will work with any setting for `u8g2.setFlipMode()`
-  * **Note 3:** More discussion happend here: https://github.com/olikraus/u8g2/issues/736
+  * **Note 4:** More discussion happend here: https://github.com/olikraus/u8g2/issues/736
   * **Example:** https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8g2_full_buffer/UpdateArea/UpdateArea.ino
   * **See also:** [sendBuffer](u8g2reference#sendBuffer), [getBufferTileHeight](u8g2reference#getbuffertileheight), [getBufferTileWidth](u8g2reference#getbuffertilewidth), [setClipWindow](u8g2reference#setclipwindow)
 
