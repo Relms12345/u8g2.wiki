@@ -1668,7 +1668,7 @@ Differences between `sendBuffer`, `updateDisplay` and `updateDisplayArea`:
     * `tw`, `th`: Width and height of the area in tiles. 
   * **Returns:** -
   * **Note 1:** `updateDisplay()` will work for all display controllers. 
-    `updateDisplayArea()` will **not** work for the following controllers: 
+    `updateDisplayArea()` will **not** fully work for the following controllers: 
     SH1122, LD7032, ST7920, ST7986, LC7981, T6963, SED1330, RA8835, MAX7219, LS0xx
   * **Note 2:**  Range for `tx`: `0..getBufferTileWidth()-1` and for `ty`:  `0..getBufferTileHeight()-1`.
     There is no overflow check. The area must fully fit into the display area. Especially
