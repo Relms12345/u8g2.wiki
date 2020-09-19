@@ -88,20 +88,22 @@ dimensions, and index offsets for frequently used character ranges.
 
 ## Glyph data
 
-### Unicde below 0x0100
+### Unicode below 0x0100
 
-The glyphs start at immediatly after the end of the initial data structure.
-All glyphs start with the unicode (1 byte) and the offet to the next glyph (1 byte). 
+The glyphs start immediately after the end of the initial data structure.
+All glyphs start with the unicode (1 byte) and the offset to the next glyph (1 byte).
+The offset is relative to the start of the glyph, e.g., if `data[off]` has the code point then `data[off+1]` has
+the offset to the next glyph, which is at `data[off+data[off+1]]`.
 
-For the most important code range from 32...255 (decimal), array offsets of important glyphs ('A', 'a' and 0x100) are provided by the font header to minimize search overhead.
+For the most important code range from 32...255 (decimal), array offsets of important glyphs ('A', 'a', and 0x100) are provided by the font header to minimize search overhead. The offsets are relative to the end of the font header.
 
 ### Unicode above 0x0100
 
-The address for the unicode glyphs is the end of the initial data structore plus the 16 bit offset from bytes 21/22 of the initial data structure.
-All glyphs start with the unicode (2 bytes) and the offet to the next glyph (1 byte). 
+The address for the unicode glyphs is the end of the initial data structure plus the 16 bit offset from bytes 21/22 of the initial data structure.
+All glyphs start with the unicode (2 bytes) and the offset to the next glyph (1 byte).
 
-U8g2 version 2.23 introduces an additional jump table for more quicker lookup of the unicode glyphs (issue #596). This jump table preceeds
-the unicode glyph table. This means, the above calculated address points to the junp table.
+U8g2 version 2.23 introduces an additional jump table for quicker lookup of the unicode glyphs (issue #596). This jump table precedes
+the unicode glyph table. This means, the above calculated address points to the jump table.
 The jump table looks like this:
 
 | offset (2 bytes) | unicode (2 bytes) |
