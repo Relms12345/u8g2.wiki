@@ -8,7 +8,10 @@
     * [SSD1305 128X32_NONAME](#ssd1305-128x32_noname)
     * [SSD1305 128X32_ADAFRUIT](#ssd1305-128x32_adafruit)
     * [SSD1305 128X64_ADAFRUIT](#ssd1305-128x64_adafruit)
+    * [SSD1305 128X64_RAYSTAR](#ssd1305-128x64_raystar)
     * [SSD1305 128X64_ADAFRUIT](#ssd1305-128x64_adafruit)
+    * [SSD1305 128X64_RAYSTAR](#ssd1305-128x64_raystar)
+    * [SSD1306 2040X16](#ssd1306-2040x16)
     * [SSD1306 128X64_NONAME](#ssd1306-128x64_noname)
     * [SSD1306 128X64_VCOMH0](#ssd1306-128x64_vcomh0)
     * [SSD1306 128X64_ALT0](#ssd1306-128x64_alt0)
@@ -92,7 +95,9 @@
     * [UC1604 JLX19264](#uc1604-jlx19264)
     * [UC1604 JLX19264](#uc1604-jlx19264)
     * [UC1608 ERC24064](#uc1608-erc24064)
+    * [UC1608 DEM240064](#uc1608-dem240064)
     * [UC1608 ERC24064](#uc1608-erc24064)
+    * [UC1608 DEM240064](#uc1608-dem240064)
     * [UC1608 ERC240120](#uc1608-erc240120)
     * [UC1608 ERC240120](#uc1608-erc240120)
     * [UC1608 240X128](#uc1608-240x128)
@@ -111,6 +116,8 @@
     * [ST7511 AVD_320X240](#st7511-avd_320x240)
     * [ST7528 NHD_C160100](#st7528-nhd_c160100)
     * [ST7528 NHD_C160100](#st7528-nhd_c160100)
+    * [ST7528 ERC16064](#st7528-erc16064)
+    * [ST7528 ERC16064](#st7528-erc16064)
     * [UC1617 JLX128128](#uc1617-jlx128128)
     * [UC1617 JLX128128](#uc1617-jlx128128)
     * [ST7565 EA_DOGM128](#st7565-ea_dogm128)
@@ -118,6 +125,7 @@
     * [ST7565 64128N](#st7565-64128n)
     * [ST7565 ZOLEN_128X64](#st7565-zolen_128x64)
     * [ST7565 LM6059](#st7565-lm6059)
+    * [ST7565 KS0713](#st7565-ks0713)
     * [ST7565 LX12864](#st7565-lx12864)
     * [ST7565 ERC12864](#st7565-erc12864)
     * [ST7565 ERC12864_ALT](#st7565-erc12864_alt)
@@ -133,7 +141,9 @@
     * [ST7567 ENH_DG128064I](#st7567-enh_dg128064i)
     * [ST7567 OS12864](#st7567-os12864)
     * [ST7567 64X32](#st7567-64x32)
+    * [ST7567 HEM6432](#st7567-hem6432)
     * [ST7567 64X32](#st7567-64x32)
+    * [ST7567 HEM6432](#st7567-hem6432)
     * [ST7588 JLX12864](#st7588-jlx12864)
     * [ST7588 JLX12864](#st7588-jlx12864)
     * [ST75256 JLX256128](#st75256-jlx256128)
@@ -214,12 +224,35 @@
 | u8x8_Setup(u8x8_d_ssd1305_128x64_adafruit, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8_d_ssd1305_128x64_adafruit, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
 
+## SSD1305 128X64_RAYSTAR
+| Controller "ssd1305", Display "128x64_raystar" |
+|---|
+| u8x8_Setup(u8x8_d_ssd1305_128x64_raystar, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1305_128x64_raystar, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1305_128x64_raystar, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
 ## SSD1305 128X64_ADAFRUIT
 | Controller "ssd1305", Display "128x64_adafruit" |
 |---|
 | u8x8_Setup(u8x8_d_ssd1305_128x64_adafruit, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
 | u8x8_Setup(u8x8_d_ssd1305_128x64_adafruit, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8_d_ssd1305_128x64_adafruit, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+
+## SSD1305 128X64_RAYSTAR
+| Controller "ssd1305", Display "128x64_raystar" |
+|---|
+| u8x8_Setup(u8x8_d_ssd1305_128x64_raystar, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1305_128x64_raystar, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1305_128x64_raystar, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+
+## SSD1306 2040X16
+| Controller "ssd1306", Display "2040x16" |
+|---|
+| u8x8_Setup(u8x8_d_ssd1306_2040x16, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1306_2040x16, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1306_2040x16, u8x8_cad_001, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1306_2040x16, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_ssd1306_2040x16, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
 
 ## SSD1306 128X64_NONAME
 | Controller "ssd1306", Display "128x64_noname" |
@@ -1043,6 +1076,20 @@
 | u8x8_Setup(u8x8_d_st7528_nhd_c160100, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8_d_st7528_nhd_c160100, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 
+## ST7528 ERC16064
+| Controller "st7528", Display "erc16064" |
+|---|
+| u8x8_Setup(u8x8_d_st7528_erc16064, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st7528_erc16064, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_st7528_erc16064, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
+## ST7528 ERC16064
+| Controller "st7528", Display "erc16064" |
+|---|
+| u8x8_Setup(u8x8_d_st7528_erc16064, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_st7528_erc16064, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_st7528_erc16064, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+
 ## UC1617 JLX128128
 | Controller "uc1617", Display "jlx128128" |
 |---|
@@ -1101,6 +1148,15 @@
 | u8x8_Setup(u8x8_d_st7565_lm6059, u8x8_cad_001, uc specific, uC specific) |
 | u8x8_Setup(u8x8_d_st7565_lm6059, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8_d_st7565_lm6059, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
+## ST7565 KS0713
+| Controller "st7565", Display "ks0713" |
+|---|
+| u8x8_Setup(u8x8_d_st7565_ks0713, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st7565_ks0713, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st7565_ks0713, u8x8_cad_001, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_st7565_ks0713, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_st7565_ks0713, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
 
 ## ST7565 LX12864
 | Controller "st7565", Display "lx12864" |

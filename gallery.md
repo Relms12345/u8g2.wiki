@@ -1,7 +1,9 @@
 
 [tocstart]: # (toc start)
 
-  * [29 Mar 2020:SSD1309 128x64 1.56 Transparent OLED](#29-mar-2020ssd1309-128x64-156-transparent-oled)
+  * [19 Apr 2020: ST7528 ERC16064](#19-apr-2020-st7528-erc16064)
+  * [19 Apr 2020: UC1617 JLX128128](#19-apr-2020-uc1617-jlx128128)
+  * [29 Mar 2020: SSD1309 128x64 1.56 Transparent OLED](#29-mar-2020-ssd1309-128x64-156-transparent-oled)
   * [3 Dec 2019: SSD1306 72x40 0.42" OLED](#3-dec-2019-ssd1306-72x40-042-oled)
   * [10 Jul 2019: MAX32620FTHR with SSD1306](#10-jul-2019-max32620fthr-with-ssd1306)
   * [15 Jun 2019:  ST75320 JLX320240 LCD](#15-jun-2019--st75320-jlx320240-lcd)
@@ -54,6 +56,22 @@
   * [3 Dec 2015: SSD1306 Test board](#3-dec-2015-ssd1306-test-board)
 
 [tocend]: # (toc end)
+
+# 19 Apr 2020: ST7528 ERC16064
+
+![img/st7528.jpg](img/st7528.jpg)
+
+The ST7528 is another 4-level grayscale device and as ususal, u8g2 will only use black&white.
+Memory architecture is a little bit strange: Pixel value is distributed over several bytes.
+Backlight is actually "white", but is displayed in light blue due to camera and light conditions.
+Support will be there with v2.28.
+
+
+Constructor:
+```
+U8G2_ST7528_ERC16064_1_4W_SW_SPI u8g2(U8G2_R0, /* clock=*/ 13, /* data=*/ 11, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
+```
+
 
 # 19 Apr 2020: UC1617 JLX128128
 

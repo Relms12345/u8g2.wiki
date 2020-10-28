@@ -10,6 +10,7 @@
     * [Update u8x8.h](#update-u8x8h)
     * [Rebuild Code](#rebuild-code)
   * [Release](#release)
+    * [PDF Generation](#pdf-generation)
   * [Arduino IDE](#arduino-ide)
     * [Library ](#library-)
   * [Test Devices](#test-devices)
