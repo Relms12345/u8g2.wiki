@@ -1,7 +1,7 @@
 
 [tocstart]: # (toc start)
 
-  * [19 Apr 2020: ST7528 ERC16064](#19-apr-2020-st7528-erc16064)
+  * [28 Oct 2020: ST7528 ERC16064](#28-oct-2020-st7528-erc16064)
   * [19 Apr 2020: UC1617 JLX128128](#19-apr-2020-uc1617-jlx128128)
   * [29 Mar 2020: SSD1309 128x64 1.56 Transparent OLED](#29-mar-2020-ssd1309-128x64-156-transparent-oled)
   * [3 Dec 2019: SSD1306 72x40 0.42" OLED](#3-dec-2019-ssd1306-72x40-042-oled)
@@ -57,7 +57,7 @@
 
 [tocend]: # (toc end)
 
-# 19 Apr 2020: ST7528 ERC16064
+# 28 Oct 2020: ST7528 ERC16064
 
 ![img/st7528.jpg](img/st7528.jpg)
 
