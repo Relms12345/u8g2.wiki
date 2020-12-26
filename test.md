@@ -6,11 +6,9 @@
 
 ![https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/uc1701_dogs102_uno_board_320.jpg](https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/uc1701_dogs102_uno_board_320.jpg) 
 
+<style>img { width: 100px;object-fit: none;object-position: 0 0; }</style>
 <img style="object-fit: none; object-position: 0 0; width: 20px; height: 20px;" src="https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/uc1701_dogs102_uno_board_320.jpg">
 
-<style >
-img { width: 100px;object-fit: none;object-position: 0 0; }
-</style>
 
 <div>
 <img src="https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/uc1701_dogs102_uno_board_320.jpg" style="width: 100px;object-fit: none;object-position: 0 0;">
