@@ -1260,6 +1260,24 @@ the required clock and data line before the reset pin:
 | U8X8_UC1611_CG160160_HW_I2C([reset [, clock, data]]) |
 | U8X8_UC1611_CG160160_2ND_HW_I2C([reset]) |
 
+## UC1611 IDS4073
+| Controller "uc1611", Display "ids4073" |
+|---|
+| U8X8_UC1611_IDS4073_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_UC1611_IDS4073_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1611_IDS4073_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1611_IDS4073_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_UC1611_IDS4073_3W_HW_SPI(cs [, reset]) |
+| U8X8_UC1611_IDS4073_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_UC1611_IDS4073_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## UC1611 IDS4073
+| Controller "uc1611", Display "ids4073" |
+|---|
+| U8X8_UC1611_IDS4073_SW_I2C(clock,  data [,  reset]) |
+| U8X8_UC1611_IDS4073_HW_I2C([reset [, clock, data]]) |
+| U8X8_UC1611_IDS4073_2ND_HW_I2C([reset]) |
+
 ## ST7511 AVD_320X240
 | Controller "st7511", Display "avd_320x240" |
 |---|
@@ -1877,6 +1895,15 @@ the required clock and data line before the reset pin:
 | U8X8_IL3820_V2_296X128_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_IL3820_V2_296X128_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_IL3820_V2_296X128_3W_HW_SPI(cs [, reset]) |
+
+## S1D15E06 160100
+| Controller "s1d15e06", Display "160100" |
+|---|
+| U8X8_S1D15E06_160100_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_S1D15E06_160100_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_S1D15E06_160100_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_S1D15E06_160100_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_S1D15E06_160100_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
 # Links 
  * [U8g2 C Setup](u8g2setupc)

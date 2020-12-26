@@ -1053,6 +1053,22 @@
 | u8x8_Setup(u8x8_d_uc1611_cg160160, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8_d_uc1611_cg160160, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
 
+## UC1611 IDS4073
+| Controller "uc1611", Display "ids4073" |
+|---|
+| u8x8_Setup(u8x8_d_uc1611_ids4073, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_uc1611_ids4073, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_uc1611_ids4073, u8x8_cad_001, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_uc1611_ids4073, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_uc1611_ids4073, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
+## UC1611 IDS4073
+| Controller "uc1611", Display "ids4073" |
+|---|
+| u8x8_Setup(u8x8_d_uc1611_ids4073, u8x8_cad_uc16xx_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_uc1611_ids4073, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_uc1611_ids4073, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
+
 ## ST7511 AVD_320X240
 | Controller "st7511", Display "avd_320x240" |
 |---|
@@ -1576,6 +1592,13 @@
 | u8x8_Setup(u8x8_d_il3820_v2_296x128, u8x8_cad_011, u8x8_byte_4wire_sw_spi, uC specific) |
 | u8x8_Setup(u8x8_d_il3820_v2_296x128, u8x8_cad_011, u8x8_byte_3wire_sw_spi, uC specific) |
 | u8x8_Setup(u8x8_d_il3820_v2_296x128, u8x8_cad_011, uc specific, uC specific) |
+
+## S1D15E06 160100
+| Controller "s1d15e06", Display "160100" |
+|---|
+| u8x8_Setup(u8x8_d_s1d15e06_160100, u8x8_cad_011, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_s1d15e06_160100, u8x8_cad_011, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_s1d15e06_160100, u8x8_cad_011, u8x8_byte_8bit_8080mode, uC specific) |
 
 # Links
  * [U8g2 C Setup](u8g2setupc)
