@@ -4,6 +4,8 @@
 
 [tocend]: # (toc end)
 
+<style>p{color:red;}</style>
+
 ![https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/uc1701_dogs102_uno_board_320.jpg](https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/uc1701_dogs102_uno_board_320.jpg) 
 
 <style>img { width: 100px;object-fit: none;object-position: 0 0; }</style>
