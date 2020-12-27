@@ -1,6 +1,7 @@
 
 [tocstart]: # (toc start)
 
+  * [27 Dec 2020: ST7571 JLX128128](#27-dec-2020-st7571-jlx128128)
   * [28 Oct 2020: ST7528 ERC16064](#28-oct-2020-st7528-erc16064)
   * [19 Apr 2020: UC1617 JLX128128](#19-apr-2020-uc1617-jlx128128)
   * [29 Mar 2020: SSD1309 128x64 1.56 Transparent OLED](#29-mar-2020-ssd1309-128x64-156-transparent-oled)
@@ -56,6 +57,19 @@
   * [3 Dec 2015: SSD1306 Test board](#3-dec-2015-ssd1306-test-board)
 
 [tocend]: # (toc end)
+
+# 27 Dec 2020: ST7571 JLX128128
+
+![img/st7571.jpg](img/st7571.jpg)
+
+The ST7571 is a 4-level grayscale controller with black and white mode.
+In black and white mode, the ST7571 behaves like a ST7565 with similar 
+data transfer speed but higher pixel size (128x128 pixel for this display).
+
+Constructor:
+```
+U8G2_ST7571_128X128_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8)
+```
 
 # 28 Oct 2020: ST7528 ERC16064
 
