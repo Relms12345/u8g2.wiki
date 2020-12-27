@@ -315,6 +315,8 @@
 
 ![fntpic/u8g2_font_profont11_mn_short.png](fntpic/u8g2_font_profont11_mn_short.png) u8g2_font_profont11_mn  [Profont](fntgrpprofont)
 
+![fntpic/u8g2_font_iranian_sans_10_t_all_short.png](fntpic/u8g2_font_iranian_sans_10_t_all_short.png) u8g2_font_iranian_sans_10_t_all  [Persian](fntgrppersian)
+
 ![fntpic/u8g2_font_mozart_nbp_tf_short.png](fntpic/u8g2_font_mozart_nbp_tf_short.png) u8g2_font_mozart_nbp_tf  [NBP](fntgrpnbp)
 
 ![fntpic/u8g2_font_mozart_nbp_tr_short.png](fntpic/u8g2_font_mozart_nbp_tr_short.png) u8g2_font_mozart_nbp_tr  [NBP](fntgrpnbp)
@@ -595,8 +597,6 @@
 ![fntpic/u8g2_font_samim_10_t_all_short.png](fntpic/u8g2_font_samim_10_t_all_short.png) u8g2_font_samim_10_t_all  [Persian](fntgrppersian)
 
 ![fntpic/u8g2_font_samim_fd_10_t_all_short.png](fntpic/u8g2_font_samim_fd_10_t_all_short.png) u8g2_font_samim_fd_10_t_all  [Persian](fntgrppersian)
-
-![fntpic/u8g2_font_iranian_sans_10_t_all_short.png](fntpic/u8g2_font_iranian_sans_10_t_all_short.png) u8g2_font_iranian_sans_10_t_all  [Persian](fntgrppersian)
 
 ![fntpic/u8g2_font_diodesemimono_tr_short.png](fntpic/u8g2_font_diodesemimono_tr_short.png) u8g2_font_diodesemimono_tr  [JosephKnightcom](fntgrpjosephknightcom)
 
@@ -1723,8 +1723,6 @@
 
 ![fntpic/u8g2_font_profont17_mn_short.png](fntpic/u8g2_font_profont17_mn_short.png) u8g2_font_profont17_mn  [Profont](fntgrpprofont)
 
-![fntpic/u8g2_font_iranian_sans_16_t_all_short.png](fntpic/u8g2_font_iranian_sans_16_t_all_short.png) u8g2_font_iranian_sans_16_t_all  [Persian](fntgrppersian)
-
 ![fntpic/u8g2_font_shylock_nbp_tf_short.png](fntpic/u8g2_font_shylock_nbp_tf_short.png) u8g2_font_shylock_nbp_tf  [NBP](fntgrpnbp)
 
 ![fntpic/u8g2_font_shylock_nbp_tr_short.png](fntpic/u8g2_font_shylock_nbp_tr_short.png) u8g2_font_shylock_nbp_tr  [NBP](fntgrpnbp)
@@ -2013,6 +2011,8 @@
 ![fntpic/u8g2_font_samim_16_t_all_short.png](fntpic/u8g2_font_samim_16_t_all_short.png) u8g2_font_samim_16_t_all  [Persian](fntgrppersian)
 
 ![fntpic/u8g2_font_samim_fd_16_t_all_short.png](fntpic/u8g2_font_samim_fd_16_t_all_short.png) u8g2_font_samim_fd_16_t_all  [Persian](fntgrppersian)
+
+![fntpic/u8g2_font_iranian_sans_16_t_all_short.png](fntpic/u8g2_font_iranian_sans_16_t_all_short.png) u8g2_font_iranian_sans_16_t_all  [Persian](fntgrppersian)
 
 ![fntpic/u8g2_font_pixelmordred_tf_short.png](fntpic/u8g2_font_pixelmordred_tf_short.png) u8g2_font_pixelmordred_tf  [Extant](fntgrpextant)
 
