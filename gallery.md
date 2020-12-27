@@ -65,6 +65,8 @@
 The ST7571 is a 4-level grayscale controller with black and white mode.
 In black and white mode, the ST7571 behaves like a ST7565 with similar 
 data transfer speed but higher pixel size (128x128 pixel for this display).
+Will be added in U8g2 v2.28.
+
 
 Constructor:
 ```
