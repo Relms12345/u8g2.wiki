@@ -49,6 +49,8 @@
     * [SSD1306 128X32_WINSTAR](#ssd1306-128x32_winstar)
     * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
     * [SSD1306 128X32_WINSTAR](#ssd1306-128x32_winstar)
+    * [SH1106 128X32_VISIONOX](#sh1106-128x32_visionox)
+    * [SH1106 128X32_VISIONOX](#sh1106-128x32_visionox)
     * [SSD1306 64X48_ER](#ssd1306-64x48_er)
     * [SSD1306 64X48_ER](#ssd1306-64x48_er)
     * [SSD1306 48X64_WINSTAR](#ssd1306-48x64_winstar)
@@ -116,6 +118,8 @@
     * [UC1611 EW50850](#uc1611-ew50850)
     * [UC1611 CG160160](#uc1611-cg160160)
     * [UC1611 CG160160](#uc1611-cg160160)
+    * [UC1611 IDS4073](#uc1611-ids4073)
+    * [UC1611 IDS4073](#uc1611-ids4073)
     * [ST7511 AVD_320X240](#st7511-avd_320x240)
     * [ST7528 NHD_C160100](#st7528-nhd_c160100)
     * [ST7528 NHD_C160100](#st7528-nhd_c160100)
@@ -147,6 +151,8 @@
     * [ST7567 HEM6432](#st7567-hem6432)
     * [ST7567 64X32](#st7567-64x32)
     * [ST7567 HEM6432](#st7567-hem6432)
+    * [ST7571 128X128](#st7571-128x128)
+    * [ST7571 128X128](#st7571-128x128)
     * [ST7588 JLX12864](#st7588-jlx12864)
     * [ST7588 JLX12864](#st7588-jlx12864)
     * [ST75256 JLX256128](#st75256-jlx256128)
@@ -184,6 +190,7 @@
     * [SSD1607 WS_200X200](#ssd1607-ws_200x200)
     * [IL3820 296X128](#il3820-296x128)
     * [IL3820 V2_296X128](#il3820-v2_296x128)
+    * [S1D15E06 160100](#s1d15e06-160100)
   * [Links ](#links-)
 
 [tocend]: # (toc end)
@@ -658,6 +665,24 @@ the required clock and data line before the reset pin:
 | U8X8_SSD1306_128X32_WINSTAR_SW_I2C(clock,  data [,  reset]) |
 | U8X8_SSD1306_128X32_WINSTAR_HW_I2C([reset [, clock, data]]) |
 | U8X8_SSD1306_128X32_WINSTAR_2ND_HW_I2C([reset]) |
+
+## SH1106 128X32_VISIONOX
+| Controller "sh1106", Display "128x32_visionox" |
+|---|
+| U8X8_SH1106_128X32_VISIONOX_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SH1106_128X32_VISIONOX_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SH1106_128X32_VISIONOX_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SH1106_128X32_VISIONOX_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SH1106_128X32_VISIONOX_3W_HW_SPI(cs [, reset]) |
+| U8X8_SH1106_128X32_VISIONOX_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SH1106_128X32_VISIONOX_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SH1106 128X32_VISIONOX
+| Controller "sh1106", Display "128x32_visionox" |
+|---|
+| U8X8_SH1106_128X32_VISIONOX_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SH1106_128X32_VISIONOX_HW_I2C([reset [, clock, data]]) |
+| U8X8_SH1106_128X32_VISIONOX_2ND_HW_I2C([reset]) |
 
 ## SSD1306 64X48_ER
 | Controller "ssd1306", Display "64x48_er" |
@@ -1574,6 +1599,22 @@ the required clock and data line before the reset pin:
 | U8X8_ST7567_HEM6432_SW_I2C(clock,  data [,  reset]) |
 | U8X8_ST7567_HEM6432_HW_I2C([reset [, clock, data]]) |
 | U8X8_ST7567_HEM6432_2ND_HW_I2C([reset]) |
+
+## ST7571 128X128
+| Controller "st7571", Display "128x128" |
+|---|
+| U8X8_ST7571_128X128_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_ST7571_128X128_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7571_128X128_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7571_128X128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_ST7571_128X128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## ST7571 128X128
+| Controller "st7571", Display "128x128" |
+|---|
+| U8X8_ST7571_128X128_SW_I2C(clock,  data [,  reset]) |
+| U8X8_ST7571_128X128_HW_I2C([reset [, clock, data]]) |
+| U8X8_ST7571_128X128_2ND_HW_I2C([reset]) |
 
 ## ST7588 JLX12864
 | Controller "st7588", Display "jlx12864" |
