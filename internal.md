@@ -202,7 +202,7 @@ tools/codebuild$ make build
 ## PDF Generation
 
 ```
-pandoc -f gfm fntlistall.md -t latex -o u8g2fntlistall.pdf
+pandoc -f gfm fntlistall.md -t latex -o /data/kraus/git/u8g2/doc/u8g2fntlistall.pdf
 ```
 
 # Arduino IDE
