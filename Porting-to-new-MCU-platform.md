@@ -18,6 +18,7 @@
     * [Raspberry Pi](#raspberry-pi)
     * [Arm Linux](#arm-linux)
     * [RT Thread](#rt-thread)
+    * [nRF52 (I2C)](#nrf52-i2c)
 
 [tocend]: # (toc end)
 
@@ -384,3 +385,7 @@ Code: https://github.com/wuhanstudio/u8g2-arm-linux
 ## RT Thread
 
 Code: https://github.com/wuhanstudio/rt-u8g2
+
+## nRF52 (I2C)
+
+See here: https://github.com/olikraus/u8g2/issues/1377
