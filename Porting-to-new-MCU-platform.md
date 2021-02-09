@@ -349,6 +349,7 @@ Discussion: https://github.com/olikraus/u8g2/issues/117
 
 * If you're using Atmel Studio:
   * Detailed instructions here https://github.com/olikraus/u8g2/wiki/u8g2as7.
+  * More recent step by step tutorial on instructables.com: https://www.instructables.com/ST7920-LCD-With-ATmega328-in-Atmel-Studio-Using-SP/#discuss
   * Software SPI example here https://github.com/olikraus/u8g2/issues/175.
 
 ## STM32
