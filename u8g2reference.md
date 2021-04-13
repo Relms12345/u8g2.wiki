@@ -1014,7 +1014,7 @@ uint8_t u8g2_NextPage(u8g2_t *u8g2);
   * **Description:** This command is part of the (picture) loop which renders the 
 content of the display. This command must be used together with [firstPage](u8g2reference#firstpage).
 There are some restrictions: Do not change the content when executing this loop. 
-Always redraw everything. It is not possible to redraw only parts oft the content.
+Always redraw everything. It is not possible to redraw only parts of the content.
 The advantage is lesser RAM consumption compared to a full frame buffer in RAM, see 
 [sendBuffer](u8g2reference#sendbuffer).
 This procedure will send a refresh message ([refreshDisplay](u8x8reference#refreshdisplay))
