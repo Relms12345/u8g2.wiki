@@ -368,10 +368,16 @@ If supported `U8G2_R2` is identical to `u8g2::setFlipMode(1)`.
 | enable | "Write" for the 8080 interface, "enable" for the 6800 interface | 8080: WR, 6800: E |
 | reset | Reset line | |
 
-In some cases a pin is not required, although it is mentioned in the constructor. In this case, use `U8X8_PIN_NONE` instead of the Arduino pin number. Example: `cs` pin for the ST7920 8080 interface.
+In some cases a pin is not required, although it is mentioned in the constructor. In this case, use `U8X8_PIN_NONE` instead of the Arduino pin number. 
+Example: `cs` pin for the ST7920 8080 interface.
 
 In the reference section below, optional pins are enclosed in "[" and "]". The "[" and "]" never appear in the constructor.
 Example: The "reset" pin number can be skipped if the display has its own reset circuit.
+
+U8g2/U8x8 will never "read" from the display: This means there is no need to connect
+to the "read" signal of the display. If there is a "RD" (read) signal required for your display, 
+just  connect this signal to a fixed logic level (usually logic high, 5V or 3.3V 
+depending on your display).
 
 
 ## 16 Bit Mode
