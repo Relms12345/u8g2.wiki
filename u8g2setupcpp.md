@@ -282,7 +282,7 @@ void setup(void) {
   u8g2.setBufferPtr(buf);
   u8g2.initDisplay();
   u8g2.clearDisplay();
-  u8g2.setPowerState(0);
+  u8g2.setPowerSave(0);
 }
 ```
 
