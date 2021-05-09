@@ -1861,6 +1861,28 @@ the required clock and data line before the reset pin:
 |---|
 | U8X8_KS0108_ERM19264(d0, d1, d2, d3, d4, d5, d6, d7, enable, dc, cs0, cs1, cs2 [, reset]) |
 
+## SSD1320 160X32
+| Controller "ssd1320", Display "160x32" |
+|---|
+| U8X8_SSD1320_160X32_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1320_160X32_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1320_160X32_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1320_160X32_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1320_160X32_3W_HW_SPI(cs [, reset]) |
+| U8X8_SSD1320_160X32_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1320_160X32_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SSD1320 160X132
+| Controller "ssd1320", Display "160x132" |
+|---|
+| U8X8_SSD1320_160X132_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1320_160X132_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1320_160X132_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1320_160X132_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1320_160X132_3W_HW_SPI(cs [, reset]) |
+| U8X8_SSD1320_160X132_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1320_160X132_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
 ## SSD1322 NHD_256X64
 | Controller "ssd1322", Display "nhd_256x64" |
 |---|
@@ -1945,6 +1967,15 @@ the required clock and data line before the reset pin:
 | U8X8_S1D15E06_160100_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_S1D15E06_160100_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_S1D15E06_160100_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## S1D15721 240X64
+| Controller "s1d15721", Display "240x64" |
+|---|
+| U8X8_S1D15721_240X64_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_S1D15721_240X64_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_S1D15721_240X64_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_S1D15721_240X64_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_S1D15721_240X64_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
 # Links 
  * [U8g2 C Setup](u8g2setupc)

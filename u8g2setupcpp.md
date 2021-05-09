@@ -383,6 +383,14 @@ of 256 or higher, you must uncomment (remove the `//`) from the following line i
 //#define U8G2_16BIT
 ```
 
+In 16 Bit mode, the data type which holds the pixel coordinates in u8g2 are changed from 8 bit to 16 bit.
+This means:
+
+ * U8x8 is unaffected: U8x8 will use a "tile" coordinate system (1 tile = 8x8 pixel). As a result u8x8 can work with display dimensions of up to 2040x2040
+ * In U8g2 8 bit mode all pixel related calculations are done in 8 bit, which is faster and produces smaller code on 8 bit architectures like ATMega AVR. This will however restrict the display size to 255x255 (which is actually clipped at 240x240)
+ * In U8g2 16 bit mode the pixel related calculations are done in 16 bit. For 32 bit systems like ARM, there will be not much a difference between 16 bit mode and 8 bit mode, this is also why 16 bit mode is now default on ARMs. The maximum display dimension is then 65000x65000, however, because u8g2 just calls u8x8, the actual limit in 16 bit mode is 2040x2040 pixel.
+
+
 # Constructor Reference
 
 ## SSD1305 128X32_NONAME
@@ -3829,6 +3837,54 @@ Controller "t6963", Display "160x80"  [Description]
  * U8G2_T6963_160X80_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 320 bytes]
  * U8G2_T6963_160X80_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 1600 bytes]
 
+## SSD1320 160X32
+Controller "ssd1320", Display "160x32"  [Description]
+ * U8G2_SSD1320_160X32_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) [page buffer, size = 160 bytes]
+ * U8G2_SSD1320_160X32_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) [page buffer, size = 320 bytes]
+ * U8G2_SSD1320_160X32_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) [full framebuffer, size = 640 bytes]
+ * U8G2_SSD1320_160X32_1_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 160 bytes]
+ * U8G2_SSD1320_160X32_2_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 320 bytes]
+ * U8G2_SSD1320_160X32_F_4W_HW_SPI(rotation, cs, dc [, reset]) [full framebuffer, size = 640 bytes]
+ * U8G2_SSD1320_160X32_1_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 160 bytes]
+ * U8G2_SSD1320_160X32_2_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 320 bytes]
+ * U8G2_SSD1320_160X32_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [full framebuffer, size = 640 bytes]
+ * U8G2_SSD1320_160X32_1_3W_SW_SPI(rotation, clock, data, cs [, reset]) [page buffer, size = 160 bytes]
+ * U8G2_SSD1320_160X32_2_3W_SW_SPI(rotation, clock, data, cs [, reset]) [page buffer, size = 320 bytes]
+ * U8G2_SSD1320_160X32_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) [full framebuffer, size = 640 bytes]
+ * U8G2_SSD1320_160X32_1_3W_HW_SPI(rotation, cs [, reset]) [page buffer, size = 160 bytes]
+ * U8G2_SSD1320_160X32_2_3W_HW_SPI(rotation, cs [, reset]) [page buffer, size = 320 bytes]
+ * U8G2_SSD1320_160X32_F_3W_HW_SPI(rotation, cs [, reset]) [full framebuffer, size = 640 bytes]
+ * U8G2_SSD1320_160X32_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 160 bytes]
+ * U8G2_SSD1320_160X32_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 320 bytes]
+ * U8G2_SSD1320_160X32_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 640 bytes]
+ * U8G2_SSD1320_160X32_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 160 bytes]
+ * U8G2_SSD1320_160X32_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 320 bytes]
+ * U8G2_SSD1320_160X32_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 640 bytes]
+
+## SSD1320 160X132
+Controller "ssd1320", Display "160x132"  [Description]
+ * U8G2_SSD1320_160X132_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) [page buffer, size = 160 bytes]
+ * U8G2_SSD1320_160X132_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) [page buffer, size = 320 bytes]
+ * U8G2_SSD1320_160X132_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) [full framebuffer, size = 2720 bytes]
+ * U8G2_SSD1320_160X132_1_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 160 bytes]
+ * U8G2_SSD1320_160X132_2_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 320 bytes]
+ * U8G2_SSD1320_160X132_F_4W_HW_SPI(rotation, cs, dc [, reset]) [full framebuffer, size = 2720 bytes]
+ * U8G2_SSD1320_160X132_1_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 160 bytes]
+ * U8G2_SSD1320_160X132_2_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 320 bytes]
+ * U8G2_SSD1320_160X132_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [full framebuffer, size = 2720 bytes]
+ * U8G2_SSD1320_160X132_1_3W_SW_SPI(rotation, clock, data, cs [, reset]) [page buffer, size = 160 bytes]
+ * U8G2_SSD1320_160X132_2_3W_SW_SPI(rotation, clock, data, cs [, reset]) [page buffer, size = 320 bytes]
+ * U8G2_SSD1320_160X132_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) [full framebuffer, size = 2720 bytes]
+ * U8G2_SSD1320_160X132_1_3W_HW_SPI(rotation, cs [, reset]) [page buffer, size = 160 bytes]
+ * U8G2_SSD1320_160X132_2_3W_HW_SPI(rotation, cs [, reset]) [page buffer, size = 320 bytes]
+ * U8G2_SSD1320_160X132_F_3W_HW_SPI(rotation, cs [, reset]) [full framebuffer, size = 2720 bytes]
+ * U8G2_SSD1320_160X132_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 160 bytes]
+ * U8G2_SSD1320_160X132_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 320 bytes]
+ * U8G2_SSD1320_160X132_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 2720 bytes]
+ * U8G2_SSD1320_160X132_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 160 bytes]
+ * U8G2_SSD1320_160X132_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 320 bytes]
+ * U8G2_SSD1320_160X132_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 2720 bytes]
+
 ## SSD1322 NHD_256X64
 Controller "ssd1322", Display "nhd_256x64"  [Description]
  * U8G2_SSD1322_NHD_256X64_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) [page buffer, size = 256 bytes]
@@ -4065,6 +4121,24 @@ Controller "s1d15e06", Display "160100"  [Description]
  * U8G2_S1D15E06_160100_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 160 bytes]
  * U8G2_S1D15E06_160100_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 320 bytes]
  * U8G2_S1D15E06_160100_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 2080 bytes]
+
+## S1D15721 240X64
+Controller "s1d15721", Display "240x64"  [Description]
+ * U8G2_S1D15721_240X64_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) [page buffer, size = 160 bytes]
+ * U8G2_S1D15721_240X64_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) [page buffer, size = 320 bytes]
+ * U8G2_S1D15721_240X64_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) [full framebuffer, size = 2080 bytes]
+ * U8G2_S1D15721_240X64_1_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 160 bytes]
+ * U8G2_S1D15721_240X64_2_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 320 bytes]
+ * U8G2_S1D15721_240X64_F_4W_HW_SPI(rotation, cs, dc [, reset]) [full framebuffer, size = 2080 bytes]
+ * U8G2_S1D15721_240X64_1_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 160 bytes]
+ * U8G2_S1D15721_240X64_2_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 320 bytes]
+ * U8G2_S1D15721_240X64_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [full framebuffer, size = 2080 bytes]
+ * U8G2_S1D15721_240X64_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 160 bytes]
+ * U8G2_S1D15721_240X64_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 320 bytes]
+ * U8G2_S1D15721_240X64_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 2080 bytes]
+ * U8G2_S1D15721_240X64_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 160 bytes]
+ * U8G2_S1D15721_240X64_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 320 bytes]
+ * U8G2_S1D15721_240X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 2080 bytes]
 
 ## A2PRINTER 384X240
 Controller "a2printer", Display "384x240"  [Description]
