@@ -383,7 +383,7 @@ Code: https://github.com/ribasco/u8g2-rpi-demo
 
 Code: https://github.com/wuhanstudio/u8g2-arm-linux
 
-## RT Thread
+## RT-Thread
 
 Code: https://github.com/wuhanstudio/rt-u8g2
 
