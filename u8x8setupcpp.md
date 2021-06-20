@@ -92,6 +92,7 @@
     * [SSD1327 VISIONOX_128X96](#ssd1327-visionox_128x96)
     * [SSD1327 VISIONOX_128X96](#ssd1327-visionox_128x96)
     * [SSD1329 128X96_NONAME](#ssd1329-128x96_noname)
+    * [SSD1329 96X96_NONAME](#ssd1329-96x96_noname)
     * [UC1701 EA_DOGS102](#uc1701-ea_dogs102)
     * [UC1701 MINI12864](#uc1701-mini12864)
     * [PCD8544 84X48](#pcd8544-84x48)
@@ -108,6 +109,8 @@
     * [UC1608 240X128](#uc1608-240x128)
     * [UC1608 240X128](#uc1608-240x128)
     * [UC1638 160X128](#uc1638-160x128)
+    * [UC1638 192X96](#uc1638-192x96)
+    * [UC1638 192X96](#uc1638-192x96)
     * [UC1610 EA_DOGXL160](#uc1610-ea_dogxl160)
     * [UC1610 EA_DOGXL160](#uc1610-ea_dogxl160)
     * [UC1611 EA_DOGM240](#uc1611-ea_dogm240)
@@ -141,6 +144,8 @@
     * [ST7565 NHD_C12832](#st7565-nhd_c12832)
     * [UC1601 128X32](#uc1601-128x32)
     * [UC1601 128X32](#uc1601-128x32)
+    * [UC1601 128X64](#uc1601-128x64)
+    * [UC1601 128X64](#uc1601-128x64)
     * [ST7565 EA_DOGM132](#st7565-ea_dogm132)
     * [ST7567 PI_132X64](#st7567-pi_132x64)
     * [ST7567 JLX12864](#st7567-jlx12864)
@@ -182,6 +187,8 @@
     * [SED1520 122X32](#sed1520-122x32)
     * [KS0108 128X64](#ks0108-128x64)
     * [KS0108 ERM19264](#ks0108-erm19264)
+    * [SSD1320 160X32](#ssd1320-160x32)
+    * [SSD1320 160X132](#ssd1320-160x132)
     * [SSD1322 NHD_256X64](#ssd1322-nhd_256x64)
     * [SSD1322 NHD_128X64](#ssd1322-nhd_128x64)
     * [SSD1606 172X72](#ssd1606-172x72)
@@ -191,6 +198,7 @@
     * [IL3820 296X128](#il3820-296x128)
     * [IL3820 V2_296X128](#il3820-v2_296x128)
     * [S1D15E06 160100](#s1d15e06-160100)
+    * [S1D15721 240X64](#s1d15721-240x64)
   * [Links ](#links-)
 
 [tocend]: # (toc end)
@@ -1056,6 +1064,15 @@ depending on your display).
 | U8X8_SSD1329_128X96_NONAME_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1329_128X96_NONAME_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
+## SSD1329 96X96_NONAME
+| Controller "ssd1329", Display "96x96_noname" |
+|---|
+| U8X8_SSD1329_96X96_NONAME_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1329_96X96_NONAME_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1329_96X96_NONAME_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1329_96X96_NONAME_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1329_96X96_NONAME_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
 ## UC1701 EA_DOGS102
 | Controller "uc1701", Display "ea_dogs102" |
 |---|
@@ -1205,6 +1222,24 @@ depending on your display).
 | U8X8_UC1638_160X128_3W_HW_SPI(cs [, reset]) |
 | U8X8_UC1638_160X128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_UC1638_160X128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## UC1638 192X96
+| Controller "uc1638", Display "192x96" |
+|---|
+| U8X8_UC1638_192X96_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_UC1638_192X96_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1638_192X96_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1638_192X96_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_UC1638_192X96_3W_HW_SPI(cs [, reset]) |
+| U8X8_UC1638_192X96_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_UC1638_192X96_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## UC1638 192X96
+| Controller "uc1638", Display "192x96" |
+|---|
+| U8X8_UC1638_192X96_SW_I2C(clock,  data [,  reset]) |
+| U8X8_UC1638_192X96_HW_I2C([reset [, clock, data]]) |
+| U8X8_UC1638_192X96_2ND_HW_I2C([reset]) |
 
 ## UC1610 EA_DOGXL160
 | Controller "uc1610", Display "ea_dogxl160" |
@@ -1522,6 +1557,24 @@ depending on your display).
 | U8X8_UC1601_128X32_SW_I2C(clock,  data [,  reset]) |
 | U8X8_UC1601_128X32_HW_I2C([reset [, clock, data]]) |
 | U8X8_UC1601_128X32_2ND_HW_I2C([reset]) |
+
+## UC1601 128X64
+| Controller "uc1601", Display "128x64" |
+|---|
+| U8X8_UC1601_128X64_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_UC1601_128X64_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1601_128X64_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1601_128X64_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_UC1601_128X64_3W_HW_SPI(cs [, reset]) |
+| U8X8_UC1601_128X64_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_UC1601_128X64_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## UC1601 128X64
+| Controller "uc1601", Display "128x64" |
+|---|
+| U8X8_UC1601_128X64_SW_I2C(clock,  data [,  reset]) |
+| U8X8_UC1601_128X64_HW_I2C([reset [, clock, data]]) |
+| U8X8_UC1601_128X64_2ND_HW_I2C([reset]) |
 
 ## ST7565 EA_DOGM132
 | Controller "st7565", Display "ea_dogm132" |

@@ -1,6 +1,7 @@
 
 [tocstart]: # (toc start)
 
+  * [20 Jun 2021: UC1638 LG196962](#20-jun-2021-uc1638-lg196962)
   * [27 Dec 2020: ST7571 JLX128128](#27-dec-2020-st7571-jlx128128)
   * [28 Oct 2020: ST7528 ERC16064](#28-oct-2020-st7528-erc16064)
   * [19 Apr 2020: UC1617 JLX128128](#19-apr-2020-uc1617-jlx128128)
@@ -57,6 +58,32 @@
   * [3 Dec 2015: SSD1306 Test board](#3-dec-2015-ssd1306-test-board)
 
 [tocend]: # (toc end)
+
+# 20 Jun 2021: UC1638 LG196962
+
+![https://user-images.githubusercontent.com/1084992/122688426-6af09100-d21c-11eb-9fc7-e3d54f979138.jpg](https://user-images.githubusercontent.com/1084992/122688426-6af09100-d21c-11eb-9fc7-e3d54f979138.jpg)
+
+![https://user-images.githubusercontent.com/1084992/122688428-6b892780-d21c-11eb-8208-0e92d8e8d609.jpg](https://user-images.githubusercontent.com/1084992/122688428-6b892780-d21c-11eb-8208-0e92d8e8d609.jpg).
+
+After more than four years there now support for the UC1638 (issue [371](https://github.com/olikraus/u8g2/issues/371) )
+The UC1638 is a 4 level monochrome display, but also includes a black/white mode which is used by U8g2.
+
+The LG192962 display in the picture above is preconfigured for the 8080 mode. A solder 
+bridge has to be moved from J7 to J8 (see right picture) to move the display into serial mode.
+Within serial mode, the value of D1 defines SPI or I2C mode. In I2C mode, the input level of 
+the chip select input defines the I2C (U8g2) address (0x78 for CS=0 and 0x7c for CS=1).
+
+My test board for this display includes a small switch (left picture, upper part) to change the
+com interface (SPI / I2C). The address of the I2C bus can be changed by setting the
+logic level of the CS signal at pin 10. Constructors are:
+
+```
+U8G2_UC1638_192X96_1_4W_SW_SPI u8g2(U8G2_R0, /* clock=*/ 13, /* data=*/ 11, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
+U8G2_UC1638_192X96_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
+U8G2_UC1638_192X96_1_SW_I2C u8g2(U8G2_R0, /* clock=*/ 13, /* data=*/ 11, /* reset=*/ 8);  
+```
+
+
 
 # 27 Dec 2020: ST7571 JLX128128
 
