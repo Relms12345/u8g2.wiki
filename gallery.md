@@ -65,7 +65,7 @@
 
 ![https://user-images.githubusercontent.com/1084992/122688428-6b892780-d21c-11eb-8208-0e92d8e8d609.jpg](https://user-images.githubusercontent.com/1084992/122688428-6b892780-d21c-11eb-8208-0e92d8e8d609.jpg).
 
-After more than four years there is now support for the UC1638 (issue [371](https://github.com/olikraus/u8g2/issues/371))
+After more than three years there is now support for the UC1638 (issue [371](https://github.com/olikraus/u8g2/issues/371))
 The UC1638 is a 4 level monochrome display, but also includes a black/white mode which is used by U8g2.
 
 The LG192962 display in the picture above is preconfigured for the 8080 mode. A solder 
