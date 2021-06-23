@@ -62,7 +62,7 @@
 
 # 23 Jun 2021: SSD1329 96x96
 
-![https://user-images.githubusercontent.com/1084992/123063247-85d62780-d40d-11eb-8368-92e07c616faa.jpg][https://user-images.githubusercontent.com/1084992/123063247-85d62780-d40d-11eb-8368-92e07c616faa.jpg]
+![https://user-images.githubusercontent.com/1084992/123063247-85d62780-d40d-11eb-8368-92e07c616faa.jpg](https://user-images.githubusercontent.com/1084992/123063247-85d62780-d40d-11eb-8368-92e07c616faa.jpg)
 
 96x96 SSD1329 based OLED with SPI interface. Reset line is not available but is also not required.
 In the picture, the OLED is connected to a Feather 32u4 3.3V board.
