@@ -1,6 +1,7 @@
 
 [tocstart]: # (toc start)
 
+  * [23 Jun 2021: SSD1329 96x96](#23-jun-2021-ssd1329-96x96)
   * [20 Jun 2021: UC1638 LG196962](#20-jun-2021-uc1638-lg196962)
   * [27 Dec 2020: ST7571 JLX128128](#27-dec-2020-st7571-jlx128128)
   * [28 Oct 2020: ST7528 ERC16064](#28-oct-2020-st7528-erc16064)
@@ -58,6 +59,25 @@
   * [3 Dec 2015: SSD1306 Test board](#3-dec-2015-ssd1306-test-board)
 
 [tocend]: # (toc end)
+
+# 23 Jun 2021: SSD1329 96x96
+
+![https://user-images.githubusercontent.com/1084992/123063247-85d62780-d40d-11eb-8368-92e07c616faa.jpg][https://user-images.githubusercontent.com/1084992/123063247-85d62780-d40d-11eb-8368-92e07c616faa.jpg]
+
+96x96 SSD1329 based OLED with SPI interface. Reset line is not available but is also not required.
+In the picture, the OLED is connected to a Feather 32u4 3.3V board.
+
+The OLED has some horizontal brightness issues (see the uppercase U). The diagonal brightness 
+change on the 8 is caused by the camera.
+
+The brightness problem can be reduced with a large cap at the output stage of the 
+boost converter (see https://github.com/olikraus/u8g2/issues/1511), but it is still visible a little bit. 
+
+Constructor for this setup:
+```
+U8G2_SSD1329_96X96_NONAME_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ A4, /* dc=*/ A2, /* reset=*/ U8X8_PIN_NONE); //  Adafruit Feather 32u4 Basic Proto
+```
+
 
 # 20 Jun 2021: UC1638 LG196962
 
