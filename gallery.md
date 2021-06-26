@@ -62,7 +62,7 @@
 
 # 23 Jun 2021: SSD1329 96x96
 
-![https://user-images.githubusercontent.com/1084992/123063247-85d62780-d40d-11eb-8368-92e07c616faa.jpg](https://user-images.githubusercontent.com/1084992/123063247-85d62780-d40d-11eb-8368-92e07c616faa.jpg)
+![img/ssd1329.jpg](img/ssd1329.jpg)
 
 96x96 SSD1329 based OLED with SPI interface. Reset line is not available but is also not required.
 In the picture, the OLED is connected to a Feather 32u4 3.3V board.
@@ -81,7 +81,7 @@ U8G2_SSD1329_96X96_NONAME_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ A4, /* dc=*/ A2, /*
 
 # 20 Jun 2021: UC1638 LG196962
 
-![img/ssd1329.jpg](img/ssd1329.jpg)
+![https://user-images.githubusercontent.com/1084992/122688426-6af09100-d21c-11eb-9fc7-e3d54f979138.jpg](https://user-images.githubusercontent.com/1084992/122688426-6af09100-d21c-11eb-9fc7-e3d54f979138.jpg)
 
 ![https://user-images.githubusercontent.com/1084992/122688428-6b892780-d21c-11eb-8208-0e92d8e8d609.jpg](https://user-images.githubusercontent.com/1084992/122688428-6b892780-d21c-11eb-8208-0e92d8e8d609.jpg).
 
