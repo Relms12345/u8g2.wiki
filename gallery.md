@@ -97,12 +97,10 @@ My test board for this display includes a small switch (left picture, upper part
 com interface (SPI / I2C). The address of the I2C bus can be changed by setting the
 logic level of the CS signal at pin 10. The default I2C address for the UC1638 is 0x78 (CS=0).
 
-Constructors are:
+Constructor:
 
 ```
-U8G2_UC1638_192X96_1_4W_SW_SPI u8g2(U8G2_R0, /* clock=*/ 13, /* data=*/ 11, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
-U8G2_UC1638_192X96_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
-U8G2_UC1638_192X96_1_SW_I2C u8g2(U8G2_R0, /* clock=*/ 13, /* data=*/ 11, /* reset=*/ 8);  
+U8G2_SSD1329_96X96_NONAME_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ A4, /* dc=*/ A2, /* reset=*/ U8X8_PIN_NONE); //  Adafruit Feather 32u4 Basic Proto
 ```
 Support for this display will be available with v2.29.
 
