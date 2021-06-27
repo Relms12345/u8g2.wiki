@@ -17,6 +17,7 @@
     * [PSoC4200M/CY8CKIT-044](#psoc4200mcy8ckit044)
     * [Raspberry Pi](#raspberry-pi)
     * [Arm Linux](#arm-linux)
+    * [Raspberry Pi Library Package](raspberry-pi-library-package)
     * [RT-Thread](#rtthread)
     * [nRF52 (I2C)](#nrf52-i2c)
 
@@ -382,6 +383,14 @@ Code: https://github.com/ribasco/u8g2-rpi-demo
 ## Arm Linux
 
 Code: https://github.com/wuhanstudio/u8g2-arm-linux
+
+## Raspberry Pi Library Package
+
+Project: [libu8g2arm](https://github.com/antiprism/libu8g2arm)
+
+Description: A simple solution for using U8g2 on the Raspberry Pi. It packages U8g2 and the Arm Linux port to build as a regular C and C++ library.
+
+Code: https://github.com/antiprism/libu8g2arm
 
 ## RT-Thread
 
