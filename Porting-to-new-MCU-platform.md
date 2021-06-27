@@ -17,7 +17,7 @@
     * [PSoC4200M/CY8CKIT-044](#psoc4200mcy8ckit044)
     * [Raspberry Pi](#raspberry-pi)
     * [Arm Linux](#arm-linux)
-    * [Raspberry Pi Library Package](raspberry-pi-library-package)
+    * [Raspberry Pi Library Package](#raspberry-pi-library-package)
     * [RT-Thread](#rtthread)
     * [nRF52 (I2C)](#nrf52-i2c)
 
