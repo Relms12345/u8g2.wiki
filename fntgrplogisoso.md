@@ -1,30 +1,4 @@
 
-[tocstart]: # (toc start)
-
-  * [Reference](#reference)
-  * [Copyright](#copyright)
-  * [Font Details](#font-details)
-    * [logisoso16](#logisoso16)
-    * [logisoso18](#logisoso18)
-    * [logisoso20](#logisoso20)
-    * [logisoso22](#logisoso22)
-    * [logisoso24](#logisoso24)
-    * [logisoso26](#logisoso26)
-    * [logisoso28](#logisoso28)
-    * [logisoso30](#logisoso30)
-    * [logisoso32](#logisoso32)
-    * [logisoso34](#logisoso34)
-    * [logisoso38](#logisoso38)
-    * [logisoso42](#logisoso42)
-    * [logisoso46](#logisoso46)
-    * [logisoso50](#logisoso50)
-    * [logisoso54](#logisoso54)
-    * [logisoso58](#logisoso58)
-    * [logisoso62](#logisoso62)
-    * [logisoso78](#logisoso78)
-    * [logisoso92](#logisoso92)
-
-[tocend]: # (toc end)
 
 # Reference
 
