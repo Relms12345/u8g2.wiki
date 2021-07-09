@@ -1,4 +1,19 @@
 
+[tocstart]: # (toc start)
+
+  * [Reference](#reference)
+  * [Copyright](#copyright)
+  * [Font Pictures](#font-pictures)
+    * [beanstalk_mel](#beanstalk_mel)
+    * [cube_mel](#cube_mel)
+    * [mademoiselle_mel](#mademoiselle_mel)
+    * [pieceofcake_mel](#pieceofcake_mel)
+    * [press_mel](#press_mel)
+    * [repress_mel](#repress_mel)
+    * [sticker_mel](#sticker_mel)
+
+[tocend]: # (toc end)
+
 # Reference
 
 This page contains fonts from http://www.pentacom.jp/pentacom/bitfontmaker2/gallery
