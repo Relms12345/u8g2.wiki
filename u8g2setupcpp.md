@@ -210,6 +210,8 @@
     * [SED1520 122X32](#sed1520-122x32)
     * [KS0108 128X64](#ks0108-128x64)
     * [KS0108 ERM19264](#ks0108-erm19264)
+    * [T7932 150X32](#t7932-150x32)
+    * [HD44102 100X64](#hd44102-100x64)
     * [LC7981 160X80](#lc7981-160x80)
     * [LC7981 160X160](#lc7981-160x160)
     * [LC7981 240X128](#lc7981-240x128)
@@ -3880,6 +3882,18 @@ Controller "ks0108", Display "erm19264"  [Description]
  * U8G2_KS0108_ERM19264_1(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, dc, cs0, cs1, cs2 [, reset]) [page buffer, size = 192 bytes]
  * U8G2_KS0108_ERM19264_2(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, dc, cs0, cs1, cs2 [, reset]) [page buffer, size = 384 bytes]
  * U8G2_KS0108_ERM19264_F(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, dc, cs0, cs1, cs2 [, reset]) [full framebuffer, size = 1536 bytes]
+
+## T7932 150X32
+Controller "t7932", Display "150x32"  [Description]
+ * U8G2_T7932_150X32_1(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, dc, cs0, cs1, cs2 [, reset]) [page buffer, size = 152 bytes]
+ * U8G2_T7932_150X32_2(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, dc, cs0, cs1, cs2 [, reset]) [page buffer, size = 304 bytes]
+ * U8G2_T7932_150X32_F(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, dc, cs0, cs1, cs2 [, reset]) [full framebuffer, size = 608 bytes]
+
+## HD44102 100X64
+Controller "hd44102", Display "100x64"  [Description]
+ * U8G2_HD44102_100X64_1(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, dc, cs0, cs1, cs2 [, reset]) [page buffer, size = 104 bytes]
+ * U8G2_HD44102_100X64_2(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, dc, cs0, cs1, cs2 [, reset]) [page buffer, size = 208 bytes]
+ * U8G2_HD44102_100X64_F(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, dc, cs0, cs1, cs2 [, reset]) [full framebuffer, size = 832 bytes]
 
 ## LC7981 160X80
 Controller "lc7981", Display "160x80"  [Description]

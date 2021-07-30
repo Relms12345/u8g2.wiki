@@ -187,6 +187,8 @@
     * [SED1520 122X32](#sed1520-122x32)
     * [KS0108 128X64](#ks0108-128x64)
     * [KS0108 ERM19264](#ks0108-erm19264)
+    * [T7932 150X32](#t7932-150x32)
+    * [HD44102 100X64](#hd44102-100x64)
     * [SSD1320 160X32](#ssd1320-160x32)
     * [SSD1320 160X132](#ssd1320-160x132)
     * [SSD1322 NHD_256X64](#ssd1322-nhd_256x64)
@@ -1924,6 +1926,16 @@ depending on your display).
 | Controller "ks0108", Display "erm19264" |
 |---|
 | U8X8_KS0108_ERM19264(d0, d1, d2, d3, d4, d5, d6, d7, enable, dc, cs0, cs1, cs2 [, reset]) |
+
+## T7932 150X32
+| Controller "t7932", Display "150x32" |
+|---|
+| U8X8_T7932_150X32(d0, d1, d2, d3, d4, d5, d6, d7, enable, dc, cs0, cs1, cs2 [, reset]) |
+
+## HD44102 100X64
+| Controller "hd44102", Display "100x64" |
+|---|
+| U8X8_HD44102_100X64(d0, d1, d2, d3, d4, d5, d6, d7, enable, dc, cs0, cs1, cs2 [, reset]) |
 
 ## SSD1320 160X32
 | Controller "ssd1320", Display "160x32" |
