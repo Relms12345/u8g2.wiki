@@ -75,6 +75,7 @@ The LM234 display is desinged as a 5x7 character display, controlled by four HD4
   * Trippled and blank pixel make the LM234 almost unusable as graphics display
   * With U8g2, the R/W input of the display can be set to GND
   * Example code together with a special font is available [here](https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8g2_page_buffer/5x7/5x7.ino)
+  * Issue [1492](https://github.com/olikraus/u8g2/issues/1492)
 
 Support for this HD44102 and the compatible T7932 will be added with v2.29.
 
