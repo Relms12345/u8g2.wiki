@@ -66,13 +66,14 @@
 
 This is a HD44102 based LCD with 100x63 usable pixel.
 The LM234 display is desinged as a 5x7 character display, controlled by four HD44102.
+  * 5V display, manual constrast, 8-bit interface
+  * The required negative voltage (about -5V) is derived from 4x AA batteries
   * One HD44102 handles 50x32 pixel
   * 4x HD44102 are used in the LM234 display
   * The lowest row is not visible, every 8th row is trippeled
   * Every 6th column can not be controlled (and will be blank) 
   * Trippled and blank pixel make the LM234 almost unusable as graphics display
   * With U8g2, the R/W input of the display can be set to GND
-  * The negative voltage (about -5V) is derived from 4x AA batteries
   * Example code together with a special font is available [here](https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8g2_page_buffer/5x7/5x7.ino)
 
 Support for this HD44102 and the compatible T7932 will be added with v2.29.
