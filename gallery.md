@@ -1,7 +1,6 @@
 
 [tocstart]: # (toc start)
 
-  * [30 Jul 2021: HD44102 LM234](#30-jul-2021-hd44102-lm234)
   * [23 Jun 2021: SSD1329 96x96](#23-jun-2021-ssd1329-96x96)
   * [20 Jun 2021: UC1638 LG196962](#20-jun-2021-uc1638-lg196962)
   * [27 Dec 2020: ST7571 JLX128128](#27-dec-2020-st7571-jlx128128)
@@ -71,9 +70,10 @@ The LM234 display is desinged as a 5x7 character display, controlled by four HD4
   * 4x HD44102 are used in the LM234 display
   * The lowest row is not visible, every 8th row is trippeled
   * Every 6th column can not be controlled (and will be blank) 
-  * With U8g2, the R/W input of the display can be set to GND.
-  * The negative voltage (about -5V) is derived from 4x AA batteries.
-  * Example code together with a special font is available [here](https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8g2_page_buffer/5x7/5x7.ino).
+  * Trippled and blank pixel make the LM234 almost unusable as graphics display
+  * With U8g2, the R/W input of the display can be set to GND
+  * The negative voltage (about -5V) is derived from 4x AA batteries
+  * Example code together with a special font is available [here](https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8g2_page_buffer/5x7/5x7.ino)
 
 Support for this HD44102 and the compatible T7932 will be added with v2.29.
 
