@@ -946,12 +946,31 @@ u8g2_uint_t U8G2::getStrWidth(const char *s)
 ```
 u8g2_uint_t u8g2_GetStrWidth(u8g2_t *u8g2, const char *s);
 ```
-  * **Description:** Return the pixel width of string.
+  * **Description:** Return the pixel width of string. 
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
     * `s`:  text.
   * **Returns:** Width of the string if drawn with the current font ([setFont](u8g2reference#setfont)). 
+  * **Note:** In v2.29 the returned value might be (a little bit) larger than in the previous versions of u8g2. Undef `U8G2_BALANCED_STR_WIDTH_CALCULATION` in u8g2.h to restore the old behaviour.
   * **See also:** [setFont](u8g2reference#setfont) [drawStr](u8g2reference#drawstr)
+  * **Example:** Draw a frame around a string. getStrWidth() returns 24 although the exact pixel width of "Cage" would be 22 (v2.29  behavior)
+```  
+  u8g2.setFont(u8g2_font_helvR08_tr);
+  s = "Cage";
+  w = u8g2.getStrWidth(s);      // returns w = 24
+  h = u8g2.getAscent()-u8g2_GetDescent();
+  x = 5;
+  y = 11;
+  u8g2.setFontPosBaseline();
+  u8g2.firstPage();
+  do
+  {
+    u8g2.drawStr(x, y, s);
+    u8g2.drawFrame(x-1,y-u8g2.getAscent()-1, w+2, h+2);
+  } while( u8g2.nextPage() );
+
+```
+![ref/u8g2_c_frame.png](ref/u8g2_c_frame.png)
 
 ## getUTF8Width
   * **C++/Arduino Prototype:**
@@ -962,12 +981,12 @@ u8g2_uint_t U8G2::getUTF8Width(const char *s)
 ```
 u8g2_uint_t u8g2_GetUTF8Width(u8g2_t *u8g2, const char *s);
 ```
-  * **Description:** Return the pixel width of an UTF-8 encoded string.
+  * **Description:** Return the pixel width of an UTF-8 encoded string. See the [getStrWidth](u8g2reference#getstrwidth) function for further details.
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
     * `s`:  UTF-8 encoded text.
   * **Returns:** Width of the string if drawn with the current font ([setFont](u8g2reference#setfont)). 
-  * **See also:** [setFont](u8g2reference#setfont) [drawStr](u8g2reference#drawutf8)
+  * **See also:** [setFont](u8g2reference#setfont) [drawStr](u8g2reference#drawutf8) [getStrWidth](u8g2reference#getstrwidth)
 
 
 ## home
