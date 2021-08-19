@@ -440,8 +440,9 @@ the color index 1 will set a pixel.
     * `w`:  Width of the frame.
     * `h`:  Height of the frame.
   * **Returns:**
-  * **See also:** [drawBox](u8g2reference#drawbox) [setDrawColor](u8g2reference#setdrawcolor) 
-  * **Example:**
+  * **See also:** [drawBox](u8g2reference#drawbox) [setDrawColor](u8g2reference#setdrawcolor) [getStrWidth](u8g2reference#getstrwidth)
+  * **Example 1:** [getStrWidth](u8g2reference#getstrwidth) includes an example for drawing a frame around a string.
+  * **Example 2:**
 ```
 u8g2.drawFrame(3,7,25,15);
 ```
