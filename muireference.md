@@ -63,7 +63,7 @@ Definitions for some terms, used in this documentation.
     * Each field has a two char identifier, which connects the field to a field processing function (MUIF)
     * In other user interface libraries, fields are also called widgets
         
-  * **fds** (Field Definition String)
+  * **fds** (Form Definition String)
     * A normal C-String, which is usually composed with special macros.
     * Defines all the forms along with all the fields.
     
@@ -96,7 +96,7 @@ muif_t muif_list[] MUI_PROGMEM = {
 
 fds_t fds_data[] MUI_PROGMEM = 
 MUI_FORM(1)
-MUI_XYT("BN",64, 30, " Select Me ")
+MUI_XYT("BN", 64, 30, " Select Me ")
 ;
 
 void setup(void) {
@@ -137,7 +137,7 @@ void loop(void) {
 
 ```
 
-The following section will discuss the code step by step
+The following sections will discuss the code step by step.
 
 ## Includes and Constructors
 
@@ -179,5 +179,28 @@ the arguments for the MUIF are:
   and the visual representation ("frame button invers select"). 
   The reference section below will include all predefined callback functions, but 
   advanced menues might require a custom callback function.
- 
+  
+On AVR systems the MUIF list definition *must* include the `MUI_PROGMEM` keyword
+to place the array in PROGMEM (flash) area.
 
+##  Form Definition String (FDS)
+
+``` C++
+fds_t fds_data[] MUI_PROGMEM = 
+MUI_FORM(1)
+MUI_XYT("BN", 64, 30, " Select Me ")
+;
+```
+
+The form definition string (fds) defines all forms along with their fields. In this
+case there is only one form with the number `1`. A form always starts with the 
+macro `MUI_FORM`.
+
+The field is defined with the macro `MUI_XYT`, which requires the following 
+arguments:
+ * `"BN"`: The MUIF identifier for the MUIF callback which should render and handle this field.
+ * `64`: The X reference position
+ * `30`: The Y reference position
+ * `" Select Me "`: A UTF8 string, which is rendered as button text on the display.
+ 
+ 
