@@ -324,3 +324,9 @@ The following topics are not covered or may require more details:
  * How to define a custom callback function for a MUIF entry
  
  
+# MUICountDown Example
+
+
+[Full Arduino code of for this example](https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8g2_page_buffer/MUICountDown/MUICountDown.ino)
+
+![ref/mui_count_down.png](ref/mui_count_down.png)
