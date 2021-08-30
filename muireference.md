@@ -78,7 +78,9 @@ Definitions for some terms, used in this documentation.
 # Minimal Example
 
 This is a minimal example for MUI together with U8g2. 
-The code will asume the dogs102 shield (http://shieldlist.org/controlconnection/dogs102).
+The code will assume the dogs102 shield (http://shieldlist.org/controlconnection/dogs102).
+
+![ref/mui_select_me.png](ref/mui_select_me.gif)
 
 
 
