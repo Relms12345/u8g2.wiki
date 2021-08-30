@@ -80,7 +80,7 @@ Definitions for some terms, used in this documentation.
 This is a minimal example for MUI together with U8g2. 
 The code will assume the dogs102 shield (http://shieldlist.org/controlconnection/dogs102).
 
-![ref/mui_select_me.png](ref/mui_select_me.gif)
+![ref/mui_select_me.png](ref/mui_select_me.png)
 
 
 
