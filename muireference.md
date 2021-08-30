@@ -217,3 +217,14 @@ void setup(void) {
   mui.gotoForm(/* form_id= */ 1, /* initial_cursor_position= */ 0);
 }
 ```
+
+In this case U8g2 is configured to check button events from the DOGS102 shield. 
+However any other button library can also be used.
+
+In the second line, the mui object is connected to FDS and MUIF list. The last 
+argument of the mui begin statement is the number of entries in the MUIF list.
+This is calculated by the compiler with help of the `sizeof` operator.
+
+The last statement (`mui.gotoForm`) will activate the menu system and
+with form `1`. The focus cursor will be placed on the first interactive field (`initial_cursor_position`).
+
