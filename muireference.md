@@ -36,14 +36,7 @@ For a small microcontroller, the user interface and your own code and display pr
 need to coexist. In fact it might be required that both parts share the same display.
 It may look like this:
 
-  a. Check if the user interface is active or not
-  b. User interface is active
-    1. Draw user interface
-    2. Detect user input events
-    3. Map user input to interface actions
-    4. Execute user interface action
-    5. Optional: Check whether the user interface is inactive
-  c. Other uC code is active
-    1. Draw something on the display
-    2. Check if the user wants to go back to the menu
-  d. Continue with a)
+  1. Check if the user interface is active or not
+  2. If user interface is active: Draw UI, handle events, execute actions (see above)
+  3. If user interface is not active: Draw costum code, check whether user wants to return to the menu system
+
