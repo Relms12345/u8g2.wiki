@@ -74,4 +74,75 @@ Definitions for some terms, used in this documentation.
     * A UIF can be referenced by one or more fields
     * A UIF can be a simple text output function, which is used by a label field.
     * A UIF can be an interactive numeric value input, which is rendered as a number field and writes the number to a corresponding data variable
+
+# Minimal Example
+
+This is a minimal example for MUI together with U8g2. 
+The code will asume the dogs102 shield (http://shieldlist.org/controlconnection/dogs102).
+
+
+``` C++
+U8G2_UC1701_EA_DOGS102_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
+
+MUIU8G2 mui;
+
+muif_t muif_list[] MUI_PROGMEM = {  
+  MUIF("BN", MUIF_CFLAG_IS_CURSOR_SELECTABLE, 0, mui_leave_menu_frame_button_invers_select_u8g2),
+};
+
+fds_t fds_data[] MUI_PROGMEM = 
+MUI_FORM(1)
+MUI_XYT("BN",64, 30, " Select Me ")
+;
+
+void setup(void) {
+  // DOGS102 Shield (http://shieldlist.org/controlconnection/dogs102)
+  u8g2.begin(/* menu_select_pin= */ 5, /* menu_next_pin= */ 4, /* menu_prev_pin= */ 2, /* menu_up_pin= */ U8X8_PIN_NONE, /* menu_down_pin= */ U8X8_PIN_NONE, /* menu_home_pin= */ 3);
+  
+  mui.begin(u8g2, fds_data, muif_list, sizeof(muif_list)/sizeof(muif_t));
+  mui.gotoForm(/* form_id= */ 1, /* initial_cursor_position= */ 0);
+}
+
+
+uint8_t is_redraw = 1;
+
+void loop(void) {
+  u8g2.setFont(u8g2_font_helvR08_tr);
+  if ( mui.isFormActive() )
+  {
+    /* menu is active: draw the menu */
+    if ( is_redraw ) {
+      u8g2.firstPage();
+      do {
+          mui.draw();
+      } while( u8g2.nextPage() );
+      is_redraw = 0;
+    }
     
+    /* handle events */
+    switch(u8g2.getMenuEvent()) {
+      case U8X8_MSG_GPIO_MENU_SELECT:
+        mui.sendSelect();
+        is_redraw = 1;
+        break;
+      case U8X8_MSG_GPIO_MENU_NEXT:
+        mui.nextField();
+        is_redraw = 1;
+        break;
+      case U8X8_MSG_GPIO_MENU_PREV:
+        mui.prevField();
+        is_redraw = 1;
+        break;
+    }
+  } else {  
+    /* menu not active: show something */
+    u8g2.firstPage();
+    do {
+        u8g2.setCursor(0,20);
+        u8g2.print(millis());
+    } while( u8g2.nextPage() );
+      
+  }
+}
+
+```
