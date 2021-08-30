@@ -36,7 +36,19 @@ For a small microcontroller, the user interface and your own code and display pr
 need to coexist. In fact it might be required that both parts share the same display.
 It may look like this:
 
-  1. Check if the user interface is active or not
+  1. Check if the user interface is active or inactive
   2. If user interface is active: Draw UI, handle events, execute actions (see above)
-  3. If user interface is not active: Draw costum code, check whether user wants to return to the menu system
+  3. If user interface is inactive: Draw costum code, check whether user wants to return to the menu system
 
+### Definitions
+
+Definitions for some terms, used in this documentation.
+
+ * *Form*
+    * A form describes the content of one full display screen. 
+    * The user interface must include at least one form. 
+    * Each form includes one or more fields (see below). 
+    * MUI supports up to 256 forms. 
+    * Each form in MUI has a unique number (0..255).
+  
+  
