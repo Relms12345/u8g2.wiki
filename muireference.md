@@ -313,8 +313,9 @@ This completes the minimal MUI example. The following topics had been covered:
  * How to draw the form (user interface) and how to handle user input events
  
 The following topics are not covered or may require more details:
- * How to define a custom callback function for a MUIF entry
- * How to connect and exchange data between the user interface and the rest of your code
- * How to handle sufficient user input invents for a usefull user interface
+ * How to handle sufficient user input events for a usefull user interface
  * How to build a more complex menu system
+ * How to connect and exchange data between the user interface and the rest of your code
+ * How to define a custom callback function for a MUIF entry
+ 
  
