@@ -70,10 +70,10 @@ Definitions for some terms, used in this documentation.
   * **muif** (MUI Function)
     * Each MUIF has a unique two char identifier
     * Each MUIF is connected to a field processing function 
-    * A MUIF might be connected to an outside variable (data pointer). Data input from the user can be stored in those variables.
+    * A MUIF can be connected to an outside variable (data pointer). Data input from the user can be stored in those variables.
     * A MUIF can be referenced by one or more fields
     * A MUIF can be a simple text output function, which is used by a label field.
-    * A MUIF can be an interactive numeric value input, which is rendered as a number field and writes the number to a corresponding data variable
+    * A MUIF can be a complex interactive numeric value input, which is rendered as a number field and writes the number to a corresponding data variable
 
 # Minimal Example
 
@@ -231,7 +231,10 @@ argument of the mui begin statement is the number of entries in the MUIF list.
 This is calculated by the compiler with help of the `sizeof` operator.
 
 The last statement (`mui.gotoForm`) will activate the menu system and
-with form `1`. The focus cursor will be placed on the first interactive field (`initial_cursor_position`).
+with form `1`.  Obviously the form with the number `1` should exist in FDS (`MUI_FORM(1)`)
+otherwise `mui.gotoForm` will fail and the menu is not activated.
+
+The focus cursor will be placed on the first interactive field (`initial_cursor_position`).
 
 ## Arduino Loop: Draw User Interface
 
@@ -303,7 +306,7 @@ false and the program will execute the above code.
 
 This code will just display the current `millis()` forever (until next reset).
 
-## Minimal Example Summery
+## Minimal Example Summary
 
 This completes the minimal MUI example. The following topics had been covered:
  * How to define a MUIF (field function) list
