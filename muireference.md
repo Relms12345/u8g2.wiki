@@ -205,6 +205,9 @@ arguments:
  
 The reference section below will list all the available FDS macros.
 
+Each identifier (like `"BN"`) must also appear in the MUIF list. If the identifier is
+not found  in the MUIF list, then the field will not appear on the form.
+
 On AVR systems the FDS definition *must* include the `MUI_PROGMEM` keyword
 to place the FDS in PROGMEM (flash) area.
 
@@ -228,3 +231,88 @@ This is calculated by the compiler with help of the `sizeof` operator.
 The last statement (`mui.gotoForm`) will activate the menu system and
 with form `1`. The focus cursor will be placed on the first interactive field (`initial_cursor_position`).
 
+## Arduino Loop: Draw User Interface
+
+``` C++
+uint8_t is_redraw = 1;
+void loop(void) {
+  u8g2.setFont(u8g2_font_helvR08_tr);
+  if ( mui.isFormActive() )
+  {
+    /* menu is active: draw the menu */
+    if ( is_redraw ) {
+      u8g2.firstPage();
+      do {
+          mui.draw();
+      } while( u8g2.nextPage() );
+      is_redraw = 0;
+    }
+```
+
+The `is_redraw` field will be used to avoid unrequired redraws. Drawing the menu
+will happen only if `is_redraw` is not 0 (which is the initally the case, because `1` is 
+assigned as default value)
+
+The menu system is also active because of the previous `mui.gotoForm` statement: 
+`mui.isFormActive()` will return true.
+
+`mui.draw()` is called to draw the complete current state of the user interface and finally
+the `is_redraw` is cleared to ensure that the menu is not rendered again without change 
+in the user interface.
+
+## Arduino Loop: Map and Execute Events
+
+``` C++
+    /* handle events */
+    switch(u8g2.getMenuEvent()) {
+      case U8X8_MSG_GPIO_MENU_SELECT:
+        mui.sendSelect();
+        is_redraw = 1;
+        break;
+    }
+```
+
+After drawing the user interface the code will check for any user button press events.
+If the select button is pressed, then the select action (`mui.sendSelect()`) will be executed.
+
+If course any usefull user interface has to check and act on multiple events, but for this 
+minimal example only event is sufficient.
+
+Once the event has been detected, the `is_redraw` flag is set to enforce a redraw of the 
+user interface.
+
+## Arduino Loop: Inactive User Interface
+
+``` C++
+  } else {  
+    /* menu not active: show something else */
+    u8g2.firstPage();
+    do {
+        u8g2.setCursor(0,20);
+        u8g2.print(millis());
+    } while( u8g2.nextPage() );
+  } /* mui.isFormActive() */
+```
+
+The `Select Me` button will call the `mui_leave_menu_frame_button_invers_select_u8g2`
+function. If `mui_leave_menu_frame_button_invers_select_u8g2` receives a select
+action, then the user interface menu will be deactivated. `isFormActive` will return
+false and the program will execute the above code.
+
+This code will just display the current `millis()` forever (until next reset).
+
+## Minimal Example Summery
+
+This completes the minimal MUI example. The following topics had been covered:
+ * How to define a MUIF (field function) list
+ * How to define a form with a single field
+ * How to connect MUI to U8g2
+ * How to display an initial form
+ * How to draw the form (user interface) and how to handle user input events
+ 
+The following topics are not covered or may require more details:
+ * How to define a custom callback function for a MUIF entry
+ * How to connect and exchange data between the user interface and the rest of your code
+ * How to handle sufficient user input invents for a usefull user interface
+ * How to build a more complex menu system
+ 
