@@ -44,7 +44,7 @@ It may look like this:
 
 Definitions for some terms, used in this documentation.
 
- * *Form*
+ * **Form**
     * A form describes the content of one full display screen. 
     * The user interface must include at least one form. 
     * Each form includes one or more fields (see below). 
