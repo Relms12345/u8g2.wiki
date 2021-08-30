@@ -330,3 +330,8 @@ The following topics are not covered or may require more details:
 [Full Arduino code of for this example](https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8g2_page_buffer/MUICountDown/MUICountDown.ino)
 
 ![ref/mui_count_down.png](ref/mui_count_down.png)
+
+## Event Mapping and Action Execution
+
+https://github.com/olikraus/u8g2/blob/6eb5b91a7da758cc661f5a3f25d8b9d10279ae94/sys/arduino/u8g2_page_buffer/MUICountDown/MUICountDown.ino#L427-L441
+
