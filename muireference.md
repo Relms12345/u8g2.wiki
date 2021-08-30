@@ -326,12 +326,38 @@ The following topics are not covered or may require more details:
  
 # MUICountDown Example
 
+The code examples in the following sections are taken from the "MUICountDown" example.
 
 [Full Arduino code of for this example](https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8g2_page_buffer/MUICountDown/MUICountDown.ino)
 
 ![ref/mui_count_down.png](ref/mui_count_down.png)
 
+
 ## Event Mapping and Action Execution
 
-![https://github.com/olikraus/u8g2/blob/6eb5b91a7da758cc661f5a3f25d8b9d10279ae94/sys/arduino/u8g2_page_buffer/MUICountDown/MUICountDown.ino#L427-L441](https://github.com/olikraus/u8g2/blob/6eb5b91a7da758cc661f5a3f25d8b9d10279ae94/sys/arduino/u8g2_page_buffer/MUICountDown/MUICountDown.ino#L427-L441)
+``` C++
+    /* handle events */
+    switch(u8g2.getMenuEvent()) {
+      case U8X8_MSG_GPIO_MENU_SELECT:
+        mui.sendSelect();
+        is_redraw = 1;
+        break;
+      case U8X8_MSG_GPIO_MENU_NEXT:
+        mui.nextField();
+        is_redraw = 1;
+        break;
+      case U8X8_MSG_GPIO_MENU_PREV:
+        mui.prevField();
+        is_redraw = 1;
+        break;
+    }
+```
+
+The user can jump from one interactive field to the next/previous interactive field with 
+the `mui.nextField()`/`mui.prevField()` function. An interactive field is activated by
+sending the select action (`mui.sendSelect()`).
+
+Additional buttons could be used to jump to a specific form 
+by using `mui.gotoForm()`.
+
 
