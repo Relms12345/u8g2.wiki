@@ -174,7 +174,10 @@ the arguments for the MUIF are:
  * `0`: This is a pointer to a data value. `0` means, that there is no variable assigned 
   to this field.
  * `mui_leave_menu_frame_button_invers_select_u8g2`: This is the callback function 
-  for the field. It will render the button on the display and all other events sent to the
-  corresponding field.
+  for the field. It will render the button on the display and handle the select event 
+  for the corresponding field. The name usually reflects the behaviour ("leave menu") 
+  and the visual representation ("frame button invers select"). 
+  The reference section below will include all predefined callback functions, but 
+  advanced menues might require a custom callback function.
  
 
