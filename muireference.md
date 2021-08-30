@@ -59,21 +59,21 @@ Definitions for some terms, used in this documentation.
     * A field can be an interactive element, like a button or a selection box
     * A field can be a static element, like a text label or an icon
     * A field is placed at a specific XY position
-    * A field might have an extra argument, which could be used by the UIF
-    * Each field has a two char identifier, which connects the field to a field processing function (uif)
+    * A field might have an extra argument, which could be used by the MUIF
+    * Each field has a two char identifier, which connects the field to a field processing function (MUIF)
     * In other user interface libraries, fields are also called widgets
         
   * **fds** (Field Definition String)
     * A normal C-String, which is usually composed with special macros.
     * Defines all the forms along with all the fields.
     
-  * **uif** (User Interface Function)
-    * Each UIF has a unique two char identifier
-    * Each UIF is connected to a field processing function 
-    * A UIF might be connected to an outside variable (data pointer). Data input from the user can be stored in those variables.
-    * A UIF can be referenced by one or more fields
-    * A UIF can be a simple text output function, which is used by a label field.
-    * A UIF can be an interactive numeric value input, which is rendered as a number field and writes the number to a corresponding data variable
+  * **muif** (MUI Function)
+    * Each MUIF has a unique two char identifier
+    * Each MUIF is connected to a field processing function 
+    * A MUIF might be connected to an outside variable (data pointer). Data input from the user can be stored in those variables.
+    * A MUIF can be referenced by one or more fields
+    * A MUIF can be a simple text output function, which is used by a label field.
+    * A MUIF can be an interactive numeric value input, which is rendered as a number field and writes the number to a corresponding data variable
 
 # Minimal Example
 
@@ -81,7 +81,12 @@ This is a minimal example for MUI together with U8g2.
 The code will asume the dogs102 shield (http://shieldlist.org/controlconnection/dogs102).
 
 
+
 ``` C++
+#include <Arduino.h>
+#include <U8g2lib.h>
+#include <MUIU8g2.h>
+
 U8G2_UC1701_EA_DOGS102_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
 MUIU8G2 mui;
 
@@ -101,7 +106,6 @@ void setup(void) {
 }
 
 uint8_t is_redraw = 1;
-
 void loop(void) {
   u8g2.setFont(u8g2_font_helvR08_tr);
   if ( mui.isFormActive() )
@@ -114,7 +118,6 @@ void loop(void) {
       } while( u8g2.nextPage() );
       is_redraw = 0;
     }
-    
     /* handle events */
     switch(u8g2.getMenuEvent()) {
       case U8X8_MSG_GPIO_MENU_SELECT:
@@ -133,3 +136,18 @@ void loop(void) {
 } /* loop */
 
 ```
+
+The following section will discuss the code step by step
+
+## Includes and Constructors
+
+``` C++
+#include <Arduino.h>
+#include <U8g2lib.h>
+#include <MUIU8g2.h>
+
+U8G2_UC1701_EA_DOGS102_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
+MUIU8G2 mui;
+```
+
+
