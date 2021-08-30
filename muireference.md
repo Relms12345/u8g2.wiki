@@ -55,6 +55,20 @@ Definitions for some terms, used in this documentation.
     * A field is an element of a form.
     * A field can be an interactive element, like a button or a selection box
     * A field can be a static element, like a text label or an icon
+    * A field is placed at a specific XY position
+    * A field might have an extra argument, which could be used by the UIF
+    * Each field has a two char identifier, which connects the field to a field processing function (uif)
     * In other user interface libraries, fields are also called widgets
+        
+  * **fds** (Field Definition String)
+    * A normal C-String, which is usually composed with special macros.
+    * Defines all the forms along with all the fields.
     
-  
+  * **uif** (User Interface Function)
+    * Each UIF has a unique two char identifier
+    * Each UIF is connected to a field processing function 
+    * A UIF might be connected to an outside variable (data pointer). Data input from the user can be stored in those variables.
+    * A UIF can be referenced by one or more fields
+    * A UIF can be a simple text output function, which is used by a label field.
+    * A UIF can be an interactive numeric value input, which is rendered as a number field and writes the number to a corresponding data variable
+    
