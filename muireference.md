@@ -203,4 +203,17 @@ arguments:
  * `30`: The Y reference position
  * `" Select Me "`: A UTF8 string, which is rendered as button text on the display.
  
- 
+The reference section below will list all the available FDS macros.
+
+On AVR systems the FDS definition *must* include the `MUI_PROGMEM` keyword
+to place the FDS in PROGMEM (flash) area.
+
+## Arduino Setup
+
+``` C++
+void setup(void) {
+  u8g2.begin(/* menu_select_pin= */ 5, /* menu_next_pin= */ 4, /* menu_prev_pin= */ 2, /* menu_up_pin= */ U8X8_PIN_NONE, /* menu_down_pin= */ U8X8_PIN_NONE, /* menu_home_pin= */ 3);  
+  mui.begin(u8g2, fds_data, muif_list, sizeof(muif_list)/sizeof(muif_t));
+  mui.gotoForm(/* form_id= */ 1, /* initial_cursor_position= */ 0);
+}
+```
