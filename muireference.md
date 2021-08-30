@@ -80,7 +80,7 @@ Definitions for some terms, used in this documentation.
 This is a minimal example for MUI together with U8g2. 
 The code will assume the dogs102 shield (http://shieldlist.org/controlconnection/dogs102).
 
-Full Arduino code of for this example: [https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8g2_page_buffer/MUIMinimal/MUIMinimal.ino](https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8g2_page_buffer/MUIMinimal/MUIMinimal.ino)
+[Full Arduino code of for this example](https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8g2_page_buffer/MUIMinimal/MUIMinimal.ino)
 
 ![ref/mui_select_me.png](ref/mui_select_me.png)
 
