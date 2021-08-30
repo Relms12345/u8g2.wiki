@@ -51,4 +51,10 @@ Definitions for some terms, used in this documentation.
     * MUI supports up to 256 forms. 
     * Each form in MUI has a unique number (0..255).
   
+ * **Field**
+    * A field is an element of a form.
+    * A field can be an interactive element, like a button or a selection box
+    * A field can be a static element, like a text label or an icon
+    * In other user interface libraries, fields are also called widgets
+    
   
