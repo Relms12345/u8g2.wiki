@@ -150,4 +150,31 @@ U8G2_UC1701_EA_DOGS102_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 10, /* dc=*/ 9, /* res
 MUIU8G2 mui;
 ```
 
+After the usual includes create the u8g2 object and the new `mui` object.
+The `mui` will not receive any arguments. This is done later with the `.begin` function.
+
+## MUIF
+
+
+``` C++
+muif_t muif_list[] MUI_PROGMEM = {  
+  MUIF("BN", MUIF_CFLAG_IS_CURSOR_SELECTABLE, 0, mui_leave_menu_frame_button_invers_select_u8g2),
+};
+```
+
+This is a list of all the MUIFs (field processing functions). In this case there is only one MUIF,
+because there will be only one element in our menu system. From left to right,
+the arguments for the MUIF are:
+
+ * `"BN"`: A unique identifier. This MUST be a string with exactly two chars. This identifier 
+   is later used in the field definitions.
+ * `MUIF_CFLAG_IS_CURSOR_SELECTABLE`: Defines the static properties of a field.
+  This is a selectable (interactive) field. Use the value `0` for a none-interactive 
+  read only field.
+ * `0`: This is a pointer to a data value. `0` means, that there is no variable assigned 
+  to this field.
+ * `mui_leave_menu_frame_button_invers_select_u8g2`: This is the callback function 
+  for the field. It will render the button on the display and all other events sent to the
+  corresponding field.
+ 
 
