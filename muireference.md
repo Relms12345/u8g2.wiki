@@ -11,6 +11,9 @@ The monochrome minimal graphical user interface (MUI) is a small addon for u8g2 
 The purpose is to create interactive user interfaces with u8g2. 
 MUI itself is device independent and can be used without u8g2.
 
+![ref/mui_animation.png](ref/mui_animation.gif)
+
+
 Key features:
 
  * Event Processing
