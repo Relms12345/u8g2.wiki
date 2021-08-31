@@ -360,4 +360,50 @@ sending the select action (`mui.sendSelect()`).
 Additional buttons could be used to jump to a specific form 
 by using `mui.gotoForm()`.
 
+## Field Processing Functions (MUIF)
 
+``` C++
+muif_t muif_list[]  MUI_PROGMEM = {
+  /* normal text style */
+  MUIF("S0",0,0,mui_style_helv_r_08),
+  
+  /* Leave the menu system */
+  MUIF("LV",MUIF_CFLAG_IS_CURSOR_SELECTABLE,&exit_code,mui_leave_menu_frame_button_invers_select_u8g2),
+  
+  /* input for a number between 0 to 9 */
+  MUIF("IN",MUIF_CFLAG_IS_CURSOR_SELECTABLE,&number_input,mui_input_uint8_invers_select_u8g2),
+  
+  /* MUI_LABEL uses the fixed ".L" id and is used to place read only text on a form */
+  MUIF(".L",0,0,mui_label_u8g2)
+};
+```
+
+The MUICountDown example contains several MUIF entries.
+The MUIF identifier is the first argument of the MUIF entry. Usually any two chars can
+be used for the identifier. However some identifier have a special meaning:
+
+ * "S0".."S9" are reserved for style modifications.
+ * Identifer, starting with "." are reserved for special predefined fields.  
+
+The ".L" defines a read only text on the display. Usually the predefined field processing
+function `mui_label_u8g2` should be assigned to the ".L" identifier.
+
+The "S0" style identifier requires a custom field processing
+function which defines the desired font in this case:
+
+``` C++
+extern "C" uint8_t mui_style_helv_r_08(mui_t *ui, uint8_t msg)
+{  
+  u8g2_t *u8g2 = mui_get_U8g2(ui);
+  switch(msg)
+  {
+    case MUIF_MSG_DRAW:
+      u8g2_SetFont(u8g2, U8G2_FONT);
+      break;
+  }
+  return 0;
+}
+```
+
+The field processing function will receive serveral messages, but the style must be
+changed only if the `MUIF_MSG_DRAW` message is passed to the function.
