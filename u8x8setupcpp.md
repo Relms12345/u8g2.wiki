@@ -691,6 +691,24 @@ depending on your display).
 | U8X8_SSD1306_128X32_WINSTAR_HW_I2C([reset [, clock, data]]) |
 | U8X8_SSD1306_128X32_WINSTAR_2ND_HW_I2C([reset]) |
 
+## SSD1306 102X64_EA_OLEDS102
+| Controller "ssd1306", Display "102x64_ea_oleds102" |
+|---|
+| U8X8_SSD1306_102X64_EA_OLEDS102_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1306_102X64_EA_OLEDS102_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1306_102X64_EA_OLEDS102_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1306_102X64_EA_OLEDS102_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1306_102X64_EA_OLEDS102_3W_HW_SPI(cs [, reset]) |
+| U8X8_SSD1306_102X64_EA_OLEDS102_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1306_102X64_EA_OLEDS102_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SSD1306 102X64_EA_OLEDS102
+| Controller "ssd1306", Display "102x64_ea_oleds102" |
+|---|
+| U8X8_SSD1306_102X64_EA_OLEDS102_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SSD1306_102X64_EA_OLEDS102_HW_I2C([reset [, clock, data]]) |
+| U8X8_SSD1306_102X64_EA_OLEDS102_2ND_HW_I2C([reset]) |
+
 ## SH1106 128X32_VISIONOX
 | Controller "sh1106", Display "128x32_visionox" |
 |---|

@@ -119,6 +119,7 @@ The first argument of the constructor assignes the basic layout for the display:
 | `U8G2_R2` | 180 degree clockwise rotation |
 | `U8G2_R3` | 270 degree clockwise rotation |
 | `U8G2_MIRROR` | No rotation, landscape, display content is mirrored (v2.6.x) |
+| `U8G2_MIRROR_VERTICAL` | Display content is vertically mirrored (v2.29.x) |
 
 All other arguments descibe the wiring of the display.
 
@@ -1353,6 +1354,8 @@ of the following values:
 | `U8G2_R2` | 180 degree clockwise rotation |
 | `U8G2_R3` | 270 degree clockwise rotation |
 | `U8G2_MIRROR` | No rotation, landscape, display content is mirrored (v2.6.x) |
+| `U8G2_MIRROR_VERTICAL` | Display content is vertically mirrored (v2.29.x) |
+	
 
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.

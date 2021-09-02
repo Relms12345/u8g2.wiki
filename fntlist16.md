@@ -1,16 +1,4 @@
 
-[tocstart]: # (toc start)
-
-  * [U8g2 Font List](#u8g2-font-list)
-  * [U8g2 Font Names](#u8g2-font-names)
-  * [U8g2 Fonts, Capital A Height 13..16](#u8g2-fonts-capital-a-height-1316)
-    * [13 Pixel Height](#13-pixel-height)
-    * [14 Pixel Height](#14-pixel-height)
-    * [15 Pixel Height](#15-pixel-height)
-    * [16 Pixel Height](#16-pixel-height)
-
-[tocend]: # (toc end)
-
 # U8g2 Font List
 
  * [Font List 3-8 Pixel Height](fntlist8)
@@ -307,6 +295,22 @@
 ![fntpic/u8g2_font_luRS14_tn_short.png](fntpic/u8g2_font_luRS14_tn_short.png) u8g2_font_luRS14_tn  [lucida](fntgrplucida)
 
 ![fntpic/u8g2_font_luRS14_te_short.png](fntpic/u8g2_font_luRS14_te_short.png) u8g2_font_luRS14_te  [lucida](fntgrplucida)
+
+![fntpic/u8g2_font_chargen_92_tf_short.png](fntpic/u8g2_font_chargen_92_tf_short.png) u8g2_font_chargen_92_tf  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8g2_font_chargen_92_tr_short.png](fntpic/u8g2_font_chargen_92_tr_short.png) u8g2_font_chargen_92_tr  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8g2_font_chargen_92_tn_short.png](fntpic/u8g2_font_chargen_92_tn_short.png) u8g2_font_chargen_92_tn  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8g2_font_chargen_92_te_short.png](fntpic/u8g2_font_chargen_92_te_short.png) u8g2_font_chargen_92_te  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8g2_font_chargen_92_mf_short.png](fntpic/u8g2_font_chargen_92_mf_short.png) u8g2_font_chargen_92_mf  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8g2_font_chargen_92_mr_short.png](fntpic/u8g2_font_chargen_92_mr_short.png) u8g2_font_chargen_92_mr  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8g2_font_chargen_92_mn_short.png](fntpic/u8g2_font_chargen_92_mn_short.png) u8g2_font_chargen_92_mn  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8g2_font_chargen_92_me_short.png](fntpic/u8g2_font_chargen_92_me_short.png) u8g2_font_chargen_92_me  [Fontstruct](fntgrpfontstruct)
 
 ![fntpic/u8g2_font_fub14_tf_short.png](fntpic/u8g2_font_fub14_tf_short.png) u8g2_font_fub14_tf  [Free Universal](fntgrpfreeuniversal)
 

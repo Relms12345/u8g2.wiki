@@ -1,71 +1,4 @@
 
-[tocstart]: # (toc start)
-
-  * [Amstrad CPC extended](#amstrad-cpc-extended)
-    * [Reference](#reference)
-    * [Copyright](#copyright)
-  * [Baby](#baby)
-    * [Reference](#reference)
-    * [Copyright](#copyright)
-  * [Blipfest 07](#blipfest-07)
-    * [Reference](#reference)
-    * [Copyright](#copyright)
-  * [Chikita](#chikita)
-    * [Reference](#reference)
-    * [Copyright](#copyright)
-  * [Lucasfont Alternate](#lucasfont-alternate)
-    * [Reference](#reference)
-    * [Copyright](#copyright)
-  * [P01type](#p01type)
-    * [Reference](#reference)
-    * [Copyright](#copyright)
-  * [Pixelle (Micro)](#pixelle-micro)
-    * [Reference](#reference)
-    * [Copyright](#copyright)
-  * [Robot de Niro](#robot-de-niro)
-    * [Reference](#reference)
-    * [Copyright](#copyright)
-  * [Trixel Square](#trixel-square)
-    * [Reference](#reference)
-    * [Copyright](#copyright)
-  * [HaxrCorp 4089](#haxrcorp-4089)
-    * [Reference](#reference)
-    * [Copyright](#copyright)
-  * [Bubble](#bubble)
-    * [Reference](#reference)
-    * [Copyright](#copyright)
-  * [Cardimon pixel](#cardimon-pixel)
-    * [Reference](#reference)
-    * [Copyright](#copyright)
-  * [Maniac](#maniac)
-    * [Reference](#reference)
-    * [Copyright](#copyright)
-  * [LucasArts SCUMM - Subtitle - Roman Outline](#lucasarts-scumm--subtitle--roman-outline)
-    * [Reference](#reference)
-    * [Copyright](#copyright)
-  * [LucasArts SCUMM - Subtitle - Roman](#lucasarts-scumm--subtitle--roman)
-    * [Reference](#reference)
-    * [Copyright](#copyright)
-  * [Font Details](#font-details)
-    * [amstrad_cpc_extended](#amstrad_cpc_extended)
-    * [baby](#baby)
-    * [blipfest_07](#blipfest_07)
-    * [chikita](#chikita)
-    * [lucasfont_alternate](#lucasfont_alternate)
-    * [p01type](#p01type)
-    * [pixelle_micro](#pixelle_micro)
-    * [robot_de_niro](#robot_de_niro)
-    * [trixel_square](#trixel_square)
-    * [haxrcorp4089](#haxrcorp4089)
-    * [bubble](#bubble)
-    * [cardimon_pixel](#cardimon_pixel)
-    * [maniac](#maniac)
-    * [lucasarts_scumm_subtitle_o](#lucasarts_scumm_subtitle_o)
-    * [lucasarts_scumm_subtitle_r](#lucasarts_scumm_subtitle_r)
-    * [lucasarts_scumm_subtitle_o_2x2](#lucasarts_scumm_subtitle_o_2x2)
-    * [lucasarts_scumm_subtitle_r_2x2](#lucasarts_scumm_subtitle_r_2x2)
-
-[tocend]: # (toc end)
 
 This page contains fonts from http://fontstruct.com.
 
@@ -291,6 +224,47 @@ licensed under a Creative Commons Attribution Non-commercial Share Alike license
 (http://creativecommons.org/licenses/by-nc-sa/3.0/).
 
 
+
+# Utopia24
+
+## Reference
+
+Link: https://fontstruct.com/fontstructions/show/1963904/utopia24
+
+## Copyright
+
+The FontStruction “utopia24” (https://fontstruct.com/fontstructions/show/1963904) by 
+“ParadigmTheGreat” is licensed under a Creative Commons Attribution Share Alike license 
+(http://creativecommons.org/licenses/by-sa/3.0/).
+
+
+
+# M.C. Kids (NES) Credits Font
+
+## Reference
+
+Link: https://fontstruct.com/fontstructions/show/1963150/m-c-kids-nes-credits-font
+
+## Copyright
+
+The FontStruction “M.C. Kids (NES) Credits Font” 
+(https://fontstruct.com/fontstructions/show/1963150) by “ParadigmTheGreat” is licensed 
+under a Creative Commons CC0 Public Domain Dedication license 
+(http://creativecommons.org/publicdomain/zero/1.0/).
+
+
+# CHARGEN '92
+
+## Reference
+
+Link: https://fontstruct.com/fontstructions/show/1599418/chargen-92-1
+
+## Copyright
+
+The FontStruction “CHARGEN '92” (https://fontstruct.com/fontstructions/show/1599418) by 
+“ParadigmTheGreat” is licensed under a Creative Commons Attribution Share Alike license 
+(http://creativecommons.org/licenses/by-sa/3.0/).
+
 # Font Details
 
 
@@ -384,3 +358,23 @@ licensed under a Creative Commons Attribution Non-commercial Share Alike license
 ![fntpic/u8x8_font_lucasarts_scumm_subtitle_r_2x2_f.png](fntpic/u8x8_font_lucasarts_scumm_subtitle_r_2x2_f.png)
 ![fntpic/u8x8_font_lucasarts_scumm_subtitle_r_2x2_r.png](fntpic/u8x8_font_lucasarts_scumm_subtitle_r_2x2_r.png)
 ![fntpic/u8x8_font_lucasarts_scumm_subtitle_r_2x2_n.png](fntpic/u8x8_font_lucasarts_scumm_subtitle_r_2x2_n.png)
+
+## utopia24
+![fntpic/u8g2_font_utopia24_tf.png](fntpic/u8g2_font_utopia24_tf.png)
+![fntpic/u8g2_font_utopia24_tr.png](fntpic/u8g2_font_utopia24_tr.png)
+![fntpic/u8g2_font_utopia24_tn.png](fntpic/u8g2_font_utopia24_tn.png)
+![fntpic/u8g2_font_utopia24_te.png](fntpic/u8g2_font_utopia24_te.png)
+
+## m_c_kids_nes_credits_font
+![fntpic/u8g2_font_m_c_kids_nes_credits_font_tr.png](fntpic/u8g2_font_m_c_kids_nes_credits_font_tr.png)
+
+## chargen_92
+![fntpic/u8g2_font_chargen_92_tf.png](fntpic/u8g2_font_chargen_92_tf.png)
+![fntpic/u8g2_font_chargen_92_tr.png](fntpic/u8g2_font_chargen_92_tr.png)
+![fntpic/u8g2_font_chargen_92_tn.png](fntpic/u8g2_font_chargen_92_tn.png)
+![fntpic/u8g2_font_chargen_92_te.png](fntpic/u8g2_font_chargen_92_te.png)
+
+![fntpic/u8g2_font_chargen_92_mf.png](fntpic/u8g2_font_chargen_92_mf.png)
+![fntpic/u8g2_font_chargen_92_mr.png](fntpic/u8g2_font_chargen_92_mr.png)
+![fntpic/u8g2_font_chargen_92_mn.png](fntpic/u8g2_font_chargen_92_mn.png)
+![fntpic/u8g2_font_chargen_92_me.png](fntpic/u8g2_font_chargen_92_me.png)
