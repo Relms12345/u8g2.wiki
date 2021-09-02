@@ -1042,6 +1042,12 @@ void u8g2_InitInterface(u8g2_t *u8g2);
   * **Returns:** -
   * **See also:** [initDisplay](u8g2reference#initdisplay) [begin](u8g2reference#begin) 
   * **Example:**
+```
+  if ( power_on_reset ) 
+    u8g2.begin();        // do a proper reset of the display
+  else
+    u8g2.initInterface();        // assume that the display already works
+```
 
 ## nextPage
   * **C++/Arduino Prototype:**
