@@ -1022,6 +1022,27 @@ This procedure is called by the [begin](u8x8reference#begin) procedure. Either
   * **See also:** [setPowerSave](u8g2reference#setpowersave) [begin](u8g2reference#begin) 
   * **Example:**
 
+## initInterface
+  * **C++/Arduino Prototype:**
+```
+void U8G2::initInterface(void)    
+```
+  * **C Prototype:**
+```
+void u8g2_InitInterface(u8g2_t *u8g2);
+```
+  * **Description:** Start and configure the communication procedures to the display.
+  This call will not communicate to the display at all: No init code is sent to the display
+  and also the content is not cleared.
+  `initInterface` can be used in cases where the display already shows some useful
+  content but the controller just comes out of deep sleep mode.
+  If used, then it replaces [begin](u8g2reference#begin) or [initDisplay](u8g2reference#initdisplay)
+  * **Arguments:**
+    * `u8g2`: A pointer to the u8g2 structure.
+  * **Returns:** -
+  * **See also:** [initDisplay](u8g2reference#initdisplay) [begin](u8g2reference#begin) 
+  * **Example:**
+
 ## nextPage
   * **C++/Arduino Prototype:**
 ```
