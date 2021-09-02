@@ -1,6 +1,22 @@
 
 [tocstart]: # (toc start)
 
+  * [Introduction](#introduction)
+    * [MUI](#mui)
+    * [Graphical User Interface](#graphical-user-interface)
+  * [Minimal Example](#minimal-example)
+    * [Includes and Constructors](#includes-and-constructors)
+    * [MUIF](#muif)
+    * [ Form Definition String (FDS)](#-form-definition-string-fds)
+    * [Arduino Setup](#arduino-setup)
+    * [Arduino Loop: Draw User Interface](#arduino-loop-draw-user-interface)
+    * [Arduino Loop: Map and Execute Events](#arduino-loop-map-and-execute-events)
+    * [Arduino Loop: Inactive User Interface](#arduino-loop-inactive-user-interface)
+    * [Minimal Example Summary](#minimal-example-summary)
+  * [MUICountDown Example](#muicountdown-example)
+    * [Event Mapping and Action Execution](#event-mapping-and-action-execution)
+    * [Field Processing Functions (MUIF)](#field-processing-functions-muif)
+
 [tocend]: # (toc end)
 
 # Introduction

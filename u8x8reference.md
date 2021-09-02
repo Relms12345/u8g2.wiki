@@ -16,6 +16,7 @@
     * [getU8x8](#getu8x8)
     * [home](#home)
     * [initDisplay](#initdisplay)
+    * [initInterface](#initinterface)
     * [print](#print)
     * [refreshDisplay](#refreshdisplay)
     * [setBusClock](#setbusclock)
