@@ -405,6 +405,33 @@ This procedure is called by the [begin](u8x8reference#begin) procedure. Either
   * **See also:** [setPowerSave](u8x8reference#setpowersave) [begin](u8x8reference#begin) 
   * **Example:**
 
+## initInterface
+  * **C++ Prototype:**
+```
+void U8X8::initInterface(void)    
+```
+  * **C Prototype:**
+```
+void u8x8_InitInterface(u8x8_t *u8x8);
+```
+  * **Description:** Start and configure the communication procedures to the display.
+  This call will not communicate to the display at all: No init code is sent to the display
+  and also the content is not cleared.
+  `initInterface` can be used in cases where the display already shows some useful
+  content but the controller just comes out of deep sleep mode.
+  If used, then it replaces [begin](u8x8reference#begin) or [initDisplay](u8x8reference#initdisplay)
+  * **Arguments:**
+    * `u8x8`: A pointer to the u8x8 structure.
+  * **Returns:** -
+  * **See also:** [setPowerSave](u8x8reference#setpowersave) [begin](u8x8reference#begin) 
+  * **Example:**
+```
+  if ( power_on_reset ) 
+    u8x8.begin();        // do a proper reset of the display
+  else
+    u8x8.initInterface();        // assume that the display already works
+```
+
 
 ## print
   * **C++ Prototype:**

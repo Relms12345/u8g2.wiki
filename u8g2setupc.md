@@ -2724,6 +2724,30 @@ Controller "st7571", Display "128x128"  [Description]
  * u8g2_Setup_st7571_i2c_128x128_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 256 bytes]
  * u8g2_Setup_st7571_i2c_128x128_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 2048 bytes]
 
+## ST7571 128X96
+Controller "st7571", Display "128x96"  [Description]
+ * u8g2_Setup_st7571_128x96_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_st7571_128x96_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_st7571_128x96_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [full framebuffer, size = 1536 bytes]
+ * u8g2_Setup_st7571_128x96_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_st7571_128x96_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_st7571_128x96_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [full framebuffer, size = 1536 bytes]
+ * u8g2_Setup_st7571_128x96_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_st7571_128x96_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_st7571_128x96_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [full framebuffer, size = 1536 bytes]
+
+## ST7571 128X96
+Controller "st7571", Display "128x96"  [Description]
+ * u8g2_Setup_st7571_i2c_128x96_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_st7571_i2c_128x96_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_st7571_i2c_128x96_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) [full framebuffer, size = 1536 bytes]
+ * u8g2_Setup_st7571_i2c_128x96_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_st7571_i2c_128x96_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_st7571_i2c_128x96_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 1536 bytes]
+ * u8g2_Setup_st7571_i2c_128x96_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_st7571_i2c_128x96_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_st7571_i2c_128x96_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 1536 bytes]
+
 ## ST7586S S028HN118A
 Controller "st7586s", Display "s028hn118a"  [Description]
  * u8g2_Setup_st7586s_s028hn118a_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 384 bytes]

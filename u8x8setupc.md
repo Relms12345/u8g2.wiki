@@ -1418,6 +1418,20 @@
 | u8x8_Setup(u8x8_d_st7571_128x128, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8_d_st7571_128x128, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 
+## ST7571 128X96
+| Controller "st7571", Display "128x96" |
+|---|
+| u8x8_Setup(u8x8_d_st7571_128x96, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8_d_st7571_128x96, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8_d_st7571_128x96, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
+## ST7571 128X96
+| Controller "st7571", Display "128x96" |
+|---|
+| u8x8_Setup(u8x8_d_st7571_128x96, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8_d_st7571_128x96, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8_d_st7571_128x96, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+
 ## ST7588 JLX12864
 | Controller "st7588", Display "jlx12864" |
 |---|

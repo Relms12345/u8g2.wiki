@@ -1700,6 +1700,22 @@ depending on your display).
 | U8X8_ST7571_128X128_HW_I2C([reset [, clock, data]]) |
 | U8X8_ST7571_128X128_2ND_HW_I2C([reset]) |
 
+## ST7571 128X96
+| Controller "st7571", Display "128x96" |
+|---|
+| U8X8_ST7571_128X96_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_ST7571_128X96_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7571_128X96_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7571_128X96_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_ST7571_128X96_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## ST7571 128X96
+| Controller "st7571", Display "128x96" |
+|---|
+| U8X8_ST7571_128X96_SW_I2C(clock,  data [,  reset]) |
+| U8X8_ST7571_128X96_HW_I2C([reset [, clock, data]]) |
+| U8X8_ST7571_128X96_2ND_HW_I2C([reset]) |
+
 ## ST7588 JLX12864
 | Controller "st7588", Display "jlx12864" |
 |---|
