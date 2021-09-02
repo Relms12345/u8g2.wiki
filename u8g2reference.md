@@ -1041,6 +1041,7 @@ void u8g2_InitInterface(u8g2_t *u8g2);
     * `u8g2`: A pointer to the u8g2 structure.
   * **Returns:** -
   * **See also:** [initDisplay](u8g2reference#initdisplay) [begin](u8g2reference#begin) 
+  * **Note:** Available with v2.29 
   * **Example:**
 ```
   if ( power_on_reset ) 
