@@ -1036,7 +1036,7 @@ void u8g2_InitInterface(u8g2_t *u8g2);
   and also the content is not cleared.
   `initInterface` can be used in cases where the display already shows some useful
   content but the controller just comes out of deep sleep mode.
-  If used, then it replaces [begin](u8g2reference#begin) or [initDisplay](u8g2reference#initdisplay)
+  If used, then it replaces [begin](u8g2reference#begin) or [initDisplay](u8g2reference#initdisplay).
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
   * **Returns:** -

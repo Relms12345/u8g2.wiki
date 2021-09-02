@@ -420,7 +420,7 @@ void u8x8_InitInterface(u8x8_t *u8x8);
   and also the content is not cleared.
   `initInterface` can be used in cases where the display already shows some useful
   content but the controller just comes out of deep sleep mode.
-  If used, then it replaces [begin](u8x8reference#begin) or [initDisplay](u8x8reference#initdisplay)
+  If used, then it replaces [begin](u8x8reference#begin) or [initDisplay](u8x8reference#initdisplay).
   * **Arguments:**
     * `u8x8`: A pointer to the u8x8 structure.
   * **Returns:** -
