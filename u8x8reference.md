@@ -423,7 +423,7 @@ void u8x8_InitInterface(u8x8_t *u8x8);
   * **Arguments:**
     * `u8x8`: A pointer to the u8x8 structure.
   * **Returns:** -
-  * **See also:** [setPowerSave](u8x8reference#setpowersave) [begin](u8x8reference#begin) 
+  * **See also:** [initDisplay](u8x8reference#initdisplay) [begin](u8x8reference#begin) 
   * **Example:**
 ```
   if ( power_on_reset ) 
