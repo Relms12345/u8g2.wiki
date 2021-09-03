@@ -492,13 +492,10 @@ void loop(void) {
  * **Style:**
     * No Selection: Text + Frame
     * Cursor Selection: Inverse Text + Frame
- * **Style:**
-    * No Selection: Text + Frame
-    * Cursor Selection: Inverse Text + Frame
- * **User interface field list (MUIF):*
+ * **User interface field list (MUIF):**
     * flags: MUIF_CFLAG_IS_CURSOR_SELECTABLE
     * data: not used
- * **Field definition string (fds):*
+ * **Field definition string (fds):**
     * xy: Left position of the text (required)
     * arg: Form numner (required)
     * text: Button label
