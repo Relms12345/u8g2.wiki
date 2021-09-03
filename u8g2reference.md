@@ -290,6 +290,46 @@ u8g2.drawBox(3,7,25,15);
 ```
 ![ref/u8g2_box.png](ref/u8g2_box.png)
 
+## drawButtonUTF8
+  * **C++/Arduino:**
+```
+void U8G2::drawButtonUTF8(u8g2_uint_t x, u8g2_uint_t y, u8g2_uint_t flags, u8g2_uint_t width, u8g2_uint_t padding_h, u8g2_uint_t padding_v, const char *text)
+```
+  * **C:**
+```
+void u8g2_DrawButtonUTF8(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, u8g2_uint_t flags, u8g2_uint_t width, u8g2_uint_t padding_h, u8g2_uint_t padding_v, const char *text)
+```
+  * **Description:** Draw a frame / box around a provided text. This is similar to [drawUTF8](u8g2reference#drawutf8),
+  but adds some decoration to the text. 
+  
+  | Flag | Description |
+  |-------|----------------|
+  | `U8G2_BTN_BW0` | No frame around the text |
+  | `U8G2_BTN_BW1` | Frame around the text, 1 pixel border width |
+  | `U8G2_BTN_BW2` | Frame around the text, 2 pixel border width |
+  | `U8G2_BTN_BW3` | Frame around the text, 3 pixel border width |  
+  | `U8G2_BTN_SHADOW0` | Enable shadow, no gap to the frame |
+  | `U8G2_BTN_SHADOW1` | Enable shadow, 1 pixel gap to the frame |
+  | `U8G2_BTN_SHADOW2` | Enable shadow, 2 pixel gap to the frame |
+  | `U8G2_BTN_INV` | Invert the text |
+  | `U8G2_BTN_HCENTER` | Center the text inside the frame and change the reference position to the center of the text |
+    
+  * **Arguments:**
+    * `u8g2` : Pointer to the `u8g2` structure (C interface only).
+    * `x`, `y`: Position of the first character on the display. If `U8G2_BTN_HCENTER` is used, then this is the center position of the text.
+    * `flags`:  See table above. Multiple flags can be used with the "or" operator.
+    * `width`:  Minimum width of the text. If 0 (or lower than the text width), then the text width is used for the frame.
+    * `padding_h`: Extra space before and after the text.
+    * `padding_v`: Extra space above and below the text.
+    * `text`: UTF8 encoded string which will be drawn on the display.
+  * **Returns:**
+  * **See also:** [setFont](u8g2reference#setfont) [drawUTF8](u8g2reference#drawutf8)
+  * **Example:** 
+```
+u8g2.drawBox(3,7,25,15);
+```
+![ref/u8g2_box.png](ref/u8g2_box.png)
+
 ## drawCircle
   * **C++/Arduino:** 
 ```
