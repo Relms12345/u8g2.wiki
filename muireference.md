@@ -478,3 +478,18 @@ void loop(void) {
   }
 ```
  
+# MUI Reference
+
+## Predefine MUI Functions
+
+### 
+
+ * **Prototype:**  `uint8_t mui_goto_frame_button_invers_select_u8g2(mui_t *ui, uint8_t msg)`
+ * **Description:**
+    A button with size equal to button text plus one pixel padding
+    The button has a one pixel frame around the text.
+    If the selected, then the form will change to the specified form number.
+ * **Style:**
+  | No Selection | Text + Frame |
+  | Cursor Selection | Inverse Text + Frame |
+  
