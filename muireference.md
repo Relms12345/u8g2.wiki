@@ -1,22 +1,6 @@
 
 [tocstart]: # (toc start)
 
-  * [Introduction](#introduction)
-    * [MUI](#mui)
-    * [Graphical User Interface](#graphical-user-interface)
-  * [Minimal Example](#minimal-example)
-    * [Includes and Constructors](#includes-and-constructors)
-    * [MUIF](#muif)
-    * [ Form Definition String (FDS)](#-form-definition-string-fds)
-    * [Arduino Setup](#arduino-setup)
-    * [Arduino Loop: Draw User Interface](#arduino-loop-draw-user-interface)
-    * [Arduino Loop: Map and Execute Events](#arduino-loop-map-and-execute-events)
-    * [Arduino Loop: Inactive User Interface](#arduino-loop-inactive-user-interface)
-    * [Minimal Example Summary](#minimal-example-summary)
-  * [MUICountDown Example](#muicountdown-example)
-    * [Event Mapping and Action Execution](#event-mapping-and-action-execution)
-    * [Field Processing Functions (MUIF)](#field-processing-functions-muif)
-
 [tocend]: # (toc end)
 
 # Introduction
@@ -344,7 +328,7 @@ The following topics are not covered or may require more details:
 
 The code examples in the following sections are taken from the "MUICountDown" example.
 
-[Full Arduino code of for this example](https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8g2_page_buffer/MUICountDown/MUICountDown.ino)
+[Full Arduino code for this example](https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8g2_page_buffer/MUICountDown/MUICountDown.ino)
 
 ![ref/mui_count_down.png](ref/mui_count_down.png)
 
@@ -423,3 +407,74 @@ extern "C" uint8_t mui_style_helv_r_08(mui_t *ui, uint8_t msg)
 
 The field processing function will receive serveral messages, but the style must be
 changed only if the `MUIF_MSG_DRAW` message is passed to the function.
+
+## Form Definition String (FDS)
+
+``` C++
+fds_t fds_data[] MUI_PROGMEM = 
+MUI_FORM(1)
+MUI_STYLE(0)
+MUI_LABEL(5,12, "Countdown Time")
+MUI_LABEL(5,30, "Seconds:")
+MUI_XY("IN",60, 30)
+MUI_XYT("LV",64, 59, " OK ")
+;
+```
+The form definition string defines all the forms. One form describes the position of each field on the display:
+
+![ref/mui_count_down.png](ref/mui_count_down.png)
+
+ * A form always starts with the `MUI_FORM()` command. Each form must have a unique number (here: 1).
+ * Each form should be followed by `MUI_STYLE()` command, which should define a suitable font for the following commands.
+ * The `MUI_LABEL` will place a read only text at the specified postion. `MUI_LABEL(x,y,s)` could be replaced by `MUI_XYT(".L", x, y, s)`,
+ however `MUI_LABEL` will occupy lesser flash ROM area.
+ * The declaration must include MUI_PROGMEM to place the content in flash ROM area.
+ 
+## Leave and Enter the Menu System
+
+The function `mui.isFormActive()` checks whether there is an active form (menu). The arduino loop should look like this:
+
+``` C++
+void loop(void) {
+  if ( mui.isFormActive() ) {
+    // draw the menu and handle user events
+  } else {
+    // display your own content, do something else
+  }
+```
+
+The function `mui.LeaveForm` will close the current form. As a result, `mui.isFormActive()` will return false.
+However: The content on the display is not modified and probably still displays the last form. It is the responsibility of your code to clear the display.
+This could be done by checking whether the form is still active after handling of the user events:
+
+``` C++
+void loop(void) {
+  if ( mui.isFormActive() ) {
+    // draw the menu and handle user events
+    if ( mui.isFormActive() == false ) {
+      // clear display
+    }
+  } else {
+    // display your own content, do something else
+  }
+```
+
+Please note, that the button `mui_leave_menu_frame_button_invers_select_u8g2` will also call `mui.LeaveForm`:  `mui_leave_menu_frame_button_invers_select_u8g2`
+terminates the menu and handles over controll to your own code.
+
+Jumping back to the menu system is simple: Just call `mui.gotoForm`:
+
+``` C++
+void loop(void) {
+  if ( mui.isFormActive() ) {
+    // draw the menu and handle user events
+    if ( mui.isFormActive() == false ) {
+      // clear display
+    }
+  } else {
+    // display your own content, do something else
+    if ( all_is_done )
+      mui.gotoForm(/* form_id= */ 1, /* initial_cursor_position= */ 0);      
+  }
+```
+ 
