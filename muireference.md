@@ -490,6 +490,16 @@ void loop(void) {
     The button has a one pixel frame around the text.
     If the selected, then the form will change to the specified form number.
  * **Style:**
-  | No Selection | Text + Frame |
-  | Cursor Selection | Inverse Text + Frame |
-  
+    * No Selection: Text + Frame
+    * Cursor Selection: Inverse Text + Frame
+ * **Style:**
+    * No Selection: Text + Frame
+    * Cursor Selection: Inverse Text + Frame
+ * **User interface field list (MUIF):*
+    * flags: MUIF_CFLAG_IS_CURSOR_SELECTABLE
+    * data: not used
+ * **Field definition string (fds):*
+    * xy: Left position of the text (required)
+    * arg: Form numner (required)
+    * text: Button label
+ * **Suggested FDS Macro**: `MUI_XYAT(x, y, arg, text)`
