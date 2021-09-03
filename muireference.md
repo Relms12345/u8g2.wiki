@@ -482,7 +482,7 @@ void loop(void) {
 
 ## Predefine MUI Functions
 
-### 
+### mui_goto_frame_button_invers_select_u8g2
 
  * **Prototype:**  `uint8_t mui_goto_frame_button_invers_select_u8g2(mui_t *ui, uint8_t msg)`
  * **Description:**
@@ -494,7 +494,7 @@ void loop(void) {
     * Cursor Selection: Inverse Text + Frame
  * **User interface field list (MUIF):**
     * flags: MUIF_CFLAG_IS_CURSOR_SELECTABLE
-    * data: not used
+    * data: 0 (not used)
  * **Field definition string (fds):**
     * xy: Left position of the text (required)
     * arg: Form numner (required)
