@@ -462,7 +462,7 @@ void loop(void) {
 Please note, that the button `mui_leave_menu_frame_button_invers_select_u8g2` will also call `mui.LeaveForm`:  `mui_leave_menu_frame_button_invers_select_u8g2`
 terminates the menu and handles over controll to your own code.
 
-Jumping back to the menu system is simple: Just call `mui.gotoForm`:
+Jumping back to the menu system is simple: Just call `mui.gotoForm()`. `mui.isFormActive()` will return true after successful call to `mui.gotoForm()`.
 
 ``` C++
 void loop(void) {
