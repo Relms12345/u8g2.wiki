@@ -324,11 +324,12 @@ void u8g2_DrawButtonUTF8(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, u8g2_uint_t
     * `text`: UTF8 encoded string which will be drawn on the display.
   * **Returns:**
   * **See also:** [setFont](u8g2reference#setfont) [drawUTF8](u8g2reference#drawutf8)
-  * **Example:** 
+  * **Example 1:** 
 ```
-u8g2.drawBox(3,7,25,15);
+u8g2.setFont(u8g2_font_helvR08_tr);
+u8g2.drawButtonUTF8(62, 20, U8G2_BTN_BW2, 0,  2,  2, "Btn" );
 ```
-![ref/u8g2_box.png](ref/u8g2_box.png)
+![ref/u8g2_button1.png](ref/u8g2_button1.png)
 
 ## drawCircle
   * **C++/Arduino:** 
