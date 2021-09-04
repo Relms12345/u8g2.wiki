@@ -1,5 +1,26 @@
 
+
 [tocstart]: # (toc start)
+
+  * [Introduction](#introduction)
+    * [MUI](#mui)
+    * [Graphical User Interface](#graphical-user-interface)
+  * [Minimal Example](#minimal-example)
+    * [Includes and Constructors](#includes-and-constructors)
+    * [MUIF](#muif)
+    * [ Form Definition String (FDS)](#-form-definition-string-fds)
+    * [Arduino Setup](#arduino-setup)
+    * [Arduino Loop: Draw User Interface](#arduino-loop-draw-user-interface)
+    * [Arduino Loop: Map and Execute Events](#arduino-loop-map-and-execute-events)
+    * [Arduino Loop: Inactive User Interface](#arduino-loop-inactive-user-interface)
+    * [Minimal Example Summary](#minimal-example-summary)
+  * [MUICountDown Example](#muicountdown-example)
+    * [Event Mapping and Action Execution](#event-mapping-and-action-execution)
+    * [Field Processing Functions (MUIF)](#field-processing-functions-muif)
+    * [Form Definition String (FDS)](#form-definition-string-fds)
+    * [Leave and Enter the Menu System](#leave-and-enter-the-menu-system)
+  * [MUI Reference](#mui-reference)
+    * [Predefine MUI Functions](#predefine-mui-functions)
 
 [tocend]: # (toc end)
 
@@ -480,7 +501,7 @@ void loop(void) {
  
 # MUI Reference
 
-## Predefine MUI Functions
+## Predefined MUI Functions
 
 ### mui_label_u8g2
 
@@ -571,3 +592,4 @@ void loop(void) {
     * arg: Exit value (optional)
     * text: Button label
  * **Suggested FDS Macro**: `MUI_XYT(id, x, y, text)` or `MUI_XYAT(id, x, y, arg, text)`
+
