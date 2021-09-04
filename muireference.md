@@ -482,6 +482,20 @@ void loop(void) {
 
 ## Predefine MUI Functions
 
+### mui_label_u8g2
+
+ * **Prototype:**  `uint8_t mui_label_u8g2(mui_t *ui, uint8_t msg)`
+ * **Description:**
+    A read only field element which just displayes the provided UTF8 string.
+ * **Style:** Text only
+ * **User interface field list (MUIF):**
+    * flags: 0
+    * data: 0 (not used)
+ * **Field definition string (fds):**
+    * xy: Left position of the text (required)
+    * text: The UTF8 string which should be shown
+ * **Suggested FDS Macro**: `MUI_LABEL` for id=`.L`, otherwise `MUI_XYAT(id, x, y, arg, text)`
+
 ### mui_goto_frame_button_invers_select_u8g2 
 
  * **Prototype:**  `uint8_t mui_goto_frame_button_invers_select_u8g2(mui_t *ui, uint8_t msg)`
@@ -499,4 +513,4 @@ void loop(void) {
     * xy: Left position of the text (required)
     * arg: Form numner (required)
     * text: Button label
- * **Suggested FDS Macro**: `MUI_XYAT(x, y, arg, text)`
+ * **Suggested FDS Macro**: `MUI_XYAT(id, x, y, arg, text)`
