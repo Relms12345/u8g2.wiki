@@ -617,8 +617,8 @@ void loop(void) {
  * **Description:**
     Select one of multiple options. 
     The current option is read from and written to the location provided by the data pointer (address of `uint8_t` variable).
-    Value `0` is the first element.
-    The options are provided as string, separated by `|`. For example the string `red|green|blue` contains three options. `red` has the number `0`, 
+    Value `0` is the first option.
+    The options are provided as a string, separated by `|`. For example the string `"red|green|blue"` contains three options. `red` has the number `0`, 
     `green` the number `1`, `blue` the number `2`.
     Pressing select, will cycle through the options.
  * **Style:**
