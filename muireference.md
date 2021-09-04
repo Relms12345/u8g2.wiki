@@ -616,7 +616,7 @@ void loop(void) {
  * **Prototype:**  `uint8_t mui_single_line_option_invers_select_u8g2(mui_t *ui, uint8_t msg)`
  * **Description:**
     Select one of multiple options. 
-    The the current selection is read from and written to the location provided as data pointer (address of `uint8_t` valiable).
+    The current option is read from and written to the location provided by the data pointer (address of `uint8_t` variable).
     Value `0` is the first element.
     The options are provided as string, separated by `|`. For example the string `red|green|blue` contains three options. `red` has the number `0`, 
     `green` the number `1`, `blue` the number `2`.
