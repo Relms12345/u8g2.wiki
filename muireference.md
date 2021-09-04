@@ -620,7 +620,7 @@ void loop(void) {
     Value `0` is the first option.
     The options are provided as a string, separated by `|`. For example the string `"red|green|blue"` contains three options. `red` has the number `0`, 
     `green` the number `1`, `blue` the number `2`.
-    Pressing select, will cycle through the options.
+    Pressing select will cycle through the options.
  * **Style:**
     * No Selection: Text
     * Cursor Selection: Inverse Text
@@ -630,6 +630,39 @@ void loop(void) {
  * **Field definition string (fds):**
     * xy: Left position of the text (required)
     * arg: -
-    * text: A `|` separated string thing with selectable options.
+    * text: A `|` separated string thing with selectable options (required)
  * **Suggested FDS Macro**: `MUI_XYT(id, x, y, optionvalues)`
 
+### mui_select_options_parent_invers_select_u8g2
+
+ * **Prototype:**  `uint8_t mui_select_options_parent_invers_select_u8g2(mui_t *ui, uint8_t msg)`
+ * **Description:**
+    Select one of multiple options. This is similar to [mui_single_line_option_invers_select_u8g2](muireference#mui_single_line_option_invers_select_u8g2), but the
+    selection itself will happen on a different form.
+    The current option is read from and written to the location provided by the data pointer (address of `uint8_t` variable).
+    Value `0` is the first option.
+    The options are provided as a string, separated by `|`. For example the string `"red|green|blue"` contains three options. `red` has the number `0`, 
+    `green` the number `1`, `blue` the number `2`.
+    Pressing select will open a new form where the user can select one of the options.
+    The new form requires one field ([mui_single_line_option_invers_select_u8g2](muireference#mui_single_line_option_invers_select_u8g2)) for each of the options provided in the option string.
+ * **Style:**
+    * No Selection: Text
+    * Cursor Selection: Inverse Text
+ * **User interface field list (MUIF):**
+    * flags: MUIF_CFLAG_IS_CURSOR_SELECTABLE
+    * data: Pointer to `uint8_t` for the user selected option.
+ * **Field definition string (fds):**
+    * xy: Left position of the text (required)
+    * arg: Form number (required)
+    * text: A `|` separated string thing with selectable options (required)
+ * **Suggested FDS Macro**: `MUI_XYAT(id, x, y, formnumber, optionvalues)`
+ * **Example**: 
+ ```
+  uint8_t color_input;
+  ...
+  MUIF("IC",MUIF_CFLAG_IS_CURSOR_SELECTABLE,&color_input,mui_select_options_parent_invers_select_u8g2),
+  MUIF("OC",MUIF_CFLAG_IS_CURSOR_SELECTABLE,&color_input,mui_select_options_child_invers_select_u8g2),
+  ...
+  MUI_LABEL(5,43, "Color:")
+  MUI_XYAT("IC",50, 43, 12, "red|green|blue")     /* jump to sub form 12 */
+ ```
