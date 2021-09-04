@@ -500,9 +500,9 @@ void loop(void) {
 
  * **Prototype:**  `uint8_t mui_goto_frame_button_invers_select_u8g2(mui_t *ui, uint8_t msg)`
  * **Description:**
-    A button with size equal to button text plus one pixel padding
+    A button with size equal to button text plus one pixel padding.
     The button has a one pixel frame around the text.
-    If the selected, then the form will change to the specified form number.
+    If selected, then the form will change to the specified form number.
  * **Style:**
     * No Selection: Text + Frame
     * Cursor Selection: Inverse Text + Frame
@@ -511,6 +511,63 @@ void loop(void) {
     * data: 0 (not used)
  * **Field definition string (fds):**
     * xy: Left position of the text (required)
-    * arg: Form numner (required)
+    * arg: Form number (required)
     * text: Button label
  * **Suggested FDS Macro**: `MUI_XYAT(id, x, y, arg, text)`
+
+### mui_goto_half_width_frame_button_invers_select_u8g2
+
+ * **Prototype:**  `uint8_t mui_goto_half_width_frame_button_invers_select_u8g2(mui_t *ui, uint8_t msg)`
+ * **Description:**
+    A button with size equal to half of the display width.
+    If selected, then the form will change to the specified form number.
+ * **Style:**
+    * No Selection: Text + Frame
+    * Cursor Selection: Inverse Text + Frame
+ * **User interface field list (MUIF):**
+    * flags: MUIF_CFLAG_IS_CURSOR_SELECTABLE
+    * data: 0 (not used)
+ * **Field definition string (fds):**
+    * xy: Left position of the text (required)
+    * arg: Form number (required)
+    * text: Button label
+ * **Suggested FDS Macro**: `MUI_XYAT(id, x, y, arg, text)`
+
+### mui_goto_line_button_invers_select_u8g2
+
+ * **Prototype:**  `uint8_t mui_goto_line_button_invers_select_u8g2(mui_t *ui, uint8_t msg)`
+ * **Description:**
+    A button with size equal to the display width. There is no frame around the button.
+    If selected, then the form will change to the specified form number.
+ * **Style:**
+    * No Selection: Text
+    * Cursor Selection: Inverse Text
+ * **User interface field list (MUIF):**
+    * flags: MUIF_CFLAG_IS_CURSOR_SELECTABLE
+    * data: 0 (not used)
+ * **Field definition string (fds):**
+    * xy: Left position of the text (required)
+    * arg: Form number (required)
+    * text: Button label
+ * **Suggested FDS Macro**: `MUI_XYAT(id, x, y, arg, text)`
+
+
+### mui_leave_menu_frame_button_invers_select_u8g2
+
+ * **Prototype:**  `uint8_t mui_leave_menu_frame_button_invers_select_u8g2(mui_t *ui, uint8_t msg)`
+ * **Description:**
+    A button with size equal to button text plus one pixel padding (see  also [mui_goto_frame_button_invers_select_u8g2](muireference#mui_goto_frame_button_invers_select_u8g2))
+    The button has a one pixel frame around the text.
+    If selected, then the menu system will be set to inactive state, `mui.isFormActive()` will return false.
+    The optional argument value is stored at the specified data location. `0` is assumed if there is no argument provided.
+ * **Style:**
+    * No Selection: Text + Frame
+    * Cursor Selection: Inverse Text + Frame
+ * **User interface field list (MUIF):**
+    * flags: MUIF_CFLAG_IS_CURSOR_SELECTABLE
+    * data: Pointer to `uint8_t` (optional)
+ * **Field definition string (fds):**
+    * xy: Left position of the text (required)
+    * arg: Exit value (optional)
+    * text: Button label
+ * **Suggested FDS Macro**: `MUI_XYT(id, x, y, text)` or `MUI_XYAT(id, x, y, arg, text)`
