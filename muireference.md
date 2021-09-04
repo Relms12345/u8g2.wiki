@@ -482,7 +482,7 @@ void loop(void) {
 
 ## Predefine MUI Functions
 
-### mui_goto_frame_button_invers_select_u8g2
+### mui_goto_frame_button_invers_select_u8g2 
 
  * **Prototype:**  `uint8_t mui_goto_frame_button_invers_select_u8g2(mui_t *ui, uint8_t msg)`
  * **Description:**
