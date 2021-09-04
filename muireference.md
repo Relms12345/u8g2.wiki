@@ -20,7 +20,7 @@
     * [Form Definition String (FDS)](#form-definition-string-fds)
     * [Leave and Enter the Menu System](#leave-and-enter-the-menu-system)
   * [MUI Reference](#mui-reference)
-    * [Predefine MUI Functions](#predefine-mui-functions)
+    * [Predefined MUI Functions](#predefine-mui-functions)
 
 [tocend]: # (toc end)
 
@@ -592,4 +592,44 @@ void loop(void) {
     * arg: Exit value (optional)
     * text: Button label
  * **Suggested FDS Macro**: `MUI_XYT(id, x, y, text)` or `MUI_XYAT(id, x, y, arg, text)`
+
+### mui_input_uint8_invers_select_u8g2
+
+ * **Prototype:**  `uint8_t mui_input_uint8_invers_select_u8g2(mui_t *ui, uint8_t msg)`
+ * **Description:**
+    Enter a number between 0 and 9. The range can not be modified, however you could copy and place a modified version of this function into your own code.
+    The value is read from and written to the location provided as data pointer (address of `uint8_t` valiable).
+ * **Style:**
+    * No Selection: Text
+    * Cursor Selection: Inverse Text
+ * **User interface field list (MUIF):**
+    * flags: MUIF_CFLAG_IS_CURSOR_SELECTABLE
+    * data: Pointer to `uint8_t` for the user defined value.
+ * **Field definition string (fds):**
+    * xy: Left position of the text (required)
+    * arg: -
+    * text: -
+ * **Suggested FDS Macro**: `MUI_XY(id, x, y)`
+
+### mui_single_line_option_invers_select_u8g2
+
+ * **Prototype:**  `uint8_t mui_single_line_option_invers_select_u8g2(mui_t *ui, uint8_t msg)`
+ * **Description:**
+    Select one of multiple options. 
+    The the current selection is read from and written to the location provided as data pointer (address of `uint8_t` valiable).
+    Value `0` is the first element.
+    The options are provided as string, separated by `|`. For example the string `red|green|blue` contains three options. `red` has the number `0`, 
+    `green` the number `1`, `blue` the number `2`.
+    Pressing select, will cycle through the options.
+ * **Style:**
+    * No Selection: Text
+    * Cursor Selection: Inverse Text
+ * **User interface field list (MUIF):**
+    * flags: MUIF_CFLAG_IS_CURSOR_SELECTABLE
+    * data: Pointer to `uint8_t` for the user selected option.
+ * **Field definition string (fds):**
+    * xy: Left position of the text (required)
+    * arg: -
+    * text: A `|` separated string thing with selectable options.
+ * **Suggested FDS Macro**: `MUI_XYT(id, x, y, optionvalues)`
 
