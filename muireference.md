@@ -116,7 +116,7 @@ U8G2_UC1701_EA_DOGS102_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 10, /* dc=*/ 9, /* res
 MUIU8G2 mui;
 
 muif_t muif_list[] MUI_PROGMEM = {  
-  MUIF("BN", MUIF_CFLAG_IS_CURSOR_SELECTABLE, 0, mui_leave_menu_frame_button_invers_select_u8g2),
+  MUIF("BN", MUIF_CFLAG_IS_CURSOR_SELECTABLE, 0, mui_u8g2_btn_exit_wm_fi),
 };
 
 fds_t fds_data[] MUI_PROGMEM = 
@@ -183,7 +183,7 @@ The `mui` will not receive any arguments. This is done later with the `.begin` f
 
 ``` C++
 muif_t muif_list[] MUI_PROGMEM = {  
-  MUIF("BN", MUIF_CFLAG_IS_CURSOR_SELECTABLE, 0, mui_leave_menu_frame_button_invers_select_u8g2),
+  MUIF("BN", MUIF_CFLAG_IS_CURSOR_SELECTABLE, 0, mui_u8g2_btn_exit_wm_fi),
 };
 ```
 
@@ -198,7 +198,7 @@ the arguments for the MUIF are:
   read only field.
  * `0`: This is a pointer to a data value. `0` means, that there is no variable assigned 
   to this field.
- * `mui_leave_menu_frame_button_invers_select_u8g2`: This is the callback function 
+ * `mui_u8g2_btn_exit_wm_fi`: This is the callback function 
   for the field. It will render the button on the display and handle the select event 
   for the corresponding field. The name usually reflects the behaviour ("leave menu") 
   and the visual representation ("frame button invers select"). 
@@ -322,8 +322,8 @@ user interface.
   } /* mui.isFormActive() */
 ```
 
-The `Select Me` button will call the `mui_leave_menu_frame_button_invers_select_u8g2`
-function. If `mui_leave_menu_frame_button_invers_select_u8g2` receives a select
+The `Select Me` button will call the `mui_u8g2_btn_exit_wm_fi`
+function. If `mui_u8g2_btn_exit_wm_fi` receives a select
 action, then the user interface menu will be deactivated. `isFormActive` will return
 false and the program will execute the above code.
 
@@ -389,13 +389,13 @@ muif_t muif_list[]  MUI_PROGMEM = {
   MUIF("S0",0,0,mui_style_helv_r_08),
   
   /* Leave the menu system */
-  MUIF("LV",MUIF_CFLAG_IS_CURSOR_SELECTABLE,&exit_code,mui_leave_menu_frame_button_invers_select_u8g2),
+  MUIF("LV",MUIF_CFLAG_IS_CURSOR_SELECTABLE,&exit_code,mui_u8g2_btn_exit_wm_fi),
   
   /* input for a number between 0 to 9 */
-  MUIF("IN",MUIF_CFLAG_IS_CURSOR_SELECTABLE,&number_input,mui_input_uint8_invers_select_u8g2),
+  MUIF("IN",MUIF_CFLAG_IS_CURSOR_SELECTABLE,&number_input,mui_u8g2_u8_value_0_9_wm_mse_pi),
   
   /* MUI_LABEL uses the fixed ".L" id and is used to place read only text on a form */
-  MUIF(".L",0,0,mui_label_u8g2)
+  MUIF(".L",0,0,mui_u8g2_draw_text)
 };
 ```
 
@@ -407,7 +407,7 @@ be used for the identifier. However some identifier have a special meaning:
  * Identifer, starting with "." are reserved for special predefined fields.  
 
 The ".L" defines a read only text on the display. Usually the predefined field processing
-function `mui_label_u8g2` should be assigned to the ".L" identifier.
+function `mui_u8g2_draw_text` should be assigned to the ".L" identifier.
 
 The "S0" style identifier requires a custom field processing
 function which defines the desired font in this case:
@@ -480,7 +480,7 @@ void loop(void) {
   }
 ```
 
-Please note, that the button `mui_leave_menu_frame_button_invers_select_u8g2` will also call `mui.LeaveForm`:  `mui_leave_menu_frame_button_invers_select_u8g2`
+Please note, that the button `mui_u8g2_btn_exit_wm_fi` will also call `mui.LeaveForm`:  `mui_leave_menu_frame_button_invers_select_u8g2`
 terminates the menu and handles over controll to your own code.
 
 Jumping back to the menu system is simple: Just call `mui.gotoForm()`. `mui.isFormActive()` will return true after successful call to `mui.gotoForm()`.
@@ -503,9 +503,9 @@ void loop(void) {
 
 ## Predefined MUI Functions
 
-### mui_label_u8g2
+### mui_u8g2_draw_text
 
- * **Prototype:**  `uint8_t mui_label_u8g2(mui_t *ui, uint8_t msg)`
+ * **Prototype:**  `uint8_t mui_u8g2_draw_text(mui_t *ui, uint8_t msg)`
  * **Description:**
     A read only field element which just displayes the provided UTF8 string.
  * **Style:** Text only
@@ -517,9 +517,9 @@ void loop(void) {
     * text: The UTF8 string which should be shown
  * **Suggested FDS Macro**: `MUI_LABEL` for id=`.L`, otherwise `MUI_XYAT(id, x, y, arg, text)`
 
-### mui_goto_frame_button_invers_select_u8g2 
+### mui_u8g2_btn_jmp_wm_fi 
 
- * **Prototype:**  `uint8_t mui_goto_frame_button_invers_select_u8g2(mui_t *ui, uint8_t msg)`
+ * **Prototype:**  `uint8_t mui_u8g2_btn_jmp_wm_fi(mui_t *ui, uint8_t msg)`
  * **Description:**
     A button with size equal to button text plus one pixel padding.
     The button has a one pixel frame around the text.
@@ -536,9 +536,9 @@ void loop(void) {
     * text: Button label
  * **Suggested FDS Macro**: `MUI_XYAT(id, x, y, arg, text)`
 
-### mui_goto_half_width_frame_button_invers_select_u8g2
+### mui_u8g2_btn_jmp_w2_fi
 
- * **Prototype:**  `uint8_t mui_goto_half_width_frame_button_invers_select_u8g2(mui_t *ui, uint8_t msg)`
+ * **Prototype:**  `uint8_t mui_u8g2_btn_jmp_w2_fi(mui_t *ui, uint8_t msg)`
  * **Description:**
     A button with size equal to half of the display width.
     If selected, then the form will change to the specified form number.
@@ -554,9 +554,9 @@ void loop(void) {
     * text: Button label
  * **Suggested FDS Macro**: `MUI_XYAT(id, x, y, arg, text)`
 
-### mui_goto_line_button_invers_select_u8g2
+### mui_u8g2_btn_jmp_w1_fi
 
- * **Prototype:**  `uint8_t mui_goto_line_button_invers_select_u8g2(mui_t *ui, uint8_t msg)`
+ * **Prototype:**  `uint8_t mui_u8g2_btn_jmp_w1_fi(mui_t *ui, uint8_t msg)`
  * **Description:**
     A button with size equal to the display width. There is no frame around the button.
     If selected, then the form will change to the specified form number.
@@ -573,11 +573,11 @@ void loop(void) {
  * **Suggested FDS Macro**: `MUI_XYAT(id, x, y, arg, text)`
 
 
-### mui_leave_menu_frame_button_invers_select_u8g2
+### mui_u8g2_btn_exit_wm_fi
 
- * **Prototype:**  `uint8_t mui_leave_menu_frame_button_invers_select_u8g2(mui_t *ui, uint8_t msg)`
+ * **Prototype:**  `uint8_t mui_u8g2_btn_exit_wm_fi(mui_t *ui, uint8_t msg)`
  * **Description:**
-    A button with size equal to button text plus one pixel padding (see  also [mui_goto_frame_button_invers_select_u8g2](muireference#mui_goto_frame_button_invers_select_u8g2))
+    A button with size equal to button text plus one pixel padding (see  also [mui_u8g2_btn_jmp_wm_fi](muireference#mui_goto_frame_button_invers_select_u8g2))
     The button has a one pixel frame around the text.
     If selected, then the menu system will be set to inactive state, `mui.isFormActive()` will return false.
     The optional argument value is stored at the specified data location. `0` is assumed if there is no argument provided.
@@ -593,9 +593,9 @@ void loop(void) {
     * text: Button label
  * **Suggested FDS Macro**: `MUI_XYT(id, x, y, text)` or `MUI_XYAT(id, x, y, arg, text)`
 
-### mui_input_uint8_invers_select_u8g2
+### mui_u8g2_u8_value_0_9_wm_mse_pi
 
- * **Prototype:**  `uint8_t mui_input_uint8_invers_select_u8g2(mui_t *ui, uint8_t msg)`
+ * **Prototype:**  `uint8_t mui_u8g2_u8_value_0_9_wm_mse_pi(mui_t *ui, uint8_t msg)`
  * **Description:**
     Enter a number between 0 and 9. The range can not be modified, however you could copy and place a modified version of this function into your own code.
     The value is read from and written to the location provided as data pointer (address of `uint8_t` valiable).
@@ -611,9 +611,9 @@ void loop(void) {
     * text: -
  * **Suggested FDS Macro**: `MUI_XY(id, x, y)`
 
-### mui_single_line_option_invers_select_u8g2
+### mui_u8g2_u8_opt_line_wa_mse_pi
 
- * **Prototype:**  `uint8_t mui_single_line_option_invers_select_u8g2(mui_t *ui, uint8_t msg)`
+ * **Prototype:**  `uint8_t mui_u8g2_u8_opt_line_wa_mse_pi(mui_t *ui, uint8_t msg)`
  * **Description:**
     Select one of multiple options. 
     The current option is read from and written to the location provided by the data pointer (address of `uint8_t` variable).
@@ -633,18 +633,18 @@ void loop(void) {
     * text: A `|` separated string thing with selectable options (required)
  * **Suggested FDS Macro**: `MUI_XYT(id, x, y, optionvalues)`
 
-### mui_select_options_parent_invers_select_u8g2
+### mui_u8g2_u8_opt_parent_wa_mse_pi
 
- * **Prototype:**  `uint8_t mui_select_options_parent_invers_select_u8g2(mui_t *ui, uint8_t msg)`
+ * **Prototype:**  `uint8_t mui_u8g2_u8_opt_parent_wa_mse_pi(mui_t *ui, uint8_t msg)`
  * **Description:**
-    Select one of multiple options. This is similar to [mui_single_line_option_invers_select_u8g2](muireference#mui_single_line_option_invers_select_u8g2), but the
+    Select one of multiple options. This is similar to [mui_u8g2_u8_opt_line_wa_mse_pi](muireference#mui_single_line_option_invers_select_u8g2), but the
     selection itself will happen on a different form.
     The current option is read from and written to the location provided by the data pointer (address of `uint8_t` variable).
     Value `0` is the first option.
     The options are provided as a string, separated by `|`. For example the string `"red|green|blue"` contains three options. `red` has the number `0`, 
     `green` the number `1`, `blue` the number `2`.
     Pressing select will open a new form where the user can select one of the options.
-    The new form requires a field ([mui_select_options_child_invers_select_u8g2](muireference#mui_select_options_child_invers_select_u8g2)) for each of the options provided in the option string.
+    The new form requires a field ([mui_u8g2_u8_opt_child_wm_mse_pi](muireference#mui_select_options_child_invers_select_u8g2)) for each of the options provided in the option string.
  * **Style:**
     * No Selection: Text
     * Cursor Selection: Inverse Text
@@ -660,19 +660,19 @@ void loop(void) {
  ```
   uint8_t color_input;
   ...
-  MUIF("IC",MUIF_CFLAG_IS_CURSOR_SELECTABLE,&color_input,mui_select_options_parent_invers_select_u8g2),
-  MUIF("OC",MUIF_CFLAG_IS_CURSOR_SELECTABLE,&color_input,mui_select_options_child_invers_select_u8g2),
+  MUIF("IC",MUIF_CFLAG_IS_CURSOR_SELECTABLE,&color_input,mui_u8g2_u8_opt_parent_wa_mse_pi),
+  MUIF("OC",MUIF_CFLAG_IS_CURSOR_SELECTABLE,&color_input,mui_u8g2_u8_opt_child_wm_mse_pi),
   ...
   MUI_LABEL(5,43, "Color:")
   MUI_XYAT("IC",50, 43, 12, "red|green|blue")     /* jump to sub form 12 */
  ```
 
-### mui_select_options_child_invers_select_u8g2
+### mui_u8g2_u8_opt_child_wm_mse_pi
 
- * **Prototype:**  `uint8_t mui_select_options_child_invers_select_u8g2(mui_t *ui, uint8_t msg)`
+ * **Prototype:**  `uint8_t mui_u8g2_u8_opt_child_wm_mse_pi(mui_t *ui, uint8_t msg)`
  * **Description:**
     Select one of multiple options. 
-    This MUIF will display one of the options provided by its parent ([mui_select_options_parent_invers_select_u8g2](muireference#mui_select_options_parent_invers_select_u8g2)).
+    This MUIF will display one of the options provided by its parent ([mui_u8g2_u8_opt_parent_wa_mse_pi](muireference#mui_select_options_parent_invers_select_u8g2)).
     It will also takeover and display the option from the parent's option string (unless this option is overwritten by the text argument for this field).
     The current option is read from and written to the location provided by the data pointer (address of `uint8_t` variable).
     There must be exactly one child field for each option provided by the parent. The `arg` parameter of the field denotes the number of the option 
@@ -692,8 +692,8 @@ void loop(void) {
  ```
   uint8_t color_input;
   ...
-  MUIF("IC",MUIF_CFLAG_IS_CURSOR_SELECTABLE,&color_input,mui_select_options_parent_invers_select_u8g2),
-  MUIF("OC",MUIF_CFLAG_IS_CURSOR_SELECTABLE,&color_input,mui_select_options_child_invers_select_u8g2),
+  MUIF("IC",MUIF_CFLAG_IS_CURSOR_SELECTABLE,&color_input,mui_u8g2_u8_opt_parent_wa_mse_pi),
+  MUIF("OC",MUIF_CFLAG_IS_CURSOR_SELECTABLE,&color_input,mui_u8g2_u8_opt_child_wm_mse_pi),
   ...
   MUI_LABEL(5,43, "Color:")
   MUI_XYAT("IC",50, 43, 12, "red|green|blue")     /* jump to sub form 12 */
