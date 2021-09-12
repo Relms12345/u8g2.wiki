@@ -352,6 +352,7 @@ Discussion: https://github.com/olikraus/u8g2/issues/117
   * Detailed instructions here https://github.com/olikraus/u8g2/wiki/u8g2as7.
   * More recent step by step tutorial on instructables.com: https://www.instructables.com/ST7920-LCD-With-ATmega328-in-Atmel-Studio-Using-SP
   * Software SPI example here https://github.com/olikraus/u8g2/issues/175.
+  * Video Tutorial (I2C SSD1306): https://youtu.be/TO7-yxT6Gvw (see also [issue 1578](https://github.com/olikraus/u8g2/issues/1578))
 
 ## STM32
 
