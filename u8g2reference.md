@@ -1012,7 +1012,7 @@ u8g2_uint_t u8g2_GetStrWidth(u8g2_t *u8g2, const char *s);
   * **Returns:** Width of the string if drawn with the current font ([setFont](u8g2reference#setfont)). 
   * **Note:** In v2.29 the returned value might be (a little bit) larger than in the previous versions of u8g2. Undef `U8G2_BALANCED_STR_WIDTH_CALCULATION` in u8g2.h to restore the old behaviour.
   * **See also:** [setFont](u8g2reference#setfont) [drawStr](u8g2reference#drawstr)
-  * **Example:** Draw a frame around a string. getStrWidth() returns 24 although the exact pixel width of "Cage" would be 22 (v2.29  behavior)
+  * **Example:** Draw a frame around a string. getStrWidth() returns 24 (v2.29  behavior, previous behaviour would return 23) although the exact pixel width of "Cage" would be 22. 
 ```  
   u8g2.setFont(u8g2_font_helvR08_tr);
   s = "Cage";
