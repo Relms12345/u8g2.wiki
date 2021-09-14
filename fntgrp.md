@@ -170,6 +170,10 @@ Click on the group name to see all details to the fonts.
 
 ![fntgrpiconic_word_cloud.png](word_cloud/fntgrpiconic_word_cloud.png)
 
+[Streamline](fntgrpstreamline): Icon collection from [https://app.streamlinehq.com/icons/pixel](https://app.streamlinehq.com/icons/pixel).
+
+![fntgrpstreamline_word_cloud.png](word_cloud/fntgrpstreamline_word_cloud.png)
+
 [Academia Sinica](fntgrpacademiasinica)
 
 ![fntgrpacademiasinica_word_cloud.png](word_cloud/fntgrpacademiasinica_word_cloud.png)
