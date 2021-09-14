@@ -1,63 +1,3 @@
-
-[tocstart]: # (toc start)
-
-  * [U8g2 Font List](#u8g2-font-list)
-  * [U8g2 Font names](#u8g2-font-names)
-  * [All U8g2 Fonts, Capital A Height](#all-u8g2-fonts-capital-a-height)
-    * [3 Pixel Height](#3-pixel-height)
-    * [4 Pixel Height](#4-pixel-height)
-    * [5 Pixel Height](#5-pixel-height)
-    * [6 Pixel Height](#6-pixel-height)
-    * [7 Pixel Height](#7-pixel-height)
-    * [8 Pixel Height](#8-pixel-height)
-    * [9 Pixel Height](#9-pixel-height)
-    * [10 Pixel Height](#10-pixel-height)
-    * [11 Pixel Height](#11-pixel-height)
-    * [12 Pixel Height](#12-pixel-height)
-    * [13 Pixel Height](#13-pixel-height)
-    * [14 Pixel Height](#14-pixel-height)
-    * [15 Pixel Height](#15-pixel-height)
-    * [16 Pixel Height](#16-pixel-height)
-    * [17 Pixel Height](#17-pixel-height)
-    * [18 Pixel Height](#18-pixel-height)
-    * [19 Pixel Height](#19-pixel-height)
-    * [20 Pixel Height](#20-pixel-height)
-    * [21 Pixel Height](#21-pixel-height)
-    * [22 Pixel Height](#22-pixel-height)
-    * [23 Pixel Height](#23-pixel-height)
-    * [24 Pixel Height](#24-pixel-height)
-    * [25 Pixel Height](#25-pixel-height)
-    * [26 Pixel Height](#26-pixel-height)
-    * [27 Pixel Height](#27-pixel-height)
-    * [28 Pixel Height](#28-pixel-height)
-    * [29 Pixel Height](#29-pixel-height)
-    * [30 Pixel Height](#30-pixel-height)
-    * [32 Pixel Height](#32-pixel-height)
-    * [33 Pixel Height](#33-pixel-height)
-    * [34 Pixel Height](#34-pixel-height)
-    * [35 Pixel Height](#35-pixel-height)
-    * [38 Pixel Height](#38-pixel-height)
-    * [39 Pixel Height](#39-pixel-height)
-    * [41 Pixel Height](#41-pixel-height)
-    * [42 Pixel Height](#42-pixel-height)
-    * [46 Pixel Height](#46-pixel-height)
-    * [48 Pixel Height](#48-pixel-height)
-    * [49 Pixel Height](#49-pixel-height)
-    * [50 Pixel Height](#50-pixel-height)
-    * [53 Pixel Height](#53-pixel-height)
-    * [54 Pixel Height](#54-pixel-height)
-    * [56 Pixel Height](#56-pixel-height)
-    * [57 Pixel Height](#57-pixel-height)
-    * [58 Pixel Height](#58-pixel-height)
-    * [61 Pixel Height](#61-pixel-height)
-    * [62 Pixel Height](#62-pixel-height)
-    * [63 Pixel Height](#63-pixel-height)
-    * [64 Pixel Height](#64-pixel-height)
-    * [78 Pixel Height](#78-pixel-height)
-    * [92 Pixel Height](#92-pixel-height)
-
-[tocend]: # (toc end)
-
 # U8g2 Font List
 
 This page contains the name of all existing fonts.
@@ -2567,6 +2507,8 @@ u8g2_font_open_iconic_weather_2x_t  [Open Iconic](fntgrpiconic)
 
 u8g2_font_open_iconic_www_2x_t  [Open Iconic](fntgrpiconic)
 
+u8g2_font_streamline_interface_essential_text_t  [streamline](fntgrpstreamline)
+
 u8g2_font_crox3cb_tn  [crox](fntgrpcrox)
 
 u8g2_font_crox3cb_mn  [crox](fntgrpcrox)
@@ -2666,6 +2608,8 @@ u8g2_font_fur17_t_symbol  [Free Universal](fntgrpfreeuniversal)
 
 
 ## 18 Pixel Height
+
+u8g2_font_streamline_internet_network_t  [streamline](fntgrpstreamline)
 
 u8g2_font_ncenB18_tf  [Adobe X11](fntgrpadobex11)
 
@@ -2773,6 +2717,10 @@ u8g2_font_logisoso18_tn  [Logisoso](fntgrplogisoso)
 ## 19 Pixel Height
 
 u8g2_font_battery19_tn  [U8glib](fntgrpu8g)
+
+u8g2_font_streamline_shopping_shipping_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_transportation_t  [streamline](fntgrpstreamline)
 
 u8g2_font_profont29_tf  [Profont](fntgrpprofont)
 
@@ -2891,6 +2839,26 @@ u8g2_font_inb19_mn  [Inconsolata](fntgrpinconsolata)
 
 ## 20 Pixel Height
 
+u8g2_font_streamline_business_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_food_drink_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_health_beauty_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_interface_essential_chart_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_interface_essential_cursor_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_interface_essential_dial_pad_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_interface_essential_hierarchy_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_interface_essential_link_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_technology_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_travel_wayfinding_t  [streamline](fntgrpstreamline)
+
 u8g2_font_courB24_tf  [Adobe X11](fntgrpadobex11)
 
 u8g2_font_courB24_tr  [Adobe X11](fntgrpadobex11)
@@ -2917,6 +2885,98 @@ u8g2_font_fur20_t_symbol  [Free Universal](fntgrpfreeuniversal)
 ## 21 Pixel Height
 
 u8g2_font_emoticons21_tr  [U8glib](fntgrpu8g)
+
+u8g2_font_streamline_all_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_building_real_estate_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_coding_apps_websites_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_computers_devices_electronics_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_content_files_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_design_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_ecology_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_email_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_entertainment_events_hobbies_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_hand_signs_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_interface_essential_action_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_interface_essential_alert_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_interface_essential_audio_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_interface_essential_calendar_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_interface_essential_circle_triangle_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_interface_essential_cog_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_interface_essential_edit_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_interface_essential_expand_shrink_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_interface_essential_eye_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_interface_essential_file_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_interface_essential_help_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_interface_essential_home_menu_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_interface_essential_id_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_interface_essential_key_lock_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_interface_essential_loading_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_interface_essential_login_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_interface_essential_other_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_interface_essential_paginate_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_interface_essential_search_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_interface_essential_setting_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_interface_essential_share_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_interface_essential_wifi_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_interface_essential_zoom_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_logo_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_map_navigation_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_money_payments_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_music_audio_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_pet_animals_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_phone_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_photography_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_romance_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_school_science_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_social_rewards_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_users_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_video_movies_t  [streamline](fntgrpstreamline)
+
+u8g2_font_streamline_weather_t  [streamline](fntgrpstreamline)
 
 u8g2_font_crox5tb_tn  [crox](fntgrpcrox)
 

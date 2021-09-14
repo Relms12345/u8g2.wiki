@@ -1,49 +1,4 @@
 
-[tocstart]: # (toc start)
-
-  * [U8g2 Font List](#u8g2-font-list)
-  * [U8g2 Font Names](#u8g2-font-names)
-  * [U8g2 Fonts, Capital A Height 17..99](#u8g2-fonts-capital-a-height-1799)
-    * [17 Pixel Height](#17-pixel-height)
-    * [18 Pixel Height](#18-pixel-height)
-    * [19 Pixel Height](#19-pixel-height)
-    * [20 Pixel Height](#20-pixel-height)
-    * [21 Pixel Height](#21-pixel-height)
-    * [22 Pixel Height](#22-pixel-height)
-    * [23 Pixel Height](#23-pixel-height)
-    * [24 Pixel Height](#24-pixel-height)
-    * [25 Pixel Height](#25-pixel-height)
-    * [26 Pixel Height](#26-pixel-height)
-    * [27 Pixel Height](#27-pixel-height)
-    * [28 Pixel Height](#28-pixel-height)
-    * [29 Pixel Height](#29-pixel-height)
-    * [30 Pixel Height](#30-pixel-height)
-    * [32 Pixel Height](#32-pixel-height)
-    * [33 Pixel Height](#33-pixel-height)
-    * [34 Pixel Height](#34-pixel-height)
-    * [35 Pixel Height](#35-pixel-height)
-    * [38 Pixel Height](#38-pixel-height)
-    * [39 Pixel Height](#39-pixel-height)
-    * [41 Pixel Height](#41-pixel-height)
-    * [42 Pixel Height](#42-pixel-height)
-    * [46 Pixel Height](#46-pixel-height)
-    * [48 Pixel Height](#48-pixel-height)
-    * [49 Pixel Height](#49-pixel-height)
-    * [50 Pixel Height](#50-pixel-height)
-    * [53 Pixel Height](#53-pixel-height)
-    * [54 Pixel Height](#54-pixel-height)
-    * [56 Pixel Height](#56-pixel-height)
-    * [57 Pixel Height](#57-pixel-height)
-    * [58 Pixel Height](#58-pixel-height)
-    * [61 Pixel Height](#61-pixel-height)
-    * [62 Pixel Height](#62-pixel-height)
-    * [63 Pixel Height](#63-pixel-height)
-    * [64 Pixel Height](#64-pixel-height)
-    * [78 Pixel Height](#78-pixel-height)
-    * [92 Pixel Height](#92-pixel-height)
-
-[tocend]: # (toc end)
-
 # U8g2 Font List
 
  * [Font List 3-8 Pixel Height](fntlist8)
@@ -130,6 +85,8 @@
 
 
 ## 18 Pixel Height
+
+![fntpic/u8g2_font_streamline_internet_network_t_short.png](fntpic/u8g2_font_streamline_internet_network_t_short.png) u8g2_font_streamline_internet_network_t  [streamline](fntgrpstreamline)
 
 ![fntpic/u8g2_font_ncenB18_tf_short.png](fntpic/u8g2_font_ncenB18_tf_short.png) u8g2_font_ncenB18_tf  [Adobe X11](fntgrpadobex11)
 
@@ -237,6 +194,10 @@
 ## 19 Pixel Height
 
 ![fntpic/u8g2_font_battery19_tn_short.png](fntpic/u8g2_font_battery19_tn_short.png) u8g2_font_battery19_tn  [U8glib](fntgrpu8g)
+
+![fntpic/u8g2_font_streamline_shopping_shipping_t_short.png](fntpic/u8g2_font_streamline_shopping_shipping_t_short.png) u8g2_font_streamline_shopping_shipping_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_transportation_t_short.png](fntpic/u8g2_font_streamline_transportation_t_short.png) u8g2_font_streamline_transportation_t  [streamline](fntgrpstreamline)
 
 ![fntpic/u8g2_font_profont29_tf_short.png](fntpic/u8g2_font_profont29_tf_short.png) u8g2_font_profont29_tf  [Profont](fntgrpprofont)
 
@@ -355,6 +316,26 @@
 
 ## 20 Pixel Height
 
+![fntpic/u8g2_font_streamline_business_t_short.png](fntpic/u8g2_font_streamline_business_t_short.png) u8g2_font_streamline_business_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_food_drink_t_short.png](fntpic/u8g2_font_streamline_food_drink_t_short.png) u8g2_font_streamline_food_drink_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_health_beauty_t_short.png](fntpic/u8g2_font_streamline_health_beauty_t_short.png) u8g2_font_streamline_health_beauty_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_interface_essential_chart_t_short.png](fntpic/u8g2_font_streamline_interface_essential_chart_t_short.png) u8g2_font_streamline_interface_essential_chart_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_interface_essential_cursor_t_short.png](fntpic/u8g2_font_streamline_interface_essential_cursor_t_short.png) u8g2_font_streamline_interface_essential_cursor_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_interface_essential_dial_pad_t_short.png](fntpic/u8g2_font_streamline_interface_essential_dial_pad_t_short.png) u8g2_font_streamline_interface_essential_dial_pad_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_interface_essential_hierarchy_t_short.png](fntpic/u8g2_font_streamline_interface_essential_hierarchy_t_short.png) u8g2_font_streamline_interface_essential_hierarchy_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_interface_essential_link_t_short.png](fntpic/u8g2_font_streamline_interface_essential_link_t_short.png) u8g2_font_streamline_interface_essential_link_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_technology_t_short.png](fntpic/u8g2_font_streamline_technology_t_short.png) u8g2_font_streamline_technology_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_travel_wayfinding_t_short.png](fntpic/u8g2_font_streamline_travel_wayfinding_t_short.png) u8g2_font_streamline_travel_wayfinding_t  [streamline](fntgrpstreamline)
+
 ![fntpic/u8g2_font_courB24_tf_short.png](fntpic/u8g2_font_courB24_tf_short.png) u8g2_font_courB24_tf  [Adobe X11](fntgrpadobex11)
 
 ![fntpic/u8g2_font_courB24_tr_short.png](fntpic/u8g2_font_courB24_tr_short.png) u8g2_font_courB24_tr  [Adobe X11](fntgrpadobex11)
@@ -381,6 +362,98 @@
 ## 21 Pixel Height
 
 ![fntpic/u8g2_font_emoticons21_tr_short.png](fntpic/u8g2_font_emoticons21_tr_short.png) u8g2_font_emoticons21_tr  [U8glib](fntgrpu8g)
+
+![fntpic/u8g2_font_streamline_all_t_short.png](fntpic/u8g2_font_streamline_all_t_short.png) u8g2_font_streamline_all_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_building_real_estate_t_short.png](fntpic/u8g2_font_streamline_building_real_estate_t_short.png) u8g2_font_streamline_building_real_estate_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_coding_apps_websites_t_short.png](fntpic/u8g2_font_streamline_coding_apps_websites_t_short.png) u8g2_font_streamline_coding_apps_websites_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_computers_devices_electronics_t_short.png](fntpic/u8g2_font_streamline_computers_devices_electronics_t_short.png) u8g2_font_streamline_computers_devices_electronics_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_content_files_t_short.png](fntpic/u8g2_font_streamline_content_files_t_short.png) u8g2_font_streamline_content_files_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_design_t_short.png](fntpic/u8g2_font_streamline_design_t_short.png) u8g2_font_streamline_design_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_ecology_t_short.png](fntpic/u8g2_font_streamline_ecology_t_short.png) u8g2_font_streamline_ecology_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_email_t_short.png](fntpic/u8g2_font_streamline_email_t_short.png) u8g2_font_streamline_email_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_entertainment_events_hobbies_t_short.png](fntpic/u8g2_font_streamline_entertainment_events_hobbies_t_short.png) u8g2_font_streamline_entertainment_events_hobbies_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_hand_signs_t_short.png](fntpic/u8g2_font_streamline_hand_signs_t_short.png) u8g2_font_streamline_hand_signs_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_interface_essential_action_t_short.png](fntpic/u8g2_font_streamline_interface_essential_action_t_short.png) u8g2_font_streamline_interface_essential_action_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_interface_essential_alert_t_short.png](fntpic/u8g2_font_streamline_interface_essential_alert_t_short.png) u8g2_font_streamline_interface_essential_alert_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_interface_essential_audio_t_short.png](fntpic/u8g2_font_streamline_interface_essential_audio_t_short.png) u8g2_font_streamline_interface_essential_audio_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_interface_essential_calendar_t_short.png](fntpic/u8g2_font_streamline_interface_essential_calendar_t_short.png) u8g2_font_streamline_interface_essential_calendar_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_interface_essential_circle_triangle_t_short.png](fntpic/u8g2_font_streamline_interface_essential_circle_triangle_t_short.png) u8g2_font_streamline_interface_essential_circle_triangle_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_interface_essential_cog_t_short.png](fntpic/u8g2_font_streamline_interface_essential_cog_t_short.png) u8g2_font_streamline_interface_essential_cog_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_interface_essential_edit_t_short.png](fntpic/u8g2_font_streamline_interface_essential_edit_t_short.png) u8g2_font_streamline_interface_essential_edit_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_interface_essential_expand_shrink_t_short.png](fntpic/u8g2_font_streamline_interface_essential_expand_shrink_t_short.png) u8g2_font_streamline_interface_essential_expand_shrink_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_interface_essential_eye_t_short.png](fntpic/u8g2_font_streamline_interface_essential_eye_t_short.png) u8g2_font_streamline_interface_essential_eye_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_interface_essential_file_t_short.png](fntpic/u8g2_font_streamline_interface_essential_file_t_short.png) u8g2_font_streamline_interface_essential_file_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_interface_essential_help_t_short.png](fntpic/u8g2_font_streamline_interface_essential_help_t_short.png) u8g2_font_streamline_interface_essential_help_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_interface_essential_home_menu_t_short.png](fntpic/u8g2_font_streamline_interface_essential_home_menu_t_short.png) u8g2_font_streamline_interface_essential_home_menu_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_interface_essential_id_t_short.png](fntpic/u8g2_font_streamline_interface_essential_id_t_short.png) u8g2_font_streamline_interface_essential_id_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_interface_essential_key_lock_t_short.png](fntpic/u8g2_font_streamline_interface_essential_key_lock_t_short.png) u8g2_font_streamline_interface_essential_key_lock_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_interface_essential_loading_t_short.png](fntpic/u8g2_font_streamline_interface_essential_loading_t_short.png) u8g2_font_streamline_interface_essential_loading_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_interface_essential_login_t_short.png](fntpic/u8g2_font_streamline_interface_essential_login_t_short.png) u8g2_font_streamline_interface_essential_login_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_interface_essential_other_t_short.png](fntpic/u8g2_font_streamline_interface_essential_other_t_short.png) u8g2_font_streamline_interface_essential_other_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_interface_essential_paginate_t_short.png](fntpic/u8g2_font_streamline_interface_essential_paginate_t_short.png) u8g2_font_streamline_interface_essential_paginate_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_interface_essential_search_t_short.png](fntpic/u8g2_font_streamline_interface_essential_search_t_short.png) u8g2_font_streamline_interface_essential_search_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_interface_essential_setting_t_short.png](fntpic/u8g2_font_streamline_interface_essential_setting_t_short.png) u8g2_font_streamline_interface_essential_setting_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_interface_essential_share_t_short.png](fntpic/u8g2_font_streamline_interface_essential_share_t_short.png) u8g2_font_streamline_interface_essential_share_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_interface_essential_wifi_t_short.png](fntpic/u8g2_font_streamline_interface_essential_wifi_t_short.png) u8g2_font_streamline_interface_essential_wifi_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_interface_essential_zoom_t_short.png](fntpic/u8g2_font_streamline_interface_essential_zoom_t_short.png) u8g2_font_streamline_interface_essential_zoom_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_logo_t_short.png](fntpic/u8g2_font_streamline_logo_t_short.png) u8g2_font_streamline_logo_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_map_navigation_t_short.png](fntpic/u8g2_font_streamline_map_navigation_t_short.png) u8g2_font_streamline_map_navigation_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_money_payments_t_short.png](fntpic/u8g2_font_streamline_money_payments_t_short.png) u8g2_font_streamline_money_payments_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_music_audio_t_short.png](fntpic/u8g2_font_streamline_music_audio_t_short.png) u8g2_font_streamline_music_audio_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_pet_animals_t_short.png](fntpic/u8g2_font_streamline_pet_animals_t_short.png) u8g2_font_streamline_pet_animals_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_phone_t_short.png](fntpic/u8g2_font_streamline_phone_t_short.png) u8g2_font_streamline_phone_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_photography_t_short.png](fntpic/u8g2_font_streamline_photography_t_short.png) u8g2_font_streamline_photography_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_romance_t_short.png](fntpic/u8g2_font_streamline_romance_t_short.png) u8g2_font_streamline_romance_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_school_science_t_short.png](fntpic/u8g2_font_streamline_school_science_t_short.png) u8g2_font_streamline_school_science_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_social_rewards_t_short.png](fntpic/u8g2_font_streamline_social_rewards_t_short.png) u8g2_font_streamline_social_rewards_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_users_t_short.png](fntpic/u8g2_font_streamline_users_t_short.png) u8g2_font_streamline_users_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_video_movies_t_short.png](fntpic/u8g2_font_streamline_video_movies_t_short.png) u8g2_font_streamline_video_movies_t  [streamline](fntgrpstreamline)
+
+![fntpic/u8g2_font_streamline_weather_t_short.png](fntpic/u8g2_font_streamline_weather_t_short.png) u8g2_font_streamline_weather_t  [streamline](fntgrpstreamline)
 
 ![fntpic/u8g2_font_crox5tb_tn_short.png](fntpic/u8g2_font_crox5tb_tn_short.png) u8g2_font_crox5tb_tn  [crox](fntgrpcrox)
 

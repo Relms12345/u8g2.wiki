@@ -1,16 +1,4 @@
 
-[tocstart]: # (toc start)
-
-  * [U8g2 Font List](#u8g2-font-list)
-  * [U8g2 Font Names](#u8g2-font-names)
-  * [U8g2 Fonts, Capital A Height 13..16](#u8g2-fonts-capital-a-height-1316)
-    * [13 Pixel Height](#13-pixel-height)
-    * [14 Pixel Height](#14-pixel-height)
-    * [15 Pixel Height](#15-pixel-height)
-    * [16 Pixel Height](#16-pixel-height)
-
-[tocend]: # (toc end)
-
 # U8g2 Font List
 
  * [Font List 3-8 Pixel Height](fntlist8)
@@ -433,6 +421,8 @@
 ![fntpic/u8g2_font_open_iconic_weather_2x_t_short.png](fntpic/u8g2_font_open_iconic_weather_2x_t_short.png) u8g2_font_open_iconic_weather_2x_t  [Open Iconic](fntgrpiconic)
 
 ![fntpic/u8g2_font_open_iconic_www_2x_t_short.png](fntpic/u8g2_font_open_iconic_www_2x_t_short.png) u8g2_font_open_iconic_www_2x_t  [Open Iconic](fntgrpiconic)
+
+![fntpic/u8g2_font_streamline_interface_essential_text_t_short.png](fntpic/u8g2_font_streamline_interface_essential_text_t_short.png) u8g2_font_streamline_interface_essential_text_t  [streamline](fntgrpstreamline)
 
 ![fntpic/u8g2_font_crox3cb_tn_short.png](fntpic/u8g2_font_crox3cb_tn_short.png) u8g2_font_crox3cb_tn  [crox](fntgrpcrox)
 
