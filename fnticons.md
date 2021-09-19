@@ -21,6 +21,49 @@ License: See [Wiki Page](fntgrpcu12).
 ![fntpic/u8g2_font_cu12_t_symbols.png](fntpic/u8g2_font_cu12_t_symbols.png)
 
 
+### Unifont
+ 
+  * u8g2_font_unifont_t_75
+  * u8g2_font_unifont_t_76
+  * u8g2_font_unifont_t_77
+  * u8g2_font_unifont_t_78_79
+  * u8g2_font_unifont_t_symbols
+  * u8g2_font_unifont_t_emoticons
+  * u8g2_font_unifont_t_animals
+  * u8g2_font_unifont_t_domino
+  * u8g2_font_unifont_t_cards
+  * u8g2_font_unifont_t_weather
+
+
+Wiki Page: [Unifont](fntgrpunifont)
+
+Link: https://savannah.gnu.org/projects/unifont
+
+License: See [Unifont](fntgrpunifont)
+
+![fntpic/u8g2_font_unifont_t_75.png](fntpic/u8g2_font_unifont_t_75.png)
+
+![fntpic/u8g2_font_unifont_t_76.png](fntpic/u8g2_font_unifont_t_76.png)
+
+![fntpic/u8g2_font_unifont_t_77.png](fntpic/u8g2_font_unifont_t_77.png)
+
+![fntpic/u8g2_font_unifont_t_78_79.png](fntpic/u8g2_font_unifont_t_78_79.png)
+
+![fntpic/u8g2_font_unifont_t_86.png](fntpic/u8g2_font_unifont_t_86.png)
+
+![fntpic/u8g2_font_unifont_t_symbols.png](fntpic/u8g2_font_unifont_t_symbols.png)
+
+![fntpic/u8g2_font_unifont_t_emoticons.png](fntpic/u8g2_font_unifont_t_emoticons.png)
+
+![fntpic/u8g2_font_unifont_t_animals.png](fntpic/u8g2_font_unifont_t_animals.png)
+
+![fntpic/u8g2_font_unifont_t_domino.png](fntpic/u8g2_font_unifont_t_domino.png)
+
+![fntpic/u8g2_font_unifont_t_cards.png](fntpic/u8g2_font_unifont_t_cards.png)
+
+![fntpic/u8g2_font_unifont_t_weather.png](fntpic/u8g2_font_unifont_t_weather.png)
+
+
 ## Other Icons
 
 ### u8g2_font_iconquadpix_m_all
