@@ -44,7 +44,23 @@ Wiki Page: [Geoff](fntgrpgeoff)
 
 Link: http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=330
 
-license: Public Domain
+License: Public Domain
 
 ![fntpic/u8g2_font_twelvedings_t_all.png](fntpic/u8g2_font_twelvedings_t_all.png)
+
+### U8g2 Fonts
+
+ * u8g2_font_m2icon_5_tf, u8g2_font_m2icon_7_tf, u8g2_font_m2icon_9_tf
+ * u8g2_font_emoticons21_tr
+ * u8g2_font_battery19_tn
+ 
+Wiki Page: [U8g](fntgrpu8g)
+ 
+License: Public Domain
+ 
+![fntpic/u8g2_font_m2icon_9_tf.png](fntpic/u8g2_font_m2icon_9_tf.png)
+
+![fntpic/u8g2_font_emoticons21_tr.png](fntpic/u8g2_font_emoticons21_tr.png)
+
+![fntpic/u8g2_font_battery19_tn.png](fntpic/u8g2_font_battery19_tn.png)
 
