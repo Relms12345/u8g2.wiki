@@ -10,16 +10,27 @@ includes all details and in some cases more variants of the icon font.
 
 ## Unicode Symbols Icons
 
+### u8g2_font_cu12_t_symbols and u8g2_font_cu12_h_symbols
+
+Wiki Page: [cu12](fntgrpcu12): ClearlyU Unicode Bitmap Font
+
+Link: http://sofia.nmsu.edu/~mleisher/Software/cu/
+
+License: See [Wiki Page](fntgrpcu12).
+
+![fntpic/u8g2_font_cu12_t_symbols.png](fntpic/u8g2_font_cu12_t_symbols.png)
 
 
 ## Other Icons
 
-[u8g2_font_iconquadpix_m_all](fntgrpbitfontmaker2)
+### u8g2_font_iconquadpix_m_all
 
 IconQuadPix by ravee de 
 
-http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=244
+Wiki Page: [bitfontmaker2](fntgrpbitfontmaker2)
 
-license : (Creative Commons NonCommercial)
+Link: http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=244
+
+License: Creative Commons NonCommercial
 
 ![fntpic/u8g2_font_iconquadpix_m_all.png](fntpic/u8g2_font_iconquadpix_m_all.png)
