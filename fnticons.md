@@ -16,7 +16,7 @@ Wiki Page: [cu12](fntgrpcu12): ClearlyU Unicode Bitmap Font
 
 Link: http://sofia.nmsu.edu/~mleisher/Software/cu/
 
-License: See [Wiki Page](fntgrpcu12).
+License: See [U8g2 CU12 (ClearlyU) Wiki Page](fntgrpcu12).
 
 ![fntpic/u8g2_font_cu12_t_symbols.png](fntpic/u8g2_font_cu12_t_symbols.png)
 
@@ -39,7 +39,7 @@ Wiki Page: [Unifont](fntgrpunifont)
 
 Link: https://savannah.gnu.org/projects/unifont
 
-License: See [Unifont](fntgrpunifont)
+License: See [U8g2 Unifont Wiki Page](fntgrpunifont)
 
 ![fntpic/u8g2_font_unifont_t_75.png](fntpic/u8g2_font_unifont_t_75.png)
 
@@ -62,6 +62,23 @@ License: See [Unifont](fntgrpunifont)
 ![fntpic/u8g2_font_unifont_t_cards.png](fntpic/u8g2_font_unifont_t_cards.png)
 
 ![fntpic/u8g2_font_unifont_t_weather.png](fntpic/u8g2_font_unifont_t_weather.png)
+
+
+### X11
+
+  * u8g2_font_6x12_t_symbols
+  * u8g2_font_7x13_t_symbols
+  * u8g2_font_8x13_t_symbols
+  * u8g2_font_9x15_t_symbols
+
+Wiki Page: [Unifont](fntgrpunifont)
+
+License: http://www.x.org/archive/X11R7.5/doc/LICENSE.html
+
+![fntpic/u8g2_font_6x12_t_symbols.png](fntpic/u8g2_font_6x12_t_symbols.png)
+![fntpic/u8g2_font_7x13_t_symbols.png](fntpic/u8g2_font_7x13_t_symbols.png)
+![fntpic/u8g2_font_8x13_t_symbols.png](fntpic/u8g2_font_8x13_t_symbols.png)
+![fntpic/u8g2_font_9x15_t_symbols.png](fntpic/u8g2_font_9x15_t_symbols.png)
 
 
 ## Other Icons
