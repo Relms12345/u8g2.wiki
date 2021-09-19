@@ -17,7 +17,9 @@ includes all details and in some cases more variants of the icon font.
 [u8g2_font_iconquadpix_m_all](fntgrpbitfontmaker2)
 
 IconQuadPix by ravee de 
+
 http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=244
+
 license : (Creative Commons NonCommercial)
 
 ![fntpic/u8g2_font_iconquadpix_m_all.png](fntpic/u8g2_font_iconquadpix_m_all.png)
