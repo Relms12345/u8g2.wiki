@@ -1,12 +1,11 @@
 
 # Icon and Symbol Fonts
 
-Icons are part of U8g2 Fonts (some icons are also alvailabe for U8x8)
-
-This page lists and shows fonts, which include icons.
+Many icons and symbols are part of U8g2 and U8x8 Fonts. This page is an overview
+most of the existing icons and symbols.
 
 Font names are linked to the corresponding sub page which 
-includes all details and in some cases more variants of the icon font.
+include further details and (in some cases) variants of the icon/symbol font.
 
 ## Unicode Symbols and Icons
 
