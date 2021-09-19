@@ -46,6 +46,7 @@ Code Reference
 Font Reference
 
  * [U8g2 and U8x8 Font Groups](fntgrp)
+ * [Icon and Symbol Fonts](fnticons)
  * [All U8g2 Fonts](fntlistall) 
  * [Monospace U8g2 Fonts](fntlistmono)
  * [All U8x8 Fonts](fntlist8x8)
