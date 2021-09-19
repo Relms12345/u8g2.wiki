@@ -10,5 +10,6 @@ Please visit one of the following four subpages to see the font name together wi
 Other font pages:
  
  * [Font Groups](fntgrp)
+ * [Icon and Symbol Fonts](fnticons)
  * [List of all font names](fntlistallplain)
 
