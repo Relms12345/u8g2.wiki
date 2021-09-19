@@ -8,7 +8,7 @@
 
 **[Hardware Setup and Wiring](setup_tutorial)**
 
-**[Font Groups](fntgrp) and [Icon Fonts](fnticons)**
+**[Font Groups](fntgrp)** and **[Icon Fonts](fnticons)**
 
 # U8g2
 
