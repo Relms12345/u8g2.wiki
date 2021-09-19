@@ -42,25 +42,15 @@ Link: https://savannah.gnu.org/projects/unifont
 License: See [U8g2 Unifont Wiki Page](fntgrpunifont)
 
 ![fntpic/u8g2_font_unifont_t_75.png](fntpic/u8g2_font_unifont_t_75.png)
-
 ![fntpic/u8g2_font_unifont_t_76.png](fntpic/u8g2_font_unifont_t_76.png)
-
 ![fntpic/u8g2_font_unifont_t_77.png](fntpic/u8g2_font_unifont_t_77.png)
-
 ![fntpic/u8g2_font_unifont_t_78_79.png](fntpic/u8g2_font_unifont_t_78_79.png)
-
 ![fntpic/u8g2_font_unifont_t_86.png](fntpic/u8g2_font_unifont_t_86.png)
-
 ![fntpic/u8g2_font_unifont_t_symbols.png](fntpic/u8g2_font_unifont_t_symbols.png)
-
 ![fntpic/u8g2_font_unifont_t_emoticons.png](fntpic/u8g2_font_unifont_t_emoticons.png)
-
 ![fntpic/u8g2_font_unifont_t_animals.png](fntpic/u8g2_font_unifont_t_animals.png)
-
 ![fntpic/u8g2_font_unifont_t_domino.png](fntpic/u8g2_font_unifont_t_domino.png)
-
 ![fntpic/u8g2_font_unifont_t_cards.png](fntpic/u8g2_font_unifont_t_cards.png)
-
 ![fntpic/u8g2_font_unifont_t_weather.png](fntpic/u8g2_font_unifont_t_weather.png)
 
 
