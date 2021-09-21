@@ -366,7 +366,7 @@ u8g2.drawButtonUTF8(62, 20, U8G2_BTN_INV|U8G2_BTN_BW2, 0,  2,  2, "Btn" );
 u8g2.setFont(u8g2_font_helvR08_tr);
 u8g2.drawButtonUTF8(5, 20, U8G2_BTN_INV, u8g2.getDisplayWidth()-5*2,  5,  2, "Btn" );
 ```
-![ref/u8g2_inv_button2.png](ref/u8g2_inv_button2.png)
+![ref/u8g2_inv_button3.png](ref/u8g2_inv_button3.png)
 
 ## drawCircle
   * **C++/Arduino:** 
