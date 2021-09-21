@@ -326,7 +326,7 @@ void u8g2_DrawButtonUTF8(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, u8g2_uint_t
     * `text`: UTF8 encoded string which will be drawn on the display.
   * **Returns:**
   * **See also:** [setFont](u8g2reference#setfont) [drawUTF8](u8g2reference#drawutf8)
-  * **Example 1:** Left adjusted text
+  * **Example 1:** Left adjusted text with 2 pixel space (`padding_h=2` and `padding_v=2`)  around the text and a 2 pixel border (`BW2`).
 ```
 u8g2.setFont(u8g2_font_helvR08_tr);
 u8g2.drawButtonUTF8(62, 20, U8G2_BTN_BW2, 0,  2,  2, "Btn" );
@@ -340,12 +340,20 @@ u8g2.drawButtonUTF8(62, 20, U8G2_BTN_HCENTER|U8G2_BTN_BW2, 34,  2,  2, "Btn" );
 ```
 ![ref/u8g2_button2.png](ref/u8g2_button2.png)
 
-  * **Example 3:**  Centered text with shadow. Note: The shadow thickness is always equal to the frame border width. The gap between frame and shadow is specified with the flag.
+  * **Example 3:**  Centered text with shadow. Note: The shadow thickness is always equal to the frame border width. The gap between frame and shadow is specified by the flag.
 ```
 u8g2.setFont(u8g2_font_helvR08_tr);
 u8g2.drawButtonUTF8(62, 20, U8G2_BTN_SHADOW1|U8G2_BTN_HCENTER|U8G2_BTN_BW2, 34,  2,  2, "Btn" );
 ```
 ![ref/u8g2_button3.png](ref/u8g2_button3.png)
+
+  * **Example 4:** Left adjusted text with 2 pixel space around the text. The text (including the 2 pixel space) is inverted.
+```
+u8g2.setFont(u8g2_font_helvR08_tr);
+u8g2.drawButtonUTF8(62, 20, U8G2_BTN_INV, 0,  2,  2, "Btn" );
+```
+![ref/u8g2_inv_button1.png](ref/u8g2_inv_button1.png)
+
 
 ## drawCircle
   * **C++/Arduino:** 
