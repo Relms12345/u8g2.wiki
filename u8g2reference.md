@@ -354,7 +354,7 @@ u8g2.drawButtonUTF8(62, 20, U8G2_BTN_INV, 0,  2,  2, "Btn" );
 ```
 ![ref/u8g2_inv_button1.png](ref/u8g2_inv_button1.png)
 
-  * **Example 5:** Left adjusted inverted text with 2 pixel space and 2 pixel border. The border is just added around the pixel space. Result is the same as 4 pixel space without border.
+  * **Example 5:** Left adjusted inverted text with 2 pixel space and 2 pixel border. The border is just added around the pixel space.
 ```
 u8g2.setFont(u8g2_font_helvR08_tr);
 u8g2.drawButtonUTF8(62, 20, U8G2_BTN_INV|U8G2_BTN_BW2, 0,  2,  2, "Btn" );
