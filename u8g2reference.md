@@ -361,7 +361,7 @@ u8g2.drawButtonUTF8(62, 20, U8G2_BTN_INV|U8G2_BTN_BW2, 0,  2,  2, "Btn" );
 ```
 ![ref/u8g2_inv_button2.png](ref/u8g2_inv_button2.png)
 
-  * **Example 6:** Text at position `(5, 20)` within a full display width inverted bar: The text width is expanded to `u8g2.getDisplayWidth()-5*2` pixel. Then another 5 pixel space is added before and after the text (5+u8g2.getDisplayWidth()-5*2+5). 
+  * **Example 6:** Text at position `(5, 20)` within a full display width inverted bar: The text width is expanded to `u8g2.getDisplayWidth()-5*2` pixel. Then another 5 pixel space is added before and after the text (total width: `5+u8g2.getDisplayWidth()-5*2+5`). 
 ```
 u8g2.setFont(u8g2_font_helvR08_tr);
 u8g2.drawButtonUTF8(5, 20, U8G2_BTN_INV, u8g2.getDisplayWidth()-5*2,  5,  2, "Btn" );
