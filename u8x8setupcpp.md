@@ -585,6 +585,24 @@ depending on your display).
 | U8X8_SH1107_SEEED_96X96_HW_I2C([reset [, clock, data]]) |
 | U8X8_SH1107_SEEED_96X96_2ND_HW_I2C([reset]) |
 
+## SH1107 128X80
+| Controller "sh1107", Display "128x80" |
+|---|
+| U8X8_SH1107_128X80_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SH1107_128X80_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SH1107_128X80_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SH1107_128X80_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SH1107_128X80_3W_HW_SPI(cs [, reset]) |
+| U8X8_SH1107_128X80_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SH1107_128X80_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SH1107 128X80
+| Controller "sh1107", Display "128x80" |
+|---|
+| U8X8_SH1107_128X80_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SH1107_128X80_HW_I2C([reset [, clock, data]]) |
+| U8X8_SH1107_128X80_2ND_HW_I2C([reset]) |
+
 ## SH1107 128X128
 | Controller "sh1107", Display "128x128" |
 |---|

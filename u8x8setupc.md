@@ -453,6 +453,22 @@
 | u8x8_Setup(u8x8, u8x8_d_sh1107_seeed_96x96, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_sh1107_seeed_96x96, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
 
+## SH1107 128X80
+| Controller "sh1107", Display "128x80" |
+|---|
+| u8x8_Setup(u8x8, u8x8_d_sh1107_128x80, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_sh1107_128x80, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_sh1107_128x80, u8x8_cad_001, uc specific, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_sh1107_128x80, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_sh1107_128x80, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
+## SH1107 128X80
+| Controller "sh1107", Display "128x80" |
+|---|
+| u8x8_Setup(u8x8, u8x8_d_sh1107_128x80, u8x8_cad_ssd13xx_fast_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_sh1107_128x80, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_sh1107_128x80, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
+
 ## SH1107 128X128
 | Controller "sh1107", Display "128x128" |
 |---|

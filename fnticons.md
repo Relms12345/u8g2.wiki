@@ -2,7 +2,7 @@
 # Icon and Symbol Fonts
 
 Many icons and symbols are part of U8g2 and U8x8 Fonts. This page is an overview
-most of the existing icons and symbols.
+of the existing icons and symbols.
 
 Font names are linked to the corresponding sub page which 
 include further details and (in some cases) variants of the icon/symbol font.
