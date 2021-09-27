@@ -347,6 +347,7 @@ Discussion: https://github.com/olikraus/u8g2/issues/117
     * Hardware SPI implementation.
     * TODO: Hardware SPI.
   * Please refer to the [README](https://github.com/olikraus/u8g2/blob/master/sys/avr/avr-libc/README) and the examples there to learn how to use it.
+  * AVR, HW SPI, Video Tutorial: https://www.youtube.com/watch?v=LapgGY27OD8
 
 * If you're using Atmel Studio:
   * Detailed instructions here https://github.com/olikraus/u8g2/wiki/u8g2as7.
