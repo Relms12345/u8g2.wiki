@@ -1,4 +1,12 @@
 
+[tocstart]: # (toc start)
+
+  * [Icon and Symbol Fonts](#icon-and-symbol-fonts)
+    * [Unicode Symbols and Icons](#unicode-symbols-and-icons)
+    * [Other Icons](#other-icons)
+
+[tocend]: # (toc end)
+
 # Icon and Symbol Fonts
 
 Many icons and symbols are part of U8g2 and U8x8 Fonts. This page is an overview

@@ -1,5 +1,4 @@
 
-
 [tocstart]: # (toc start)
 
   * [Introduction](#introduction)
@@ -20,7 +19,7 @@
     * [Form Definition String (FDS)](#form-definition-string-fds)
     * [Leave and Enter the Menu System](#leave-and-enter-the-menu-system)
   * [MUI Reference](#mui-reference)
-    * [Predefined MUI Functions](#predefine-mui-functions)
+    * [Predefined MUI Functions](#predefined-mui-functions)
 
 [tocend]: # (toc end)
 
