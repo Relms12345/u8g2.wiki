@@ -71,6 +71,9 @@ is available in the Asia market stores in three different colors including
 the unusual (and cool) white on black option. In the picture above the white appears a little 
 bit as blue. In reality the text is almost white and the black is almost black.
 
+The display was shipped without protection foil and already had a scratch on the display 
+glass (see picture above).
+
 Constructor:
 ```
 U8G2_UC1609_SLG19264_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
