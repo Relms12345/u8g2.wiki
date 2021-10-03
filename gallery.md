@@ -1,6 +1,7 @@
 
 [tocstart]: # (toc start)
 
+  * [3 Oct 2021: UC1609 192x64](#3-oct-2021-uc1609-192x64)
   * [30 Jul 2021: HD44102 LM234](#30-jul-2021-hd44102-lm234)
   * [23 Jun 2021: SSD1329 96x96](#23-jun-2021-ssd1329-96x96)
   * [20 Jun 2021: UC1638 LG196962](#20-jun-2021-uc1638-lg196962)
@@ -60,6 +61,24 @@
   * [3 Dec 2015: SSD1306 Test board](#3-dec-2015-ssd1306-test-board)
 
 [tocend]: # (toc end)
+
+# 3 Oct 2021: UC1609 192x64
+
+![img/uc1609_192x64.jpg](img/uc1609_192x64.jpg)
+
+This 192x64 display includes the UC1609 controller. Currently this display
+is available in the Asia market stores in three different colors including
+the unusual (and cool) white on black option. In the picture above the white appears a little 
+bit as blue. In reality the text is almost white and the black is almost black.
+
+Constructor:
+```
+U8G2_UC1609_SLG19264_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
+```
+
+Support for this display will be available with v2.32.
+
+
 
 # 30 Jul 2021: HD44102 LM234
 
