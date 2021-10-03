@@ -2131,6 +2131,15 @@ depending on your display).
 | U8X8_S1D15721_240X64_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_S1D15721_240X64_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
+## GU800 128X64
+| Controller "gu800", Display "128x64" |
+|---|
+| U8X8_GU800_128X64_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_GU800_128X64_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_GU800_128X64_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_GU800_128X64_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_GU800_128X64_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
 # Links 
  * [U8g2 C Setup](u8g2setupc)
  * [U8g2 C++ Setup](u8g2setupcpp)

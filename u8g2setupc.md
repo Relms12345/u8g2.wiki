@@ -3560,6 +3560,18 @@ Controller "s1d15721", Display "240x64"  [Description]
  * u8g2_Setup_s1d15721_240x64_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 320 bytes]
  * u8g2_Setup_s1d15721_240x64_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [full framebuffer, size = 2080 bytes]
 
+## GU800 128X64
+Controller "gu800", Display "128x64"  [Description]
+ * u8g2_Setup_gu800_128x64_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_gu800_128x64_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_gu800_128x64_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [full framebuffer, size = 1024 bytes]
+ * u8g2_Setup_gu800_128x64_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_gu800_128x64_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_gu800_128x64_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [full framebuffer, size = 1024 bytes]
+ * u8g2_Setup_gu800_128x64_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_gu800_128x64_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_gu800_128x64_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [full framebuffer, size = 1024 bytes]
+
 ## A2PRINTER 384X240
 Controller "a2printer", Display "384x240"  [Description]
 
