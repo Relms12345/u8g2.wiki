@@ -1795,9 +1795,9 @@
 ## GU800 128X64
 | Controller "gu800", Display "128x64" |
 |---|
-| u8x8_Setup(u8x8, u8x8_d_gu800_128x64, u8x8_cad_110, u8x8_byte_4wire_sw_spi, uC specific) |
-| u8x8_Setup(u8x8, u8x8_d_gu800_128x64, u8x8_cad_110, u8x8_byte_8bit_6800mode, uC specific) |
-| u8x8_Setup(u8x8, u8x8_d_gu800_128x64, u8x8_cad_110, u8x8_byte_8bit_8080mode, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_gu800_128x64, u8x8_gu800_cad_110, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_gu800_128x64, u8x8_gu800_cad_110, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_gu800_128x64, u8x8_gu800_cad_110, u8x8_byte_8bit_8080mode, uC specific) |
 
 # Links
  * [U8g2 C Setup](u8g2setupc)

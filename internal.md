@@ -191,11 +191,53 @@ Locate
 tools/codebuild$ 
 ```
 
-Update the C file with the new controller/display. Then rebuild the code with
+Update codebuild.c file with the new controller/display: Usually this is done by copying an
+existing display structure. The structure usually looks like this:
+```
+   {
+    "sh1106", 	8, 	4, 	"u8g2_ll_hvline_vertical_top_lsb", "u8x8_cad_001", "", COM_4WSPI|COM_3WSPI|COM_6800|COM_8080,
+    "Not tested", /* is_generate_u8g2_class= */ 1,
+    {
+      { "64x32" },
+      { NULL }
+    }
+  },
+  {
+    "sh1106", 	8, 	4, 	"u8g2_ll_hvline_vertical_top_lsb", "u8x8_cad_ssd13xx_i2c", "i2c", COM_I2C,
+    "Not tested", /* is_generate_u8g2_class= */ 1,
+    {
+      { "64x32" },
+      { NULL }
+    }
+  },
+```
+
+From left to right:
+| Example | Description |
+|---|---|
+| "sh1106" | The name of the controller in your procedure: <controller> |
+| 8 | The tile width (=8 pixel) of the display: In this case 8x8 = 64 pixel width |
+| 4 | The tile height (=8 pixel) of the display: Here: 4*8 = 32 pixel height |
+| "u8g2_ll_hvline_vertical_top_lsb" | The U8g2 memory vs display memory mapping procedure (see also u8g2.h) |
+| "u8x8_cad_001" | The command Argument Data mapping procedure. This might depend on the COM procedure. |
+| COM_4WSPI | The communication protocols, supported by the display. Can be or'ed |
+| "Not tested" | Unused comment |
+| /* is_generate_u8g2_class= */ 1 | Whether the u8g2 Arduino class should be generated (usually 1) |
+| display list | At the end there must be a NULL terminated list of display names. This must match the <display> part of the function name |
+
+
+
+Then rebuild the code with
 ```
 tools/codebuild$ make build
 ```
 
+Finally execute codebuild:
+```
+tools/codebuild$ ./codebuild
+```
+
+This will update U8g2 and add the new constructors for the display
 
 # Release
 
