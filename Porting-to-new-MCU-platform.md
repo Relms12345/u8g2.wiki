@@ -398,6 +398,10 @@ Code: https://github.com/antiprism/libu8g2arm
 
 Code: https://github.com/wuhanstudio/rt-u8g2
 
+This port for RT-Thread is now also avaiable in the upstream repo:
+
+Code: https://github.com/olikraus/u8g2/tree/master/sys/rt-thread
+
 ## nRF52 (I2C)
 
 See here: https://github.com/olikraus/u8g2/issues/1377
