@@ -384,6 +384,8 @@ Code: https://github.com/ribasco/u8g2-rpi-demo
 
 ## Arm Linux
 
+Description: Port for general arm linux board such as raspberry pi, orange pi, nano pi, and etc.
+
 Code: https://github.com/wuhanstudio/u8g2-arm-linux
 
 ## Raspberry Pi Library Package
