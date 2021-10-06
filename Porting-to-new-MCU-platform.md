@@ -388,6 +388,10 @@ Description: Port for general arm linux board such as raspberry pi, orange pi, n
 
 Code: https://github.com/wuhanstudio/u8g2-arm-linux
 
+This port for arm-linux is now also avaiable in the upstream repo:
+
+Code: https://github.com/olikraus/u8g2/tree/master/sys/arm-linux
+
 ## Raspberry Pi Library Package
 
 Project: [libu8g2arm](https://github.com/antiprism/libu8g2arm)
