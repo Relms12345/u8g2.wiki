@@ -18,7 +18,7 @@
     * [Raspberry Pi](#raspberry-pi)
     * [Arm Linux](#arm-linux)
     * [Raspberry Pi Library Package](#raspberry-pi-library-package)
-    * [RT-Thread](#rtthread)
+    * [RT-Thread](#rt-thread)
     * [nRF52 (I2C)](#nrf52-i2c)
 
 [tocend]: # (toc end)
@@ -384,7 +384,13 @@ Code: https://github.com/ribasco/u8g2-rpi-demo
 
 ## Arm Linux
 
+Description: Port for general arm linux board such as raspberry pi, orange pi, nano pi, and etc.
+
 Code: https://github.com/wuhanstudio/u8g2-arm-linux
+
+This port for arm-linux is now also avaiable in the upstream repo:
+
+Code: https://github.com/olikraus/u8g2/tree/master/sys/arm-linux
 
 ## Raspberry Pi Library Package
 
@@ -397,6 +403,10 @@ Code: https://github.com/antiprism/libu8g2arm
 ## RT-Thread
 
 Code: https://github.com/wuhanstudio/rt-u8g2
+
+This port for RT-Thread is now also avaiable in the upstream repo:
+
+Code: https://github.com/olikraus/u8g2/tree/master/sys/rt-thread
 
 ## nRF52 (I2C)
 
