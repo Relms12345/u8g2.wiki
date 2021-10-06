@@ -107,7 +107,8 @@ the procedures above behave differently for LCDs and e-Paper/e-Ink devices:
 
 ## Display Procedure
 
-Every display has its own display procedure. All display specific communication happens through this procedure. The procedure should be located in a c file with the prefix `u8x8_d_` and the function name *must* have the following form: `u8x8_d_<controller>_<display>()`
+Every display has its own display procedure. All display specific communication happens through this procedure. 
+The procedure should be located in a c file with the prefix `u8x8_d_` and the function name *must* have the following form: `u8x8_d_<controller>_<display>()`
 
 Example:
 ```
@@ -174,6 +175,10 @@ uint8_t u8x8_d_<controller>_<display>(u8x8_t *u8x8, uint8_t msg, uint8_t arg_int
 }
 ```
 
+In most cases each display includes a display-informations stucture (which must be set if U8X8_MSG_DISPLAY_SETUP_MEMORY is received) and a 
+display init sequence (which must be set if U8X8_MSG_DISPLAY_INIT) is received.
+
+
 ## Update u8x8.h
 
 The prototype of the display procedure
@@ -224,7 +229,6 @@ From left to right:
 | "Not tested" | Unused comment |
 | /* is_generate_u8g2_class= */ 1 | Whether the u8g2 Arduino class should be generated (usually 1) |
 | display list | At the end there must be a NULL terminated list of display names. This must match the <display> part of the function name |
-
 
 
 Then rebuild the code with
