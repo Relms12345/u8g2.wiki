@@ -1489,6 +1489,22 @@
 | u8x8_Setup(u8x8, u8x8_d_st7588_jlx12864, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_st7588_jlx12864, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 
+## ST75160 JM16096
+| Controller "st75160", Display "jm16096" |
+|---|
+| u8x8_Setup(u8x8, u8x8_d_st75160_jm16096, u8x8_cad_011, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st75160_jm16096, u8x8_cad_011, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st75160_jm16096, u8x8_cad_011, uc specific, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st75160_jm16096, u8x8_cad_011, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st75160_jm16096, u8x8_cad_011, u8x8_byte_8bit_8080mode, uC specific) |
+
+## ST75160 JM16096
+| Controller "st75160", Display "jm16096" |
+|---|
+| u8x8_Setup(u8x8, u8x8_d_st75160_jm16096, u8x8_cad_st75256_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st75160_jm16096, u8x8_cad_st75256_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st75160_jm16096, u8x8_cad_st75256_i2c, uc specific, uC specific) |
+
 ## ST75256 JLX256128
 | Controller "st75256", Display "jlx256128" |
 |---|

@@ -1,18 +1,4 @@
 
-[tocstart]: # (toc start)
-
-  * [U8g2 Font List](#u8g2-font-list)
-  * [U8g2 Font Names](#u8g2-font-names)
-  * [U8g2 Fonts, Capital A Height 3..8](#u8g2-fonts-capital-a-height-38)
-    * [3 Pixel Height](#3-pixel-height)
-    * [4 Pixel Height](#4-pixel-height)
-    * [5 Pixel Height](#5-pixel-height)
-    * [6 Pixel Height](#6-pixel-height)
-    * [7 Pixel Height](#7-pixel-height)
-    * [8 Pixel Height](#8-pixel-height)
-
-[tocend]: # (toc end)
-
 # U8g2 Font List
 
  * Font List 3-8 Pixel Height (this page)
@@ -144,6 +130,10 @@
 
 ## 6 Pixel Height
 
+![fntpic/u8g2_font_squeezed_r6_tr_short.png](fntpic/u8g2_font_squeezed_r6_tr_short.png) u8g2_font_squeezed_r6_tr  [U8glib](fntgrpu8g)
+
+![fntpic/u8g2_font_squeezed_b6_tr_short.png](fntpic/u8g2_font_squeezed_b6_tr_short.png) u8g2_font_squeezed_b6_tr  [U8glib](fntgrpu8g)
+
 ![fntpic/u8g2_font_5x7_tf_short.png](fntpic/u8g2_font_5x7_tf_short.png) u8g2_font_5x7_tf  [X11](fntgrpx11)
 
 ![fntpic/u8g2_font_5x7_tr_short.png](fntpic/u8g2_font_5x7_tr_short.png) u8g2_font_5x7_tr  [X11](fntgrpx11)
@@ -228,6 +218,10 @@
 ## 7 Pixel Height
 
 ![fntpic/u8g2_font_m2icon_7_tf_short.png](fntpic/u8g2_font_m2icon_7_tf_short.png) u8g2_font_m2icon_7_tf  [U8glib](fntgrpu8g)
+
+![fntpic/u8g2_font_squeezed_r7_tr_short.png](fntpic/u8g2_font_squeezed_r7_tr_short.png) u8g2_font_squeezed_r7_tr  [U8glib](fntgrpu8g)
+
+![fntpic/u8g2_font_squeezed_b7_tr_short.png](fntpic/u8g2_font_squeezed_b7_tr_short.png) u8g2_font_squeezed_b7_tr  [U8glib](fntgrpu8g)
 
 ![fntpic/u8g2_font_5x8_tn_short.png](fntpic/u8g2_font_5x8_tn_short.png) u8g2_font_5x8_tn  [X11](fntgrpx11)
 
