@@ -45,15 +45,19 @@ freedoomr25n: Contributed to u8glib, ported to u8g2. Copyright: Feel free to do 
 
 ## squeezed_r6
 ![fntpic/u8g2_font_squeezed_r6_tr.png](fntpic/u8g2_font_squeezed_r6_tr.png)
+![fntpic/u8g2_font_squeezed_r6_tn.png](fntpic/u8g2_font_squeezed_r6_tn.png)
 
 ## squeezed_b6
 ![fntpic/u8g2_font_squeezed_b6_tr.png](fntpic/u8g2_font_squeezed_b6_tr.png)
+![fntpic/u8g2_font_squeezed_b6_tn.png](fntpic/u8g2_font_squeezed_b6_tn.png)
 
 ## squeezed_r7
 ![fntpic/u8g2_font_squeezed_r7_tr.png](fntpic/u8g2_font_squeezed_r7_tr.png)
+![fntpic/u8g2_font_squeezed_r7_tn.png](fntpic/u8g2_font_squeezed_r7_tn.png)
 
 ## squeezed_b7
 ![fntpic/u8g2_font_squeezed_b7_tr.png](fntpic/u8g2_font_squeezed_b7_tr.png)
+![fntpic/u8g2_font_squeezed_b7_tn.png](fntpic/u8g2_font_squeezed_b7_tn.png)
 
 ## freedoomr10
 ![fntpic/u8g2_font_freedoomr10_tu.png](fntpic/u8g2_font_freedoomr10_tu.png)

@@ -139,7 +139,11 @@ u8g2_font_trixel_square_tn  [Fontstruct](fntgrpfontstruct)
 
 u8g2_font_squeezed_r6_tr  [U8glib](fntgrpu8g)
 
+u8g2_font_squeezed_r6_tn  [U8glib](fntgrpu8g)
+
 u8g2_font_squeezed_b6_tr  [U8glib](fntgrpu8g)
+
+u8g2_font_squeezed_b6_tn  [U8glib](fntgrpu8g)
 
 u8g2_font_5x7_tf  [X11](fntgrpx11)
 
@@ -228,7 +232,11 @@ u8g2_font_m2icon_7_tf  [U8glib](fntgrpu8g)
 
 u8g2_font_squeezed_r7_tr  [U8glib](fntgrpu8g)
 
+u8g2_font_squeezed_r7_tn  [U8glib](fntgrpu8g)
+
 u8g2_font_squeezed_b7_tr  [U8glib](fntgrpu8g)
+
+u8g2_font_squeezed_b7_tn  [U8glib](fntgrpu8g)
 
 u8g2_font_5x8_tn  [X11](fntgrpx11)
 

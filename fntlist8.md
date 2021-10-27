@@ -132,7 +132,11 @@
 
 ![fntpic/u8g2_font_squeezed_r6_tr_short.png](fntpic/u8g2_font_squeezed_r6_tr_short.png) u8g2_font_squeezed_r6_tr  [U8glib](fntgrpu8g)
 
+![fntpic/u8g2_font_squeezed_r6_tn_short.png](fntpic/u8g2_font_squeezed_r6_tn_short.png) u8g2_font_squeezed_r6_tn  [U8glib](fntgrpu8g)
+
 ![fntpic/u8g2_font_squeezed_b6_tr_short.png](fntpic/u8g2_font_squeezed_b6_tr_short.png) u8g2_font_squeezed_b6_tr  [U8glib](fntgrpu8g)
+
+![fntpic/u8g2_font_squeezed_b6_tn_short.png](fntpic/u8g2_font_squeezed_b6_tn_short.png) u8g2_font_squeezed_b6_tn  [U8glib](fntgrpu8g)
 
 ![fntpic/u8g2_font_5x7_tf_short.png](fntpic/u8g2_font_5x7_tf_short.png) u8g2_font_5x7_tf  [X11](fntgrpx11)
 
@@ -221,7 +225,11 @@
 
 ![fntpic/u8g2_font_squeezed_r7_tr_short.png](fntpic/u8g2_font_squeezed_r7_tr_short.png) u8g2_font_squeezed_r7_tr  [U8glib](fntgrpu8g)
 
+![fntpic/u8g2_font_squeezed_r7_tn_short.png](fntpic/u8g2_font_squeezed_r7_tn_short.png) u8g2_font_squeezed_r7_tn  [U8glib](fntgrpu8g)
+
 ![fntpic/u8g2_font_squeezed_b7_tr_short.png](fntpic/u8g2_font_squeezed_b7_tr_short.png) u8g2_font_squeezed_b7_tr  [U8glib](fntgrpu8g)
+
+![fntpic/u8g2_font_squeezed_b7_tn_short.png](fntpic/u8g2_font_squeezed_b7_tn_short.png) u8g2_font_squeezed_b7_tn  [U8glib](fntgrpu8g)
 
 ![fntpic/u8g2_font_5x8_tn_short.png](fntpic/u8g2_font_5x8_tn_short.png) u8g2_font_5x8_tn  [X11](fntgrpx11)
 
