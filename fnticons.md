@@ -146,7 +146,7 @@ License/Copyright: The "streamline pixel"  are available for free if the attribu
 
 ### Siji Pixel Icons
 
-U8g2 Wiki Page: [Siji](fntgrpstreamline)
+U8g2 Wiki Page: [Siji](fntgrpsiji)
 
 Link: https://github.com/stark/siji
 
