@@ -143,3 +143,13 @@ Link: https://app.streamlinehq.com/icons/pixel
 License/Copyright: The "streamline pixel"  are available for free if the attribution link is provided (https://intercom.help/streamlinehq/en/articles/5354403-how-to-create-an-attribution-link).
 
 ![fntpic/u8g2_font_streamline_all_t.png](fntpic/u8g2_font_streamline_all_t.png)
+
+### Siji Pixel Icons
+
+U8g2 Wiki Page: [Siji](fntgrpstreamline)
+
+Link: https://github.com/stark/siji
+
+License/Copyright: Siji icon font is available under the "GNU General Public License v2.0"
+
+![fntpic/u8g2_font_siji_t_6x10.png](fntpic/u8g2_font_siji_t_6x10.png)
