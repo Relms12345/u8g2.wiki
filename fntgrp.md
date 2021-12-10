@@ -42,7 +42,7 @@ Click on the group name to see all details to the fonts.
 
 ![fntgrpcu12_word_cloud.png](word_cloud/fntgrpcu12_word_cloud.png)
 
-[dafont](fntgrpdafont): Serveral fonts from dafont.com.
+[dafont](fntgrpdafont): Several fonts from dafont.com.
 
 ![fntgrpdafont_word_cloud.png](word_cloud/fntgrpdafont_word_cloud.png)
 
