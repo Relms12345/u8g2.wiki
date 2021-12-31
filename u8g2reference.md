@@ -545,7 +545,7 @@ The glyph can be drawn only, if the encoding exists in the active font.
     * `u8g2`: A pointer to the u8g2 structure.
     * `x`, `y`: Position of the character on the display.
     * `encoding`: Unicode value of the character.
-  * **Returns:** Width of character.
+  * **Returns:** Width of the character.
   * **Note:** This drawing function depends on the current [font mode](u8g2reference#setfontmode) and [drawing color](u8g2reference#setdrawcolor).
   * **See also:** [setFont](u8g2reference#setfont) 
   * **Example:** The "snowman" glyph is part of the unicode weather symbols and
