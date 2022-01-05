@@ -1,5 +1,6 @@
 
 ### List Selection (Constant Elements List on Child Form)
+    ![ref/mui_u8g2_u8_opt_parent.gif](ref/mui_u8g2_u8_opt_parent.gif)
  * **Description:**
   Select one element out of a list of elements. 
   
@@ -40,5 +41,4 @@
     MUI_XYA("CC", 5, 49, 1) 
     MUI_XYA("CC", 5, 60, 2) 
     ```
-    ![ref/mui_u8g2_u8_opt_parent.gif](ref/mui_u8g2_u8_opt_parent.gif)
 
