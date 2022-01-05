@@ -3,7 +3,9 @@
  * **Display Animation:**
  
     ![ref/mui_u8g2_u8_opt_parent.gif](ref/mui_u8g2_u8_opt_parent.gif)
+    
     <video width="272 height="144"><source src="mui_u8g2_u8_opt_parent.mp4" type="video/mp4"></video>
+    
  * **Description:**
   Select one element out of a list of elements. 
   
