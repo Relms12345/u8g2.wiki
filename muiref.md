@@ -1,4 +1,39 @@
 
+
+### Checkbox and Radiobutton
+ * **Animation:**
+ 
+    ![ref/mui_uint8_checkbox_radio.gif](ref/mui_uint8_checkbox_radio.gif)
+
+ * **Description:**
+    * Checkbox: A field which assignes 0 or 1 to `variable`.  If the field receives the select event, then the field value changes from 0 to 1 or from 1 to 0.
+    * Radiobutton: A field which assigns the argument value (`MUI_XYA` or `MUI_XYAT`) to `variable`.
+        If the field receives the select element, then this field is checked and all other radiobuttons on the same form with the same ID 
+        are unchecked.  
+ * **Field Functions (MUIF Table):**
+    * `MUIF_VARIABLE("CB",&variable,mui_u8g2_u8_chkbox_wm_pi)`
+    * `MUIF_VARIABLE("RB",&variable,mui_u8g2_u8_radio_wm_pi)`
+ * **Form Definition String (FDS):** 
+    * `MUI_XY("CB", x, y)`: The check box field is placed at the specified x,y position. 
+    * `MUI_XYAT("RB", x, y, value, "Radio Label")`:  The radiobutton is placed at x,y position. 
+      `value` is assigned to `variable` if this field receives the select event. The "Radio Label" 
+      text is placed after the radio checkbox but is optional (Use `MUI_XYA` instead).
+ * **Example**:
+    ```
+    MUI_FORM(31)
+    MUI_STYLE(0)
+    MUI_LABEL(1,40, "Checkbox 1: ")
+    MUI_XY("CB",66, 40)
+    MUI_GOTO(110, 54, 30, "OK")
+
+    MUI_FORM(32)
+    MUI_STYLE(0)
+    MUI_XYAT("RB", 1, 40, 1, "Radio 1")
+    MUI_XYAT("RB", 1, 55, 2, "Radio 2")
+    MUI_GOTO(110, 54, 30, "OK")
+
+    ```
+    
 ### One of Many Selection (Cycle Options)
  * **Animation:**
  
