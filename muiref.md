@@ -1,6 +1,5 @@
 
-### List Selection (Constant Elements List on Child Form)
- * **Display Animation:**
+### List Selection (Constant Elements,  Child Form)
  
     ![ref/mui_u8g2_u8_opt_parent.gif](ref/mui_u8g2_u8_opt_parent.gif)
 
@@ -32,16 +31,16 @@
       id (here: "CC") but must have a unique number `n` starting with 0.
  * **Example**:
     ```
-    MUI_FORM(51)
+    MUI_FORM(51)        /* Parent Form */
     MUI_STYLE(0)
     MUI_LABEL(5,40, "Color:")
     MUI_XYAT("PP",60, 40, 52, "red|orange|yellow|green|cyan|azure|blue|violet|magenta|rose")
     MUI_STYLE(0)
     MUI_GOTO(64, 59, 50, " Ok ")
 
-    MUI_FORM(52)
+    MUI_FORM(52) /* Child Form, called by "PP" element */
     MUI_STYLE(0)
-    MUI_XYA("CC", 5, 38, 0) 
+    MUI_XYA("CC", 5, 38, 0) /* Three child elements of the same type "CC" */
     MUI_XYA("CC", 5, 49, 1) 
     MUI_XYA("CC", 5, 60, 2) 
     ```
