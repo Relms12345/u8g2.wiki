@@ -1,6 +1,7 @@
 
 ### List Selection (Constant Elements List on Child Form)
  * **Menu Demo:**
+ 
     ![ref/mui_u8g2_u8_opt_parent.gif](ref/mui_u8g2_u8_opt_parent.gif)
  * **Description:**
   Select one element out of a list of elements. 
