@@ -1,4 +1,41 @@
 
+### Jump Table
+ * **Description:**
+ 
+  Implements a scrollable list of buttons. Each button can be used to jump to a
+  different form (Limitation: The forms 0 and 124 can not be used as jump target). 
+ * **Field Functions (MUIF Table):**
+    * `MUIF_RO("GP",mui_u8g2_goto_data)`
+    * `MUIF_BUTTON("GC", mui_u8g2_goto_form_w1_mse_pi)`
+ * **Form Definition String (FDS):** 
+    * `MUI_DATA("GP", ...)`:
+      Defines a list of jump targets (form number and form name). Entries in this list
+      are separated with the `|` symbol. Each entry starts with the form number prefixed 
+      with `MUI_`(see example below).
+    * `MUI_XYA("GC", x, y, n)`:
+      Defines one or more fields on the form. Each field must have the same
+      id (here: "GC") and but must have a unique number `n` starting with 0. These fields
+      define the scroll area for the jump targets.
+
+ * **Example**:
+    ```
+    MUI_FORM(1)
+    MUI_STYLE(0)
+    MUI_DATA("GP", 
+        MUI_10 "Goto Buttons|"
+        MUI_20 "uint8 Number|"
+        MUI_30 "uint8 Checkbox|"
+        MUI_40 "uint8 Cycle Options|"
+        MUI_50 "uint8 ParentChild Select|"
+        MUI_60 "uint8 Char/Text Input|"
+        MUI_70 "uint16 Cycle Options|"
+        MUI_80 "uint16 ParentChild Select")
+    MUI_XYA("GC", 5, 25, 0) 
+    MUI_XYA("GC", 5, 37, 1) 
+    MUI_XYA("GC", 5, 49, 2) 
+    MUI_XYA("GC", 5, 61, 3) 
+    ```
+
 
 ### Checkbox and Radiobutton
  * **Animation:**
@@ -31,7 +68,6 @@
     MUI_XYAT("RB", 1, 40, 1, "Radio 1")
     MUI_XYAT("RB", 1, 55, 2, "Radio 2")
     MUI_GOTO(110, 54, 30, "OK")
-
     ```
     
 ### One of Many Selection (Cycle Options)
@@ -94,8 +130,9 @@
       Defines a list of options, separated with `|`. The user can select one option. The
       first option has the number 0. `arg` defines the form number of the child form.
     * `MUI_XYA("CC", x, y, n)`:
-      Defines one or more elements on the child form. Each child form must have the same
-      id (here: "CC") but must have a unique number `n` starting with 0.
+      Defines one or more fields on the child form. Each field must have the same
+      id (here: "CC") but must have a unique number `n` starting with 0. These fields
+      define the scroll area for the list of options.
  * **Example**:
     ```
     MUI_FORM(51)        /* Parent Form */
