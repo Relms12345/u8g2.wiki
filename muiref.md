@@ -1,6 +1,6 @@
 
 ### List Selection (Constant Elements List on Child Form)
- * **Menu Demo:**
+ * **Display Animation:**
  
     ![ref/mui_u8g2_u8_opt_parent.gif](ref/mui_u8g2_u8_opt_parent.gif)
  * **Description:**
