@@ -23,18 +23,18 @@
       Defines one or more elements on the child form. Each child form must have the same
       id (here: "CC") but must have a unique number `n` starting with 0.
  * **Example**:
-  ```
-  MUI_FORM(51)
-  MUI_STYLE(0)
-  MUI_LABEL(5,40, "Color:")
-  MUI_XYAT("PP",60, 40, 52, "red|orange|yellow|green|cyan|azure|blue|violet|magenta|rose")
-  MUI_STYLE(0)
-  MUI_GOTO(64, 59, 50, " Ok ")
+    ```
+    MUI_FORM(51)
+    MUI_STYLE(0)
+    MUI_LABEL(5,40, "Color:")
+    MUI_XYAT("PP",60, 40, 52, "red|orange|yellow|green|cyan|azure|blue|violet|magenta|rose")
+    MUI_STYLE(0)
+    MUI_GOTO(64, 59, 50, " Ok ")
 
-  MUI_FORM(52)
-  MUI_STYLE(0)
-  MUI_XYA("CC", 5, 38, 0) 
-  MUI_XYA("CC", 5, 49, 1) 
-  MUI_XYA("CC", 5, 60, 2) 
-  ```
+    MUI_FORM(52)
+    MUI_STYLE(0)
+    MUI_XYA("CC", 5, 38, 0) 
+    MUI_XYA("CC", 5, 49, 1) 
+    MUI_XYA("CC", 5, 60, 2) 
+    ```
 
