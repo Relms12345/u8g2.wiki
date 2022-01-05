@@ -2,8 +2,8 @@
 ### Jump Table
  * **Description:**
  
-  Implements a scrollable list of buttons. Each button can be used to jump to a
-  different form (Limitation: The forms 0 and 124 can not be used as jump target). 
+    Implements a scrollable list of buttons. Each button can be used to jump to a
+    different form (Limitation: The forms 0 and 124 can not be used as jump target). 
  * **Field Functions (MUIF Table):**
     * `MUIF_RO("GP",mui_u8g2_goto_data)`
     * `MUIF_BUTTON("GC", mui_u8g2_goto_form_w1_mse_pi)`
