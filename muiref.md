@@ -16,9 +16,9 @@
     * `MUIF_VARIABLE("ID",&variable,mui_u8g2_u8_opt_line_wa_mud_pf)`
  * **Form Definition String (FDS):** 
  
-  `MUI_XYAT("ID", x, y, arg, "Banana|Apple|Melon|Cranberry")`:
-  Defines a list of options, separated with `|`. The user can select one option. The
-  first option has the number 0. `arg` defines the pixel width of the field.
+    `MUI_XYAT("ID", x, y, arg, "Banana|Apple|Melon|Cranberry")`:
+    Defines a list of options, separated with `|`. The user can select one option. The
+    first option has the number 0. `arg` defines the pixel width of the field.
  * **Example**:
     ```
     MUI_FORM(41)
