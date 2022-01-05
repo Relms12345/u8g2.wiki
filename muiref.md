@@ -16,11 +16,12 @@
     child element is allowed. Other active elements than the child element should 
     not be used in the child form.
  * **Field Functions (MUIF Table):**
-    ```
-    MUIF_VARIABLE("PP",&variable,mui_u8g2_u8_opt_parent_wm_mse_pi)
-    MUIF_VARIABLE("CC",&variable,mui_u8g2_u8_opt_radio_child_w1_mse_pi)
-    MUIF_VARIABLE("CC",&variable,mui_u8g2_u8_opt_child_wm_mse_pi)
-    ```
+    * `MUIF_VARIABLE("PP",&variable,mui_u8g2_u8_opt_parent_wm_mse_pi)`:
+      The parent element which should appear on the parent form.
+    * `MUIF_VARIABLE("CC",&variable,mui_u8g2_u8_opt_radio_child_w1_mse_pi)`:
+      The element for the child form. The current selected element is prefixed with a solid box.
+    * `MUIF_VARIABLE("CC",&variable,mui_u8g2_u8_opt_child_wm_mse_pi)`:
+      The element for the child form. Elements are just displayed.
  * **Form Definition String (FDS):** 
     *  `MUI_XYAT("PP", x, y, arg, "red|orange|yellow|green|cyan|azure|blue|violet|magenta|rose")`:
       Defines a list of elements, separated with `|`. The user can select one element. The
