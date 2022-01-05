@@ -17,7 +17,7 @@
     * `MUI_XY("CB", x, y)`: The check box field is placed at the specified x,y position. 
     * `MUI_XYAT("RB", x, y, value, "Radio Label")`:  The radiobutton is placed at x,y position. 
       `value` is assigned to `variable` if this field receives the select event. The "Radio Label" 
-      text is placed after the radio checkbox but is optional (Use `MUI_XYA` instead).
+      text is placed after the radio checkbox but is optional (Use `MUI_XYA` if "Radio Label" is not required).
  * **Example**:
     ```
     MUI_FORM(31)
