@@ -531,11 +531,11 @@ u8g2.drawFrame(3,7,25,15);
 ## drawGlyph
   * **C++/Arduino Prototype:**
 ```
-void U8G2::drawGlyph(u8g2_uint_t x, u8g2_uint_t y, uint16_t encoding)
+u8g2_uint_t U8G2::drawGlyph(u8g2_uint_t x, u8g2_uint_t y, uint16_t encoding)
 ```
   * **C Prototype:**
 ```
-void u8g2_DrawGlyph(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, uint16_t encoding);
+u8g2_uint_t u8g2_DrawGlyph(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, uint16_t encoding);
 ```
   * **Description:** Draw a single character. 
 The character is placed at the specified pixel posion `x` and `y`.
@@ -544,8 +544,8 @@ The glyph can be drawn only, if the encoding exists in the active font.
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
     * `x`, `y`: Position of the character on the display.
-    * `encoding`:  Unicode value of the character.
-  * **Returns:** -
+    * `encoding`: Unicode value of the character.
+  * **Returns:** Width of the character.
   * **Note:** This drawing function depends on the current [font mode](u8g2reference#setfontmode) and [drawing color](u8g2reference#setdrawcolor).
   * **See also:** [setFont](u8g2reference#setfont) 
   * **Example:** The "snowman" glyph is part of the unicode weather symbols and
