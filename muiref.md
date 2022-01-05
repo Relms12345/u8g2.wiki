@@ -3,15 +3,15 @@
  * **Description:**
   Select one element out of a list of elements. 
   
-  `mui_u8g2_u8_opt_parent_wm_mse_pi` 
-  will show the selected element in the parent form. The element number is stored
-  in `variable` (`uint8_t`). The select event 
-  for `mui_u8g2_u8_opt_parent_wm_mse_pi` will open a child form. A different
-  list element can be selected in the child form.
-  
-  The child form must include on or more child elements. Only one type of
-  child element is allowed. Other active elements than the child element should 
-  not be used in the child form.
+    `mui_u8g2_u8_opt_parent_wm_mse_pi` 
+    will show the selected element in the parent form. The element number is stored
+    in `variable` (`uint8_t`). The select event 
+    for `mui_u8g2_u8_opt_parent_wm_mse_pi` will open a child form. A different
+    list element can be selected in the child form.
+    
+    The child form must include on or more child elements. Only one type of
+    child element is allowed. Other active elements than the child element should 
+    not be used in the child form.
  * **Field Functions (MUIF Table):**
     ```
     MUIF_VARIABLE("PP",&variable,mui_u8g2_u8_opt_parent_wm_mse_pi)
