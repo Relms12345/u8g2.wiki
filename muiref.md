@@ -4,14 +4,6 @@
  
     ![ref/mui_u8g2_u8_opt_parent.gif](ref/mui_u8g2_u8_opt_parent.gif)
 
-    ![ref/mui_u8g2_u8_opt_parent.mov](ref/mui_u8g2_u8_opt_parent.mov)
-
-    https://raw.githubusercontent.com/wiki/olikraus/u8g2/ref/mui_u8g2_u8_opt_parent.mov
-    
-    https://github.com/olikraus/u8g2/wiki/ref/mui_u8g2_u8_opt_parent.mov
-
-    <video width="272 height="144"><source src="ref/mui_u8g2_u8_opt_parent.mov" type="video/mov"></video>
-    
  * **Description:**
   Select one element out of a list of elements. 
   
