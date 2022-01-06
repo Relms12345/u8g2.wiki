@@ -170,7 +170,7 @@
  * **Form Definition String (FDS):** 
  
     `MUI_XY("ID", x, y)`:
-      Place the field a the specified x,y position. Use a monospaced font for this field.
+      Place the field a the specified x,y position. Use a monospaced font for this field (for example `u8g2_font_profont12_tr`).
  * **Example**:
     ```
     MUI_FORM(61)
