@@ -108,6 +108,7 @@
  * **Description:**
   Select one option out of a list of options.  The number of the selected option 
   will be stored in `variable` (`uint16_t`), first option in the list has the number 0).
+  The options are provided by callback functions.
     * `mse` mode: Select event selects the next option.
     * `mud` mode: Select enters update mode. Within update mode use prev and next event to cycle between options.
  * **Field Functions (MUIF Table):**
