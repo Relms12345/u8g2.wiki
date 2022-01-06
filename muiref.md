@@ -104,6 +104,7 @@
 ### One of Many Selection (Cycle, uint16, dynamic list)
  * **Animation:**
  
+   ![ref/mui_u8g2_u16_list_line.gif](ref/mui_u8g2_u16_list_line.gif)
 
  * **Description:**
   Select one option out of a list of options.  The number of the selected option 
@@ -117,7 +118,7 @@
     * `id`: Unique id for this field
     * `valptr`: The address of the `uint16_t` variable
     * `dataptr`: Optional data pointer which will be passed to the callback functions (use `NULL` if not used)
-    * `getcb`: A callback function, which should return a `\0` terminated string with the option at the provided position. Prototype: `const char *get_str(void *data, uint16_t index)`
+    * `getcb`: A callback function, which should return a `\0` terminated string with the option name at the provided index. Prototype: `const char *get_str(void *data, uint16_t index)`
     * `cntcb`: A callback function, which should retun the total number of elements in the list. Prototype: `uint16_t get_cnt(void *data)`
     * `muif`: A muif function which can be one of the following:
         * `mui_u8g2_u16_list_line_wa_mse_pi`
