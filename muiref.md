@@ -57,7 +57,7 @@
 
  * **Description:**
   Select one option out of a list of options.  The number of the selected option 
-  will be stored in `variable` (`uint8_t`).
+  will be stored in a `uint8_t` variable`.
     * `mse` mode: Select event selects the next number.
     * `mud` mode: Select enters update mode. Within update mode use prev and next event to cycle between numbers.
  * **Field Functions (MUIF Table):**
