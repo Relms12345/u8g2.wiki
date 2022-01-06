@@ -131,14 +131,18 @@
     first option has the number 0. `arg` defines the pixel width of the field.
  * **Example**:
     ``` C++
-    static const char *animals[] = { "Bird", "Bison", "Cat", "Crow", "Dog", "Elephant", "Fish", "Gnu", "Horse", "Koala", "Lion", "Mouse", "Owl", "Rabbit", "Spider", "Turtle", "Zebra" };
+    static const char *animals[] = { 
+      "Bird", "Bison", "Cat", "Crow", "Dog", "Elephant", "Fish", "Gnu", "Horse", 
+      "Koala", "Lion", "Mouse", "Owl", "Rabbit", "Spider", "Turtle", "Zebra" };
     uint16_t animals_get_cnt(void *data) {
       return sizeof(animals)/sizeof(*animals);    /* number of animals */
     }
     const char *animals_get_str(void *data, uint16_t index) {
       return animals[index];
     }
-    uint16_t selection;
+    ...
+    uint16_t selection = 0;
+    ...
     MUIF_U8G2_U16_LIST("A1", &selection, NULL, animals_get_str, animals_get_cnt, mui_u8g2_u16_list_line_wa_mse_pi),
     ```
     ```
@@ -149,7 +153,7 @@
     MUI_GOTO(64, 59, 70, " Ok ")
     ```
 
-### List Selection (Constant list of Options,  Child Form)
+### List Selection (Constant List of Options,  Child Form)
  * **Animation:**
  
     ![ref/mui_u8g2_u8_opt_parent.gif](ref/mui_u8g2_u8_opt_parent.gif)
