@@ -150,3 +150,38 @@
     MUI_XYA("CC", 5, 60, 2) 
     ```
 
+
+
+### Character Input
+ * **Animation:**
+ 
+    ![ref/mui_u8g2_u8_char_wm_mud_pi.gif](ref/mui_u8g2_u8_char_wm_mud_pi.gif)
+
+ * **Description:**
+    
+    Input field for a single character. Characters are limited to ' ', 'A'-'Z', 'a'-'z' and '0'-'9'.
+    The character will be stored in the specified variable. 
+    Multiple field functions with different IDs can be used to input a more than one
+    character.
+    
+ * **Field Functions (MUIF Table):**
+ 
+    `MUIF_VARIABLE("ID",&variable,mui_u8g2_u8_char_wm_mud_pi)`
+ * **Form Definition String (FDS):** 
+ 
+    `MUI_XY("ID", x, y)`:
+      Place the field a the specified x,y position. Use a monospaced font for this field.
+ * **Example**:
+    ```
+    MUI_FORM(61)
+    MUI_STYLE(0)
+    MUI_LABEL(5,40, "Text:")
+    MUI_STYLE(5)                        /* use a monospaced font */
+    MUI_XY("T0",40, 40)
+    MUI_XY("T1",48, 40)
+    MUI_XY("T2",56, 40)
+    MUI_XY("T3",64, 40)
+    MUI_STYLE(0)
+    MUI_GOTO(64, 59, 60, " Ok ")
+    ```
+
