@@ -3,10 +3,12 @@
  * **Description:**
  
     Implements a scrollable list of buttons. Each button can be used to jump to a
-    different form (Limitation: The forms 0 and 124 can not be used as jump target). 
+    different form (Limitation: The forms 0, 124 and 255 can not be used as jump target,
+    because these number have special meanings in the text argument). 
  * **Field Functions (MUIF Table):**
-    * `MUIF_RO("GP",mui_u8g2_goto_data)`
-    * `MUIF_BUTTON("GC", mui_u8g2_goto_form_w1_mse_pi)`
+    * `MUIF_RO("GP",mui_u8g2_goto_data)`: Define jump targets
+    * `MUIF_BUTTON("GC", mui_u8g2_goto_form_w1_mse_pi)`: Inverted text cursor
+    * `MUIF_BUTTON("GC", mui_u8g2_goto_form_w1_mse_pf)`: Frame around text cursor
  * **Form Definition String (FDS):** 
     * `MUI_DATA("GP", ...)`:
       Defines a list of jump targets (form number and form name). Entries in this list
@@ -16,7 +18,6 @@
       Defines one or more fields on the form. Each field must have the same
       id (here: "GC") and but must have a unique number `n` starting with 0. These fields
       define the scroll area for the jump targets.
-
  * **Example**:
     ```
     MUI_FORM(1)
