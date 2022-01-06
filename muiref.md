@@ -59,7 +59,7 @@
  * **Description:**
  
     Input of a number between a lower and an upper limit. The input will be  
-    stored in a `uint8_t` variable`.
+    stored in a `uint8_t` variable.
       * `mse` mode: Select event selects the next number.
       * `mud` mode: Select enters update mode. Within update mode use prev and next event to decrease/increase the number.
  * **Field Functions (MUIF Table):**
@@ -90,6 +90,52 @@
     MUI_LABEL(1,40, "Number: ")
     MUI_XY("NR",70, 40)
     MUI_GOTO(64, 59, 20, " Ok ")
+    ```
+
+## Bar Graph (uint8)
+ * **Animation:**
+ 
+   ![ref/mui_uint8_u8_bar.gif](ref/mui_uint8_u8_bar.gif)
+
+ * **Description:**
+ 
+    Input of a number between a lower and an upper limit. The input will be  
+    stored in a `uint8_t` variable. The value is displayed as a horizontal bar graph. 
+      * `mse` mode: Select event selects the next number.
+      * `mud` mode: Select enters update mode. Within update mode use prev and next event to decrease/increase the number.
+ * **Field Functions (MUIF Table):**
+ 
+    MUIF entry: `MUIF_U8G2_U8_MIN_MAX_STEP(id, valptr, min, max, step, flags, muif)`
+    * `id`: Unique id for this field
+    * `valptr`: The address of the `uint8_t` variable
+    * `min`: Minimum value of the number (lower limit)
+    * `max`: Maximum value of the number (upper limit)
+    * `step`: Increment/decrement value
+    * `flags`: One or more of the following flags (multiple flags can be used with the "or" operator):
+        * `MUI_MMS_2X_BAR`: Horizontal scale by 2
+        * `MUI_MMS_4X_BAR`: Horizontal scale by 4
+        * `MUI_MMS_SHOW_VALUE`: Additionally show the current value
+    * `muif`: A muif function which can be one of the following:
+        * `mui_u8g2_u8_bar_wm_mse_pi`
+        * `mui_u8g2_u8_bar_wm_mud_pi`
+        * `mui_u8g2_u8_bar_wm_mse_pf`
+        * `mui_u8g2_u8_bar_wm_mud_pf`
+ 
+ * **Form Definition String (FDS):** 
+ 
+    `MUI_XYA("ID", x, y)`: Position of the bar graph input field on the target form.
+ * **Example**:
+    ```
+    uint8_t number = 0;
+    ...
+    MUIF_U8G2_U8_MIN_MAX_STEP("B0", &number, 0, 20, 2, MUI_MMS_2X_BAR|MUI_MMS_SHOW_VALUE, mui_u8g2_u8_bar_wm_mse_pi),
+    ```
+    ```
+    MUI_FORM(91)
+    MUI_STYLE(0)
+    MUI_LABEL(1,40, "Bar: ")
+    MUI_XY("B0",40, 40)
+    MUI_GOTO(64, 59, 90, " Ok ")
     ```
 
 
