@@ -2,113 +2,19 @@
 [tocstart]: # (toc start)
 
   * [MUI Field Reference](#mui-field-reference)
-    * [Scrollable Jump Table (static)](#scrollable-jump-table-static)
-    * [Scrollable Jump Table (dynamic)](#scrollable-jump-table-dynamic)
     * [Checkbox and Radiobutton](#checkbox-and-radiobutton)
+    * [Character Input](#character-input)
     * [One of Many Selection (Cycle, uint8, static list)](#one-of-many-selection-cycle-uint8-static-list)
     * [One of Many Selection (Cycle, uint16, dynamic list)](#one-of-many-selection-cycle-uint16-dynamic-list)
     * [List Selection (Child form, uint8, static list)](#list-selection-child-form-uint8-static-list)
     * [List Selection (Child form, uint16, dynamic list)](#list-selection-child-form-uint16-dynamic-list)
-    * [Character Input](#character-input)
+    * [Scrollable Jump Table (static)](#scrollable-jump-table-static)
+    * [Scrollable Jump Table (dynamic)](#scrollable-jump-table-dynamic)
 
 [tocend]: # (toc end)
 
 # MUI Field Reference
 
-## Scrollable Jump Table (static)
- * **Description:**
- 
-    Implements a scrollable list of buttons. Each button can be used to jump to a
-    different form (Limitation: The forms 0, 124 and 255 can't be used as jump target,
-    because these number have special meanings in the text argument). 
- * **Field Functions (MUIF Table):**
-    * `MUIF_RO("GP",mui_u8g2_goto_data)`: Create field for the definition of jump targets
-    * `MUIF_BUTTON("GC", mui_u8g2_goto_form_w1_mse_pi)`: Buttons for "inverted text cursor"
-    * `MUIF_BUTTON("GC", mui_u8g2_goto_form_w1_mse_pf)`: Buttons for "frame around text cursor"
- * **Form Definition String (FDS):** 
-    * `MUI_DATA("GP", ...)`:
-      Defines a list of jump targets (form number and form name). Entries in this list
-      are separated with the `|` symbol. Each entry starts with the form number prefixed 
-      with `MUI_`(see example below).
-    * `MUI_XYA("GC", x, y, n)`:
-      Defines one or more fields on the form. Each field must have the same
-      id (here: "GC"), but must have a unique number `n` starting with 0. These fields
-      define the scroll area for the jump targets.
- * **Example**:
-    ```
-    MUI_FORM(1)
-    MUI_STYLE(0)
-    MUI_DATA("GP", 
-        MUI_10 "Goto Buttons|"
-        MUI_20 "uint8 Number|"
-        MUI_30 "uint8 Checkbox|"
-        MUI_40 "uint8 Cycle Options|"
-        MUI_50 "uint8 ParentChild Select|"
-        MUI_60 "uint8 Char/Text Input|"
-        MUI_70 "uint16 Cycle Options|"
-        MUI_80 "uint16 ParentChild Select")
-    MUI_XYA("GC", 5, 25, 0) 
-    MUI_XYA("GC", 5, 37, 1) 
-    MUI_XYA("GC", 5, 49, 2) 
-    MUI_XYA("GC", 5, 61, 3) 
-    ```
-
-## Scrollable Jump Table (dynamic)
- * **Description:**
- 
-    Implements a scrollable list of buttons. Each button can be used to jump to a
-    different form (Limitation: The form 0 can't be used as jump target,
-    because this number has a special meanings in strings). 
- * **Field Functions (MUIF Table):**
- 
-    MUIF entry: `MUIF_U8G2_U16_LIST(id, valptr, dataptr, getcb, cntcb, muif)`
-    * `id`: Unique id for this field
-    * `valptr`: The address of a `uint16_t` variable (optional, use `NULL` if not used)
-    * `dataptr`: Optional data pointer which will be passed to the callback functions (use `NULL` if not used)
-    * `getcb`: A callback function, which should return a `\0` terminated string with the form name at the provided index. The first char of this name must be the form number. Prototype: `const char *get_str(void *data, uint16_t index)`
-    * `cntcb`: A callback function, which should retun the total number of elements in the list. Prototype: `uint16_t get_cnt(void *data)`
-    * `muif`: `mui_u8g2_u16_list_goto_w1_mse_pi`
- * **Form Definition String (FDS):** 
- 
-      `MUI_XYA("ID", x, y, n)`:
-      Defines one or more fields on the form. Each field must have the same
-      id, but must have a unique number `n` starting with 0. These fields
-      define the scroll area for the jump targets.
-
- * **Example**:
-    ``` C++
-    uint16_t menu_get_cnt(void *data) {
-      return 10;    /* number of menu entries */
-    }
-
-    const char *menu_get_str(void *data, uint16_t index) {
-      static const char *menu[] = { 
-        MUI_1 "Goto Main Menu",
-        MUI_10 "Enter a number",
-        MUI_11 "Parent/Child Selection",
-        MUI_13 "Checkbox",
-        MUI_14 "Radio Selection",
-        MUI_15 "Text Input",
-        MUI_16 "Single Line Selection",
-        MUI_17 "List Line Selection",
-        MUI_18 "Parent/Child List",
-        MUI_20 "Array Edit",
-      };
-      return menu[index];
-    }
-    ...
-    uint16_t selection = 0;
-    ...
-    MUIF_U8G2_U16_LIST("ID", &selection, NULL, menu_get_str, menu_get_cnt, mui_u8g2_u16_list_goto_w1_mse_pi),
-    ```
-    ```
-    MUI_FORM(3)
-    MUI_STYLE(0)
-    MUI_XYA("ID", 5, 25, 0) 
-    MUI_XYA("ID", 5, 37, 1) 
-    MUI_XYA("ID", 5, 49, 2) 
-    MUI_XYA("ID", 5, 61, 3) 
-    ```
 
 
 ## Checkbox and Radiobutton
@@ -143,7 +49,40 @@
     MUI_XYAT("RB", 1, 55, 2, "Radio 2")
     MUI_GOTO(110, 54, 30, "OK")
     ```
+
+## Character Input
+ * **Animation:**
+ 
+    ![ref/mui_u8g2_u8_char_wm_mud_pi.gif](ref/mui_u8g2_u8_char_wm_mud_pi.gif)
+
+ * **Description:**
     
+    Input field for a single character. Characters are limited to ' ', 'A'-'Z', 'a'-'z' and '0'-'9'.
+    The character will be stored in the specified variable. 
+    Multiple field functions with different IDs can be used to input a more than one
+    character.
+    
+ * **Field Functions (MUIF Table):**
+ 
+    `MUIF_VARIABLE("ID",&variable,mui_u8g2_u8_char_wm_mud_pi)`
+ * **Form Definition String (FDS):** 
+ 
+    `MUI_XY("ID", x, y)`:
+      Place the field a the specified x,y position. Use a monospaced font for this field (for example `u8g2_font_profont12_tr`).
+ * **Example**:
+    ```
+    MUI_FORM(61)
+    MUI_STYLE(0)
+    MUI_LABEL(5,40, "Text:")
+    MUI_STYLE(5)                        /* use a monospaced font */
+    MUI_XY("T0",40, 40)
+    MUI_XY("T1",48, 40)
+    MUI_XY("T2",56, 40)
+    MUI_XY("T3",64, 40)
+    MUI_STYLE(0)
+    MUI_GOTO(64, 59, 60, " Ok ")
+    ```
+
 ## One of Many Selection (Cycle, uint8, static list)
  * **Animation:**
  
@@ -349,36 +288,98 @@
     ```
 
 
-## Character Input
- * **Animation:**
- 
-    ![ref/mui_u8g2_u8_char_wm_mud_pi.gif](ref/mui_u8g2_u8_char_wm_mud_pi.gif)
 
+## Scrollable Jump Table (static)
  * **Description:**
-    
-    Input field for a single character. Characters are limited to ' ', 'A'-'Z', 'a'-'z' and '0'-'9'.
-    The character will be stored in the specified variable. 
-    Multiple field functions with different IDs can be used to input a more than one
-    character.
-    
+ 
+    Implements a scrollable list of buttons. Each button can be used to jump to a
+    different form (Limitation: The forms 0, 124 and 255 can't be used as jump target,
+    because these number have special meanings in the text argument). 
  * **Field Functions (MUIF Table):**
- 
-    `MUIF_VARIABLE("ID",&variable,mui_u8g2_u8_char_wm_mud_pi)`
+    * `MUIF_RO("GP",mui_u8g2_goto_data)`: Create field for the definition of jump targets
+    * `MUIF_BUTTON("GC", mui_u8g2_goto_form_w1_mse_pi)`: Buttons for "inverted text cursor"
+    * `MUIF_BUTTON("GC", mui_u8g2_goto_form_w1_mse_pf)`: Buttons for "frame around text cursor"
  * **Form Definition String (FDS):** 
- 
-    `MUI_XY("ID", x, y)`:
-      Place the field a the specified x,y position. Use a monospaced font for this field (for example `u8g2_font_profont12_tr`).
+    * `MUI_DATA("GP", ...)`:
+      Defines a list of jump targets (form number and form name). Entries in this list
+      are separated with the `|` symbol. Each entry starts with the form number prefixed 
+      with `MUI_`(see example below).
+    * `MUI_XYA("GC", x, y, n)`:
+      Defines one or more fields on the form. Each field must have the same
+      id (here: "GC"), but must have a unique number `n` starting with 0. These fields
+      define the scroll area for the jump targets.
  * **Example**:
     ```
-    MUI_FORM(61)
+    MUI_FORM(1)
     MUI_STYLE(0)
-    MUI_LABEL(5,40, "Text:")
-    MUI_STYLE(5)                        /* use a monospaced font */
-    MUI_XY("T0",40, 40)
-    MUI_XY("T1",48, 40)
-    MUI_XY("T2",56, 40)
-    MUI_XY("T3",64, 40)
-    MUI_STYLE(0)
-    MUI_GOTO(64, 59, 60, " Ok ")
+    MUI_DATA("GP", 
+        MUI_10 "Goto Buttons|"
+        MUI_20 "uint8 Number|"
+        MUI_30 "uint8 Checkbox|"
+        MUI_40 "uint8 Cycle Options|"
+        MUI_50 "uint8 ParentChild Select|"
+        MUI_60 "uint8 Char/Text Input|"
+        MUI_70 "uint16 Cycle Options|"
+        MUI_80 "uint16 ParentChild Select")
+    MUI_XYA("GC", 5, 25, 0) 
+    MUI_XYA("GC", 5, 37, 1) 
+    MUI_XYA("GC", 5, 49, 2) 
+    MUI_XYA("GC", 5, 61, 3) 
     ```
 
+## Scrollable Jump Table (dynamic)
+ * **Description:**
+ 
+    Implements a scrollable list of buttons. Each button can be used to jump to a
+    different form (Limitation: The form 0 can't be used as jump target,
+    because this number has a special meanings in strings). 
+ * **Field Functions (MUIF Table):**
+ 
+    MUIF entry: `MUIF_U8G2_U16_LIST(id, valptr, dataptr, getcb, cntcb, muif)`
+    * `id`: Unique id for this field
+    * `valptr`: The address of a `uint16_t` variable (optional, use `NULL` if not used)
+    * `dataptr`: Optional data pointer which will be passed to the callback functions (use `NULL` if not used)
+    * `getcb`: A callback function, which should return a `\0` terminated string with the form name at the provided index. The first char of this name must be the form number. Prototype: `const char *get_str(void *data, uint16_t index)`
+    * `cntcb`: A callback function, which should retun the total number of elements in the list. Prototype: `uint16_t get_cnt(void *data)`
+    * `muif`: `mui_u8g2_u16_list_goto_w1_mse_pi`
+ * **Form Definition String (FDS):** 
+ 
+      `MUI_XYA("ID", x, y, n)`:
+      Defines one or more fields on the form. Each field must have the same
+      id, but must have a unique number `n` starting with 0. These fields
+      define the scroll area for the jump targets.
+
+ * **Example**:
+    ``` C++
+    uint16_t menu_get_cnt(void *data) {
+      return 10;    /* number of menu entries */
+    }
+
+    const char *menu_get_str(void *data, uint16_t index) {
+      static const char *menu[] = { 
+        MUI_1 "Goto Main Menu",
+        MUI_10 "Enter a number",
+        MUI_11 "Parent/Child Selection",
+        MUI_13 "Checkbox",
+        MUI_14 "Radio Selection",
+        MUI_15 "Text Input",
+        MUI_16 "Single Line Selection",
+        MUI_17 "List Line Selection",
+        MUI_18 "Parent/Child List",
+        MUI_20 "Array Edit",
+      };
+      return menu[index];
+    }
+    ...
+    uint16_t selection = 0;
+    ...
+    MUIF_U8G2_U16_LIST("ID", &selection, NULL, menu_get_str, menu_get_cnt, mui_u8g2_u16_list_goto_w1_mse_pi),
+    ```
+    ```
+    MUI_FORM(3)
+    MUI_STYLE(0)
+    MUI_XYA("ID", 5, 25, 0) 
+    MUI_XYA("ID", 5, 37, 1) 
+    MUI_XYA("ID", 5, 49, 2) 
+    MUI_XYA("ID", 5, 61, 3) 
+    ```
