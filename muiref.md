@@ -6,9 +6,9 @@
     different form (Limitation: The forms 0, 124 and 255 can not be used as jump target,
     because these number have special meanings in the text argument). 
  * **Field Functions (MUIF Table):**
-    * `MUIF_RO("GP",mui_u8g2_goto_data)`: Define jump targets
-    * `MUIF_BUTTON("GC", mui_u8g2_goto_form_w1_mse_pi)`: Inverted text cursor
-    * `MUIF_BUTTON("GC", mui_u8g2_goto_form_w1_mse_pf)`: Frame around text cursor
+    * `MUIF_RO("GP",mui_u8g2_goto_data)`: Create field for the definition of jump targets
+    * `MUIF_BUTTON("GC", mui_u8g2_goto_form_w1_mse_pi)`: Buttons for "inverted text cursor"
+    * `MUIF_BUTTON("GC", mui_u8g2_goto_form_w1_mse_pf)`: Buttons for "frame around text cursor"
  * **Form Definition String (FDS):** 
     * `MUI_DATA("GP", ...)`:
       Defines a list of jump targets (form number and form name). Entries in this list
