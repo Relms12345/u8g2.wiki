@@ -1,9 +1,9 @@
 
-### Jump Table
+### Scrollable Jump Table (static)
  * **Description:**
  
     Implements a scrollable list of buttons. Each button can be used to jump to a
-    different form (Limitation: The forms 0, 124 and 255 can not be used as jump target,
+    different form (Limitation: The forms 0, 124 and 255 can't be used as jump target,
     because these number have special meanings in the text argument). 
  * **Field Functions (MUIF Table):**
     * `MUIF_RO("GP",mui_u8g2_goto_data)`: Create field for the definition of jump targets
@@ -35,6 +35,63 @@
     MUI_XYA("GC", 5, 37, 1) 
     MUI_XYA("GC", 5, 49, 2) 
     MUI_XYA("GC", 5, 61, 3) 
+    ```
+
+### Scrollable Jump Table (dynamic)
+ * **Description:**
+ 
+    Implements a scrollable list of buttons. Each button can be used to jump to a
+    different form (Limitation: The form 0 can't be used as jump target,
+    because this number has a special meanings in strings). 
+ * **Field Functions (MUIF Table):**
+ 
+    MUIF entry: `MUIF_U8G2_U16_LIST(id, valptr, dataptr, getcb, cntcb, muif)`
+    * `id`: Unique id for this field
+    * `valptr`: The address of a `uint16_t` variable (optional, use `NULL` if not used)
+    * `dataptr`: Optional data pointer which will be passed to the callback functions (use `NULL` if not used)
+    * `getcb`: A callback function, which should return a `\0` terminated string with the form name at the provided index. The first char of this name must be the form number. Prototype: `const char *get_str(void *data, uint16_t index)`
+    * `cntcb`: A callback function, which should retun the total number of elements in the list. Prototype: `uint16_t get_cnt(void *data)`
+    * `muif`: `mui_u8g2_u16_list_goto_w1_mse_pi`
+ * **Form Definition String (FDS):** 
+ 
+      `MUI_XYA("ID", x, y, n)`:
+      Defines one or more fields on the form. Each field must have the same
+      id and but must have a unique number `n` starting with 0. These fields
+      define the scroll area for the jump targets.
+
+ * **Example**:
+    ``` C++
+    uint16_t menu_get_cnt(void *data) {
+      return 10;    /* number of menu entries */
+    }
+
+    const char *menu_get_str(void *data, uint16_t index) {
+      static const char *menu[] = { 
+        MUI_1 "Goto Main Menu",
+        MUI_10 "Enter a number",
+        MUI_11 "Parent/Child Selection",
+        MUI_13 "Checkbox",
+        MUI_14 "Radio Selection",
+        MUI_15 "Text Input",
+        MUI_16 "Single Line Selection",
+        MUI_17 "List Line Selection",
+        MUI_18 "Parent/Child List",
+        MUI_20 "Array Edit",
+      };
+      return menu[index];
+    }
+    ...
+    uint16_t selection = 0;
+    ...
+    MUIF_U8G2_U16_LIST("ID", &selection, NULL, menu_get_str, menu_get_cnt, mui_u8g2_u16_list_goto_w1_mse_pi),
+    ```
+    ```
+    MUI_FORM(3)
+    MUI_STYLE(0)
+    MUI_XYA("ID", 5, 25, 0) 
+    MUI_XYA("ID", 5, 37, 1) 
+    MUI_XYA("ID", 5, 49, 2) 
+    MUI_XYA("ID", 5, 61, 3) 
     ```
 
 
@@ -114,7 +171,7 @@
     * `mud` mode: Select enters update mode. Within update mode use prev and next event to cycle between options.
  * **Field Functions (MUIF Table):**
  
-    MIF entry: `MUIF_U8G2_U16_LIST(id, valptr, dataptr, getcb, cntcb, muif)`
+    MUIF entry: `MUIF_U8G2_U16_LIST(id, valptr, dataptr, getcb, cntcb, muif)`
     * `id`: Unique id for this field
     * `valptr`: The address of the `uint16_t` variable
     * `dataptr`: Optional data pointer which will be passed to the callback functions (use `NULL` if not used)
@@ -222,7 +279,7 @@
 
  * **Field Functions (MUIF Table):**
  
-    MIF entry: `MUIF_U8G2_U16_LIST(id, valptr, dataptr, getcb, cntcb, muif)`
+    MUIF entry: `MUIF_U8G2_U16_LIST(id, valptr, dataptr, getcb, cntcb, muif)`
     * `id`: Unique id for this field
     * `valptr`: The address of the `uint16_t` variable
     * `dataptr`: Optional data pointer which will be passed to the callback functions (use `NULL` if not used)
