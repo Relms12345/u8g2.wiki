@@ -1,6 +1,9 @@
 
 [tocstart]: # (toc start)
 
+  * [MUI Naming Convention](#mui-naming-convention)
+    * [Definitions](#definitions)
+    * [MUI Functions](#mui-functions)
   * [MUI Field Reference](#mui-field-reference)
     * [Label](#label)
     * [Jump Button](#jump-button)
