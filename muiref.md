@@ -52,7 +52,7 @@
 
 ## MUI Functions
 
-Each MUI field functionname has a postfix which denotes the display style of the field content.
+Each MUI field functionname has a postfix, which denotes the display style of the field content.
 
 | postfix | field selection style | usually used for... | unselected style | selected style | edit mode (mud) |
 |---|---|---|---|---|---|
