@@ -205,7 +205,8 @@
 
 ### List Selection (Child form, uint16, dynamic list)
  * **Animation:**
- 
+
+    ![ref/mui_u8g2_u16_list_child.gif](ref/mui_u8g2_u16_list_child.gif)
 
  * **Description:**
  
