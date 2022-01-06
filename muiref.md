@@ -71,14 +71,14 @@
     MUI_GOTO(110, 54, 30, "OK")
     ```
     
-### One of Many Selection (Cycle Options)
+### One of Many Selection (Cycle, uint8, static list)
  * **Animation:**
  
     ![ref/mui_u8g2_u8_opt_line_wa.gif](ref/mui_u8g2_u8_opt_line_wa.gif)
 
  * **Description:**
   Select one option out of a list of options.  The number of the selected option 
-  will be stored in `variable` (`uint8_t`, first option in the list has the number 0).
+  will be stored in `variable` (`uint8_t`), first option in the list has the number 0).
     * `mse` mode: Select event selects the next option.
     * `mud` mode: Select enters update mode. Within update mode use prev and next event to cycle between options.
  * **Field Functions (MUIF Table):**
@@ -99,6 +99,54 @@
     MUI_XYAT("ID",60, 40, 60, "Banana|Apple|Melon|Cranberry")
     MUI_STYLE(0)
     MUI_GOTO(64, 59, 40, " Ok ")
+    ```
+
+### One of Many Selection (Cycle, uint16, dynamic list)
+ * **Animation:**
+ 
+
+ * **Description:**
+  Select one option out of a list of options.  The number of the selected option 
+  will be stored in `variable` (`uint16_t`), first option in the list has the number 0).
+    * `mse` mode: Select event selects the next option.
+    * `mud` mode: Select enters update mode. Within update mode use prev and next event to cycle between options.
+ * **Field Functions (MUIF Table):**
+ 
+    MIF entry: `MUIF_U8G2_U16_LIST(id, valptr, dataptr, getcb, cntcb, muif)'  
+    * `id`: Unique id for this field
+    * `valptr`: The address of the `uint16_t` variable
+    * `dataptr`: Optional data pointer which will be passed to the callback functions (use `NULL` if not used)
+    * `getcb`: A callback function, which should return a `\0` terminated string with the option at the provided position. Prototype: `const char *get_str(void *data, uint16_t index)`
+    * `cntcb`: A callback function, which should retun the total number of elements in the list. Prototype: `uint16_t get_cnt(void *data)`
+    * `muif`: A muif function which can be one of the following:
+        * `mui_u8g2_u16_list_line_wa_mse_pi`
+        * `mui_u8g2_u16_list_line_wa_mud_pi`
+        * `mui_u8g2_u16_list_line_wa_mse_pf`
+        * `mui_u8g2_u16_list_line_wa_mud_pf`
+ 
+ * **Form Definition String (FDS):** 
+ 
+    `MUI_XYA("ID", x, y, arg)`:
+    The user can select one option (string returned by `getcb` function). The
+    first option has the number 0. `arg` defines the pixel width of the field.
+ * **Example**:
+    ``` C++
+    static const char *animals[] = { "Bird", "Bison", "Cat", "Crow", "Dog", "Elephant", "Fish", "Gnu", "Horse", "Koala", "Lion", "Mouse", "Owl", "Rabbit", "Spider", "Turtle", "Zebra" };
+    uint16_t animals_get_cnt(void *data) {
+      return sizeof(animals)/sizeof(*animals);    /* number of animals */
+    }
+    const char *animals_get_str(void *data, uint16_t index) {
+      return animals[index];
+    }
+    uint16_t selection;
+    MUIF_U8G2_U16_LIST("A1", &selection, NULL, animals_get_str, animals_get_cnt, mui_u8g2_u16_list_line_wa_mse_pi),
+    ```
+    ```
+    MUI_FORM(71)
+    MUI_STYLE(0)
+    MUI_LABEL(5,40, "Animal:")
+    MUI_XYA("A1",45, 40, 50)
+    MUI_GOTO(64, 59, 70, " Ok ")
     ```
 
 ### List Selection (Constant list of Options,  Child Form)
