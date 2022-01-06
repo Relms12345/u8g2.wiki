@@ -242,18 +242,35 @@
       define the scroll area for the list of options.
       Use this for `mui_u8g2_u16_list_child_w1_mse_pi`.
  * **Example**:
+    ``` C++
+    static const char *animals[] = { 
+      "Bird", "Bison", "Cat", "Crow", "Dog", "Elephant", "Fish", "Gnu", "Horse", 
+      "Koala", "Lion", "Mouse", "Owl", "Rabbit", "Spider", "Turtle", "Zebra" };
+      
+    uint16_t animals_get_cnt(void *data) {
+      return sizeof(animals)/sizeof(*animals);    /* number of animals */
+    }
+    const char *animals_get_str(void *data, uint16_t index) {
+      return animals[index];
+    }
+    ...
+    uint16_t selection = 0;
+    ...
+    MUIF_U8G2_U16_LIST("PP", &selection, NULL, animals_get_str, animals_get_cnt, mui_u8g2_u16_list_parent_wm_mse_pi),
+    MUIF_U8G2_U16_LIST("CC", &selection, NULL, animals_get_str, animals_get_cnt, mui_u8g2_u16_list_child_w1_mse_pi),
+    ```
     ```
     MUI_FORM(81)
     MUI_STYLE(0)
     MUI_LABEL(5,40, "Animal:")
-    MUI_XYA("AP",50, 40, 82)     /* jump to sub form 82 */
+    MUI_XYA("PP",50, 40, 82)     /* jump to sub form 82 */
     MUI_GOTO(64, 59, 80, " Ok ")
 
     MUI_FORM(82)
     MUI_STYLE(0)
-    MUI_XYA("AC", 5, 38, 0) 
-    MUI_XYA("AC", 5, 49, 1) 
-    MUI_XYA("AC", 5, 60, 2) 
+    MUI_XYA("CC", 5, 38, 0) 
+    MUI_XYA("CC", 5, 49, 1) 
+    MUI_XYA("CC", 5, 60, 2) 
     ```
 
 
