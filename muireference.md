@@ -83,10 +83,6 @@ Definitions for some terms, used in this documentation.
     * Each field has a two char identifier, which connects the field to a field processing function (MUIF)
     * In other user interface libraries, fields are also called widgets
         
-  * **fds** (Form Definition String)
-    * A normal C-String, which is usually composed with special macros.
-    * Defines all the forms along with all the fields.
-    
   * **muif** (MUI Function)
     * Each MUIF has a unique two char identifier
     * Each MUIF is connected to a field processing function 
@@ -94,6 +90,11 @@ Definitions for some terms, used in this documentation.
     * A MUIF can be referenced by one or more fields
     * A MUIF can be a simple text output function, which is used by a label field.
     * A MUIF can be a complex interactive numeric value input, which is rendered as a number field and writes the number to a corresponding data variable
+
+  * **fds** (Form Definition String)
+    * A normal C-String, which is usually composed with special macros.
+    * Defines all the forms along with all the fields.
+    
 
 # Minimal Example
 
