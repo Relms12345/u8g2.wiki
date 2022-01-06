@@ -78,7 +78,7 @@
 
  * **Description:**
   Select one option out of a list of options.  The number of the selected option 
-  will be stored in `variable` (`uint8_t`), first option in the list has the number 0).
+  will be stored in `variable` (`uint8_t`, first option in the list has the number 0).
     * `mse` mode: Select event selects the next option.
     * `mud` mode: Select enters update mode. Within update mode use prev and next event to cycle between options.
  * **Field Functions (MUIF Table):**
@@ -108,7 +108,7 @@
 
  * **Description:**
   Select one option out of a list of options.  The number of the selected option 
-  will be stored in `variable` (`uint16_t`), first option in the list has the number 0).
+  will be stored in `variable` (`uint16_t`, first option in the list has the number 0).
   The options are provided by callback functions.
     * `mse` mode: Select event selects the next option.
     * `mud` mode: Select enters update mode. Within update mode use prev and next event to cycle between options.
@@ -123,8 +123,6 @@
     * `muif`: A muif function which can be one of the following:
         * `mui_u8g2_u16_list_line_wa_mse_pi`
         * `mui_u8g2_u16_list_line_wa_mud_pi`
-        * `mui_u8g2_u16_list_line_wa_mse_pf`
-        * `mui_u8g2_u16_list_line_wa_mud_pf`
  
  * **Form Definition String (FDS):** 
  
@@ -156,7 +154,7 @@
     MUI_GOTO(64, 59, 70, " Ok ")
     ```
 
-### List Selection (Constant List of Options,  Child Form)
+### List Selection (Child form, uint8, static list)
  * **Animation:**
  
     ![ref/mui_u8g2_u8_opt_parent.gif](ref/mui_u8g2_u8_opt_parent.gif)
@@ -205,6 +203,58 @@
     MUI_XYA("CC", 5, 60, 2) 
     ```
 
+### List Selection (Child form, uint16, dynamic list)
+ * **Animation:**
+ 
+
+ * **Description:**
+ 
+    Select one option out of a list of options.  The number of the selected option 
+    will be stored via `valptr` (`uint16_t *`, first option in the list has the number 0).
+
+    The selection will happen in a child form.
+    The child form  must include on or more child fields 
+    (`MUI_XYA()`). Only one type of
+    child field is allowed (all active child fields must have the same ID). 
+    Other active elements than the child field should 
+    not be used in the child form.
+
+ * **Field Functions (MUIF Table):**
+ 
+    MIF entry: `MUIF_U8G2_U16_LIST(id, valptr, dataptr, getcb, cntcb, muif)`
+    * `id`: Unique id for this field
+    * `valptr`: The address of the `uint16_t` variable
+    * `dataptr`: Optional data pointer which will be passed to the callback functions (use `NULL` if not used)
+    * `getcb`: A callback function, which should return a `\0` terminated string with the option name at the provided index. Prototype: `const char *get_str(void *data, uint16_t index)`
+    * `cntcb`: A callback function, which should retun the total number of elements in the list. Prototype: `uint16_t get_cnt(void *data)`
+    * `muif`: A muif function which can be one of the following:
+        * `mui_u8g2_u16_list_parent_wm_mse_pi`: Use this field on the parent form
+        * `mui_u8g2_u16_list_child_w1_mse_pi`: Use this field on the child form
+    
+ * **Form Definition String (FDS):** 
+    *  `MUI_XYA("PP", x, y, arg)`:
+      Defines a list of options, separated with `|`. The user can select one option. The
+      first option has the number 0. `arg` defines the form number of the child form.
+      Use this for `mui_u8g2_u16_list_parent_wm_mse_pi`.
+    * `MUI_XYA("CC", x, y, n)`:
+      Defines one or more fields on the child form. Each field must have the same
+      id (here: "CC") but must have a unique number `n` starting with 0. These fields
+      define the scroll area for the list of options.
+      Use this for `mui_u8g2_u16_list_child_w1_mse_pi`.
+ * **Example**:
+    ```
+    MUI_FORM(81)
+    MUI_STYLE(0)
+    MUI_LABEL(5,40, "Animal:")
+    MUI_XYA("AP",50, 40, 82)     /* jump to sub form 82 */
+    MUI_GOTO(64, 59, 80, " Ok ")
+
+    MUI_FORM(82)
+    MUI_STYLE(0)
+    MUI_XYA("AC", 5, 38, 0) 
+    MUI_XYA("AC", 5, 49, 1) 
+    MUI_XYA("AC", 5, 60, 2) 
+    ```
 
 
 ### Character Input
