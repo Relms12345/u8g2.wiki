@@ -56,8 +56,9 @@
    ![ref/mui_uint8_number.gif](ref/mui_uint8_number.gif)
 
  * **Description:**
-  Select one option out of a list of options.  The number of the selected option 
-  will be stored in a `uint8_t` variable`.
+ 
+  Input of a number between a lower and an upper limit. The input will be  
+  stored in a `uint8_t` variable`.
     * `mse` mode: Select event selects the next number.
     * `mud` mode: Select enters update mode. Within update mode use prev and next event to cycle between numbers.
  * **Field Functions (MUIF Table):**
@@ -65,8 +66,8 @@
     MUIF entry: `MUIF_U8G2_U8_MIN_MAX(id, valptr, min, max, muif)`
     * `id`: Unique id for this field
     * `valptr`: The address of the `uint8_t` variable
-    * `min`: Minimum value of the number
-    * `max`: Maximum value of the number
+    * `min`: Minimum value of the number (lower limit)
+    * `max`: Maximum value of the number (upper limit)
     * `muif`: A muif function which can be one of the following:
         * `mui_u8g2_u8_min_max_wm_mse_pi`
         * `mui_u8g2_u8_min_max_wm_mud_pi`
