@@ -134,6 +134,7 @@
     static const char *animals[] = { 
       "Bird", "Bison", "Cat", "Crow", "Dog", "Elephant", "Fish", "Gnu", "Horse", 
       "Koala", "Lion", "Mouse", "Owl", "Rabbit", "Spider", "Turtle", "Zebra" };
+      
     uint16_t animals_get_cnt(void *data) {
       return sizeof(animals)/sizeof(*animals);    /* number of animals */
     }
