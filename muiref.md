@@ -4,6 +4,7 @@
   * [MUI Field Reference](#mui-field-reference)
     * [Checkbox and Radiobutton](#checkbox-and-radiobutton)
     * [Numbers (uint8)](#numbers-uint8)
+    * [Bar Graph (uint8)](#bar-graph-uint8)
     * [Character Input](#character-input)
     * [One of Many Selection (Cycle, uint8, static list)](#one-of-many-selection-cycle-uint8-static-list)
     * [One of Many Selection (Cycle, uint16, dynamic list)](#one-of-many-selection-cycle-uint16-dynamic-list)
@@ -101,6 +102,7 @@
  
     Input of a number between a lower and an upper limit. The input will be  
     stored in a `uint8_t` variable. The value is displayed as a horizontal bar graph. 
+    The height of the bar graph is defined by the ascent (height) of the current font.
       * `mse` mode: Select event selects the next number.
       * `mud` mode: Select enters update mode. Within update mode use prev and next event to decrease/increase the number.
  * **Field Functions (MUIF Table):**
