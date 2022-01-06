@@ -60,7 +60,7 @@
     Input of a number between a lower and an upper limit. The input will be  
     stored in a `uint8_t` variable`.
       * `mse` mode: Select event selects the next number.
-      * `mud` mode: Select enters update mode. Within update mode use prev and next event to cycle between numbers.
+      * `mud` mode: Select enters update mode. Within update mode use prev and next event to decrease/increase the number.
  * **Field Functions (MUIF Table):**
  
     MUIF entry: `MUIF_U8G2_U8_MIN_MAX(id, valptr, min, max, muif)`
