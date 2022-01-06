@@ -1,5 +1,21 @@
 
-### Scrollable Jump Table (static)
+[tocstart]: # (toc start)
+
+  * [MUI Field Reference](#mui-field-reference)
+    * [Scrollable Jump Table (static)](#scrollable-jump-table-static)
+    * [Scrollable Jump Table (dynamic)](#scrollable-jump-table-dynamic)
+    * [Checkbox and Radiobutton](#checkbox-and-radiobutton)
+    * [One of Many Selection (Cycle, uint8, static list)](#one-of-many-selection-cycle-uint8-static-list)
+    * [One of Many Selection (Cycle, uint16, dynamic list)](#one-of-many-selection-cycle-uint16-dynamic-list)
+    * [List Selection (Child form, uint8, static list)](#list-selection-child-form-uint8-static-list)
+    * [List Selection (Child form, uint16, dynamic list)](#list-selection-child-form-uint16-dynamic-list)
+    * [Character Input](#character-input)
+
+[tocend]: # (toc end)
+
+# MUI Field Reference
+
+## Scrollable Jump Table (static)
  * **Description:**
  
     Implements a scrollable list of buttons. Each button can be used to jump to a
@@ -37,7 +53,7 @@
     MUI_XYA("GC", 5, 61, 3) 
     ```
 
-### Scrollable Jump Table (dynamic)
+## Scrollable Jump Table (dynamic)
  * **Description:**
  
     Implements a scrollable list of buttons. Each button can be used to jump to a
@@ -95,7 +111,7 @@
     ```
 
 
-### Checkbox and Radiobutton
+## Checkbox and Radiobutton
  * **Animation:**
  
     ![ref/mui_uint8_checkbox_radio.gif](ref/mui_uint8_checkbox_radio.gif)
@@ -128,7 +144,7 @@
     MUI_GOTO(110, 54, 30, "OK")
     ```
     
-### One of Many Selection (Cycle, uint8, static list)
+## One of Many Selection (Cycle, uint8, static list)
  * **Animation:**
  
     ![ref/mui_u8g2_u8_opt_line_wa.gif](ref/mui_u8g2_u8_opt_line_wa.gif)
@@ -158,7 +174,7 @@
     MUI_GOTO(64, 59, 40, " Ok ")
     ```
 
-### One of Many Selection (Cycle, uint16, dynamic list)
+## One of Many Selection (Cycle, uint16, dynamic list)
  * **Animation:**
  
    ![ref/mui_u8g2_u16_list_line.gif](ref/mui_u8g2_u16_list_line.gif)
@@ -211,7 +227,7 @@
     MUI_GOTO(64, 59, 70, " Ok ")
     ```
 
-### List Selection (Child form, uint8, static list)
+## List Selection (Child form, uint8, static list)
  * **Animation:**
  
     ![ref/mui_u8g2_u8_opt_parent.gif](ref/mui_u8g2_u8_opt_parent.gif)
@@ -260,7 +276,7 @@
     MUI_XYA("CC", 5, 60, 2) 
     ```
 
-### List Selection (Child form, uint16, dynamic list)
+## List Selection (Child form, uint16, dynamic list)
  * **Animation:**
 
     ![ref/mui_u8g2_u16_list_child.gif](ref/mui_u8g2_u16_list_child.gif)
@@ -333,7 +349,7 @@
     ```
 
 
-### Character Input
+## Character Input
  * **Animation:**
  
     ![ref/mui_u8g2_u8_char_wm_mud_pi.gif](ref/mui_u8g2_u8_char_wm_mud_pi.gif)
