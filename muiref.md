@@ -17,6 +17,21 @@
 
 # MUI Field Reference
 
+## Label
+
+ * **Description:**
+    
+    Write a text string on any position of the form.
+ * **Field Functions (MUIF Table):**
+ 
+    `MUIF_LABEL(mui_u8g2_draw_text)`
+ * **Form Definition String (FDS):** 
+ 
+    `MUI_LABEL(x, y, "Text")`: The specified "Text" is placed at position x,y on the form.
+ * **Example**:
+    ```
+    MUI_LABEL(5,10, "Hello U8g2")
+    ```
 
 
 ## Checkbox and Radiobutton
