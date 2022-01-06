@@ -33,6 +33,43 @@
     MUI_LABEL(5,10, "Hello U8g2")
     ```
 
+## Jump Button
+
+ * **Description:**
+    
+    When selected, jump to the specified form
+ * **Field Functions (MUIF Table):**
+    * `MUIF_BUTTON("G0", mui_u8g2_btn_goto_wm_fi)`
+    * `MUIF_BUTTON("G1", mui_u8g2_btn_goto_w1_fi)`
+    * `MUIF_BUTTON("G2", mui_u8g2_btn_goto_w1_pi)`
+    * `MUIF_BUTTON("G3", mui_u8g2_btn_goto_w2_fi)`
+    * `MUIF_BUTTON("G4", mui_u8g2_btn_goto_w2_if)`
+    * `MUIF_BUTTON("G5", mui_u8g2_btn_goto_wm_if)`
+ * **Form Definition String (FDS):** 
+ 
+    `MUI_XYAT("ID", x, y, destination_form, "Text")`: Draw the bottom at position x,y on the form. 
+      If the button receives the select event, then the new form specified by `destination_form` will be activated.
+ * **Example**:
+    ```
+    MUI_XYAT("G0", 1, 42, 10, "Press here")
+    ```
+
+## Exit Button
+
+ * **Description:**
+    
+    When selected, stop the menu system. 
+ * **Field Functions (MUIF Table):**
+    * `MUIF_VARIABLE("XX",&exit_code,mui_u8g2_btn_exit_wm_fi)`: Close the menu system, when selected. An exit code is stored in variable `exit_code` (`unit8_t`).
+
+ * **Form Definition String (FDS):** 
+ 
+    `MUI_XYAT("ID", x, y, exit_code, "Text")`: Draw the bottom at position x,y on the form. 
+      If the button receives the select event, then the menu system will be closed. The exit code will be stored in the connected variable.
+ * **Example**:
+    ```
+    MUI_XYAT("XX", 1, 42, 0, "Exit")
+    ```
 
 ## Checkbox and Radiobutton
  * **Animation:**
