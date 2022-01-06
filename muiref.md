@@ -16,7 +16,7 @@
       with `MUI_`(see example below).
     * `MUI_XYA("GC", x, y, n)`:
       Defines one or more fields on the form. Each field must have the same
-      id (here: "GC") and but must have a unique number `n` starting with 0. These fields
+      id (here: "GC"), but must have a unique number `n` starting with 0. These fields
       define the scroll area for the jump targets.
  * **Example**:
     ```
@@ -56,7 +56,7 @@
  
       `MUI_XYA("ID", x, y, n)`:
       Defines one or more fields on the form. Each field must have the same
-      id and but must have a unique number `n` starting with 0. These fields
+      id, but must have a unique number `n` starting with 0. These fields
       define the scroll area for the jump targets.
 
  * **Example**:
@@ -242,7 +242,7 @@
       first option has the number 0. `arg` defines the form number of the child form.
     * `MUI_XYA("CC", x, y, n)`:
       Defines one or more fields on the child form. Each field must have the same
-      id (here: "CC") but must have a unique number `n` starting with 0. These fields
+      id (here: "CC"), but must have a unique number `n` starting with 0. These fields
       define the scroll area for the list of options.
  * **Example**:
     ```
@@ -296,7 +296,7 @@
       Use this for `mui_u8g2_u16_list_parent_wm_mse_pi`.
     * `MUI_XYA("CC", x, y, n)`:
       Defines one or more fields on the child form. Each field must have the same
-      id (here: "CC") but must have a unique number `n` starting with 0. These fields
+      id (here: "CC"), but must have a unique number `n` starting with 0. These fields
       define the scroll area for the list of options.
       Use this for `mui_u8g2_u16_list_child_w1_mse_pi`.
  * **Example**:
