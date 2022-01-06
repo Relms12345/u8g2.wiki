@@ -95,7 +95,7 @@
 ## Bar Graph (uint8)
  * **Animation:**
  
-   ![ref/mui_uint8_u8_bar.gif](ref/mui_uint8_u8_bar.gif)
+   ![ref/mui_u8g2_u8_bar.gif](ref/mui_u8g2_u8_bar.gif)
 
  * **Description:**
  
