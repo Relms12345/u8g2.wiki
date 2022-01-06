@@ -113,7 +113,7 @@
     * `mud` mode: Select enters update mode. Within update mode use prev and next event to cycle between options.
  * **Field Functions (MUIF Table):**
  
-    MIF entry: `MUIF_U8G2_U16_LIST(id, valptr, dataptr, getcb, cntcb, muif)'  
+    MIF entry: `MUIF_U8G2_U16_LIST(id, valptr, dataptr, getcb, cntcb, muif)`
     * `id`: Unique id for this field
     * `valptr`: The address of the `uint16_t` variable
     * `dataptr`: Optional data pointer which will be passed to the callback functions (use `NULL` if not used)
