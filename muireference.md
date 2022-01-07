@@ -186,8 +186,11 @@ muif_t muif_list[] MUI_PROGMEM = {
 };
 ```
 
-This is a list of all the MUIFs (field processing functions). In this case there is only one MUIF,
-because there will be only one element in our menu system. From left to right,
+This is a list of all the MUIFs (field processing functions), which are required for the menu. 
+In this case there is only one MUIF,
+because there will be only one element in the menu system. 
+Available MUIFs are listed in the MUIF [reference](muiref).
+From left to right,
 the arguments for the MUIF are:
 
  * `"BN"`: A unique identifier. This MUST be a string with exactly two chars. This identifier 
