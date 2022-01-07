@@ -5,6 +5,8 @@
     * [MUI](#mui)
     * [Graphical User Interface](#graphical-user-interface)
   * [Minimal Example](#minimal-example)
+    * [Content](#content)
+    * [MUIMinimal.ino](#muiminimalino)
     * [Includes and Constructors](#includes-and-constructors)
     * [MUIF](#muif)
     * [ Form Definition String (FDS)](#-form-definition-string-fds)
@@ -14,10 +16,16 @@
     * [Arduino Loop: Inactive User Interface](#arduino-loop-inactive-user-interface)
     * [Minimal Example Summary](#minimal-example-summary)
   * [MUICountDown Example](#muicountdown-example)
+    * [Content](#content)
+    * [MUICountDown.ino](#muicountdownino)
     * [Event Mapping and Action Execution](#event-mapping-and-action-execution)
     * [Field Processing Functions (MUIF)](#field-processing-functions-muif)
     * [Form Definition String (FDS)](#form-definition-string-fds)
     * [Leave and Enter the Menu System](#leave-and-enter-the-menu-system)
+  * [Stopwatch Example](#stopwatch-example)
+    * [Content](#content)
+    * [MUIStopwatch.ino](#muistopwatchino)
+    * [FDS](#fds)
 
 [tocend]: # (toc end)
 
@@ -491,7 +499,8 @@ void loop(void) {
 
 ## Content
   * How to display custom data on a form
-  * How to get informed on form change events
+  * Form change events
+  * Custom MUI functions
   
 ## MUIStopwatch.ino
 
