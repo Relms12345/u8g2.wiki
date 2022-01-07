@@ -539,7 +539,65 @@ The most important messages are:
 | `MUIF_MSG_DRAW` | The field content should be drawn on the screen | 0 |
 | `MUIF_MSG_FORM_START` | A new form is entered. | 0 |
 | `MUIF_MSG_FORM_END` | A current form is closed. | 0 |
-| `MUIF_MSG_CURSOR_SELECT` | Active fields only: Select was pressed by the user | 0 |
+| `MUIF_MSG_CURSOR_SELECT` | Active fields only: "Select" button was pressed by the user. | 0 |
 
+Here is the code, which does the timer start, stop and visualization:
 
+``` C++
+long stop_watch_timer = 0;                      // stop watch timer 1/100 seconds 
+long stop_watch_millis = 0;                      // millis() value, when the stop watch was started
+uint8_t is_stop_watch_running = 1;          // defines the current state of the stop watch: running or not running
+
+/* draw the current stop watch value */
+uint8_t mui_draw_current_timer(mui_t *ui, uint8_t msg) {
+  if ( msg == MUIF_MSG_DRAW ) {
+      u8g2.setCursor(mui_get_x(ui), mui_get_y(ui));
+      u8g2.print(stop_watch_timer/1000);
+      u8g2.print(".");
+      u8g2.print((stop_watch_timer/10)%100);
+  }
+  return 0;
+}
+
+/* start the stop watch */
+uint8_t mui_start_current_timer(mui_t *ui, uint8_t msg) {
+  if ( msg == MUIF_MSG_FORM_START ) {
+      is_stop_watch_running = 1;
+      stop_watch_millis = millis();
+      stop_watch_timer = 0;
+  }
+  return 0;
+}
+
+/* stop the stop watch timer */
+uint8_t mui_stop_current_timer(mui_t *ui, uint8_t msg) {
+  if ( msg == MUIF_MSG_FORM_START )
+      is_stop_watch_running = 0;
+  return 0;
+}
+```
+
+The above custom callbacks are then registered in the MUIF table:
+
+```
+muif_t muif_list[] = {
+  /* normal text style */
+  MUIF_STYLE(0, mui_style_helv_r_08),
+
+  /* custom MUIF callback to draw the timer value */
+  MUIF_RO("CT", mui_draw_current_timer),
+  
+  /* custom MUIF callback to start the stop watch timer */
+  MUIF_RO("ST", mui_start_current_timer),
+
+  /* custom MUIF callback to end the stop watch timer */
+  MUIF_RO("SO", mui_stop_current_timer),
+
+  /* a button for the menu... */
+  MUIF_BUTTON("GO", mui_u8g2_btn_goto_wm_fi),
+  
+  /* MUI_LABEL is used to place fixed text on the screeen */
+  MUIF_LABEL(mui_u8g2_draw_text)
+};
+```
 

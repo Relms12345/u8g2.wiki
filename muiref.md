@@ -112,6 +112,19 @@ Each MUI field functionname has a postfix, which denotes the display style of th
 | pf | frame around field | input elements | plain | frame | inverted+frame  |
 | if | frame around field | button elements | inverted | frame | (inverted + frame) |
 
+A MUI field function has to be added to the MUIF table as part of a MUIF macro. Possible MUIF macros are:
+
+| MUIF Macro |  FDS Macros | Identifier | Description | 
+|---|---|---|---|
+| `MUIF_STYLE(n,cb)` | MUI_STYLE | Single number, no double quotes | Define a new (font) style |
+| `MUIF_VARIABLE(id,var,cb)` | MUI_XY, MUI_XYT, MUI_XYA, MUI_XYAT | Two chars in double quotes | Input field for the user |
+| `MUIF_BUTTON(id,cb)` | MUI_XYAT | Two chars in double quotes | User selectable field |
+| `MUIF_LABEL(cb)` | MUI_LABEL | No identifier required | Place a text on the form |
+| `MUIF_RO(id,cb)` | MUI_DATA, MUI_AUX, MUI_XY | Two chars in double quotes | Inactive or hidden field |
+| `MUIF_U8G2_U8_MIN_MAX(id, var, min, max, cb)` | MUI_XY | Two chars in double quotes | Numeric input field |
+| `MUIF_U8G2_U8_MIN_MAX_STEP(id, var, min, max, step, flags, cb)` | MUI_XY | Two chars in double quotes | Numeric input field |
+| `MUIF_U8G2_U16_LIST(id, valptr, dataptr, getcb, cntcb, muif)` | MUI_XY | Two chars in double quotes | List selection input field |
+
 
 
 # MUI Field Reference
