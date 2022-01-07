@@ -264,7 +264,7 @@ in the user interface.
     switch(u8g2.getMenuEvent()) {
       case U8X8_MSG_GPIO_MENU_SELECT:
         mui.sendSelect();
-        is_redraw = 1;
+        is_redraw = 1;                          // The select statement will change something: Enforce a redraw
         break;
     }
 ```
@@ -272,8 +272,8 @@ in the user interface.
 After drawing the user interface the code will check for any user button press events.
 If the select button is pressed, then the select action (`mui.sendSelect()`) will be executed.
 
-If course any usefull user interface has to check and act on multiple events, but for this 
-minimal example only event is sufficient.
+Usually a user interface has to check and act on multiple events, but for this 
+minimal example only one event is sufficient.
 
 Once the event has been detected, the `is_redraw` flag is set to enforce a redraw of the 
 user interface.
