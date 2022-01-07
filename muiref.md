@@ -115,6 +115,47 @@ Each MUI field functionname has a postfix, which denotes the display style of th
 
 # MUI Field Reference
 
+## Style
+
+ * **Description:**
+    
+    Change the current drawing style.
+ * **Field Functions (MUIF Table):**
+ 
+    `MUIF_STYLE(style_id, style_callback)`
+ * **Form Definition String (FDS):** 
+ 
+    `MUI_STYLE(style_id)`: Change the current drawing style (usually the text font).
+ * **Example**:
+    ```
+     extern "C" uint8_t mui_style_helv_r_08(mui_t *ui, uint8_t msg)
+    {  
+      u8g2_t *u8g2 = mui_get_U8g2(ui);
+      switch(msg)
+      {
+        case MUIF_MSG_DRAW:
+          u8g2_SetFont(u8g2, U8G2_FONT);
+          break;
+      }
+      return 0;
+    }
+    ...
+    muif_t muif_list[] = {
+      /* normal text style */
+      MUIF_STYLE(0, mui_style_helv_r_08),
+      ...
+    }
+    ```
+    ```
+    ...
+    MUI_FORM(123)
+    MUI_STYLE(0)
+    ...
+    ```
+
+
+
+
 ## Label
 
  * **Description:**
