@@ -231,22 +231,22 @@ The focus cursor will be placed on the first interactive field (`initial_cursor_
 ## Arduino Loop: Draw User Interface
 
 ``` C++
-uint8_t is_redraw = 1;
+uint8_t is_redraw = 1;          // indicates whether the menu should be drawn
 void loop(void) {
   u8g2.setFont(u8g2_font_helvR08_tr);
   if ( mui.isFormActive() )
   {
     /* menu is active: draw the menu */
-    if ( is_redraw ) {
+    if ( is_redraw ) {                  // is any redraw of the menu required?
       u8g2.firstPage();
       do {
           mui.draw();
       } while( u8g2.nextPage() );
-      is_redraw = 0;
+      is_redraw = 0;                    // menu is now up to date, no redraw required at the moment
     }
 ```
 
-The `is_redraw` field will be used to avoid unrequired redraws. Drawing the menu
+The `is_redraw` variable will be used to avoid unrequired redraws. Drawing the menu
 will happen only if `is_redraw` is not 0 (which is the initally the case, because `1` is 
 assigned as default value)
 
