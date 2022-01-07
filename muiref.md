@@ -55,7 +55,7 @@
 
 ## MUI macros in FDS
 
-  * `MUI_FORM(form_id)`: Start a new form with given `form_id` (0..255). Value 0 is possible for `form_id` but should be avoided. The `form_id` is a plain number like `MUI_FORM(123)`.
+  * `MUI_FORM(form_id)`: Start a new form with given `form_id` (0..255). A form ends with the next `MUI_FORM` or at the end of the FDS.
       * `form_id`: A value between 0..255. Value 0 is possible for `form_id` but should be avoided. The `form_id` is a plain number like `MUI_FORM(123)`.
   * `MUI_STYLE(style_id)`: Assign a style (0..9) to the following fields. 
       * `style_id`: The `style_id` is a plain number from 0 to 9. Example: `MUI_STYLE(0)`.
