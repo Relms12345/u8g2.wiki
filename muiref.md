@@ -128,13 +128,11 @@ Each MUI field functionname has a postfix, which denotes the display style of th
     `MUI_STYLE(style_id)`: Change the current drawing style (usually the text font).
  * **Example**:
     ```
-     extern "C" uint8_t mui_style_helv_r_08(mui_t *ui, uint8_t msg)
-    {  
+    extern "C" uint8_t mui_style_helv_r_08(mui_t *ui, uint8_t msg) {  
       u8g2_t *u8g2 = mui_get_U8g2(ui);
-      switch(msg)
-      {
+      switch(msg) {
         case MUIF_MSG_DRAW:
-          u8g2_SetFont(u8g2, U8G2_FONT);
+          u8g2_SetFont(u8g2, u8g2_font_helvR08_tr);
           break;
       }
       return 0;
