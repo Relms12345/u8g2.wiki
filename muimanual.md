@@ -5,7 +5,7 @@
     * [MUI](#mui)
     * [Graphical User Interface](#graphical-user-interface)
   * [Minimal Example](#minimal-example)
-    * [Content](#content)
+    * [Content (Minimal Example)](#content-minimal-example)
     * [MUIMinimal.ino](#muiminimalino)
     * [Includes and Constructors](#includes-and-constructors)
     * [MUIF](#muif)
@@ -16,14 +16,14 @@
     * [Arduino Loop: Inactive User Interface](#arduino-loop-inactive-user-interface)
     * [Minimal Example Summary](#minimal-example-summary)
   * [MUICountDown Example](#muicountdown-example)
-    * [Content](#content)
+    * [Content (Count Down)](#content-count-down)
     * [MUICountDown.ino](#muicountdownino)
     * [Event Mapping and Action Execution](#event-mapping-and-action-execution)
     * [Field Processing Functions (MUIF)](#field-processing-functions-muif)
     * [Form Definition String (FDS)](#form-definition-string-fds)
     * [Leave and Enter the Menu System](#leave-and-enter-the-menu-system)
   * [Stopwatch Example](#stopwatch-example)
-    * [Content](#content)
+    * [Content (Stopwatch)](#content-stopwatch)
     * [MUIStopwatch.ino](#muistopwatchino)
     * [FDS](#fds)
 
@@ -81,7 +81,7 @@ Definitions for some terms, used in this documentation (see also the more detail
 
 # Minimal Example
 
-## Content
+## Content (Minimal Example)
   * MUI setup for U8g2
   * Preconditions for the user interface: MUIF array and FDS
   * How to draw the menu
@@ -332,7 +332,7 @@ The following topics are not covered or may require more details:
  
 # MUICountDown Example
 
-## Content
+## Content (Count Down)
   * More details on user interface events
   * Using the style feature
   * More MUIF examples
@@ -497,7 +497,7 @@ void loop(void) {
  
 # Stopwatch Example
 
-## Content
+## Content (Stopwatch)
   * How to display custom data on a form
   * Form change events
   * Custom MUI functions
