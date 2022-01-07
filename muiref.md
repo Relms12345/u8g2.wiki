@@ -56,7 +56,7 @@
 ## MUI macros in FDS
 
   * `MUI_FORM(form_id)`: Start a new form with given `form_id` (0..255). Value 0 is possible for `form_id` but should be avoided. The `form_id` is a plain number like `MUI_FORM(123)`.
-  * `MUI_STYLE(style_id)`: Assign a style (0..9) to the following fields. The style_id is a plain number like `MUI_STYLE(0)`.
+  * `MUI_STYLE(style_id)`: Assign a style (0..9) to the following fields. The `style_id` is a plain number like `MUI_STYLE(0)`.
   * `MUI_DATA(muif_id, string)`: Places a data object into the form. Data objects are required for special fields, see the MUIF fields below for details. 
     `muif_id` *must* be a string with exactly two chars (like "G0").
   * `MUI_XY(muif_id, x, y)`: Places field `muif_id` at the specified x,y position. `muif_id` *must* be a string with exactly two chars (like "G0").
@@ -72,7 +72,7 @@ Note: FDS is a string, this means that there must be no comma to separate above 
 Example:
 ```
 fds_t fds_data[] = 
-MUI_FORM(1)
+MUI_FORM(1)                     // no comma allowed, because fds_data is a string
 MUI_STYLE(0)
 MUI_XYT("BN",64, 30, " Select Me ")
 ;
