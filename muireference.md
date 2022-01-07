@@ -115,7 +115,7 @@ U8G2_UC1701_EA_DOGS102_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 10, /* dc=*/ 9, /* res
 MUIU8G2 mui;
 
 muif_t muif_list[] MUI_PROGMEM = {  
-  MUIF("BN", MUIF_CFLAG_IS_CURSOR_SELECTABLE, 0, mui_u8g2_btn_exit_wm_fi),
+  MUIF_VARIABLE("BN", NULL, mui_u8g2_btn_exit_wm_fi)
 };
 
 fds_t fds_data[] MUI_PROGMEM = 
@@ -182,7 +182,7 @@ The `mui` will not receive any arguments. This is done later with the `.begin` f
 
 ``` C++
 muif_t muif_list[] MUI_PROGMEM = {  
-  MUIF("BN", MUIF_CFLAG_IS_CURSOR_SELECTABLE, 0, mui_u8g2_btn_exit_wm_fi),
+  MUIF_VARIABLE("BN", NULL, mui_u8g2_btn_exit_wm_fi)
 };
 ```
 
@@ -195,17 +195,13 @@ the arguments for the MUIF are:
 
  * `"BN"`: A unique identifier. This MUST be a string with exactly two chars. This identifier 
    is later used in the field definitions.
- * `MUIF_CFLAG_IS_CURSOR_SELECTABLE`: Defines the static properties of a field.
-  This is a selectable (interactive) field. Use the value `0` for a none-interactive 
-  read only field.
- * `0`: This is a pointer to a data value. `0` means, that there is no variable assigned 
+ * `NULL`: This is a pointer to a data value. `0` means, that there is no variable assigned 
   to this field.
  * `mui_u8g2_btn_exit_wm_fi`: This is the callback function 
   for the field. It will render the button on the display and handle the select event 
   for the corresponding field. The name usually reflects the behaviour ("leave menu") 
   and the visual representation ("frame button invers select"). 
-  The reference section below will include all predefined callback functions, but 
-  advanced menues might require a custom callback function.
+  The [reference](muiref) will include all predefined callback functions.
   
 On AVR systems the MUIF list definition *must* include the `MUI_PROGMEM` keyword
 to place the array in PROGMEM (flash) area.
