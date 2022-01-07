@@ -315,6 +315,8 @@ void u8g2_DrawButtonUTF8(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, u8g2_uint_t
   | `U8G2_BTN_SHADOW2` | Enable shadow, 2 pixel gap to the frame |
   | `U8G2_BTN_INV` | Invert the text |
   | `U8G2_BTN_HCENTER` | Center the text inside the frame and change the reference position to the center of the text |
+  | `U8G2_BTN_XFRAME` | Draw second 1-pixel frame around the button |
+  
     
   * **Arguments:**
     * `u8g2` : Pointer to the `u8g2` structure (C interface only).
