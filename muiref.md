@@ -53,9 +53,7 @@
     * The FDS is passed to the menu system during initalization.
     
 
-## MUI keywords in FDS
-
-List of available macros in FDS:
+## MUI macros in FDS
 
   * `MUI_FORM(form_id)`: Start a new form with given `form_id` (0..255). Value 0 is possible for `form_id` but should be avoided. The `form_id` is a plain number like `MUI_FORM(123)`.
   * `MUI_STYLE(style_id)`: Assign a style (0..9) to the following fields. The style_id is a plain number like `MUI_STYLE(0)`.
