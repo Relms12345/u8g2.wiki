@@ -57,15 +57,31 @@
 
   * `MUI_FORM(form_id)`: Start a new form with given `form_id` (0..255). Value 0 is possible for `form_id` but should be avoided. The `form_id` is a plain number like `MUI_FORM(123)`.
       * `form_id`: A value between 0..255. Value 0 is possible for `form_id` but should be avoided. The `form_id` is a plain number like `MUI_FORM(123)`.
-  * `MUI_STYLE(style_id)`: Assign a style (0..9) to the following fields. The `style_id` is a plain number like `MUI_STYLE(0)`.
+  * `MUI_STYLE(style_id)`: Assign a style (0..9) to the following fields. 
+      * `style_id`: The `style_id` is a plain number from 0 to 9. Example: `MUI_STYLE(0)`.
   * `MUI_DATA(muif_id, string)`: Places a data object into the form. Data objects are required for special fields, see the MUIF fields below for details. 
-    `muif_id` *must* be a string with exactly two chars (like "G0").
+      * `muif_id`: A string  with exactly two chars (like "G0"), which referes to the corresping field function in MUIF array.
+      * `string`: Additional data for some graphical user elements (see description for the MUIF below).
   * `MUI_XY(muif_id, x, y)`: Places field `muif_id` at the specified x,y position. `muif_id` *must* be a string with exactly two chars (like "G0").
-  * `MUI_XYT(muif_id, x, y, text)`: Places field `muif_id` at the specified x,y position. `muif_id` *must* be a string with exactly two chars (like "G0"). 
-    The provided `text` contains additional data for the field, for example the text which should be shown on the display.
-  * `MUI_XYA(muif_id, x, y, arg)`: Places field `muif_id` at the specified x,y position. `muif_id` *must* be a string with exactly two chars (like "G0"). The
-    additional `arg` value is used by the field function. This might be the field width in pixel or the form id for a jump button, depending on the field function.
-  * `MUI_XYAT(muif_id, x, y, arg, text)`: Places field `muif_id` at the specified x,y position with `arg` and `text` information as described above.
+      * `muif_id`: A string  with exactly two chars (like "G0"), which referes to the corresping field function in MUIF array.
+      * `x`, `y`: Position for the field. Values are between 0 and 255. For bigger displays, the value is automatically multiplied with 2 (which means, that a field can be placed only at every
+      second pixel on a 320x200 screen).
+  * `MUI_XYT(muif_id, x, y, text)`: Places field `muif_id` with text argument at the specified x,y position.
+      * `muif_id`: A string  with exactly two chars (like "G0"), which referes to the corresping field function in MUIF array.
+      * `x`, `y`: Position for the field. Values are between 0 and 255. For bigger displays, the value is automatically multiplied with 2 (which means, that a field can be placed only at every
+      second pixel on a 320x200 screen).
+      * `text`: Contains additional data for the field. See the description for the MUIF below for details.
+  * `MUI_XYA(muif_id, x, y, arg)`: Places field `muif_id` with additional `arg`information at the specified x,y position.
+      * `muif_id`: A string  with exactly two chars (like "G0"), which referes to the corresping field function in MUIF array.
+      * `x`, `y`: Position for the field. Values are between 0 and 255. For bigger displays, the value is automatically multiplied with 2 (which means, that a field can be placed only at every
+      second pixel on a 320x200 screen).
+      * `arg`: Additional value used by the field function. This might be the field width in pixel or the form id for a jump button, depending on the MUIF (see below).
+  * `MUI_XYAT(muif_id, x, y, arg, text)`: Places field `muif_id` at the specified x,y position with additional `arg` and `text` information.
+      * `muif_id`: A string  with exactly two chars (like "G0"), which referes to the corresping field function in MUIF array.
+      * `x`, `y`: Position for the field. Values are between 0 and 255. For bigger displays, the value is automatically multiplied with 2 (which means, that a field can be placed only at every
+      second pixel on a 320x200 screen).
+      * `arg`: Additional value used by the field function. This might be the field width in pixel or the form id for a jump button, depending on the MUIF (see below).
+      * `text`: Contains additional data for the field. See the description for the MUIF below for details.
     
 
 Note: FDS is a string, this means that there must be no comma to separate above macros.
