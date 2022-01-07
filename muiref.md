@@ -1,9 +1,6 @@
 
 [tocstart]: # (toc start)
 
-  * [MUI Naming Convention](#mui-naming-convention)
-    * [Definitions](#definitions)
-    * [MUI Functions](#mui-functions)
   * [MUI Field Reference](#mui-field-reference)
     * [Label](#label)
     * [Jump Button](#jump-button)
@@ -41,17 +38,48 @@
     * Each field has a two char identifier, which connects the field to a field processing function (MUIF)
     * In other user interface libraries, fields are also called widgets
         
-  * **muif** (MUI Function)
+  * **MUIF** (MUI Function)
     * Each MUIF has a unique two char identifier
     * Each MUIF is connected to a field processing function 
     * A MUIF can be connected to an outside variable (data pointer). Data input from the user can be stored in those variables.
     * A MUIF can be referenced by one or more fields
     * A MUIF can be a simple text output function, which is used by a label field.
     * A MUIF can be a complex interactive numeric value input, which is rendered as a number field and writes the number to a corresponding data variable
+    * An array with all MUIFs for the current menu is passed to the menu system during initalization.
 
-  * **fds** (Form Definition String)
+  * **FDS** (Form Definition String)
     * A normal C-String, which is usually composed with special macros.
     * Defines all the forms along with all the fields.
+    * The FDS is passed to the menu system during initalization.
+    
+
+## MUI keywords in FDS
+
+List of available macros in FDS:
+
+  * `MUI_FORM(form_id)`: Start a new form with given `form_id` (0..255). Value 0 is possible for `form_id` but should be avoided. The `form_id` is a plain number like `MUI_FORM(123)`.
+  * `MUI_STYLE(style_id)`: Assign a style (0..9) to the following fields. The style_id is a plain number like `MUI_STYLE(0)`.
+  * `MUI_DATA(muif_id, string)`: Places a data object into the form. Data objects are required for special fields, see the MUIF fields below for details. 
+    `muif_id` *must* be a string with exactly two chars (like "G0").
+  * `MUI_XY(muif_id, x, y)`: Places field `muif_id` at the specified x,y position. `muif_id` *must* be a string with exactly two chars (like "G0").
+  * `MUI_XYT(muif_id, x, y, text)`: Places field `muif_id` at the specified x,y position. `muif_id` *must* be a string with exactly two chars (like "G0"). 
+    The provided `text` contains additional data for the field, for example the text which should be shown on the display.
+  * `MUI_XYA(muif_id, x, y, arg)`: Places field `muif_id` at the specified x,y position. `muif_id` *must* be a string with exactly two chars (like "G0"). The
+    additional `arg` value is used by the field function. This might be the field width in pixel or the form id for a jump button, depending on the field function.
+  * `MUI_XYAT(muif_id, x, y, arg, text)`: Places field `muif_id` at the specified x,y position with `arg` and `text` information as described above.
+    
+
+Note: FDS is a string, this means that there must be no comma to separate above macros.
+
+Example:
+```
+fds_t fds_data[] = 
+MUI_FORM(1)
+MUI_STYLE(0)
+MUI_XYT("BN",64, 30, " Select Me ")
+;
+```
+
 
 ## MUI Functions
 

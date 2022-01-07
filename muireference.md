@@ -114,11 +114,11 @@ The code will assume the dogs102 shield (http://shieldlist.org/controlconnection
 U8G2_UC1701_EA_DOGS102_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
 MUIU8G2 mui;
 
-muif_t muif_list[] MUI_PROGMEM = {  
+muif_t muif_list[] = {  
   MUIF_VARIABLE("BN", NULL, mui_u8g2_btn_exit_wm_fi)
 };
 
-fds_t fds_data[] MUI_PROGMEM = 
+fds_t fds_data[] = 
 MUI_FORM(1)
 MUI_XYT("BN", 64, 30, " Select Me ")
 ;
@@ -181,7 +181,7 @@ The `mui` will not receive any arguments. This is done later with the `.begin` f
 
 
 ``` C++
-muif_t muif_list[] MUI_PROGMEM = {  
+muif_t muif_list[] = {  
   MUIF_VARIABLE("BN", NULL, mui_u8g2_btn_exit_wm_fi)
 };
 ```
@@ -189,6 +189,7 @@ muif_t muif_list[] MUI_PROGMEM = {
 This is a list of all the MUIFs (field processing functions), which are required for the menu. 
 In this case there is only one MUIF,
 because there will be only one element in the menu system. 
+
 Available MUIFs are listed in the MUIF [reference](muiref).
 From left to right,
 the arguments for the MUIF are:
@@ -199,17 +200,14 @@ the arguments for the MUIF are:
   to this field.
  * `mui_u8g2_btn_exit_wm_fi`: This is the callback function 
   for the field. It will render the button on the display and handle the select event 
-  for the corresponding field. The name usually reflects the behaviour ("leave menu") 
-  and the visual representation ("frame button invers select"). 
-  The [reference](muiref) will include all predefined callback functions.
+  for the corresponding field. The name usually reflects the behaviour ("exit" = leave menu system) 
+  and the visual representation ("fi" = "with frame, inverted text"). 
+  The [MUIF reference](muiref) will include all predefined callback functions.
   
-On AVR systems the MUIF list definition *must* include the `MUI_PROGMEM` keyword
-to place the array in PROGMEM (flash) area.
-
 ##  Form Definition String (FDS)
 
 ``` C++
-fds_t fds_data[] MUI_PROGMEM = 
+fds_t fds_data[] = 
 MUI_FORM(1)
 MUI_XYT("BN", 64, 30, " Select Me ")
 ;
@@ -226,13 +224,10 @@ arguments:
  * `30`: The Y reference position
  * `" Select Me "`: A UTF8 string, which is rendered as button text on the display.
  
-The reference section below will list all the available FDS macros.
+FDS and MUIF are connected with each other:
+Each identifier in FDS (like `"BN"`) must also appear in the MUIF list. If the identifier is
+used in FDS, but not found  in the MUIF list, then the field will not appear on the form.
 
-Each identifier (like `"BN"`) must also appear in the MUIF list. If the identifier is
-not found  in the MUIF list, then the field will not appear on the form.
-
-On AVR systems the FDS definition *must* include the `MUI_PROGMEM` keyword
-to place the FDS in PROGMEM (flash) area.
 
 ## Arduino Setup
 
