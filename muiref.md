@@ -59,7 +59,7 @@
       * `form_id`: A value between 0..255. Value 0 is possible for `form_id` but should be avoided. The `form_id` is a plain number like `MUI_FORM(123)`.
   * `MUI_STYLE(style_id)`: Assign a style (0..9) to the following fields. 
       * `style_id`: The `style_id` is a plain number from 0 to 9. Example: `MUI_STYLE(0)`.
-  * `MUI_DATA(muif_id, string)`: Places a data object into the form. Data objects are required for special fields, see the MUIF fields below for details. 
+  * `MUI_DATA(muif_id, string)`: Places a data object into the form. Data objects are required for special MUIF. 
       * `muif_id`: A string  with exactly two chars (like "G0"), which referes to the corresping field function in MUIF array.
       * `string`: Additional data for some graphical user elements (see description for the MUIF below).
   * `MUI_XY(muif_id, x, y)`: Places field `muif_id` at the specified x,y position. `muif_id` *must* be a string with exactly two chars (like "G0").
