@@ -56,6 +56,7 @@
 ## MUI macros in FDS
 
   * `MUI_FORM(form_id)`: Start a new form with given `form_id` (0..255). Value 0 is possible for `form_id` but should be avoided. The `form_id` is a plain number like `MUI_FORM(123)`.
+      * `form_id`: A value between 0..255. Value 0 is possible for `form_id` but should be avoided. The `form_id` is a plain number like `MUI_FORM(123)`.
   * `MUI_STYLE(style_id)`: Assign a style (0..9) to the following fields. The `style_id` is a plain number like `MUI_STYLE(0)`.
   * `MUI_DATA(muif_id, string)`: Places a data object into the form. Data objects are required for special fields, see the MUIF fields below for details. 
     `muif_id` *must* be a string with exactly two chars (like "G0").
