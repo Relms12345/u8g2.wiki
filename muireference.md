@@ -70,7 +70,7 @@ Definitions for some terms, used in this documentation (see also the more detail
   * **Field**: A field is placed at a certain position on the form in FDS. Each field must have a corresponding MUIF entry in the MUIF table.        
   * **MUIF** The MUI Function declares properties of a field. A field on the form referes to a MUIF. All MUIF must be part of a MUIF table.
   * **FDS** The "Form Definition String" defines all the forms with their fields.
-    
+
 # Minimal Example
 
 This is a minimal example for MUI together with U8g2. 
