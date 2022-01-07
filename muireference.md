@@ -73,13 +73,21 @@ Definitions for some terms, used in this documentation (see also the more detail
 
 # Minimal Example
 
+## Content
+  * MUI setup for U8g2
+  * Preconditions for the user interface: MUIF array and FDS
+  * How to draw the menu
+  * How to process events
+  * How to deactivate the user interface
+ 
+## MUIMinimal.ino
+
 This is a minimal example for MUI together with U8g2. 
 The code will assume the dogs102 shield (http://shieldlist.org/controlconnection/dogs102).
 
 [Full Arduino code of for this example](https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8g2_page_buffer/MUIMinimal/MUIMinimal.ino)
 
 ![ref/mui_select_me.png](ref/mui_select_me.png)
-
 
 
 ``` C++
@@ -315,6 +323,14 @@ The following topics are not covered or may require more details:
  
  
 # MUICountDown Example
+
+## Content
+  * More details on user interface events
+  * Using the style feature
+  * More MUIF examples
+  * How to reenter the menu system
+
+## MUICountDown.ino
 
 The code examples in the following sections are taken from the "MUICountDown" example.
 
