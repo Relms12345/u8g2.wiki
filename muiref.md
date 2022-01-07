@@ -279,7 +279,7 @@ A MUI field function has to be added to the MUIF table as part of a MUIF macro. 
  
  * **Form Definition String (FDS):** 
  
-    `MUI_XYA("ID", x, y)`: Position of the number input field on the target form.
+    `MUI_XY("ID", x, y)`: Position of the number input field on the target form.
  * **Example**:
     ```
     uint8_t number = 0;
@@ -326,7 +326,7 @@ A MUI field function has to be added to the MUIF table as part of a MUIF macro. 
  
  * **Form Definition String (FDS):** 
  
-    `MUI_XYA("ID", x, y)`: Position of the bar graph input field on the target form.
+    `MUI_XY("ID", x, y)`: Position of the bar graph input field on the target form.
  * **Example**:
     ```
     uint8_t number = 0;
