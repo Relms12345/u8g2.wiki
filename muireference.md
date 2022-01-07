@@ -64,7 +64,7 @@ need to coexist. Both parts may share the same display:
 
 ### Definitions
 
-Definitions for some terms, used in this documentation (see also the more detailed definitions [here](muiref)).
+Definitions for some terms, used in this documentation (see also the more detailed definitions [here](muiref#definitions)).
 
   * **Form**: A form contains multiple fields and is described in FDS.  
   * **Field**: A field is placed at a certain position on the form in FDS. Each field must have a corresponding MUIF entry in the MUIF table.        
