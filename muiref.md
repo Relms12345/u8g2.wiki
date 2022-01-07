@@ -126,7 +126,7 @@ A MUI field function has to be added to the MUIF table as part of a MUIF macro. 
 | `MUIF_U8G2_U16_LIST(id, valptr, dataptr, getcb, cntcb, muif)` | MUI_XYA | Two chars in double quotes | List selection input field |
 
 Each MUI field function requires a special MUIF Macro. The reference part below describes which MUIF Macro must be used for a field function.
-For example the `mui_u8g2_btn_exit_wm_fi` (exit button) requires the `MUIF_VARIABLE` macro.
+For example the `mui_u8g2_btn_exit_wm_fi` (exit button) requires the `MUIF_VARIABLE` macro (see below).
 
 # MUI Field Reference
 
