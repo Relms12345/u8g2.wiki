@@ -355,48 +355,54 @@ by using `mui.gotoForm()`.
 ``` C++
 muif_t muif_list[]  MUI_PROGMEM = {
   /* normal text style */
-  MUIF("S0",0,0,mui_style_helv_r_08),
+  MUIF_STYLE(0, mui_style_helv_r_08),
   
   /* Leave the menu system */
-  MUIF("LV",MUIF_CFLAG_IS_CURSOR_SELECTABLE,&exit_code,mui_u8g2_btn_exit_wm_fi),
+  MUIF_VARIABLE("LV",&exit_code,mui_u8g2_btn_exit_wm_fi),
   
   /* input for a number between 0 to 9 */
-  MUIF("IN",MUIF_CFLAG_IS_CURSOR_SELECTABLE,&number_input,mui_u8g2_u8_value_0_9_wm_mse_pi),
+  MUIF_U8G2_U8_MIN_MAX("IN", &number_input, 0, 9, mui_u8g2_u8_min_max_wm_mse_pi),
   
-  /* MUI_LABEL uses the fixed ".L" id and is used to place read only text on a form */
-  MUIF(".L",0,0,mui_u8g2_draw_text)
+  /* MUI_LABEL is used to place fixed text on the screeen */
+  MUIF_LABEL(mui_u8g2_draw_text)
 };
 ```
 
 The MUICountDown example contains several MUIF entries.
-The MUIF identifier is the first argument of the MUIF entry. Usually any two chars can
-be used for the identifier. However some identifier have a special meaning:
+MUIF entries are connected with a field macro inside FDS if both entries share the same identifier.
 
- * "S0".."S9" are reserved for style modifications.
- * Identifer, starting with "." are reserved for special predefined fields.  
+| MUIF |  FDS Macro | Identifier |
+|---|---|---|
+| MUIF_STYLE | MUI_STYLE | single number, no double quotes |
+| MUIF_VARIABLE | MUI_XYT | two chars in double quotes |
+| MUIF_U8G2_U8_MIN_MAX | MUI_XY | two chars in double quotes |
+| MUIF_LABEL | MUI_LABEL | no identifier required |
 
-The ".L" defines a read only text on the display. Usually the predefined field processing
-function `mui_u8g2_draw_text` should be assigned to the ".L" identifier.
-
-The "S0" style identifier requires a custom field processing
-function which defines the desired font in this case:
+The style MUIF expects a callback function.
+The callback function has to listen to the `MUIF_MSG_DRAW` message. Change the style, once this message is received.
+In this example the font is set to `u8g2_font_helvR08_tr`.
 
 ``` C++
-extern "C" uint8_t mui_style_helv_r_08(mui_t *ui, uint8_t msg)
-{  
+uint8_t mui_style_helv_r_08(mui_t *ui, uint8_t msg) {  
   u8g2_t *u8g2 = mui_get_U8g2(ui);
-  switch(msg)
-  {
+  switch(msg) {
     case MUIF_MSG_DRAW:
-      u8g2_SetFont(u8g2, U8G2_FONT);
+      u8g2_SetFont(u8g2, u8g2_font_helvR08_tr);
       break;
   }
   return 0;
 }
 ```
 
-The field processing function will receive serveral messages, but the style must be
-changed only if the `MUIF_MSG_DRAW` message is passed to the function.
+Usually it is a good practice to handle the MUIF messages inside a switch-case for the MUIF callbacks, but in this case it could be simplified:
+
+``` C++
+uint8_t mui_style_helv_r_08(mui_t *ui, uint8_t msg) {  
+  if ( msg == MUIF_MSG_DRAW )
+    u8g2_SetFont(mui_get_U8g2(ui), u8g2_font_helvR08_tr);
+  return 0;
+}
+```
 
 ## Form Definition String (FDS)
 
@@ -415,10 +421,8 @@ The form definition string defines all the forms. One form describes the positio
 ![ref/mui_count_down.png](ref/mui_count_down.png)
 
  * A form always starts with the `MUI_FORM()` command. Each form must have a unique number (here: 1).
- * Each form should be followed by `MUI_STYLE()` command, which should define a suitable font for the following commands.
- * The `MUI_LABEL` will place a read only text at the specified postion. `MUI_LABEL(x,y,s)` could be replaced by `MUI_XYT(".L", x, y, s)`,
- however `MUI_LABEL` will occupy lesser flash ROM area.
- * The declaration must include MUI_PROGMEM to place the content in flash ROM area.
+ * Each form should be followed by `MUI_STYLE()` command, which defines a suitable font for the following commands.
+ * The `MUI_LABEL` will place a read only text at the specified postion.
  
 ## Leave and Enter the Menu System
 
@@ -433,8 +437,10 @@ void loop(void) {
   }
 ```
 
-The function `mui.LeaveForm` will close the current form. As a result, `mui.isFormActive()` will return false.
-However: The content on the display is not modified and probably still displays the last form. It is the responsibility of your code to clear the display.
+The function `mui.LeaveForm` will close the current form. 
+The "LV" button (`mui_u8g2_btn_exit_wm_fi` MUIF) will call `mui.LeaveForm` to close the current form and the complete menu system.
+As a result, `mui.isFormActive()` will return false.
+However: The content on the display is not modified and probably still displays the last form. It is the responsibility of the user code to clear the display.
 This could be done by checking whether the form is still active after handling of the user events:
 
 ``` C++
@@ -448,9 +454,6 @@ void loop(void) {
     // display your own content, do something else
   }
 ```
-
-Please note, that the button `mui_u8g2_btn_exit_wm_fi` will also call `mui.LeaveForm`:  `mui_leave_menu_frame_button_invers_select_u8g2`
-terminates the menu and handles over controll to your own code.
 
 Jumping back to the menu system is simple: Just call `mui.gotoForm()`. `mui.isFormActive()` will return true after successful call to `mui.gotoForm()`.
 
