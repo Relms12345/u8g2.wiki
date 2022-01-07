@@ -62,7 +62,7 @@
   * `MUI_DATA(muif_id, string)`: Places a data object into the form. Data objects are required for special MUIF. 
       * `muif_id`: A string  with exactly two chars (like "G0"), which referes to the corresping field function in MUIF array.
       * `string`: Additional data for some graphical user elements (see description for the MUIF below).
-  * `MUI_XY(muif_id, x, y)`: Places field `muif_id` at the specified x,y position. `muif_id` *must* be a string with exactly two chars (like "G0").
+  * `MUI_XY(muif_id, x, y)`: Places field `muif_id` at the specified x,y position. 
       * `muif_id`: A string  with exactly two chars (like "G0"), which referes to the corresping field function in MUIF array.
       * `x`, `y`: Position for the field. Values are between 0 and 255. For bigger displays, the value is automatically multiplied with 2 (which means, that a field can be placed only at every
       second pixel on a 320x200 screen).
