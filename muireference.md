@@ -487,3 +487,59 @@ void loop(void) {
   }
 ```
  
+# Stopwatch Example
+
+## Content
+  * How to display custom data on a form
+  * How to get informed on form change events
+  
+## MUIStopwatch.ino
+
+The code examples in the following sections are taken from the "MUIStopwatch" example.
+
+[Full Arduino code for this example](https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8g2_page_buffer/MUIStopwatch/MUIStopwatch.ino)
+
+Implementation of the Stopwatch:
+ * Two forms: Form 1 for the stopped state of the timer and form 2 for the running timer
+ * Transition from form 1 to 2: Start the timer
+ * Transition from form 2 to 1: Stop the timer
+ 
+## FDS
+
+```
+fds_t fds_data[] = 
+MUI_FORM(1)
+MUI_AUX("SO")                      // this will stop the stop watch time once this form is entered
+MUI_STYLE(0)
+MUI_LABEL(5,12, "Stopwatch")
+MUI_XY("CT", 5, 24)
+MUI_XYAT("GO",20, 36, 2, " Start ")     // jump to the second form to start the timer
+
+MUI_FORM(2)
+MUI_AUX("ST")                      // this will start the stop watch time once this form is entered
+MUI_STYLE(0)
+MUI_LABEL(5,12, "Stopwatch")
+MUI_XY("CT", 5, 24)
+MUI_XYAT("GO",20, 36, 1, " Stop ")      // jump to the first form to stop the timer
+;
+```
+
+There are three custom fields to implement the stopwatch:
+  * `MUI_XY("CT", 5, 24)`: A field which will draw the current stopwatch timer.
+  * `MUI_AUX("SO")`: Invisible field which will receive a form change event to stop the timer.
+  * `MUI_AUX("ST")`: Invisible field which will jreceive a form change event to start the timer.
+
+### MUIF
+
+The MUIF callback will receive several messages. A custom code an react on each message.
+
+The most important messages are:
+| Message | Description | Return Value |
+|---|---|---|
+| `MUIF_MSG_DRAW` | The field content should be drawn on the screen | 0 |
+| `MUIF_MSG_FORM_START` | A new form is entered. | 0 |
+| `MUIF_MSG_FORM_END` | A current form is closed. | 0 |
+| `MUIF_MSG_CURSOR_SELECT` | Active fields only: Select was pressed by the user | 0 |
+
+
+
