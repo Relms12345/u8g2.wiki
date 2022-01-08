@@ -132,7 +132,7 @@ For example the `mui_u8g2_btn_exit_wm_fi` (exit button) requires the `MUIF_VARIA
 
 # MUI Field Reference
 
-## Style
+## Generic Style
 
  * **Description:**
     
@@ -143,7 +143,10 @@ For example the `mui_u8g2_btn_exit_wm_fi` (exit button) requires the `MUIF_VARIA
  * **Form Definition String (FDS):** 
  
     `MUI_STYLE(style_id)`: Change the current drawing style (usually the text font).
- * **Example**:
+ * **Note:**
+ 
+    A more simpler version is `MUIF_U8G2_FONT_STYLE` (see below) if only the U8g2 font needs to be changed.
+ * **Example:**
     ```
     uint8_t mui_style_helv_r_08(mui_t *ui, uint8_t msg) {  
       u8g2_t *u8g2 = mui_get_U8g2(ui);
@@ -158,6 +161,32 @@ For example the `mui_u8g2_btn_exit_wm_fi` (exit button) requires the `MUIF_VARIA
     muif_t muif_list[] = {
       /* normal text style */
       MUIF_STYLE(0, mui_style_helv_r_08),
+      ...
+    }
+    ```
+    ```
+    ...
+    MUI_FORM(123)
+    MUI_STYLE(0)
+    ...
+    ```
+
+## Font Style
+
+ * **Description:**
+    
+    Change the current U8g2 font. This is a more simpler version of `MUIF_STYLE` in cases where only the font needs to be changed.
+ * **Field Functions (MUIF Table):**
+ 
+    `MUIF_U8G2_FONT_STYLE(style_id, u8g2_font))`
+ * **Form Definition String (FDS):** 
+ 
+    `MUI_STYLE(style_id)`: Change the current text font to the font which was assigned in the MUIF macro.
+ * **Example**:
+    ```
+    muif_t muif_list[] = {
+      /* normal text style */
+      MUIF_U8G2_FONT_STYLE(0, u8g2_font_helvR08_tr),
       ...
     }
     ```
