@@ -87,6 +87,8 @@
       second pixel on a 320x200 screen).
       * `arg`: Additional value used by the field function. This might be the field width in pixel or the form id for a jump button, depending on the MUIF (see below).
       * `text`: Contains additional data for the field. See the description for the MUIF below for details.
+  * `MUI_AUX(muif_id)`: Adds a field to the form without providing a x,y position. 
+      * `muif_id`: A string  with exactly two chars (like "G0"), which referes to the corresping field function in MUIF array.
     
 
 Note: FDS is a string, this means that there must be no comma to separate above macros.
