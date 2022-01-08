@@ -205,7 +205,8 @@ For example the `mui_u8g2_btn_exit_wm_fi` (exit button) requires the `MUIF_VARIA
     Write a text string on any position of the form.
  * **Field Functions (MUIF Table):**
  
-    `MUIF_LABEL(mui_u8g2_draw_text)`
+    * `MUIF_U8G2_LABEL()`: The standard label draw function
+    * `MUIF_LABEL(mui_u8g2_draw_text)`: Same as `MUIF_U8G2_LABEL()` but you could exchange the standard label draw function `mui_u8g2_draw_text` with your own custom function.
  * **Form Definition String (FDS):** 
  
     `MUI_LABEL(x, y, "Text")`: The specified "Text" is placed at position x,y on the form.
