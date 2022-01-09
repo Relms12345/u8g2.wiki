@@ -622,6 +622,9 @@ For example the `mui_u8g2_btn_exit_wm_fi` (exit button) requires the `MUIF_VARIA
     Implements a scrollable list of buttons. Each button can be used to jump to a
     different form (Limitation: The forms 0, 124 and 255 can't be used as jump target,
     because these number have special meanings in the text argument). 
+    
+    This function will store the last menu position. A jump back to this form will restore the menu position.
+    At the moment this will work only for the last jump table (nested jump tables are not supported).
  * **Field Functions (MUIF Table):**
     * `MUIF_RO("GP",mui_u8g2_goto_data)`: Create field for the definition of jump targets
     * `MUIF_BUTTON("GC", mui_u8g2_goto_form_w1_mse_pi)`: Buttons for "inverted text cursor"
@@ -635,7 +638,8 @@ For example the `mui_u8g2_btn_exit_wm_fi` (exit button) requires the `MUIF_VARIA
       Defines one or more fields on the form. Each field must have the same
       id (here: "GC"), but must have a unique number `n` starting with 0. These fields
       define the scroll area for the jump targets.
- * **Example**:
+ * **Note:** Do not use any other fields on the same form than the above mention MUIF fields.
+ * **Example:**
     ```
     MUI_FORM(1)
     MUI_STYLE(0)
@@ -660,6 +664,9 @@ For example the `mui_u8g2_btn_exit_wm_fi` (exit button) requires the `MUIF_VARIA
     Implements a scrollable list of buttons. Each button can be used to jump to a
     different form (Limitation: The form 0 can't be used as jump target,
     because this number has a special meanings in strings). 
+    
+    This function will store the last menu position. A jump back to this form will restore the menu position.
+    At the moment this will work only for the last jump table (nested jump tables are not supported).
  * **Field Functions (MUIF Table):**
  
     MUIF entry: `MUIF_U8G2_U16_LIST(id, valptr, dataptr, getcb, cntcb, muif)`
@@ -675,7 +682,7 @@ For example the `mui_u8g2_btn_exit_wm_fi` (exit button) requires the `MUIF_VARIA
       Defines one or more fields on the form. Each field must have the same
       id, but must have a unique number `n` starting with 0. These fields
       define the scroll area for the jump targets.
-
+ * **Note:** Do not use any other fields on the same form than the above mention MUIF fields.
  * **Example**:
     ``` C++
     uint16_t menu_get_cnt(void *data) {
