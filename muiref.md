@@ -623,8 +623,7 @@ For example the `mui_u8g2_btn_exit_wm_fi` (exit button) requires the `MUIF_VARIA
     different form (Limitation: The forms 0, 124 and 255 can't be used as jump target,
     because these number have special meanings in the text argument). 
     
-    This function will store the last menu position. A jump back to this form will restore the menu position.
-    At the moment this will work only for the last jump table (nested jump tables are not supported).
+    This function will store the last two menu positions. A jump back to this form will restore the menu position.
  * **Field Functions (MUIF Table):**
     * `MUIF_RO("GP",mui_u8g2_goto_data)`: Create field for the definition of jump targets
     * `MUIF_BUTTON("GC", mui_u8g2_goto_form_w1_mse_pi)`: Buttons for "inverted text cursor"
@@ -665,8 +664,7 @@ For example the `mui_u8g2_btn_exit_wm_fi` (exit button) requires the `MUIF_VARIA
     different form (Limitation: The form 0 can't be used as jump target,
     because this number has a special meanings in strings). 
     
-    This function will store the last menu position. A jump back to this form will restore the menu position.
-    At the moment this will work only for the last jump table (nested jump tables are not supported).
+    This function will store the last two menu positions. A jump back to this form will restore the menu position.
  * **Field Functions (MUIF Table):**
  
     MUIF entry: `MUIF_U8G2_U16_LIST(id, valptr, dataptr, getcb, cntcb, muif)`
