@@ -6,7 +6,8 @@
     * [MUI macros in FDS](#mui-macros-in-fds)
     * [MUI Functions](#mui-functions)
   * [MUI Field Reference](#mui-field-reference)
-    * [Style](#style)
+    * [Generic Style](#generic-style)
+    * [Font Style](#font-style)
     * [Label](#label)
     * [Jump Button](#jump-button)
     * [Exit Button](#exit-button)
@@ -145,7 +146,7 @@ For example the `mui_u8g2_btn_exit_wm_fi` (exit button) requires the `MUIF_VARIA
     `MUI_STYLE(style_id)`: Change the current drawing style (usually the text font).
  * **Note:**
  
-    A more simpler version is `MUIF_U8G2_FONT_STYLE` (see below) if only the U8g2 font needs to be changed.
+    A more simpler version is `MUIF_U8G2_FONT_STYLE` ([see below](#font-style)) if only the U8g2 font needs to be changed.
  * **Example:**
     ```
     uint8_t mui_style_helv_r_08(mui_t *ui, uint8_t msg) {  
@@ -175,7 +176,8 @@ For example the `mui_u8g2_btn_exit_wm_fi` (exit button) requires the `MUIF_VARIA
 
  * **Description:**
     
-    Change the current U8g2 font. This is a more simpler version of `MUIF_STYLE` in cases where only the font needs to be changed.
+    Change the current U8g2 font. This is a more simpler version of `MUIF_STYLE` in cases where only the font needs to be changed. 
+    The U8g2 font can be used as argument of the MUIF entry. No additional callback function is required.
  * **Field Functions (MUIF Table):**
  
     `MUIF_U8G2_FONT_STYLE(style_id, u8g2_font))`
@@ -202,7 +204,7 @@ For example the `mui_u8g2_btn_exit_wm_fi` (exit button) requires the `MUIF_VARIA
 
  * **Description:**
     
-    Write a text string on any position of the form.
+    Write a text string on any position of the form. 
  * **Field Functions (MUIF Table):**
  
     * `MUIF_U8G2_LABEL()`: The standard label draw function
