@@ -379,7 +379,7 @@ by using `mui.gotoForm()`.
 ``` C++
 muif_t muif_list[]  MUI_PROGMEM = {
   /* normal text style */
-  MUIF_STYLE(0, mui_style_helv_r_08),
+  MUIF_U8G2_FONT_STYLE(0, u8g2_font_helvR08_tr),
   
   /* Leave the menu system */
   MUIF_VARIABLE("LV",&exit_code,mui_u8g2_btn_exit_wm_fi),
@@ -397,43 +397,18 @@ MUIF entries are connected with a field macro inside FDS if both entries share t
 
 | MUIF |  FDS Macro | Identifier |
 |---|---|---|
-| MUIF_STYLE | MUI_STYLE | single number, no double quotes |
+| MUIF_U8G2_FONT_STYLE | MUI_STYLE | single number, no double quotes |
 | MUIF_VARIABLE | MUI_XYT | two chars in double quotes |
 | MUIF_U8G2_U8_MIN_MAX | MUI_XY | two chars in double quotes |
 | MUIF_LABEL | MUI_LABEL | no identifier required |
 
-The style MUIF expects a callback function.
-The callback function has to listen to the `MUIF_MSG_DRAW` message. Change the style, once this message is received.
-In this example the font is set to `u8g2_font_helvR08_tr`.
-
-``` C++
-uint8_t mui_style_helv_r_08(mui_t *ui, uint8_t msg) {  
-  u8g2_t *u8g2 = mui_get_U8g2(ui);
-  switch(msg) {
-    case MUIF_MSG_DRAW:
-      u8g2_SetFont(u8g2, u8g2_font_helvR08_tr);
-      break;
-  }
-  return 0;
-}
-```
-
-Usually it is a good practice to handle the MUIF messages inside a switch-case for the MUIF callbacks, but in this case it could be simplified:
-
-``` C++
-uint8_t mui_style_helv_r_08(mui_t *ui, uint8_t msg) {  
-  if ( msg == MUIF_MSG_DRAW )
-    u8g2_SetFont(mui_get_U8g2(ui), u8g2_font_helvR08_tr);
-  return 0;
-}
-```
 
 ## Form Definition String (FDS)
 
 ``` C++
 fds_t fds_data[] MUI_PROGMEM = 
 MUI_FORM(1)
-MUI_STYLE(0)
+MUI_STYLE(0)    // select "u8g2_font_helvR08_tr" (see MUIF above)
 MUI_LABEL(5,12, "Countdown Time")
 MUI_LABEL(5,30, "Seconds:")
 MUI_XY("IN",60, 30)
@@ -591,7 +566,7 @@ The above custom callbacks are then registered in the MUIF table:
 ```
 muif_t muif_list[] = {
   /* normal text style */
-  MUIF_STYLE(0, mui_style_helv_r_08),
+  MUIF_U8G2_FONT_STYLE(0, u8g2_font_helvR08_tr),
 
   /* custom MUIF callback to draw the timer value */
   MUIF_RO("CT", mui_draw_current_timer),
