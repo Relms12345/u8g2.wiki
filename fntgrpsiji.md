@@ -29,5 +29,5 @@ When I opened Siji font, I saw that a lot glyphes had different vertical & horiz
 ## siji
 ![fntpic/u8g2_font_siji_t_6x10.png](fntpic/u8g2_font_siji_t_6x10.png)
 
-## waffle_all
-![fntpic/u8g2_font_waffle_all_t_t.png](fntpic/u8g2_font_waffle_all_t_t.png)
+## waffle
+![fntpic/u8g2_font_waffle_t_all.png](fntpic/u8g2_font_waffle_t_all.png)
