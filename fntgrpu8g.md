@@ -1,25 +1,4 @@
 
-[tocstart]: # (toc start)
-
-  * [Reference](#reference)
-  * [Copyright](#copyright)
-  * [Font Details](#font-details)
-    * [u8glib_4](#u8glib_4)
-    * [m2icon_5](#m2icon_5)
-    * [m2icon_7](#m2icon_7)
-    * [m2icon_9](#m2icon_9)
-    * [emoticons21](#emoticons21)
-    * [battery19](#battery19)
-    * [battery24](#battery24)
-    * [squeezed_r6](#squeezed_r6)
-    * [squeezed_b6](#squeezed_b6)
-    * [squeezed_r7](#squeezed_r7)
-    * [squeezed_b7](#squeezed_b7)
-    * [freedoomr10](#freedoomr10)
-    * [freedoomr25](#freedoomr25)
-    * [7Segments_26x42](#7segments_26x42)
-
-[tocend]: # (toc end)
 
 # Reference
 
@@ -27,7 +6,7 @@ Created or contributed fonts to u8glib and u8g2.
 
 # Copyright
 
-u8glib_4, m2icon_5, m2icon_5, m2icon_9: Public domain, created by the author of u8glib and u8g2.
+u8glib_4, m2icon_5, m2icon_7, m2icon_9, squeeze: Public domain, created by the author of u8glib and u8g2.
 
 freedoomr10r: Contributed to u8glib, ported to u8g2. Copyright: Public domain.
 
@@ -79,6 +58,9 @@ freedoomr25n: Contributed to u8glib, ported to u8g2. Copyright: Feel free to do 
 ## squeezed_b7
 ![fntpic/u8g2_font_squeezed_b7_tr.png](fntpic/u8g2_font_squeezed_b7_tr.png)
 ![fntpic/u8g2_font_squeezed_b7_tn.png](fntpic/u8g2_font_squeezed_b7_tn.png)
+
+## percent_circle_25
+![fntpic/u8g2_font_percent_circle_25_hn.png](fntpic/u8g2_font_percent_circle_25_hn.png)
 
 ## freedoomr10
 ![fntpic/u8g2_font_freedoomr10_tu.png](fntpic/u8g2_font_freedoomr10_tu.png)
