@@ -167,7 +167,7 @@ MUIU8G2 mui;
 ```
 
 After the usual includes create the u8g2 object and the new `mui` object.
-The `mui` will not receive any arguments. This is done later with the `.begin` function.
+The `mui` object will not receive any arguments. This is done later with the `.begin` function.
 
 ## MUIF
 
@@ -195,6 +195,8 @@ the arguments for the MUIF are:
   for the corresponding field. The name usually reflects the behaviour ("exit" = leave menu system) 
   and the visual representation ("fi" = "with frame, inverted text"). 
   The [MUIF reference](muiref) will include all predefined callback functions.
+
+Details for this MUIF can be found [here](https://github.com/olikraus/u8g2/wiki/muiref#exit-button).
   
 ##  Form Definition String (FDS)
 
