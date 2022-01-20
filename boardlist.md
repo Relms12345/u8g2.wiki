@@ -7,6 +7,7 @@ Basically all boards with a (more or less) up to date Arduino API will be suppor
 * STM32 based boards supported by the Arduino IDE
 * ESP8266 and ESP32 boards supported by the Arduino IDE
 * Probably all other boards, which are supported by the Arduino IDE
+* Adafruit RP2040 using Arduino Mbed Core works with HW and SW SPI (see Issue #1758)
 
 
 
