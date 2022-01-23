@@ -167,7 +167,7 @@ MUIU8G2 mui;
 ```
 
 After the usual includes create the u8g2 object and the new `mui` object.
-The `mui` will not receive any arguments. This is done later with the `.begin` function.
+The `mui` object will not receive any arguments. This is done later with the `.begin` function.
 
 ## MUIF
 
@@ -195,6 +195,8 @@ the arguments for the MUIF are:
   for the corresponding field. The name usually reflects the behaviour ("exit" = leave menu system) 
   and the visual representation ("fi" = "with frame, inverted text"). 
   The [MUIF reference](muiref) will include all predefined callback functions.
+
+Details for this MUIF can be found [here](https://github.com/olikraus/u8g2/wiki/muiref#exit-button).
   
 ##  Form Definition String (FDS)
 
@@ -234,12 +236,12 @@ void setup(void) {
 In this case U8g2 is configured to check button events from the DOGS102 shield. 
 However any other button library can also be used.
 
-In the second line, the mui object is connected to FDS and MUIF list. The last 
+In the second line, the mui object is connected to u8g2 object, FDS list and MUIF list. The last 
 argument of the mui begin statement is the number of entries in the MUIF list.
 This is calculated by the compiler with help of the `sizeof` operator.
 
-The last statement (`mui.gotoForm`) will activate the menu system and
-with form `1`.  Obviously the form with the number `1` should exist in FDS (`MUI_FORM(1)`)
+The last statement (`mui.gotoForm`) will setup the menu system and
+jump to form `1` as initial menu form.  Obviously the form with the number `1` should exist in FDS (`MUI_FORM(1)`)
 otherwise `mui.gotoForm` will fail and the menu is not activated.
 
 The focus cursor will be placed on the first interactive field (`initial_cursor_position`).
@@ -511,11 +513,11 @@ MUI_XYAT("GO",20, 36, 1, " Stop ")      // jump to the first form to stop the ti
 There are three custom fields to implement the stopwatch:
   * `MUI_XY("CT", 5, 24)`: A field which will draw the current stopwatch timer.
   * `MUI_AUX("SO")`: Invisible field which will receive a form change event to stop the timer.
-  * `MUI_AUX("ST")`: Invisible field which will jreceive a form change event to start the timer.
+  * `MUI_AUX("ST")`: Invisible field which will receive a form change event to start the timer.
 
 ### MUIF
 
-The MUIF callback will receive several messages. A custom code an react on each message.
+The MUIF callback will receive several messages. A custom code can react on each message.
 
 The most important messages are:
 | Message | Description | Return Value |
