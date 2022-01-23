@@ -1,4 +1,18 @@
 
+[tocstart]: # (toc start)
+
+  * [Reference](#reference)
+  * [Copyright](#copyright)
+  * [Font Details](#font-details)
+    * [artossans8](#artossans8)
+    * [artosserif8](#artosserif8)
+    * [chroma48medium8](#chroma48medium8)
+    * [saikyosansbold8](#saikyosansbold8)
+    * [torussansbold8](#torussansbold8)
+    * [victoriabold8](#victoriabold8)
+    * [victoriamedium8](#victoriamedium8)
+
+[tocend]: # (toc end)
 
 # Reference
 

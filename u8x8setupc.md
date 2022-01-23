@@ -157,8 +157,7 @@
     * [ST7567 OS12864](#st7567-os12864)
     * [ST7567 64X32](#st7567-64x32)
     * [ST7567 HEM6432](#st7567-hem6432)
-    * [ST7567 64X32](#st7567-64x32)
-    * [ST7567 HEM6432](#st7567-hem6432)
+    * [ST7567 122X32](#st7567-122x32)
     * [ST7571 128X128](#st7571-128x128)
     * [ST7571 128X128](#st7571-128x128)
     * [ST7571 128X96](#st7571-128x96)
@@ -1433,19 +1432,12 @@
 | u8x8_Setup(u8x8, u8x8_d_st7567_hem6432, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_st7567_hem6432, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
 
-## ST7567 64X32
-| Controller "st7567", Display "64x32" |
+## ST7567 122X32
+| Controller "st7567", Display "122x32" |
 |---|
-| u8x8_Setup(u8x8, u8x8_d_st7567_64x32, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
-| u8x8_Setup(u8x8, u8x8_d_st7567_64x32, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
-| u8x8_Setup(u8x8, u8x8_d_st7567_64x32, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
-
-## ST7567 HEM6432
-| Controller "st7567", Display "hem6432" |
-|---|
-| u8x8_Setup(u8x8, u8x8_d_st7567_hem6432, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
-| u8x8_Setup(u8x8, u8x8_d_st7567_hem6432, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
-| u8x8_Setup(u8x8, u8x8_d_st7567_hem6432, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_122x32, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_122x32, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_122x32, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
 
 ## ST7571 128X128
 | Controller "st7571", Display "128x128" |

@@ -1,4 +1,26 @@
 
+[tocstart]: # (toc start)
+
+  * [Reference](#reference)
+  * [Copyright](#copyright)
+  * [Font Details](#font-details)
+    * [u8glib_4](#u8glib_4)
+    * [m2icon_5](#m2icon_5)
+    * [m2icon_7](#m2icon_7)
+    * [m2icon_9](#m2icon_9)
+    * [emoticons21](#emoticons21)
+    * [battery19](#battery19)
+    * [battery24](#battery24)
+    * [squeezed_r6](#squeezed_r6)
+    * [squeezed_b6](#squeezed_b6)
+    * [squeezed_r7](#squeezed_r7)
+    * [squeezed_b7](#squeezed_b7)
+    * [percent_circle_25](#percent_circle_25)
+    * [freedoomr10](#freedoomr10)
+    * [freedoomr25](#freedoomr25)
+    * [7Segments_26x42](#7segments_26x42)
+
+[tocend]: # (toc end)
 
 # Reference
 

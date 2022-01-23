@@ -160,8 +160,7 @@
     * [ST7567 OS12864](#st7567-os12864)
     * [ST7567 64X32](#st7567-64x32)
     * [ST7567 HEM6432](#st7567-hem6432)
-    * [ST7567 64X32](#st7567-64x32)
-    * [ST7567 HEM6432](#st7567-hem6432)
+    * [ST7567 122X32](#st7567-122x32)
     * [ST7571 128X128](#st7571-128x128)
     * [ST7571 128X128](#st7571-128x128)
     * [ST7571 128X96](#st7571-128x96)
@@ -1717,19 +1716,14 @@ depending on your display).
 | U8X8_ST7567_HEM6432_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7567_HEM6432_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
-## ST7567 64X32
-| Controller "st7567", Display "64x32" |
+## ST7567 122X32
+| Controller "st7567", Display "122x32" |
 |---|
-| U8X8_ST7567_64X32_SW_I2C(clock,  data [,  reset]) |
-| U8X8_ST7567_64X32_HW_I2C([reset [, clock, data]]) |
-| U8X8_ST7567_64X32_2ND_HW_I2C([reset]) |
-
-## ST7567 HEM6432
-| Controller "st7567", Display "hem6432" |
-|---|
-| U8X8_ST7567_HEM6432_SW_I2C(clock,  data [,  reset]) |
-| U8X8_ST7567_HEM6432_HW_I2C([reset [, clock, data]]) |
-| U8X8_ST7567_HEM6432_2ND_HW_I2C([reset]) |
+| U8X8_ST7567_122X32_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_ST7567_122X32_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7567_122X32_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7567_122X32_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_ST7567_122X32_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
 ## ST7571 128X128
 | Controller "st7571", Display "128x128" |

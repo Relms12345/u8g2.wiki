@@ -1,4 +1,32 @@
 
+[tocstart]: # (toc start)
+
+  * [Reference](#reference)
+  * [Copyright](#copyright)
+    * [Samim and Samim-FD](#samim-and-samimfd)
+    * [GanjNamehSans-Regular](#ganjnamehsansregular)
+    * [IranianSansRegular](#iraniansansregular)
+  * [Font Details](#font-details)
+    * [samim_10](#samim_10)
+    * [samim_12](#samim_12)
+    * [samim_14](#samim_14)
+    * [samim_16](#samim_16)
+    * [samim_fd_10](#samim_fd_10)
+    * [samim_fd_12](#samim_fd_12)
+    * [samim_fd_14](#samim_fd_14)
+    * [samim_fd_16](#samim_fd_16)
+    * [ganj_nameh_sans10](#ganj_nameh_sans10)
+    * [ganj_nameh_sans12](#ganj_nameh_sans12)
+    * [ganj_nameh_sans14](#ganj_nameh_sans14)
+    * [ganj_nameh_sans16](#ganj_nameh_sans16)
+    * [iranian_sans_8](#iranian_sans_8)
+    * [iranian_sans_10](#iranian_sans_10)
+    * [iranian_sans_12](#iranian_sans_12)
+    * [iranian_sans_14](#iranian_sans_14)
+    * [iranian_sans_16](#iranian_sans_16)
+
+[tocend]: # (toc end)
+
 # Reference
 
 The purpose of this font group is to support fonts as requested in issue #532.
