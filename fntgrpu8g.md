@@ -19,6 +19,8 @@
     * [freedoomr10](#freedoomr10)
     * [freedoomr25](#freedoomr25)
     * [7Segments_26x42](#7segments_26x42)
+    * [7_Seg_33x19](#7_seg_33x19)
+    * [7_Seg_41x21](#7_seg_41x21)
 
 [tocend]: # (toc end)
 
@@ -34,9 +36,12 @@ freedoomr10r: Contributed to u8glib, ported to u8g2. Copyright: Public domain.
 
 freedoomr25n: Contributed to u8glib, ported to u8g2. Copyright: Feel free to do whatever you want with it... this font is Free in all human and lawful senses.
 
-7Segments_26x42: Contributed via issue [https://github.com/olikraus/u8g2/issues/634](https://github.com/olikraus/u8g2/issues/634).
+7Segments_26x42: Contributed via issue [https://github.com/olikraus/u8g2/issues/634](https://github.com/olikraus/u8g2/issues/634)
+
+7_Seg_33x19 and 7_Seg_41x21: Contributed via issue https://github.com/olikraus/u8g2/issues/1769
 
 # Font Details
+
 
 
 
@@ -96,3 +101,9 @@ freedoomr25n: Contributed to u8glib, ported to u8g2. Copyright: Feel free to do 
 
 ## 7Segments_26x42
 ![fntpic/u8g2_font_7Segments_26x42_mn.png](fntpic/u8g2_font_7Segments_26x42_mn.png)
+
+## 7_Seg_33x19
+![fntpic/u8g2_font_7_Seg_33x19_mn.png](fntpic/u8g2_font_7_Seg_33x19_mn.png)
+
+## 7_Seg_41x21
+![fntpic/u8g2_font_7_Seg_41x21_mn.png](fntpic/u8g2_font_7_Seg_41x21_mn.png)

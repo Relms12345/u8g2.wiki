@@ -22,10 +22,12 @@
     * [33 Pixel Height](#33-pixel-height)
     * [34 Pixel Height](#34-pixel-height)
     * [35 Pixel Height](#35-pixel-height)
+    * [36 Pixel Height](#36-pixel-height)
     * [38 Pixel Height](#38-pixel-height)
     * [39 Pixel Height](#39-pixel-height)
     * [41 Pixel Height](#41-pixel-height)
     * [42 Pixel Height](#42-pixel-height)
+    * [43 Pixel Height](#43-pixel-height)
     * [46 Pixel Height](#46-pixel-height)
     * [48 Pixel Height](#48-pixel-height)
     * [49 Pixel Height](#49-pixel-height)
@@ -130,6 +132,12 @@
 
 
 ## 18 Pixel Height
+
+![fntpic/u8g2_font_mystery_quest_24_tf_short.png](fntpic/u8g2_font_mystery_quest_24_tf_short.png) u8g2_font_mystery_quest_24_tf  [Mystery Quest](fntgrpmysteryquest)
+
+![fntpic/u8g2_font_mystery_quest_24_tr_short.png](fntpic/u8g2_font_mystery_quest_24_tr_short.png) u8g2_font_mystery_quest_24_tr  [Mystery Quest](fntgrpmysteryquest)
+
+![fntpic/u8g2_font_mystery_quest_24_tn_short.png](fntpic/u8g2_font_mystery_quest_24_tn_short.png) u8g2_font_mystery_quest_24_tn  [Mystery Quest](fntgrpmysteryquest)
 
 ![fntpic/u8g2_font_streamline_internet_network_t_short.png](fntpic/u8g2_font_streamline_internet_network_t_short.png) u8g2_font_streamline_internet_network_t  [streamline](fntgrpstreamline)
 
@@ -361,6 +369,12 @@
 
 ## 20 Pixel Height
 
+![fntpic/u8g2_font_mystery_quest_28_tf_short.png](fntpic/u8g2_font_mystery_quest_28_tf_short.png) u8g2_font_mystery_quest_28_tf  [Mystery Quest](fntgrpmysteryquest)
+
+![fntpic/u8g2_font_mystery_quest_28_tr_short.png](fntpic/u8g2_font_mystery_quest_28_tr_short.png) u8g2_font_mystery_quest_28_tr  [Mystery Quest](fntgrpmysteryquest)
+
+![fntpic/u8g2_font_mystery_quest_28_tn_short.png](fntpic/u8g2_font_mystery_quest_28_tn_short.png) u8g2_font_mystery_quest_28_tn  [Mystery Quest](fntgrpmysteryquest)
+
 ![fntpic/u8g2_font_streamline_business_t_short.png](fntpic/u8g2_font_streamline_business_t_short.png) u8g2_font_streamline_business_t  [streamline](fntgrpstreamline)
 
 ![fntpic/u8g2_font_streamline_food_drink_t_short.png](fntpic/u8g2_font_streamline_food_drink_t_short.png) u8g2_font_streamline_food_drink_t  [streamline](fntgrpstreamline)
@@ -577,6 +591,10 @@
 
 ![fntpic/u8g2_font_battery24_tr_short.png](fntpic/u8g2_font_battery24_tr_short.png) u8g2_font_battery24_tr  [U8glib](fntgrpu8g)
 
+![fntpic/u8g2_font_mystery_quest_32_tr_short.png](fntpic/u8g2_font_mystery_quest_32_tr_short.png) u8g2_font_mystery_quest_32_tr  [Mystery Quest](fntgrpmysteryquest)
+
+![fntpic/u8g2_font_mystery_quest_32_tn_short.png](fntpic/u8g2_font_mystery_quest_32_tn_short.png) u8g2_font_mystery_quest_32_tn  [Mystery Quest](fntgrpmysteryquest)
+
 ![fntpic/u8g2_font_inb24_mf_short.png](fntpic/u8g2_font_inb24_mf_short.png) u8g2_font_inb24_mf  [Inconsolata](fntgrpinconsolata)
 
 ![fntpic/u8g2_font_inb24_mr_short.png](fntpic/u8g2_font_inb24_mr_short.png) u8g2_font_inb24_mr  [Inconsolata](fntgrpinconsolata)
@@ -759,6 +777,8 @@
 
 ## 28 Pixel Height
 
+![fntpic/u8g2_font_mystery_quest_36_tn_short.png](fntpic/u8g2_font_mystery_quest_36_tn_short.png) u8g2_font_mystery_quest_36_tn  [Mystery Quest](fntgrpmysteryquest)
+
 ![fntpic/u8g2_font_open_iconic_arrow_4x_t_short.png](fntpic/u8g2_font_open_iconic_arrow_4x_t_short.png) u8g2_font_open_iconic_arrow_4x_t  [Open Iconic](fntgrpiconic)
 
 ![fntpic/u8g2_font_open_iconic_other_4x_t_short.png](fntpic/u8g2_font_open_iconic_other_4x_t_short.png) u8g2_font_open_iconic_other_4x_t  [Open Iconic](fntgrpiconic)
@@ -831,6 +851,8 @@
 
 
 ## 32 Pixel Height
+
+![fntpic/u8g2_font_mystery_quest_42_tn_short.png](fntpic/u8g2_font_mystery_quest_42_tn_short.png) u8g2_font_mystery_quest_42_tn  [Mystery Quest](fntgrpmysteryquest)
 
 ![fntpic/u8g2_font_open_iconic_all_4x_t_short.png](fntpic/u8g2_font_open_iconic_all_4x_t_short.png) u8g2_font_open_iconic_all_4x_t  [Open Iconic](fntgrpiconic)
 
@@ -922,6 +944,11 @@
 ![fntpic/u8g2_font_osr35_tn_short.png](fntpic/u8g2_font_osr35_tn_short.png) u8g2_font_osr35_tn  [Old Standard](fntgrpoldstandard)
 
 
+## 36 Pixel Height
+
+![fntpic/u8g2_font_mystery_quest_48_tn_short.png](fntpic/u8g2_font_mystery_quest_48_tn_short.png) u8g2_font_mystery_quest_48_tn  [Mystery Quest](fntgrpmysteryquest)
+
+
 ## 38 Pixel Height
 
 ![fntpic/u8g2_font_inb38_mf_short.png](fntpic/u8g2_font_inb38_mf_short.png) u8g2_font_inb38_mf  [Inconsolata](fntgrpinconsolata)
@@ -1006,6 +1033,11 @@
 ![fntpic/u8g2_font_logisoso42_tr_short.png](fntpic/u8g2_font_logisoso42_tr_short.png) u8g2_font_logisoso42_tr  [Logisoso](fntgrplogisoso)
 
 ![fntpic/u8g2_font_logisoso42_tn_short.png](fntpic/u8g2_font_logisoso42_tn_short.png) u8g2_font_logisoso42_tn  [Logisoso](fntgrplogisoso)
+
+
+## 43 Pixel Height
+
+![fntpic/u8g2_font_mystery_quest_56_tn_short.png](fntpic/u8g2_font_mystery_quest_56_tn_short.png) u8g2_font_mystery_quest_56_tn  [Mystery Quest](fntgrpmysteryquest)
 
 
 ## 46 Pixel Height

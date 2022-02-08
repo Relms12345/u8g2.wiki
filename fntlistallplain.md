@@ -36,10 +36,12 @@
     * [33 Pixel Height](#33-pixel-height)
     * [34 Pixel Height](#34-pixel-height)
     * [35 Pixel Height](#35-pixel-height)
+    * [36 Pixel Height](#36-pixel-height)
     * [38 Pixel Height](#38-pixel-height)
     * [39 Pixel Height](#39-pixel-height)
     * [41 Pixel Height](#41-pixel-height)
     * [42 Pixel Height](#42-pixel-height)
+    * [43 Pixel Height](#43-pixel-height)
     * [46 Pixel Height](#46-pixel-height)
     * [48 Pixel Height](#48-pixel-height)
     * [49 Pixel Height](#49-pixel-height)
@@ -2685,6 +2687,12 @@ u8g2_font_fur17_t_symbol  [Free Universal](fntgrpfreeuniversal)
 
 ## 18 Pixel Height
 
+u8g2_font_mystery_quest_24_tf  [Mystery Quest](fntgrpmysteryquest)
+
+u8g2_font_mystery_quest_24_tr  [Mystery Quest](fntgrpmysteryquest)
+
+u8g2_font_mystery_quest_24_tn  [Mystery Quest](fntgrpmysteryquest)
+
 u8g2_font_streamline_internet_network_t  [streamline](fntgrpstreamline)
 
 u8g2_font_ncenB18_tf  [Adobe X11](fntgrpadobex11)
@@ -2915,6 +2923,12 @@ u8g2_font_inb19_mn  [Inconsolata](fntgrpinconsolata)
 
 ## 20 Pixel Height
 
+u8g2_font_mystery_quest_28_tf  [Mystery Quest](fntgrpmysteryquest)
+
+u8g2_font_mystery_quest_28_tr  [Mystery Quest](fntgrpmysteryquest)
+
+u8g2_font_mystery_quest_28_tn  [Mystery Quest](fntgrpmysteryquest)
+
 u8g2_font_streamline_business_t  [streamline](fntgrpstreamline)
 
 u8g2_font_streamline_food_drink_t  [streamline](fntgrpstreamline)
@@ -3131,6 +3145,10 @@ u8g2_font_maniac_te  [Fontstruct](fntgrpfontstruct)
 
 u8g2_font_battery24_tr  [U8glib](fntgrpu8g)
 
+u8g2_font_mystery_quest_32_tr  [Mystery Quest](fntgrpmysteryquest)
+
+u8g2_font_mystery_quest_32_tn  [Mystery Quest](fntgrpmysteryquest)
+
 u8g2_font_inb24_mf  [Inconsolata](fntgrpinconsolata)
 
 u8g2_font_inb24_mr  [Inconsolata](fntgrpinconsolata)
@@ -3313,6 +3331,8 @@ u8g2_font_inb27_mn  [Inconsolata](fntgrpinconsolata)
 
 ## 28 Pixel Height
 
+u8g2_font_mystery_quest_36_tn  [Mystery Quest](fntgrpmysteryquest)
+
 u8g2_font_open_iconic_arrow_4x_t  [Open Iconic](fntgrpiconic)
 
 u8g2_font_open_iconic_other_4x_t  [Open Iconic](fntgrpiconic)
@@ -3385,6 +3405,8 @@ u8g2_font_logisoso30_tn  [Logisoso](fntgrplogisoso)
 
 
 ## 32 Pixel Height
+
+u8g2_font_mystery_quest_42_tn  [Mystery Quest](fntgrpmysteryquest)
 
 u8g2_font_open_iconic_all_4x_t  [Open Iconic](fntgrpiconic)
 
@@ -3476,6 +3498,11 @@ u8g2_font_osr35_tr  [Old Standard](fntgrpoldstandard)
 u8g2_font_osr35_tn  [Old Standard](fntgrpoldstandard)
 
 
+## 36 Pixel Height
+
+u8g2_font_mystery_quest_48_tn  [Mystery Quest](fntgrpmysteryquest)
+
+
 ## 38 Pixel Height
 
 u8g2_font_inb38_mf  [Inconsolata](fntgrpinconsolata)
@@ -3560,6 +3587,11 @@ u8g2_font_logisoso42_tf  [Logisoso](fntgrplogisoso)
 u8g2_font_logisoso42_tr  [Logisoso](fntgrplogisoso)
 
 u8g2_font_logisoso42_tn  [Logisoso](fntgrplogisoso)
+
+
+## 43 Pixel Height
+
+u8g2_font_mystery_quest_56_tn  [Mystery Quest](fntgrpmysteryquest)
 
 
 ## 46 Pixel Height
