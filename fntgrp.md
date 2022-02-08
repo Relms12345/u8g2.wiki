@@ -99,6 +99,10 @@ Click on the group name to see all details to the fonts.
 
 ![fntgrpmistressellipsis_word_cloud.png](word_cloud/fntgrpmistressellipsis_word_cloud.png)
 
+[Mystery Quest](fntgrpmysteryquest)
+
+![fntgrpmysteryquest_word_cloud.png](word_cloud/fntgrpmysteryquest_word_cloud.png)
+
 [NBP](fntgrpnbp): Bitmap fonts from font author Nate547.
 
 ![fntgrpnbp_word_cloud.png](word_cloud/fntgrpnbp_word_cloud.png)
