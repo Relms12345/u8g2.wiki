@@ -1749,7 +1749,7 @@ void U8G2::setPowerSave(uint8_t is_enable)
 ```
   * **C Prototype:**
 ```
-void u8g2_SetPowerSave(u8g2_t *u8g2, uint8_t is_enable)
+void u8g2_setPowerSave(u8g2_t *u8g2, uint8_t is_enable)
 ```
   * **Description:** Activates (`is_enable = 1`) or disables (`is_enable = 0`) the power save mode
 of the display. With activated power save mode, nothing will be visible on the display.

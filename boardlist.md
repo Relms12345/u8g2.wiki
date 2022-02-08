@@ -9,6 +9,7 @@ Basically all boards with a (more or less) up to date Arduino API will be suppor
 * Probably all other boards, which are supported by the Arduino IDE
 * Adafruit RP2040 using Arduino Mbed Core works with HW and SW SPI (see Issue #1758)
 * Teensy LC works using HW SPI and default MOSI and SCK pins, with Arduino SPI library (note there is an alternate spi4teensy3 library), other Teensy boards working reported on prjc forums
+* Teensy 3.5 works using HW SPI and default MOSI, SCK pins, with Arduino SPI and Teensyduino 1.56
 
 
 
