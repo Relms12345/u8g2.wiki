@@ -373,7 +373,7 @@ u8g2.drawButtonUTF8(5, 20, U8G2_BTN_INV, u8g2.getDisplayWidth()-5*2,  5,  2, "Bt
 ## drawCircle
   * **C++/Arduino:** 
 ```
-void U8G2::drawCircle(u8g2_uint_t x0, u8g2_uint_t y0, u8g2_uint_t rad, uint8_t opt = U8G_DRAW_ALL)
+void U8G2::drawCircle(u8g2_uint_t x0, u8g2_uint_t y0, u8g2_uint_t rad, uint8_t opt = U8G2_DRAW_ALL)
 ```
   * **C:**
 ```
@@ -410,7 +410,7 @@ for drawing.
 ## drawDisc
   * **C++/Arduino:** 
 ```
-void U8G2::drawDisc(u8g2_uint_t x0, u8g2_uint_t y0, u8g2_uint_t rad, uint8_t opt = U8G_DRAW_ALL)
+void U8G2::drawDisc(u8g2_uint_t x0, u8g2_uint_t y0, u8g2_uint_t rad, uint8_t opt = U8G2_DRAW_ALL)
 ```
   * **C:**
 ```
@@ -452,7 +452,7 @@ void u8g2_DrawEllipse(u8g2_t *u8g2, u8g2_uint_t x0, u8g2_uint_t y0, u8g2_uint_t 
 ```
   * **Description:** Draw ellipse with radus `rx` and 'ry' at position `(x0, y0)`.  `rx*ry` must be lower than  512 in 8 Bit mode of u8g2.  
 Depending on `opt`, it is possible to draw only some sections of the disc.
-Possible values for `opt` are:`U8G_DRAW_UPPER_RIGHT`, `U8G_DRAW_UPPER_LEFT`, `U8G_DRAW_LOWER_LEFT`, `U8G_DRAW_LOWER_RIGHT`, `U8G_DRAW_ALL`.
+Possible values for `opt` are:`U8G2_DRAW_UPPER_RIGHT`, `U8G2_DRAW_UPPER_LEFT`, `U8G2_DRAW_LOWER_LEFT`, `U8G2_DRAW_LOWER_RIGHT`, `U8G2_DRAW_ALL`.
 These values can be combined with the `|` operator. The diameter is twice the radius plus one.
   * **Arguments:**
     * `u8g2` : Pointer to the `u8g2` structure (C interface only).
@@ -481,7 +481,7 @@ void U8G2::drawFilledEllipse(u8g2_uint_t x0, u8g2_uint_t y0, u8g2_uint_t rx, u8g
 ```
 void u8g2_DrawFilledEllipse(u8g2_t *u8g2, u8g2_uint_t x0, u8g2_uint_t y0, u8g2_uint_t rx, u8g2_uint_t ry, uint8_t opt)
 ```
-  * **Description:** Draw a filled ellipse with radus `rx` and 'ry' at position `(x0, y0)`.  `rx*ry` must be lower than  512 in 8 Bit mode of u8g2.Depending on `opt`, it is possible to draw only some sections of the disc. Possible values for `opt` are:`U8G_DRAW_UPPER_RIGHT`, `U8G_DRAW_UPPER_LEFT`, `U8G_DRAW_LOWER_LEFT`, `U8G_DRAW_LOWER_RIGHT`, `U8G_DRAW_ALL`.These values can be combined with the `|` operator.
+  * **Description:** Draw a filled ellipse with radus `rx` and 'ry' at position `(x0, y0)`.  `rx*ry` must be lower than  512 in 8 Bit mode of u8g2.Depending on `opt`, it is possible to draw only some sections of the disc. Possible values for `opt` are:`U8G2_DRAW_UPPER_RIGHT`, `U8G2_DRAW_UPPER_LEFT`, `U8G2_DRAW_LOWER_LEFT`, `U8G2_DRAW_LOWER_RIGHT`, `U8G2_DRAW_ALL`.These values can be combined with the `|` operator.
   * **Arguments:**
     * `u8g2` : Pointer to the `u8g2` structure (C interface only).
     * `x0`, `y0`:  Position of the center of the filled circle.
@@ -905,7 +905,7 @@ int8_t U8G2::getAscent(void)
 ```
   * **C:**
 ```
-int8_t u8g_GetAscent(u8g_t *u8g)
+int8_t u8g2_GetAscent(u8g2_t *u8g)
 ```
   * **Description:** Returns the reference height of the glyphs above the baseline (ascent).
 This value depends on the current reference height (see [setFontRefHeightAll](u8g2reference#setfontrefheightall)).
