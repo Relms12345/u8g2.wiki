@@ -11,6 +11,8 @@
     * [Wizzard](#wizzard)
     * [HelvetiPixelOutline](#helvetipixeloutline)
     * [Untitled16PixelSansSerifBitmap](#untitled16pixelsansserifbitmap)
+    * [UnnamedDOSFontIV](#unnameddosfontiv)
+    * [Terminal](#terminal)
 
 [tocend]: # (toc end)
 
@@ -53,6 +55,16 @@ Untitled16PixelSansSerifBitmap by Pentacom
 http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=3046
 license : (Public Domain)
 
+U8g2 v2.32
+
+Unnamed DOS Font IV by Pentacom
+license : (Public Domain)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=6171
+
+Terminal by pentacom
+license : (All Rights Reserved)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=5556
+
 # Font Pictures
 
 
@@ -82,3 +94,10 @@ license : (Public Domain)
 
 ## Untitled16PixelSansSerifBitmap
 ![fntpic/u8g2_font_Untitled16PixelSansSerifBitmap_tr.png](fntpic/u8g2_font_Untitled16PixelSansSerifBitmap_tr.png)
+
+## UnnamedDOSFontIV
+![fntpic/u8g2_font_UnnamedDOSFontIV_tr.png](fntpic/u8g2_font_UnnamedDOSFontIV_tr.png)
+
+## Terminal
+![fntpic/u8g2_font_Terminal_tr.png](fntpic/u8g2_font_Terminal_tr.png)
+![fntpic/u8g2_font_Terminal_te.png](fntpic/u8g2_font_Terminal_te.png)

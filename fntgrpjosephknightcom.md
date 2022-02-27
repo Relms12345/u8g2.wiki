@@ -7,6 +7,8 @@
     * [diodesemimono](#diodesemimono)
     * [questgiver](#questgiver)
     * [seraphimb1](#seraphimb1)
+    * [resoledbold](#resoledbold)
+    * [resoledmedium](#resoledmedium)
 
 [tocend]: # (toc end)
 
@@ -32,6 +34,15 @@ DiodeSemiMono by JosephKnightcom
 license : (Public Domain)
 http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=1133
 
+U8g2 v2.32
+
+Resoled-Medium by JosephKnight.com
+license : (Public Domain)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=9015
+
+Resoled-Bold by JosephKnight.com
+license : (Public Domain)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=9016
 
 # Font Pictures
 
@@ -46,3 +57,9 @@ http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=1133
 
 ## seraphimb1
 ![fntpic/u8g2_font_seraphimb1_tr.png](fntpic/u8g2_font_seraphimb1_tr.png)
+
+## resoledbold
+![fntpic/u8g2_font_resoledbold_tr.png](fntpic/u8g2_font_resoledbold_tr.png)
+
+## resoledmedium
+![fntpic/u8g2_font_resoledmedium_tr.png](fntpic/u8g2_font_resoledmedium_tr.png)

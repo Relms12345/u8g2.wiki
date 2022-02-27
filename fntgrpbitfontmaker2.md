@@ -10,9 +10,36 @@
     * [fancypixels](#fancypixels)
     * [heavybottom](#heavybottom)
     * [iconquadpix](#iconquadpix)
-    * [lastapprenticebold](#lastapprenticebold)
-    * [lastapprenticethin](#lastapprenticethin)
     * [tallpix](#tallpix)
+    * [botmaker](#botmaker)
+    * [efraneextracondensed](#efraneextracondensed)
+    * [minimal3x3](#minimal3x3)
+    * [smallsimple](#smallsimple)
+    * [simple1](#simple1)
+    * [likeminecraft](#likeminecraft)
+    * [tiny_gk](#tiny_gk)
+    * [threepix](#threepix)
+    * [tiny_simon](#tiny_simon)
+    * [smolfont](#smolfont)
+    * [micropixel](#micropixel)
+    * [medsans](#medsans)
+    * [heisans](#heisans)
+    * [originalsans](#originalsans)
+    * [minicute](#minicute)
+    * [stylishcharm](#stylishcharm)
+    * [sisterserif](#sisterserif)
+    * [princess](#princess)
+    * [dystopia](#dystopia)
+    * [lastapprenticethin](#lastapprenticethin)
+    * [lastapprenticebold](#lastapprenticebold)
+    * [bpixel](#bpixel)
+    * [bpixeldouble](#bpixeldouble)
+    * [mildras](#mildras)
+    * [3x5im](#3x5im)
+    * [minuteconsole](#minuteconsole)
+    * [busdisplay11x5](#busdisplay11x5)
+    * [busdisplay8x5](#busdisplay8x5)
+    * [sticker100complete](#sticker100complete)
 
 [tocend]: # (toc end)
 
@@ -59,10 +86,114 @@ LastApprenticeThin by AlexanderZaytsev
 http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=1324
 license : (Creative Commons NonCommercial)
 
-Tallpix	
+Tallpix by xbost
 http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=235
 license : (Public Domain)
 
+BOTMAKER by RSKO
+http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=9968
+license : (Public Domain)
+
+Efrane Extra Condensed by Anonymous
+http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=10166
+license : (Public Domain)
+
+Minimal3x3 by Anonymous
+license : (Creative Commons Attribution)
+http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=10155
+
+SmallSimple by GK
+license : (Public Domain)
+http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=10152
+
+Simple(1) by GK
+license : (Creative Commons Attribution)
+http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=10169
+
+LikeMinecraft by GK
+license : (Public Domain)
+http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=10128
+
+tiny by GK (renamed to tiny4)
+license : (Public Domain)
+http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=10108
+
+ThreePix by Tsutsen
+license : (Public Domain)
+http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=9693
+
+tiny by simon
+license : (Public Domain)
+http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=9731
+
+smolFont by Racuh
+license : (Public Domain)
+http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=9959
+
+
+MedSans by Anonymous
+license : (Public Domain)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=8938
+
+HeiSans by Anonymous
+license : (Public Domain)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=9029
+
+Original Sans by Anonymous
+license : (Public Domain)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=7464
+
+Minicute by Anonymous
+license : (Public Domain)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=8792
+
+SisterSerif by Anonymous
+license : (Public Domain)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=8570
+
+Stylish Charm by Anonymous
+license : (Public Domain)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=8520
+
+Princess by Kit Sovereign
+license : (Creative Commons Attribution)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=1294
+
+Dystopia by KitSovereign
+license : (Creative Commons Attribution)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=1293
+
+LastApprenticeThin by Alexander Zaytsev
+license : (Creative Commons NonCommercial)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=1324
+
+LastApprenticeBold by Alexander Zaytsev
+license : (Creative Commons NonCommercial)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=1323
+
+Mildras by samf
+license : (Public Domain)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=8262
+
+3x5 by Ife Mena
+license : (Public Domain)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=7785
+
+MinuteConsole by Cipheroid
+license : (Public Domain)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=3370
+
+BusDisplay8x5 by BusDisplayMaker
+license : (Creative Commons NonCommercial)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=3790
+
+BusDisplay11x5 by BusDisplayMaker
+license : (Creative Commons NonCommercial)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=3789
+
+Sticker 100% Complete by iDecay
+license : (Public Domain)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=2618
 
 # Font Pictures
 
@@ -94,11 +225,114 @@ license : (Public Domain)
 ## iconquadpix
 ![fntpic/u8g2_font_iconquadpix_m_all.png](fntpic/u8g2_font_iconquadpix_m_all.png)
 
-## lastapprenticebold
-![fntpic/u8g2_font_lastapprenticebold_tr.png](fntpic/u8g2_font_lastapprenticebold_tr.png)
+## tallpix
+![fntpic/u8g2_font_tallpix_tr.png](fntpic/u8g2_font_tallpix_tr.png)
+
+## botmaker
+![fntpic/u8g2_font_botmaker_te.png](fntpic/u8g2_font_botmaker_te.png)
+
+## efraneextracondensed
+![fntpic/u8g2_font_efraneextracondensed_te.png](fntpic/u8g2_font_efraneextracondensed_te.png)
+
+## minimal3x3
+![fntpic/u8g2_font_minimal3x3_tu.png](fntpic/u8g2_font_minimal3x3_tu.png)
+
+## smallsimple
+![fntpic/u8g2_font_smallsimple_tr.png](fntpic/u8g2_font_smallsimple_tr.png)
+![fntpic/u8g2_font_smallsimple_te.png](fntpic/u8g2_font_smallsimple_te.png)
+
+## simple1
+![fntpic/u8g2_font_simple1_tf.png](fntpic/u8g2_font_simple1_tf.png)
+![fntpic/u8g2_font_simple1_tr.png](fntpic/u8g2_font_simple1_tr.png)
+![fntpic/u8g2_font_simple1_te.png](fntpic/u8g2_font_simple1_te.png)
+
+## likeminecraft
+![fntpic/u8g2_font_likeminecraft_te.png](fntpic/u8g2_font_likeminecraft_te.png)
+
+## tiny_gk
+![fntpic/u8g2_font_tiny_gk_tr.png](fntpic/u8g2_font_tiny_gk_tr.png)
+
+## threepix
+![fntpic/u8g2_font_threepix_tr.png](fntpic/u8g2_font_threepix_tr.png)
+
+## tiny_simon
+![fntpic/u8g2_font_tiny_simon_tr.png](fntpic/u8g2_font_tiny_simon_tr.png)
+
+## smolfont
+![fntpic/u8g2_font_smolfont_tf.png](fntpic/u8g2_font_smolfont_tf.png)
+![fntpic/u8g2_font_smolfont_tr.png](fntpic/u8g2_font_smolfont_tr.png)
+![fntpic/u8g2_font_smolfont_te.png](fntpic/u8g2_font_smolfont_te.png)
+
+## micropixel
+![fntpic/u8g2_font_micropixel_tf.png](fntpic/u8g2_font_micropixel_tf.png)
+![fntpic/u8g2_font_micropixel_tr.png](fntpic/u8g2_font_micropixel_tr.png)
+![fntpic/u8g2_font_micropixel_te.png](fntpic/u8g2_font_micropixel_te.png)
+
+## medsans
+![fntpic/u8g2_font_medsans_tr.png](fntpic/u8g2_font_medsans_tr.png)
+
+## heisans
+![fntpic/u8g2_font_heisans_tr.png](fntpic/u8g2_font_heisans_tr.png)
+
+## originalsans
+![fntpic/u8g2_font_originalsans_tr.png](fntpic/u8g2_font_originalsans_tr.png)
+
+## minicute
+![fntpic/u8g2_font_minicute_tr.png](fntpic/u8g2_font_minicute_tr.png)
+![fntpic/u8g2_font_minicute_te.png](fntpic/u8g2_font_minicute_te.png)
+
+## stylishcharm
+![fntpic/u8g2_font_stylishcharm_tr.png](fntpic/u8g2_font_stylishcharm_tr.png)
+![fntpic/u8g2_font_stylishcharm_te.png](fntpic/u8g2_font_stylishcharm_te.png)
+
+## sisterserif
+![fntpic/u8g2_font_sisterserif_tr.png](fntpic/u8g2_font_sisterserif_tr.png)
+
+## princess
+![fntpic/u8g2_font_princess_tr.png](fntpic/u8g2_font_princess_tr.png)
+![fntpic/u8g2_font_princess_te.png](fntpic/u8g2_font_princess_te.png)
+
+## dystopia
+![fntpic/u8g2_font_dystopia_tr.png](fntpic/u8g2_font_dystopia_tr.png)
+![fntpic/u8g2_font_dystopia_te.png](fntpic/u8g2_font_dystopia_te.png)
 
 ## lastapprenticethin
 ![fntpic/u8g2_font_lastapprenticethin_tr.png](fntpic/u8g2_font_lastapprenticethin_tr.png)
+![fntpic/u8g2_font_lastapprenticethin_te.png](fntpic/u8g2_font_lastapprenticethin_te.png)
 
-## tallpix
-![fntpic/u8g2_font_tallpix_tr.png](fntpic/u8g2_font_tallpix_tr.png)
+## lastapprenticebold
+![fntpic/u8g2_font_lastapprenticebold_tr.png](fntpic/u8g2_font_lastapprenticebold_tr.png)
+![fntpic/u8g2_font_lastapprenticebold_te.png](fntpic/u8g2_font_lastapprenticebold_te.png)
+
+## bpixel
+![fntpic/u8g2_font_bpixel_tr.png](fntpic/u8g2_font_bpixel_tr.png)
+![fntpic/u8g2_font_bpixel_te.png](fntpic/u8g2_font_bpixel_te.png)
+
+## bpixeldouble
+![fntpic/u8g2_font_bpixeldouble_tr.png](fntpic/u8g2_font_bpixeldouble_tr.png)
+
+## mildras
+![fntpic/u8g2_font_mildras_tr.png](fntpic/u8g2_font_mildras_tr.png)
+![fntpic/u8g2_font_mildras_te.png](fntpic/u8g2_font_mildras_te.png)
+
+## 3x5im
+![fntpic/u8g2_font_3x5im_tr.png](fntpic/u8g2_font_3x5im_tr.png)
+![fntpic/u8g2_font_3x5im_te.png](fntpic/u8g2_font_3x5im_te.png)
+
+![fntpic/u8g2_font_3x5im_mr.png](fntpic/u8g2_font_3x5im_mr.png)
+
+## minuteconsole
+![fntpic/u8g2_font_minuteconsole_mr.png](fntpic/u8g2_font_minuteconsole_mr.png)
+
+![fntpic/u8g2_font_minuteconsole_tr.png](fntpic/u8g2_font_minuteconsole_tr.png)
+
+## busdisplay11x5
+![fntpic/u8g2_font_busdisplay11x5_tr.png](fntpic/u8g2_font_busdisplay11x5_tr.png)
+![fntpic/u8g2_font_busdisplay11x5_te.png](fntpic/u8g2_font_busdisplay11x5_te.png)
+
+## busdisplay8x5
+![fntpic/u8g2_font_busdisplay8x5_tr.png](fntpic/u8g2_font_busdisplay8x5_tr.png)
+
+## sticker100complete
+![fntpic/u8g2_font_sticker100complete_tr.png](fntpic/u8g2_font_sticker100complete_tr.png)
+![fntpic/u8g2_font_sticker100complete_te.png](fntpic/u8g2_font_sticker100complete_te.png)

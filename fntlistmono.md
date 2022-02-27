@@ -115,6 +115,10 @@
 
 ![fntpic/u8g2_font_profont11_mn_short.png](fntpic/u8g2_font_profont11_mn_short.png) u8g2_font_profont11_mn  [Profont](fntgrpprofont)
 
+![fntpic/u8g2_font_lord_mr_short.png](fntpic/u8g2_font_lord_mr_short.png) u8g2_font_lord_mr  [Geoff](fntgrpgeoff)
+
+![fntpic/u8g2_font_minuteconsole_mr_short.png](fntpic/u8g2_font_minuteconsole_mr_short.png) u8g2_font_minuteconsole_mr  [bitfontmaker2](fntgrpbitfontmaker2)
+
 ![fntpic/u8g2_font_artossans8_8r_short.png](fntpic/u8g2_font_artossans8_8r_short.png) u8g2_font_artossans8_8r  [Open Game Art](fntgrpopengameart)
 
 ![fntpic/u8g2_font_artossans8_8n_short.png](fntpic/u8g2_font_artossans8_8n_short.png) u8g2_font_artossans8_8n  [Open Game Art](fntgrpopengameart)
@@ -218,6 +222,10 @@
 
 ![fntpic/u8g2_font_profont12_mn_short.png](fntpic/u8g2_font_profont12_mn_short.png) u8g2_font_profont12_mn  [Profont](fntgrpprofont)
 
+![fntpic/u8g2_font_abel_mr_short.png](fntpic/u8g2_font_abel_mr_short.png) u8g2_font_abel_mr  [Geoff](fntgrpgeoff)
+
+![fntpic/u8g2_font_3x5im_mr_short.png](fntpic/u8g2_font_3x5im_mr_short.png) u8g2_font_3x5im_mr  [bitfontmaker2](fntgrpbitfontmaker2)
+
 ![fntpic/u8g2_font_pressstart2p_8f_short.png](fntpic/u8g2_font_pressstart2p_8f_short.png) u8g2_font_pressstart2p_8f  [Codeman38](fntgrpcodeman38)
 
 ![fntpic/u8g2_font_pressstart2p_8r_short.png](fntpic/u8g2_font_pressstart2p_8r_short.png) u8g2_font_pressstart2p_8r  [Codeman38](fntgrpcodeman38)
@@ -308,6 +316,10 @@
 ![fntpic/u8g2_font_profont15_mr_short.png](fntpic/u8g2_font_profont15_mr_short.png) u8g2_font_profont15_mr  [Profont](fntgrpprofont)
 
 ![fntpic/u8g2_font_profont15_mn_short.png](fntpic/u8g2_font_profont15_mn_short.png) u8g2_font_profont15_mn  [Profont](fntgrpprofont)
+
+![fntpic/u8g2_font_frigidaire_mr_short.png](fntpic/u8g2_font_frigidaire_mr_short.png) u8g2_font_frigidaire_mr  [Geoff](fntgrpgeoff)
+
+![fntpic/u8g2_font_9x6LED_mn_short.png](fntpic/u8g2_font_9x6LED_mn_short.png) u8g2_font_9x6LED_mn  [HasanKazan](fntgrphasankazan)
 
 ![fntpic/u8g2_font_crox1cb_mf_short.png](fntpic/u8g2_font_crox1cb_mf_short.png) u8g2_font_crox1cb_mf  [crox](fntgrpcrox)
 
@@ -515,6 +527,8 @@
 ![fntpic/u8g2_font_tenstamps_mu_short.png](fntpic/u8g2_font_tenstamps_mu_short.png) u8g2_font_tenstamps_mu  [Geoff](fntgrpgeoff)
 
 ![fntpic/u8g2_font_iconquadpix_m_all_short.png](fntpic/u8g2_font_iconquadpix_m_all_short.png) u8g2_font_iconquadpix_m_all  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_12x6LED_mn_short.png](fntpic/u8g2_font_12x6LED_mn_short.png) u8g2_font_12x6LED_mn  [HasanKazan](fntgrphasankazan)
 
 ![fntpic/u8g2_font_crox3cb_mf_short.png](fntpic/u8g2_font_crox3cb_mf_short.png) u8g2_font_crox3cb_mf  [crox](fntgrpcrox)
 

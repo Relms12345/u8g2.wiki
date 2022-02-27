@@ -9,6 +9,7 @@
     * [ordinarybasis](#ordinarybasis)
     * [pixelmordred](#pixelmordred)
     * [secretaryhand](#secretaryhand)
+    * [garbagecan](#garbagecan)
 
 [tocend]: # (toc end)
 
@@ -42,6 +43,12 @@ http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=3730
 PixelMordred by Extant
 license : (Public Domain)
 http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=735
+
+U8g2 v2.32
+
+Garbage Can by Extant
+license : (Public Domain)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=6188
 
 
 # Font Pictures
@@ -83,3 +90,7 @@ http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=735
 ![fntpic/u8g2_font_secretaryhand_tn.png](fntpic/u8g2_font_secretaryhand_tn.png)
 
 ![fntpic/u8g2_font_secretaryhand_t_all.png](fntpic/u8g2_font_secretaryhand_t_all.png)
+
+## garbagecan
+![fntpic/u8g2_font_garbagecan_tf.png](fntpic/u8g2_font_garbagecan_tf.png)
+![fntpic/u8g2_font_garbagecan_tr.png](fntpic/u8g2_font_garbagecan_tr.png)

@@ -739,6 +739,8 @@
 
 ![fntpic/u8g2_font_freedoomr25_mn_short.png](fntpic/u8g2_font_freedoomr25_mn_short.png) u8g2_font_freedoomr25_mn  [U8glib](fntgrpu8g)
 
+![fntpic/u8g2_font_calblk36_tr_short.png](fntpic/u8g2_font_calblk36_tr_short.png) u8g2_font_calblk36_tr  [Integrated Mapping Ltd](fntgrpim)
+
 ![fntpic/u8g2_font_osb26_tf_short.png](fntpic/u8g2_font_osb26_tf_short.png) u8g2_font_osb26_tf  [Old Standard](fntgrpoldstandard)
 
 ![fntpic/u8g2_font_osb26_tr_short.png](fntpic/u8g2_font_osb26_tr_short.png) u8g2_font_osb26_tr  [Old Standard](fntgrpoldstandard)

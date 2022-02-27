@@ -33,6 +33,7 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1. Thi
 
 
 
+
 ## mystery_quest_24
 ![fntpic/u8g2_font_mystery_quest_24_tf.png](fntpic/u8g2_font_mystery_quest_24_tf.png)
 ![fntpic/u8g2_font_mystery_quest_24_tr.png](fntpic/u8g2_font_mystery_quest_24_tr.png)

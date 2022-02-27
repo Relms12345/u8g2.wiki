@@ -100,6 +100,8 @@ A more compact overview on the fonts is provided [here](fntgrp).
 
 ## 3 Pixel Height
 
+u8g2_font_minimal3x3_tu  [bitfontmaker2](fntgrpbitfontmaker2)
+
 u8g2_font_pearfont_tr  [dafont](fntgrpdafont)
 
 
@@ -112,6 +114,10 @@ u8g2_font_u8glib_4_tr  [U8glib](fntgrpu8g)
 u8g2_font_u8glib_4_hf  [U8glib](fntgrpu8g)
 
 u8g2_font_u8glib_4_hr  [U8glib](fntgrpu8g)
+
+u8g2_font_tiny_gk_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_threepix_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_p01type_tf  [Fontstruct](fntgrpfontstruct)
 
@@ -169,6 +175,18 @@ u8g2_font_tinytim_tf  [Tulamide](fntgrptulamide)
 u8g2_font_tinytim_tr  [Tulamide](fntgrptulamide)
 
 u8g2_font_tinytim_tn  [Tulamide](fntgrptulamide)
+
+u8g2_font_smolfont_tf  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_smolfont_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_smolfont_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_micropixel_tf  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_micropixel_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_micropixel_te  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_baby_tf  [Fontstruct](fntgrpfontstruct)
 
@@ -250,6 +268,14 @@ u8g2_font_synchronizer_nbp_tf  [NBP](fntgrpnbp)
 u8g2_font_synchronizer_nbp_tr  [NBP](fntgrpnbp)
 
 u8g2_font_synchronizer_nbp_tn  [NBP](fntgrpnbp)
+
+u8g2_font_smallsimple_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_smallsimple_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_PixelTheatre_tr  [JapanYoshi](fntgrpjapanyoshi)
+
+u8g2_font_PixelTheatre_te  [JapanYoshi](fntgrpjapanyoshi)
 
 u8g2_font_pixelpoiiz_tr  [dafont](fntgrpdafont)
 
@@ -376,6 +402,8 @@ u8g2_font_sandyforest_tn  [JayWright](fntgrpjaywright)
 
 u8g2_font_sandyforest_tu  [JayWright](fntgrpjaywright)
 
+u8g2_font_lord_mr  [Geoff](fntgrpgeoff)
+
 u8g2_font_oskool_tf  [Tulamide](fntgrptulamide)
 
 u8g2_font_oskool_tr  [Tulamide](fntgrptulamide)
@@ -396,6 +424,32 @@ u8g2_font_sirclive_tr  [GilesBooth](fntgrpgilesbooth)
 
 u8g2_font_sirclive_tn  [GilesBooth](fntgrpgilesbooth)
 
+u8g2_font_simple1_tf  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_simple1_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_simple1_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_likeminecraft_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_heisans_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_minicute_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_minicute_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_stylishcharm_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_stylishcharm_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_bpixel_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_bpixel_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_minuteconsole_mr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_minuteconsole_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
 u8g2_font_IPAandRUSLCD_tf  [JapanYoshi](fntgrpjapanyoshi)
 
 u8g2_font_IPAandRUSLCD_tr  [JapanYoshi](fntgrpjapanyoshi)
@@ -411,6 +465,18 @@ u8g2_font_Georgia7px_tf  [Pentacom](fntgrppentacom)
 u8g2_font_Georgia7px_tr  [Pentacom](fntgrppentacom)
 
 u8g2_font_Georgia7px_te  [Pentacom](fntgrppentacom)
+
+u8g2_font_NokiaSmallBold_tf  [HasanKazan](fntgrphasankazan)
+
+u8g2_font_NokiaSmallBold_tr  [HasanKazan](fntgrphasankazan)
+
+u8g2_font_NokiaSmallBold_te  [HasanKazan](fntgrphasankazan)
+
+u8g2_font_NokiaSmallPlain_tf  [HasanKazan](fntgrphasankazan)
+
+u8g2_font_NokiaSmallPlain_tr  [HasanKazan](fntgrphasankazan)
+
+u8g2_font_NokiaSmallPlain_te  [HasanKazan](fntgrphasankazan)
 
 u8g2_font_nokiafc22_tf  [dafont](fntgrpdafont)
 
@@ -643,11 +709,25 @@ u8g2_font_bitcasual_tu  [Geoff](fntgrpgeoff)
 
 u8g2_font_bitcasual_t_all  [Geoff](fntgrpgeoff)
 
+u8g2_font_abel_mr  [Geoff](fntgrpgeoff)
+
 u8g2_font_nerhoe_tf  [Tulamide](fntgrptulamide)
 
 u8g2_font_nerhoe_tr  [Tulamide](fntgrptulamide)
 
 u8g2_font_nerhoe_tn  [Tulamide](fntgrptulamide)
+
+u8g2_font_medsans_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_originalsans_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_3x5im_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_3x5im_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_3x5im_mr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_busdisplay8x5_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_HelvetiPixel_tr  [Pentacom](fntgrppentacom)
 
@@ -1030,6 +1110,8 @@ u8g2_font_tenthinnerguys_tu  [Geoff](fntgrpgeoff)
 
 u8g2_font_tenthinnerguys_t_all  [Geoff](fntgrpgeoff)
 
+u8g2_font_frigidaire_mr  [Geoff](fntgrpgeoff)
+
 u8g2_font_tooseornament_tf  [Tulamide](fntgrptulamide)
 
 u8g2_font_tooseornament_tr  [Tulamide](fntgrptulamide)
@@ -1039,6 +1121,12 @@ u8g2_font_tooseornament_tn  [Tulamide](fntgrptulamide)
 u8g2_font_fancypixels_tf  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_fancypixels_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_efraneextracondensed_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_princess_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_princess_te  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_BBSesque_tf  [JapanYoshi](fntgrpjapanyoshi)
 
@@ -1065,6 +1153,16 @@ u8g2_font_Engrish_tf  [JapanYoshi](fntgrpjapanyoshi)
 u8g2_font_Engrish_tr  [JapanYoshi](fntgrpjapanyoshi)
 
 u8g2_font_TimesNewPixel_tr  [Pentacom](fntgrppentacom)
+
+u8g2_font_Terminal_tr  [Pentacom](fntgrppentacom)
+
+u8g2_font_Terminal_te  [Pentacom](fntgrppentacom)
+
+u8g2_font_9x6LED_tf  [HasanKazan](fntgrphasankazan)
+
+u8g2_font_9x6LED_tr  [HasanKazan](fntgrphasankazan)
+
+u8g2_font_9x6LED_mn  [HasanKazan](fntgrphasankazan)
 
 u8g2_font_etl14thai_t  [Tlwg (Thai-Fonts)](fntgrptlwg)
 
@@ -1382,6 +1480,10 @@ u8g2_font_halftone_tr  [Tulamide](fntgrptulamide)
 u8g2_font_halftone_tn  [Tulamide](fntgrptulamide)
 
 u8g2_font_bracketedbabies_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_dystopia_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_dystopia_te  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_CursivePixel_tr  [JapanYoshi](fntgrpjapanyoshi)
 
@@ -1800,9 +1902,29 @@ u8g2_font_frikativ_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_frikativ_t_all  [bitfontmaker2](fntgrpbitfontmaker2)
 
+u8g2_font_tiny_simon_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_mildras_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_mildras_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_busdisplay11x5_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_busdisplay11x5_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_sticker100complete_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_sticker100complete_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
 u8g2_font_ImpactBits_tr  [JapanYoshi](fntgrpjapanyoshi)
 
 u8g2_font_Untitled16PixelSansSerifBitmap_tr  [Pentacom](fntgrppentacom)
+
+u8g2_font_NokiaLargeBold_tf  [HasanKazan](fntgrphasankazan)
+
+u8g2_font_NokiaLargeBold_tr  [HasanKazan](fntgrphasankazan)
+
+u8g2_font_NokiaLargeBold_te  [HasanKazan](fntgrphasankazan)
 
 u8g2_font_Pixellari_tf  [dafont](fntgrpdafont)
 
@@ -2063,6 +2185,10 @@ u8g2_font_secretaryhand_tn  [Extant](fntgrpextant)
 
 u8g2_font_secretaryhand_t_all  [Extant](fntgrpextant)
 
+u8g2_font_garbagecan_tf  [Extant](fntgrpextant)
+
+u8g2_font_garbagecan_tr  [Extant](fntgrpextant)
+
 u8g2_font_disrespectfulteenager_tu  [JayWright](fntgrpjaywright)
 
 u8g2_font_cupcakemetoyourleader_tr  [Angel](fntgrpangel)
@@ -2070,6 +2196,10 @@ u8g2_font_cupcakemetoyourleader_tr  [Angel](fntgrpangel)
 u8g2_font_cupcakemetoyourleader_tn  [Angel](fntgrpangel)
 
 u8g2_font_cupcakemetoyourleader_tu  [Angel](fntgrpangel)
+
+u8g2_font_resoledbold_tr  [JosephKnightcom](fntgrpjosephknightcom)
+
+u8g2_font_resoledmedium_tr  [JosephKnightcom](fntgrpjosephknightcom)
 
 u8g2_font_jinxedwizards_tr  [ChristinaAntoinetteNeofotistou](fntgrpchristinaneofotistou)
 
@@ -2087,15 +2217,33 @@ u8g2_font_heavybottom_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_iconquadpix_m_all  [bitfontmaker2](fntgrpbitfontmaker2)
 
-u8g2_font_lastapprenticebold_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+u8g2_font_tallpix_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_botmaker_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_sisterserif_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_lastapprenticethin_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 
-u8g2_font_tallpix_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+u8g2_font_lastapprenticethin_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_lastapprenticebold_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_lastapprenticebold_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_bpixeldouble_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_HelvetiPixelOutline_tr  [Pentacom](fntgrppentacom)
 
 u8g2_font_HelvetiPixelOutline_te  [Pentacom](fntgrppentacom)
+
+u8g2_font_UnnamedDOSFontIV_tr  [Pentacom](fntgrppentacom)
+
+u8g2_font_12x6LED_tf  [HasanKazan](fntgrphasankazan)
+
+u8g2_font_12x6LED_tr  [HasanKazan](fntgrphasankazan)
+
+u8g2_font_12x6LED_mn  [HasanKazan](fntgrphasankazan)
 
 u8g2_font_crox3cb_tf  [crox](fntgrpcrox)
 
@@ -2586,6 +2734,8 @@ u8g2_font_open_iconic_weather_2x_t  [Open Iconic](fntgrpiconic)
 u8g2_font_open_iconic_www_2x_t  [Open Iconic](fntgrpiconic)
 
 u8g2_font_streamline_interface_essential_text_t  [streamline](fntgrpstreamline)
+
+u8g2_font_callite24_tr  [Integrated Mapping Ltd](fntgrpim)
 
 u8g2_font_crox3cb_tn  [crox](fntgrpcrox)
 
@@ -3292,6 +3442,8 @@ u8g2_font_inr24_t_cyrillic  [Inconsolata](fntgrpinconsolata)
 u8g2_font_freedoomr25_tn  [U8glib](fntgrpu8g)
 
 u8g2_font_freedoomr25_mn  [U8glib](fntgrpu8g)
+
+u8g2_font_calblk36_tr  [Integrated Mapping Ltd](fntgrpim)
 
 u8g2_font_osb26_tf  [Old Standard](fntgrpoldstandard)
 

@@ -11,6 +11,7 @@
     * [Engrish](#engrish)
     * [ImpactBits](#impactbits)
     * [IPAandRUSLCD](#ipaandruslcd)
+    * [PixelTheatre](#pixeltheatre)
 
 [tocend]: # (toc end)
 
@@ -28,37 +29,37 @@ Fonts will be available with U8g2 v2.25.
 BBSesque by JapanYoshi		
 http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=670
 license : (Public Domain)
-R F E
 
 Born2bSportySlab by JapanYoshi	
 http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=1084
 license : (Public Domain)
-R F E all
 
 Born2bSportyV2 by JapanYoshi	
 http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=383
 license : (Public Domain)
-R F E
 
 CursivePixel by JapanYoshi		
 http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=858
 license : (Public Domain)
-R
 
 Engrish by JapanYoshi		
 http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=369
 license : (Public Domain)
-R F
 
 ImpactBits by JapanYoshi		
 http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=846
 license : (Public Domain)
-R
 
 IPAandRUSLCD by JapanYoshi	
 http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=355
 license : (Creative Commons Attribution)
-R F E
+
+
+U8g2 v2.32
+
+PixelTheatre by JapanYoshi
+license : (Public Domain)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=1267
 
 
 # Font Pictures
@@ -97,3 +98,7 @@ R F E
 ![fntpic/u8g2_font_IPAandRUSLCD_tf.png](fntpic/u8g2_font_IPAandRUSLCD_tf.png)
 ![fntpic/u8g2_font_IPAandRUSLCD_tr.png](fntpic/u8g2_font_IPAandRUSLCD_tr.png)
 ![fntpic/u8g2_font_IPAandRUSLCD_te.png](fntpic/u8g2_font_IPAandRUSLCD_te.png)
+
+## PixelTheatre
+![fntpic/u8g2_font_PixelTheatre_tr.png](fntpic/u8g2_font_PixelTheatre_tr.png)
+![fntpic/u8g2_font_PixelTheatre_te.png](fntpic/u8g2_font_PixelTheatre_te.png)

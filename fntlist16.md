@@ -436,6 +436,8 @@
 
 ![fntpic/u8g2_font_streamline_interface_essential_text_t_short.png](fntpic/u8g2_font_streamline_interface_essential_text_t_short.png) u8g2_font_streamline_interface_essential_text_t  [streamline](fntgrpstreamline)
 
+![fntpic/u8g2_font_callite24_tr_short.png](fntpic/u8g2_font_callite24_tr_short.png) u8g2_font_callite24_tr  [Integrated Mapping Ltd](fntgrpim)
+
 ![fntpic/u8g2_font_crox3cb_tn_short.png](fntpic/u8g2_font_crox3cb_tn_short.png) u8g2_font_crox3cb_tn  [crox](fntgrpcrox)
 
 ![fntpic/u8g2_font_crox3cb_mn_short.png](fntpic/u8g2_font_crox3cb_mn_short.png) u8g2_font_crox3cb_mn  [crox](fntgrpcrox)
