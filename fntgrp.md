@@ -75,6 +75,10 @@ Click on the group name to see all details to the fonts.
 
 ![fntgrpinconsolata_word_cloud.png](word_cloud/fntgrpinconsolata_word_cloud.png)
 
+[Integrated Mapping Ltd](fntgrpim): Fonts from Integrated Mapping Ltd
+
+![fntgrpim_word_cloud.png](word_cloud/fntgrpim_word_cloud.png)
+
 [JapanYoshi](fntgrpjapanyoshi)
 
 ![fntgrpjapanyoshi_word_cloud.png](word_cloud/fntgrpjapanyoshi_word_cloud.png)
