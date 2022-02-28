@@ -71,7 +71,7 @@ Click on the group name to see all details to the fonts.
 
 ![fntgrpgilesbooth_word_cloud.png](word_cloud/fntgrpgilesbooth_word_cloud.png)
 
-[HasanKazan](fntgrphazankazan)
+[HasanKazan](fntgrphasankazan)
 
 ![fntgrphasankazan_word_cloud.png](word_cloud/fntgrphasankazan_word_cloud.png)
 
