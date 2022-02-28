@@ -71,6 +71,11 @@ Click on the group name to see all details to the fonts.
 
 ![fntgrpgilesbooth_word_cloud.png](word_cloud/fntgrpgilesbooth_word_cloud.png)
 
+[HasanKazan](fntgrphazankazan)
+
+![fntgrphasankazan_word_cloud.png](word_cloud/fntgrphasankazan_word_cloud.png)
+
+
 [Inconsolata](fntgrpinconsolata): "Inconsolata" font, different sizes.
 
 ![fntgrpinconsolata_word_cloud.png](word_cloud/fntgrpinconsolata_word_cloud.png)
