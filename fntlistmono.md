@@ -59,6 +59,10 @@
 
 ![fntpic/u8g2_font_tom_thumb_4x6_me_short.png](fntpic/u8g2_font_tom_thumb_4x6_me_short.png) u8g2_font_tom_thumb_4x6_me  [Tom-Thumb](fntgrptomthumb)
 
+![fntpic/u8g2_font_tiny_simon_mr_short.png](fntpic/u8g2_font_tiny_simon_mr_short.png) u8g2_font_tiny_simon_mr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_3x5im_mr_short.png](fntpic/u8g2_font_3x5im_mr_short.png) u8g2_font_3x5im_mr  [bitfontmaker2](fntgrpbitfontmaker2)
+
 
 ## 6 Pixel Height
 
@@ -223,8 +227,6 @@
 ![fntpic/u8g2_font_profont12_mn_short.png](fntpic/u8g2_font_profont12_mn_short.png) u8g2_font_profont12_mn  [Profont](fntgrpprofont)
 
 ![fntpic/u8g2_font_abel_mr_short.png](fntpic/u8g2_font_abel_mr_short.png) u8g2_font_abel_mr  [Geoff](fntgrpgeoff)
-
-![fntpic/u8g2_font_3x5im_mr_short.png](fntpic/u8g2_font_3x5im_mr_short.png) u8g2_font_3x5im_mr  [bitfontmaker2](fntgrpbitfontmaker2)
 
 ![fntpic/u8g2_font_pressstart2p_8f_short.png](fntpic/u8g2_font_pressstart2p_8f_short.png) u8g2_font_pressstart2p_8f  [Codeman38](fntgrpcodeman38)
 

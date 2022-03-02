@@ -1119,8 +1119,6 @@
 
 ![fntpic/u8g2_font_frikativ_t_all_short.png](fntpic/u8g2_font_frikativ_t_all_short.png) u8g2_font_frikativ_t_all  [bitfontmaker2](fntgrpbitfontmaker2)
 
-![fntpic/u8g2_font_tiny_simon_tr_short.png](fntpic/u8g2_font_tiny_simon_tr_short.png) u8g2_font_tiny_simon_tr  [bitfontmaker2](fntgrpbitfontmaker2)
-
 ![fntpic/u8g2_font_mildras_tr_short.png](fntpic/u8g2_font_mildras_tr_short.png) u8g2_font_mildras_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 
 ![fntpic/u8g2_font_mildras_te_short.png](fntpic/u8g2_font_mildras_te_short.png) u8g2_font_mildras_te  [bitfontmaker2](fntgrpbitfontmaker2)
@@ -1413,10 +1411,6 @@
 ![fntpic/u8g2_font_cupcakemetoyourleader_tn_short.png](fntpic/u8g2_font_cupcakemetoyourleader_tn_short.png) u8g2_font_cupcakemetoyourleader_tn  [Angel](fntgrpangel)
 
 ![fntpic/u8g2_font_cupcakemetoyourleader_tu_short.png](fntpic/u8g2_font_cupcakemetoyourleader_tu_short.png) u8g2_font_cupcakemetoyourleader_tu  [Angel](fntgrpangel)
-
-![fntpic/u8g2_font_resoledbold_tr_short.png](fntpic/u8g2_font_resoledbold_tr_short.png) u8g2_font_resoledbold_tr  [JosephKnightcom](fntgrpjosephknightcom)
-
-![fntpic/u8g2_font_resoledmedium_tr_short.png](fntpic/u8g2_font_resoledmedium_tr_short.png) u8g2_font_resoledmedium_tr  [JosephKnightcom](fntgrpjosephknightcom)
 
 ![fntpic/u8g2_font_jinxedwizards_tr_short.png](fntpic/u8g2_font_jinxedwizards_tr_short.png) u8g2_font_jinxedwizards_tr  [ChristinaAntoinetteNeofotistou](fntgrpchristinaneofotistou)
 

@@ -16,12 +16,19 @@
     * [minimal3x3](#minimal3x3)
     * [smallsimple](#smallsimple)
     * [simple1](#simple1)
-    * [likeminecraft](#likeminecraft)
     * [tiny_gk](#tiny_gk)
     * [threepix](#threepix)
     * [tiny_simon](#tiny_simon)
     * [smolfont](#smolfont)
     * [micropixel](#micropixel)
+    * [tinypixie2](#tinypixie2)
+    * [3x3basic](#3x3basic)
+    * [eventhrees](#eventhrees)
+    * [standardized3x5](#standardized3x5)
+    * [fivepx](#fivepx)
+    * [3x5im](#3x5im)
+    * [wedge](#wedge)
+    * [likeminecraft](#likeminecraft)
     * [medsans](#medsans)
     * [heisans](#heisans)
     * [originalsans](#originalsans)
@@ -35,7 +42,6 @@
     * [bpixel](#bpixel)
     * [bpixeldouble](#bpixeldouble)
     * [mildras](#mildras)
-    * [3x5im](#3x5im)
     * [minuteconsole](#minuteconsole)
     * [busdisplay11x5](#busdisplay11x5)
     * [busdisplay8x5](#busdisplay8x5)
@@ -110,10 +116,6 @@ Simple(1) by GK
 license : (Creative Commons Attribution)
 http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=10169
 
-LikeMinecraft by GK
-license : (Public Domain)
-http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=10128
-
 tiny by GK (renamed to tiny4)
 license : (Public Domain)
 http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=10108
@@ -129,6 +131,43 @@ http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=9731
 smolFont by Racuh
 license : (Public Domain)
 http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=9959
+
+MicroPixel by SpicyGame
+license : (Public Domain)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=9254
+
+TinyPixie2 by Tiny Pixie
+license : (Public Domain)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=5554
+
+3x3Basic by 8bit-ninja
+license : (Creative Commons Attribution)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=4043
+
+eventhrees by manumanu
+license : (Public Domain)
+http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=9842
+
+Standardized 3x5 by parzivail
+license : (Public Domain)
+http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=9866
+
+fivepx by Anonymous
+license : (Public Domain)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=5504
+
+3x5 by Ife Mena
+license : (Public Domain)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=7785
+
+Wedge by Arvin
+license : (Public Domain)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=3950
+
+LikeMinecraft by GK
+license : (Public Domain)
+http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=10128
+
 
 
 MedSans by Anonymous
@@ -174,10 +213,6 @@ https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=1323
 Mildras by samf
 license : (Public Domain)
 https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=8262
-
-3x5 by Ife Mena
-license : (Public Domain)
-https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=7785
 
 MinuteConsole by Cipheroid
 license : (Public Domain)
@@ -246,9 +281,6 @@ https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=2618
 ![fntpic/u8g2_font_simple1_tr.png](fntpic/u8g2_font_simple1_tr.png)
 ![fntpic/u8g2_font_simple1_te.png](fntpic/u8g2_font_simple1_te.png)
 
-## likeminecraft
-![fntpic/u8g2_font_likeminecraft_te.png](fntpic/u8g2_font_likeminecraft_te.png)
-
 ## tiny_gk
 ![fntpic/u8g2_font_tiny_gk_tr.png](fntpic/u8g2_font_tiny_gk_tr.png)
 
@@ -257,6 +289,8 @@ https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=2618
 
 ## tiny_simon
 ![fntpic/u8g2_font_tiny_simon_tr.png](fntpic/u8g2_font_tiny_simon_tr.png)
+
+![fntpic/u8g2_font_tiny_simon_mr.png](fntpic/u8g2_font_tiny_simon_mr.png)
 
 ## smolfont
 ![fntpic/u8g2_font_smolfont_tf.png](fntpic/u8g2_font_smolfont_tf.png)
@@ -267,6 +301,33 @@ https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=2618
 ![fntpic/u8g2_font_micropixel_tf.png](fntpic/u8g2_font_micropixel_tf.png)
 ![fntpic/u8g2_font_micropixel_tr.png](fntpic/u8g2_font_micropixel_tr.png)
 ![fntpic/u8g2_font_micropixel_te.png](fntpic/u8g2_font_micropixel_te.png)
+
+## tinypixie2
+![fntpic/u8g2_font_tinypixie2_tr.png](fntpic/u8g2_font_tinypixie2_tr.png)
+
+## 3x3basic
+![fntpic/u8g2_font_3x3basic_tr.png](fntpic/u8g2_font_3x3basic_tr.png)
+
+## eventhrees
+![fntpic/u8g2_font_eventhrees_tr.png](fntpic/u8g2_font_eventhrees_tr.png)
+
+## standardized3x5
+![fntpic/u8g2_font_standardized3x5_tr.png](fntpic/u8g2_font_standardized3x5_tr.png)
+
+## fivepx
+![fntpic/u8g2_font_fivepx_tr.png](fntpic/u8g2_font_fivepx_tr.png)
+
+## 3x5im
+![fntpic/u8g2_font_3x5im_tr.png](fntpic/u8g2_font_3x5im_tr.png)
+![fntpic/u8g2_font_3x5im_te.png](fntpic/u8g2_font_3x5im_te.png)
+
+![fntpic/u8g2_font_3x5im_mr.png](fntpic/u8g2_font_3x5im_mr.png)
+
+## wedge
+![fntpic/u8g2_font_wedge_tr.png](fntpic/u8g2_font_wedge_tr.png)
+
+## likeminecraft
+![fntpic/u8g2_font_likeminecraft_te.png](fntpic/u8g2_font_likeminecraft_te.png)
 
 ## medsans
 ![fntpic/u8g2_font_medsans_tr.png](fntpic/u8g2_font_medsans_tr.png)
@@ -314,12 +375,6 @@ https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=2618
 ## mildras
 ![fntpic/u8g2_font_mildras_tr.png](fntpic/u8g2_font_mildras_tr.png)
 ![fntpic/u8g2_font_mildras_te.png](fntpic/u8g2_font_mildras_te.png)
-
-## 3x5im
-![fntpic/u8g2_font_3x5im_tr.png](fntpic/u8g2_font_3x5im_tr.png)
-![fntpic/u8g2_font_3x5im_te.png](fntpic/u8g2_font_3x5im_te.png)
-
-![fntpic/u8g2_font_3x5im_mr.png](fntpic/u8g2_font_3x5im_mr.png)
 
 ## minuteconsole
 ![fntpic/u8g2_font_minuteconsole_mr.png](fntpic/u8g2_font_minuteconsole_mr.png)

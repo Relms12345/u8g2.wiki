@@ -102,6 +102,8 @@ A more compact overview on the fonts is provided [here](fntgrp).
 
 u8g2_font_minimal3x3_tu  [bitfontmaker2](fntgrpbitfontmaker2)
 
+u8g2_font_3x3basic_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
 u8g2_font_pearfont_tr  [dafont](fntgrpdafont)
 
 
@@ -118,6 +120,8 @@ u8g2_font_u8glib_4_hr  [U8glib](fntgrpu8g)
 u8g2_font_tiny_gk_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_threepix_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_eventhrees_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_p01type_tf  [Fontstruct](fntgrpfontstruct)
 
@@ -176,6 +180,10 @@ u8g2_font_tinytim_tr  [Tulamide](fntgrptulamide)
 
 u8g2_font_tinytim_tn  [Tulamide](fntgrptulamide)
 
+u8g2_font_tiny_simon_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_tiny_simon_mr  [bitfontmaker2](fntgrpbitfontmaker2)
+
 u8g2_font_smolfont_tf  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_smolfont_tr  [bitfontmaker2](fntgrpbitfontmaker2)
@@ -187,6 +195,20 @@ u8g2_font_micropixel_tf  [bitfontmaker2](fntgrpbitfontmaker2)
 u8g2_font_micropixel_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_micropixel_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_tinypixie2_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_standardized3x5_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_fivepx_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_3x5im_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_3x5im_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_3x5im_mr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_wedge_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_baby_tf  [Fontstruct](fntgrpfontstruct)
 
@@ -401,6 +423,10 @@ u8g2_font_sandyforest_tr  [JayWright](fntgrpjaywright)
 u8g2_font_sandyforest_tn  [JayWright](fntgrpjaywright)
 
 u8g2_font_sandyforest_tu  [JayWright](fntgrpjaywright)
+
+u8g2_font_resoledbold_tr  [JosephKnightcom](fntgrpjosephknightcom)
+
+u8g2_font_resoledmedium_tr  [JosephKnightcom](fntgrpjosephknightcom)
 
 u8g2_font_lord_mr  [Geoff](fntgrpgeoff)
 
@@ -720,12 +746,6 @@ u8g2_font_nerhoe_tn  [Tulamide](fntgrptulamide)
 u8g2_font_medsans_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_originalsans_tr  [bitfontmaker2](fntgrpbitfontmaker2)
-
-u8g2_font_3x5im_tr  [bitfontmaker2](fntgrpbitfontmaker2)
-
-u8g2_font_3x5im_te  [bitfontmaker2](fntgrpbitfontmaker2)
-
-u8g2_font_3x5im_mr  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_busdisplay8x5_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 
@@ -1902,8 +1922,6 @@ u8g2_font_frikativ_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_frikativ_t_all  [bitfontmaker2](fntgrpbitfontmaker2)
 
-u8g2_font_tiny_simon_tr  [bitfontmaker2](fntgrpbitfontmaker2)
-
 u8g2_font_mildras_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_mildras_te  [bitfontmaker2](fntgrpbitfontmaker2)
@@ -2196,10 +2214,6 @@ u8g2_font_cupcakemetoyourleader_tr  [Angel](fntgrpangel)
 u8g2_font_cupcakemetoyourleader_tn  [Angel](fntgrpangel)
 
 u8g2_font_cupcakemetoyourleader_tu  [Angel](fntgrpangel)
-
-u8g2_font_resoledbold_tr  [JosephKnightcom](fntgrpjosephknightcom)
-
-u8g2_font_resoledmedium_tr  [JosephKnightcom](fntgrpjosephknightcom)
 
 u8g2_font_jinxedwizards_tr  [ChristinaAntoinetteNeofotistou](fntgrpchristinaneofotistou)
 
