@@ -14,20 +14,20 @@
     * [botmaker](#botmaker)
     * [efraneextracondensed](#efraneextracondensed)
     * [minimal3x3](#minimal3x3)
-    * [smallsimple](#smallsimple)
-    * [simple1](#simple1)
+    * [3x3basic](#3x3basic)
     * [tiny_gk](#tiny_gk)
     * [threepix](#threepix)
+    * [eventhrees](#eventhrees)
     * [tiny_simon](#tiny_simon)
     * [smolfont](#smolfont)
     * [micropixel](#micropixel)
     * [tinypixie2](#tinypixie2)
-    * [3x3basic](#3x3basic)
-    * [eventhrees](#eventhrees)
     * [standardized3x5](#standardized3x5)
     * [fivepx](#fivepx)
     * [3x5im](#3x5im)
     * [wedge](#wedge)
+    * [smallsimple](#smallsimple)
+    * [simple1](#simple1)
     * [likeminecraft](#likeminecraft)
     * [medsans](#medsans)
     * [heisans](#heisans)
@@ -108,13 +108,9 @@ Minimal3x3 by Anonymous
 license : (Creative Commons Attribution)
 http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=10155
 
-SmallSimple by GK
-license : (Public Domain)
-http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=10152
-
-Simple(1) by GK
+3x3Basic by 8bit-ninja
 license : (Creative Commons Attribution)
-http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=10169
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=4043
 
 tiny by GK (renamed to tiny4)
 license : (Public Domain)
@@ -123,6 +119,10 @@ http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=10108
 ThreePix by Tsutsen
 license : (Public Domain)
 http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=9693
+
+eventhrees by manumanu
+license : (Public Domain)
+http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=9842
 
 tiny by simon
 license : (Public Domain)
@@ -140,14 +140,6 @@ TinyPixie2 by Tiny Pixie
 license : (Public Domain)
 https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=5554
 
-3x3Basic by 8bit-ninja
-license : (Creative Commons Attribution)
-https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=4043
-
-eventhrees by manumanu
-license : (Public Domain)
-http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=9842
-
 Standardized 3x5 by parzivail
 license : (Public Domain)
 http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=9866
@@ -163,6 +155,14 @@ https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=7785
 Wedge by Arvin
 license : (Public Domain)
 https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=3950
+
+SmallSimple by GK
+license : (Public Domain)
+http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=10152
+
+Simple(1) by GK
+license : (Creative Commons Attribution)
+http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=10169
 
 LikeMinecraft by GK
 license : (Public Domain)
@@ -272,20 +272,17 @@ https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=2618
 ## minimal3x3
 ![fntpic/u8g2_font_minimal3x3_tu.png](fntpic/u8g2_font_minimal3x3_tu.png)
 
-## smallsimple
-![fntpic/u8g2_font_smallsimple_tr.png](fntpic/u8g2_font_smallsimple_tr.png)
-![fntpic/u8g2_font_smallsimple_te.png](fntpic/u8g2_font_smallsimple_te.png)
-
-## simple1
-![fntpic/u8g2_font_simple1_tf.png](fntpic/u8g2_font_simple1_tf.png)
-![fntpic/u8g2_font_simple1_tr.png](fntpic/u8g2_font_simple1_tr.png)
-![fntpic/u8g2_font_simple1_te.png](fntpic/u8g2_font_simple1_te.png)
+## 3x3basic
+![fntpic/u8g2_font_3x3basic_tr.png](fntpic/u8g2_font_3x3basic_tr.png)
 
 ## tiny_gk
 ![fntpic/u8g2_font_tiny_gk_tr.png](fntpic/u8g2_font_tiny_gk_tr.png)
 
 ## threepix
 ![fntpic/u8g2_font_threepix_tr.png](fntpic/u8g2_font_threepix_tr.png)
+
+## eventhrees
+![fntpic/u8g2_font_eventhrees_tr.png](fntpic/u8g2_font_eventhrees_tr.png)
 
 ## tiny_simon
 ![fntpic/u8g2_font_tiny_simon_tr.png](fntpic/u8g2_font_tiny_simon_tr.png)
@@ -305,12 +302,6 @@ https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=2618
 ## tinypixie2
 ![fntpic/u8g2_font_tinypixie2_tr.png](fntpic/u8g2_font_tinypixie2_tr.png)
 
-## 3x3basic
-![fntpic/u8g2_font_3x3basic_tr.png](fntpic/u8g2_font_3x3basic_tr.png)
-
-## eventhrees
-![fntpic/u8g2_font_eventhrees_tr.png](fntpic/u8g2_font_eventhrees_tr.png)
-
 ## standardized3x5
 ![fntpic/u8g2_font_standardized3x5_tr.png](fntpic/u8g2_font_standardized3x5_tr.png)
 
@@ -325,6 +316,15 @@ https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=2618
 
 ## wedge
 ![fntpic/u8g2_font_wedge_tr.png](fntpic/u8g2_font_wedge_tr.png)
+
+## smallsimple
+![fntpic/u8g2_font_smallsimple_tr.png](fntpic/u8g2_font_smallsimple_tr.png)
+![fntpic/u8g2_font_smallsimple_te.png](fntpic/u8g2_font_smallsimple_te.png)
+
+## simple1
+![fntpic/u8g2_font_simple1_tf.png](fntpic/u8g2_font_simple1_tf.png)
+![fntpic/u8g2_font_simple1_tr.png](fntpic/u8g2_font_simple1_tr.png)
+![fntpic/u8g2_font_simple1_te.png](fntpic/u8g2_font_simple1_te.png)
 
 ## likeminecraft
 ![fntpic/u8g2_font_likeminecraft_te.png](fntpic/u8g2_font_likeminecraft_te.png)
