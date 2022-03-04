@@ -20,12 +20,15 @@
     * [eventhrees](#eventhrees)
     * [tiny_simon](#tiny_simon)
     * [smolfont](#smolfont)
+    * [tinyunicode](#tinyunicode)
     * [micropixel](#micropixel)
     * [tinypixie2](#tinypixie2)
     * [standardized3x5](#standardized3x5)
     * [fivepx](#fivepx)
     * [3x5im](#3x5im)
     * [wedge](#wedge)
+    * [kibibyte](#kibibyte)
+    * [tinyface](#tinyface)
     * [smallsimple](#smallsimple)
     * [simple1](#simple1)
     * [likeminecraft](#likeminecraft)
@@ -33,6 +36,7 @@
     * [heisans](#heisans)
     * [originalsans](#originalsans)
     * [minicute](#minicute)
+    * [scrum](#scrum)
     * [stylishcharm](#stylishcharm)
     * [sisterserif](#sisterserif)
     * [princess](#princess)
@@ -46,6 +50,11 @@
     * [busdisplay11x5](#busdisplay11x5)
     * [busdisplay8x5](#busdisplay8x5)
     * [sticker100complete](#sticker100complete)
+    * [doomalpha04](#doomalpha04)
+    * [greenbloodserif2](#greenbloodserif2)
+    * [eckpixel](#eckpixel)
+    * [elispe](#elispe)
+    * [neuecraft](#neuecraft)
 
 [tocend]: # (toc end)
 
@@ -132,6 +141,10 @@ smolFont by Racuh
 license : (Public Domain)
 http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=9959
 
+TinyUnicode by DuffsDevice
+license : (Creative Commons Attribution)
+http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=468
+
 MicroPixel by SpicyGame
 license : (Public Domain)
 https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=9254
@@ -155,6 +168,14 @@ https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=7785
 Wedge by Arvin
 license : (Public Domain)
 https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=3950
+
+Kibibyte by Physics Fighter
+license : (Public Domain)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=6597
+
+TinyFace by nickbrick
+license : (Public Domain)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=7473
 
 SmallSimple by GK
 license : (Public Domain)
@@ -185,6 +206,11 @@ https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=7464
 Minicute by Anonymous
 license : (Public Domain)
 https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=8792
+
+Scrum by Anonymous
+license : (Public Domain)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=5304
+
 
 SisterSerif by Anonymous
 license : (Public Domain)
@@ -229,6 +255,26 @@ https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=3789
 Sticker 100% Complete by iDecay
 license : (Public Domain)
 https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=2618
+
+DoomAlpha04 by VSJKai0041
+license : (Public Domain)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=6915
+
+Green Blood Serif 2 by Winston
+license : (Public Domain)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=5359
+
+Eckpixel by MERIKARE
+license : (Creative Commons Attribution)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=5879
+
+Elispe by Kirishaann Vijithkumar
+license : (Public Domain)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=6161
+
+Neuecraft by Down10
+license : (Creative Commons Attribution)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=6206
 
 # Font Pictures
 
@@ -294,6 +340,11 @@ https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=2618
 ![fntpic/u8g2_font_smolfont_tr.png](fntpic/u8g2_font_smolfont_tr.png)
 ![fntpic/u8g2_font_smolfont_te.png](fntpic/u8g2_font_smolfont_te.png)
 
+## tinyunicode
+![fntpic/u8g2_font_tinyunicode_tf.png](fntpic/u8g2_font_tinyunicode_tf.png)
+![fntpic/u8g2_font_tinyunicode_tr.png](fntpic/u8g2_font_tinyunicode_tr.png)
+![fntpic/u8g2_font_tinyunicode_te.png](fntpic/u8g2_font_tinyunicode_te.png)
+
 ## micropixel
 ![fntpic/u8g2_font_micropixel_tf.png](fntpic/u8g2_font_micropixel_tf.png)
 ![fntpic/u8g2_font_micropixel_tr.png](fntpic/u8g2_font_micropixel_tr.png)
@@ -316,6 +367,17 @@ https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=2618
 
 ## wedge
 ![fntpic/u8g2_font_wedge_tr.png](fntpic/u8g2_font_wedge_tr.png)
+
+## kibibyte
+![fntpic/u8g2_font_kibibyte_tr.png](fntpic/u8g2_font_kibibyte_tr.png)
+![fntpic/u8g2_font_kibibyte_te.png](fntpic/u8g2_font_kibibyte_te.png)
+
+## tinyface
+![fntpic/u8g2_font_tinyface_tr.png](fntpic/u8g2_font_tinyface_tr.png)
+![fntpic/u8g2_font_tinyface_te.png](fntpic/u8g2_font_tinyface_te.png)
+
+![fntpic/u8g2_font_tinyface_mr.png](fntpic/u8g2_font_tinyface_mr.png)
+![fntpic/u8g2_font_tinyface_me.png](fntpic/u8g2_font_tinyface_me.png)
 
 ## smallsimple
 ![fntpic/u8g2_font_smallsimple_tr.png](fntpic/u8g2_font_smallsimple_tr.png)
@@ -341,6 +403,11 @@ https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=2618
 ## minicute
 ![fntpic/u8g2_font_minicute_tr.png](fntpic/u8g2_font_minicute_tr.png)
 ![fntpic/u8g2_font_minicute_te.png](fntpic/u8g2_font_minicute_te.png)
+
+## scrum
+![fntpic/u8g2_font_scrum_tf.png](fntpic/u8g2_font_scrum_tf.png)
+![fntpic/u8g2_font_scrum_tr.png](fntpic/u8g2_font_scrum_tr.png)
+![fntpic/u8g2_font_scrum_te.png](fntpic/u8g2_font_scrum_te.png)
 
 ## stylishcharm
 ![fntpic/u8g2_font_stylishcharm_tr.png](fntpic/u8g2_font_stylishcharm_tr.png)
@@ -391,3 +458,20 @@ https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=2618
 ## sticker100complete
 ![fntpic/u8g2_font_sticker100complete_tr.png](fntpic/u8g2_font_sticker100complete_tr.png)
 ![fntpic/u8g2_font_sticker100complete_te.png](fntpic/u8g2_font_sticker100complete_te.png)
+
+## doomalpha04
+![fntpic/u8g2_font_doomalpha04_tr.png](fntpic/u8g2_font_doomalpha04_tr.png)
+![fntpic/u8g2_font_doomalpha04_te.png](fntpic/u8g2_font_doomalpha04_te.png)
+
+## greenbloodserif2
+![fntpic/u8g2_font_greenbloodserif2_tr.png](fntpic/u8g2_font_greenbloodserif2_tr.png)
+
+## eckpixel
+![fntpic/u8g2_font_eckpixel_tr.png](fntpic/u8g2_font_eckpixel_tr.png)
+
+## elispe
+![fntpic/u8g2_font_elispe_tr.png](fntpic/u8g2_font_elispe_tr.png)
+
+## neuecraft
+![fntpic/u8g2_font_neuecraft_tr.png](fntpic/u8g2_font_neuecraft_tr.png)
+![fntpic/u8g2_font_neuecraft_te.png](fntpic/u8g2_font_neuecraft_te.png)

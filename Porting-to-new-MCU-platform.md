@@ -19,7 +19,7 @@
     * [Arm Linux](#arm-linux)
     * [Raspberry Pi Library Package](#raspberry-pi-library-package)
     * [RT-Thread](#rtthread)
-    * [nRF52 (I2C)](#nrf52-i2c)
+    * [nRF52](#nrf52)
 
 [tocend]: # (toc end)
 

@@ -190,6 +190,12 @@ u8g2_font_smolfont_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_smolfont_te  [bitfontmaker2](fntgrpbitfontmaker2)
 
+u8g2_font_tinyunicode_tf  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_tinyunicode_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_tinyunicode_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
 u8g2_font_micropixel_tf  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_micropixel_tr  [bitfontmaker2](fntgrpbitfontmaker2)
@@ -209,6 +215,18 @@ u8g2_font_3x5im_te  [bitfontmaker2](fntgrpbitfontmaker2)
 u8g2_font_3x5im_mr  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_wedge_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_kibibyte_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_kibibyte_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_tinyface_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_tinyface_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_tinyface_mr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_tinyface_me  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_baby_tf  [Fontstruct](fntgrpfontstruct)
 
@@ -746,6 +764,12 @@ u8g2_font_nerhoe_tn  [Tulamide](fntgrptulamide)
 u8g2_font_medsans_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_originalsans_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_scrum_tf  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_scrum_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_scrum_te  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_busdisplay8x5_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 
@@ -1505,6 +1529,14 @@ u8g2_font_dystopia_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_dystopia_te  [bitfontmaker2](fntgrpbitfontmaker2)
 
+u8g2_font_doomalpha04_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_doomalpha04_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_neuecraft_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_neuecraft_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
 u8g2_font_CursivePixel_tr  [JapanYoshi](fntgrpjapanyoshi)
 
 u8g2_font_DigitalDiscoThin_tf  [dafont](fntgrpdafont)
@@ -1934,6 +1966,8 @@ u8g2_font_sticker100complete_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_sticker100complete_te  [bitfontmaker2](fntgrpbitfontmaker2)
 
+u8g2_font_eckpixel_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
 u8g2_font_ImpactBits_tr  [JapanYoshi](fntgrpjapanyoshi)
 
 u8g2_font_Untitled16PixelSansSerifBitmap_tr  [Pentacom](fntgrppentacom)
@@ -2246,6 +2280,10 @@ u8g2_font_lastapprenticebold_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 u8g2_font_lastapprenticebold_te  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_bpixeldouble_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_greenbloodserif2_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_elispe_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_HelvetiPixelOutline_tr  [Pentacom](fntgrppentacom)
 

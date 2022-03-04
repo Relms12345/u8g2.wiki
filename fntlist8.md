@@ -135,6 +135,12 @@
 
 ![fntpic/u8g2_font_smolfont_te_short.png](fntpic/u8g2_font_smolfont_te_short.png) u8g2_font_smolfont_te  [bitfontmaker2](fntgrpbitfontmaker2)
 
+![fntpic/u8g2_font_tinyunicode_tf_short.png](fntpic/u8g2_font_tinyunicode_tf_short.png) u8g2_font_tinyunicode_tf  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_tinyunicode_tr_short.png](fntpic/u8g2_font_tinyunicode_tr_short.png) u8g2_font_tinyunicode_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_tinyunicode_te_short.png](fntpic/u8g2_font_tinyunicode_te_short.png) u8g2_font_tinyunicode_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
 ![fntpic/u8g2_font_micropixel_tf_short.png](fntpic/u8g2_font_micropixel_tf_short.png) u8g2_font_micropixel_tf  [bitfontmaker2](fntgrpbitfontmaker2)
 
 ![fntpic/u8g2_font_micropixel_tr_short.png](fntpic/u8g2_font_micropixel_tr_short.png) u8g2_font_micropixel_tr  [bitfontmaker2](fntgrpbitfontmaker2)
@@ -154,6 +160,18 @@
 ![fntpic/u8g2_font_3x5im_mr_short.png](fntpic/u8g2_font_3x5im_mr_short.png) u8g2_font_3x5im_mr  [bitfontmaker2](fntgrpbitfontmaker2)
 
 ![fntpic/u8g2_font_wedge_tr_short.png](fntpic/u8g2_font_wedge_tr_short.png) u8g2_font_wedge_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_kibibyte_tr_short.png](fntpic/u8g2_font_kibibyte_tr_short.png) u8g2_font_kibibyte_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_kibibyte_te_short.png](fntpic/u8g2_font_kibibyte_te_short.png) u8g2_font_kibibyte_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_tinyface_tr_short.png](fntpic/u8g2_font_tinyface_tr_short.png) u8g2_font_tinyface_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_tinyface_te_short.png](fntpic/u8g2_font_tinyface_te_short.png) u8g2_font_tinyface_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_tinyface_mr_short.png](fntpic/u8g2_font_tinyface_mr_short.png) u8g2_font_tinyface_mr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_tinyface_me_short.png](fntpic/u8g2_font_tinyface_me_short.png) u8g2_font_tinyface_me  [bitfontmaker2](fntgrpbitfontmaker2)
 
 ![fntpic/u8g2_font_baby_tf_short.png](fntpic/u8g2_font_baby_tf_short.png) u8g2_font_baby_tf  [Fontstruct](fntgrpfontstruct)
 
@@ -691,6 +709,12 @@
 ![fntpic/u8g2_font_medsans_tr_short.png](fntpic/u8g2_font_medsans_tr_short.png) u8g2_font_medsans_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 
 ![fntpic/u8g2_font_originalsans_tr_short.png](fntpic/u8g2_font_originalsans_tr_short.png) u8g2_font_originalsans_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_scrum_tf_short.png](fntpic/u8g2_font_scrum_tf_short.png) u8g2_font_scrum_tf  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_scrum_tr_short.png](fntpic/u8g2_font_scrum_tr_short.png) u8g2_font_scrum_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_scrum_te_short.png](fntpic/u8g2_font_scrum_te_short.png) u8g2_font_scrum_te  [bitfontmaker2](fntgrpbitfontmaker2)
 
 ![fntpic/u8g2_font_busdisplay8x5_tr_short.png](fntpic/u8g2_font_busdisplay8x5_tr_short.png) u8g2_font_busdisplay8x5_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 

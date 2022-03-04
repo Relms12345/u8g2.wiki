@@ -702,6 +702,14 @@
 
 ![fntpic/u8g2_font_dystopia_te_short.png](fntpic/u8g2_font_dystopia_te_short.png) u8g2_font_dystopia_te  [bitfontmaker2](fntgrpbitfontmaker2)
 
+![fntpic/u8g2_font_doomalpha04_tr_short.png](fntpic/u8g2_font_doomalpha04_tr_short.png) u8g2_font_doomalpha04_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_doomalpha04_te_short.png](fntpic/u8g2_font_doomalpha04_te_short.png) u8g2_font_doomalpha04_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_neuecraft_tr_short.png](fntpic/u8g2_font_neuecraft_tr_short.png) u8g2_font_neuecraft_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_neuecraft_te_short.png](fntpic/u8g2_font_neuecraft_te_short.png) u8g2_font_neuecraft_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
 ![fntpic/u8g2_font_CursivePixel_tr_short.png](fntpic/u8g2_font_CursivePixel_tr_short.png) u8g2_font_CursivePixel_tr  [JapanYoshi](fntgrpjapanyoshi)
 
 ![fntpic/u8g2_font_DigitalDiscoThin_tf_short.png](fntpic/u8g2_font_DigitalDiscoThin_tf_short.png) u8g2_font_DigitalDiscoThin_tf  [dafont](fntgrpdafont)
@@ -1131,6 +1139,8 @@
 
 ![fntpic/u8g2_font_sticker100complete_te_short.png](fntpic/u8g2_font_sticker100complete_te_short.png) u8g2_font_sticker100complete_te  [bitfontmaker2](fntgrpbitfontmaker2)
 
+![fntpic/u8g2_font_eckpixel_tr_short.png](fntpic/u8g2_font_eckpixel_tr_short.png) u8g2_font_eckpixel_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
 ![fntpic/u8g2_font_ImpactBits_tr_short.png](fntpic/u8g2_font_ImpactBits_tr_short.png) u8g2_font_ImpactBits_tr  [JapanYoshi](fntgrpjapanyoshi)
 
 ![fntpic/u8g2_font_Untitled16PixelSansSerifBitmap_tr_short.png](fntpic/u8g2_font_Untitled16PixelSansSerifBitmap_tr_short.png) u8g2_font_Untitled16PixelSansSerifBitmap_tr  [Pentacom](fntgrppentacom)
@@ -1443,6 +1453,10 @@
 ![fntpic/u8g2_font_lastapprenticebold_te_short.png](fntpic/u8g2_font_lastapprenticebold_te_short.png) u8g2_font_lastapprenticebold_te  [bitfontmaker2](fntgrpbitfontmaker2)
 
 ![fntpic/u8g2_font_bpixeldouble_tr_short.png](fntpic/u8g2_font_bpixeldouble_tr_short.png) u8g2_font_bpixeldouble_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_greenbloodserif2_tr_short.png](fntpic/u8g2_font_greenbloodserif2_tr_short.png) u8g2_font_greenbloodserif2_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_elispe_tr_short.png](fntpic/u8g2_font_elispe_tr_short.png) u8g2_font_elispe_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 
 ![fntpic/u8g2_font_HelvetiPixelOutline_tr_short.png](fntpic/u8g2_font_HelvetiPixelOutline_tr_short.png) u8g2_font_HelvetiPixelOutline_tr  [Pentacom](fntgrppentacom)
 
