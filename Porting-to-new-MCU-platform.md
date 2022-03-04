@@ -408,6 +408,7 @@ This port for RT-Thread is now also avaiable in the upstream repo:
 
 Code: https://github.com/olikraus/u8g2/tree/master/sys/rt-thread
 
-## nRF52 (I2C)
+## nRF52
 
-See here: https://github.com/olikraus/u8g2/issues/1377
+I2C, see here: https://github.com/olikraus/u8g2/issues/1377
+SPI, see here: https://github.com/olikraus/u8g2/issues/1381
