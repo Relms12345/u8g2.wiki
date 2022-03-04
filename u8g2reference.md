@@ -1775,7 +1775,7 @@ void u8g2_UpdateDisplay(u8g2_t *u8g2)
 void u8g2_UpdateDisplayArea(u8g2_t *u8g2, uint8_t  tx, uint8_t ty, uint8_t tw, uint8_t th)
 ```
   * **Description:** Updates all or the specified rectangle area of the display.
-The member `updateDisplay()` function is almost identical to `sendBuffer()`. 
+The member function `updateDisplay()` is almost identical to `sendBuffer()`. 
 Member function `updateDisplayArea()` will update the specified rectangle area:
 Only the specified area is copied from the internal buffer to the display. 
 The area has to be specified in tiles. One tile is a 8x8 pixel area. To get the pixel
