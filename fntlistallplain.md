@@ -123,6 +123,12 @@ u8g2_font_threepix_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_eventhrees_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 
+u8g2_font_fourmat_tf  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_fourmat_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_fourmat_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
 u8g2_font_p01type_tf  [Fontstruct](fntgrpfontstruct)
 
 u8g2_font_p01type_tr  [Fontstruct](fntgrpfontstruct)
@@ -223,10 +229,6 @@ u8g2_font_kibibyte_te  [bitfontmaker2](fntgrpbitfontmaker2)
 u8g2_font_tinyface_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_tinyface_te  [bitfontmaker2](fntgrpbitfontmaker2)
-
-u8g2_font_tinyface_mr  [bitfontmaker2](fntgrpbitfontmaker2)
-
-u8g2_font_tinyface_me  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_baby_tf  [Fontstruct](fntgrpfontstruct)
 
@@ -493,6 +495,12 @@ u8g2_font_bpixel_te  [bitfontmaker2](fntgrpbitfontmaker2)
 u8g2_font_minuteconsole_mr  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_minuteconsole_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_new3x9pixelfont_tf  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_new3x9pixelfont_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_new3x9pixelfont_te  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_IPAandRUSLCD_tf  [JapanYoshi](fntgrpjapanyoshi)
 
@@ -772,6 +780,10 @@ u8g2_font_scrum_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 u8g2_font_scrum_te  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_busdisplay8x5_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_littlemissloudonbold_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_littlemissloudonbold_te  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_HelvetiPixel_tr  [Pentacom](fntgrppentacom)
 
@@ -1172,6 +1184,18 @@ u8g2_font_princess_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_princess_te  [bitfontmaker2](fntgrpbitfontmaker2)
 
+u8g2_font_8bitclassic_tf  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_8bitclassic_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_8bitclassic_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_tallpixelextended_tf  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_tallpixelextended_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_tallpixelextended_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
 u8g2_font_BBSesque_tf  [JapanYoshi](fntgrpjapanyoshi)
 
 u8g2_font_BBSesque_tr  [JapanYoshi](fntgrpjapanyoshi)
@@ -1536,6 +1560,22 @@ u8g2_font_doomalpha04_te  [bitfontmaker2](fntgrpbitfontmaker2)
 u8g2_font_neuecraft_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_neuecraft_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_sonicmania_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_sonicmania_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_pixzillav1_tf  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_pixzillav1_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_pixzillav1_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_pxclassic_tf  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_pxclassic_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_pxclassic_te  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_CursivePixel_tr  [JapanYoshi](fntgrpjapanyoshi)
 
@@ -2284,6 +2324,18 @@ u8g2_font_bpixeldouble_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 u8g2_font_greenbloodserif2_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_elispe_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_commodore64_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_bytesize_tf  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_bytesize_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_bytesize_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_ciircle13_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+u8g2_font_moosenooks_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_HelvetiPixelOutline_tr  [Pentacom](fntgrppentacom)
 

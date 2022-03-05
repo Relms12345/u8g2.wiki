@@ -18,6 +18,7 @@
     * [tiny_gk](#tiny_gk)
     * [threepix](#threepix)
     * [eventhrees](#eventhrees)
+    * [fourmat](#fourmat)
     * [tiny_simon](#tiny_simon)
     * [smolfont](#smolfont)
     * [tinyunicode](#tinyunicode)
@@ -55,6 +56,17 @@
     * [eckpixel](#eckpixel)
     * [elispe](#elispe)
     * [neuecraft](#neuecraft)
+    * [8bitclassic](#8bitclassic)
+    * [littlemissloudonbold](#littlemissloudonbold)
+    * [commodore64](#commodore64)
+    * [new3x9pixelfont](#new3x9pixelfont)
+    * [sonicmania](#sonicmania)
+    * [bytesize](#bytesize)
+    * [pixzillav1](#pixzillav1)
+    * [ciircle13](#ciircle13)
+    * [pxclassic](#pxclassic)
+    * [moosenooks](#moosenooks)
+    * [tallpixelextended](#tallpixelextended)
 
 [tocend]: # (toc end)
 
@@ -132,6 +144,10 @@ http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=9693
 eventhrees by manumanu
 license : (Public Domain)
 http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=9842
+
+Fourmat by CeruleanStimuli
+license : (Creative Commons Attribution)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=2092
 
 tiny by simon
 license : (Public Domain)
@@ -276,6 +292,51 @@ Neuecraft by Down10
 license : (Creative Commons Attribution)
 https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=6206
 
+8bit Classic by Paul Novel
+license : (Public Domain)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=6076
+
+LittleMissLoudon-Bold by HeavenCastro
+license : (Public Domain)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=5650
+
+Commodore 64 by Vuce
+license : (Creative Commons Attribution)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=5612
+
+NEW3x9PixelFont by MarioMaker54321
+license : (Public Domain)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=5134
+
+SonicMania by FabulousNinji
+license : (Creative Commons NonCommercial)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=4905
+
+Byte Size by JOEY
+license : (Public Domain)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=4843
+
+Pixzilla V1 by Odyssey Productions
+license : (Public Domain)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=4728
+
+Ciircle13 by lsttrn
+license : (Public Domain)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=3904
+
+PxClassic by MH
+license : (Creative Commons NonCommercial)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=3715
+
+MooseNooks by bavarianrobotdiner
+license : (Public Domain)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=2095
+
+TallPixelExtended by ZacharyRy
+license : (Public Domain)
+https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=1608
+
+
 # Font Pictures
 
 
@@ -330,6 +391,11 @@ https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=6206
 ## eventhrees
 ![fntpic/u8g2_font_eventhrees_tr.png](fntpic/u8g2_font_eventhrees_tr.png)
 
+## fourmat
+![fntpic/u8g2_font_fourmat_tf.png](fntpic/u8g2_font_fourmat_tf.png)
+![fntpic/u8g2_font_fourmat_tr.png](fntpic/u8g2_font_fourmat_tr.png)
+![fntpic/u8g2_font_fourmat_te.png](fntpic/u8g2_font_fourmat_te.png)
+
 ## tiny_simon
 ![fntpic/u8g2_font_tiny_simon_tr.png](fntpic/u8g2_font_tiny_simon_tr.png)
 
@@ -375,9 +441,6 @@ https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=6206
 ## tinyface
 ![fntpic/u8g2_font_tinyface_tr.png](fntpic/u8g2_font_tinyface_tr.png)
 ![fntpic/u8g2_font_tinyface_te.png](fntpic/u8g2_font_tinyface_te.png)
-
-![fntpic/u8g2_font_tinyface_mr.png](fntpic/u8g2_font_tinyface_mr.png)
-![fntpic/u8g2_font_tinyface_me.png](fntpic/u8g2_font_tinyface_me.png)
 
 ## smallsimple
 ![fntpic/u8g2_font_smallsimple_tr.png](fntpic/u8g2_font_smallsimple_tr.png)
@@ -475,3 +538,50 @@ https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=6206
 ## neuecraft
 ![fntpic/u8g2_font_neuecraft_tr.png](fntpic/u8g2_font_neuecraft_tr.png)
 ![fntpic/u8g2_font_neuecraft_te.png](fntpic/u8g2_font_neuecraft_te.png)
+
+## 8bitclassic
+![fntpic/u8g2_font_8bitclassic_tf.png](fntpic/u8g2_font_8bitclassic_tf.png)
+![fntpic/u8g2_font_8bitclassic_tr.png](fntpic/u8g2_font_8bitclassic_tr.png)
+![fntpic/u8g2_font_8bitclassic_te.png](fntpic/u8g2_font_8bitclassic_te.png)
+
+## littlemissloudonbold
+![fntpic/u8g2_font_littlemissloudonbold_tr.png](fntpic/u8g2_font_littlemissloudonbold_tr.png)
+![fntpic/u8g2_font_littlemissloudonbold_te.png](fntpic/u8g2_font_littlemissloudonbold_te.png)
+
+## commodore64
+![fntpic/u8g2_font_commodore64_tr.png](fntpic/u8g2_font_commodore64_tr.png)
+
+## new3x9pixelfont
+![fntpic/u8g2_font_new3x9pixelfont_tf.png](fntpic/u8g2_font_new3x9pixelfont_tf.png)
+![fntpic/u8g2_font_new3x9pixelfont_tr.png](fntpic/u8g2_font_new3x9pixelfont_tr.png)
+![fntpic/u8g2_font_new3x9pixelfont_te.png](fntpic/u8g2_font_new3x9pixelfont_te.png)
+
+## sonicmania
+![fntpic/u8g2_font_sonicmania_tr.png](fntpic/u8g2_font_sonicmania_tr.png)
+![fntpic/u8g2_font_sonicmania_te.png](fntpic/u8g2_font_sonicmania_te.png)
+
+## bytesize
+![fntpic/u8g2_font_bytesize_tf.png](fntpic/u8g2_font_bytesize_tf.png)
+![fntpic/u8g2_font_bytesize_tr.png](fntpic/u8g2_font_bytesize_tr.png)
+![fntpic/u8g2_font_bytesize_te.png](fntpic/u8g2_font_bytesize_te.png)
+
+## pixzillav1
+![fntpic/u8g2_font_pixzillav1_tf.png](fntpic/u8g2_font_pixzillav1_tf.png)
+![fntpic/u8g2_font_pixzillav1_tr.png](fntpic/u8g2_font_pixzillav1_tr.png)
+![fntpic/u8g2_font_pixzillav1_te.png](fntpic/u8g2_font_pixzillav1_te.png)
+
+## ciircle13
+![fntpic/u8g2_font_ciircle13_tr.png](fntpic/u8g2_font_ciircle13_tr.png)
+
+## pxclassic
+![fntpic/u8g2_font_pxclassic_tf.png](fntpic/u8g2_font_pxclassic_tf.png)
+![fntpic/u8g2_font_pxclassic_tr.png](fntpic/u8g2_font_pxclassic_tr.png)
+![fntpic/u8g2_font_pxclassic_te.png](fntpic/u8g2_font_pxclassic_te.png)
+
+## moosenooks
+![fntpic/u8g2_font_moosenooks_tr.png](fntpic/u8g2_font_moosenooks_tr.png)
+
+## tallpixelextended
+![fntpic/u8g2_font_tallpixelextended_tf.png](fntpic/u8g2_font_tallpixelextended_tf.png)
+![fntpic/u8g2_font_tallpixelextended_tr.png](fntpic/u8g2_font_tallpixelextended_tr.png)
+![fntpic/u8g2_font_tallpixelextended_te.png](fntpic/u8g2_font_tallpixelextended_te.png)

@@ -345,6 +345,18 @@
 
 ![fntpic/u8g2_font_princess_te_short.png](fntpic/u8g2_font_princess_te_short.png) u8g2_font_princess_te  [bitfontmaker2](fntgrpbitfontmaker2)
 
+![fntpic/u8g2_font_8bitclassic_tf_short.png](fntpic/u8g2_font_8bitclassic_tf_short.png) u8g2_font_8bitclassic_tf  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_8bitclassic_tr_short.png](fntpic/u8g2_font_8bitclassic_tr_short.png) u8g2_font_8bitclassic_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_8bitclassic_te_short.png](fntpic/u8g2_font_8bitclassic_te_short.png) u8g2_font_8bitclassic_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_tallpixelextended_tf_short.png](fntpic/u8g2_font_tallpixelextended_tf_short.png) u8g2_font_tallpixelextended_tf  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_tallpixelextended_tr_short.png](fntpic/u8g2_font_tallpixelextended_tr_short.png) u8g2_font_tallpixelextended_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_tallpixelextended_te_short.png](fntpic/u8g2_font_tallpixelextended_te_short.png) u8g2_font_tallpixelextended_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
 ![fntpic/u8g2_font_BBSesque_tf_short.png](fntpic/u8g2_font_BBSesque_tf_short.png) u8g2_font_BBSesque_tf  [JapanYoshi](fntgrpjapanyoshi)
 
 ![fntpic/u8g2_font_BBSesque_tr_short.png](fntpic/u8g2_font_BBSesque_tr_short.png) u8g2_font_BBSesque_tr  [JapanYoshi](fntgrpjapanyoshi)
@@ -709,6 +721,22 @@
 ![fntpic/u8g2_font_neuecraft_tr_short.png](fntpic/u8g2_font_neuecraft_tr_short.png) u8g2_font_neuecraft_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 
 ![fntpic/u8g2_font_neuecraft_te_short.png](fntpic/u8g2_font_neuecraft_te_short.png) u8g2_font_neuecraft_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_sonicmania_tr_short.png](fntpic/u8g2_font_sonicmania_tr_short.png) u8g2_font_sonicmania_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_sonicmania_te_short.png](fntpic/u8g2_font_sonicmania_te_short.png) u8g2_font_sonicmania_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_pixzillav1_tf_short.png](fntpic/u8g2_font_pixzillav1_tf_short.png) u8g2_font_pixzillav1_tf  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_pixzillav1_tr_short.png](fntpic/u8g2_font_pixzillav1_tr_short.png) u8g2_font_pixzillav1_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_pixzillav1_te_short.png](fntpic/u8g2_font_pixzillav1_te_short.png) u8g2_font_pixzillav1_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_pxclassic_tf_short.png](fntpic/u8g2_font_pxclassic_tf_short.png) u8g2_font_pxclassic_tf  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_pxclassic_tr_short.png](fntpic/u8g2_font_pxclassic_tr_short.png) u8g2_font_pxclassic_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_pxclassic_te_short.png](fntpic/u8g2_font_pxclassic_te_short.png) u8g2_font_pxclassic_te  [bitfontmaker2](fntgrpbitfontmaker2)
 
 ![fntpic/u8g2_font_CursivePixel_tr_short.png](fntpic/u8g2_font_CursivePixel_tr_short.png) u8g2_font_CursivePixel_tr  [JapanYoshi](fntgrpjapanyoshi)
 
@@ -1457,6 +1485,18 @@
 ![fntpic/u8g2_font_greenbloodserif2_tr_short.png](fntpic/u8g2_font_greenbloodserif2_tr_short.png) u8g2_font_greenbloodserif2_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 
 ![fntpic/u8g2_font_elispe_tr_short.png](fntpic/u8g2_font_elispe_tr_short.png) u8g2_font_elispe_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_commodore64_tr_short.png](fntpic/u8g2_font_commodore64_tr_short.png) u8g2_font_commodore64_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_bytesize_tf_short.png](fntpic/u8g2_font_bytesize_tf_short.png) u8g2_font_bytesize_tf  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_bytesize_tr_short.png](fntpic/u8g2_font_bytesize_tr_short.png) u8g2_font_bytesize_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_bytesize_te_short.png](fntpic/u8g2_font_bytesize_te_short.png) u8g2_font_bytesize_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_ciircle13_tr_short.png](fntpic/u8g2_font_ciircle13_tr_short.png) u8g2_font_ciircle13_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_moosenooks_tr_short.png](fntpic/u8g2_font_moosenooks_tr_short.png) u8g2_font_moosenooks_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 
 ![fntpic/u8g2_font_HelvetiPixelOutline_tr_short.png](fntpic/u8g2_font_HelvetiPixelOutline_tr_short.png) u8g2_font_HelvetiPixelOutline_tr  [Pentacom](fntgrppentacom)
 
