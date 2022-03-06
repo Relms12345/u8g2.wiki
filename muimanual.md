@@ -188,7 +188,7 @@ the arguments for the MUIF are:
 
  * `"BN"`: A unique identifier. This MUST be a string with exactly two chars. This identifier 
    is later used in the field definitions.
- * `NULL`: This is a pointer to a data value. `0` means, that there is no variable assigned 
+ * `NULL`: This is a pointer to a data value. `NULL` means, that there is no variable assigned 
   to this field.
  * `mui_u8g2_btn_exit_wm_fi`: This is the callback function 
   for the field. It will render the button on the display and handle the select event 
@@ -338,7 +338,7 @@ The following topics are not covered or may require more details:
   * More details on user interface events
   * Using the style feature
   * More MUIF examples
-  * How to reenter the menu system
+  * How to re-enter the menu system
 
 ## MUICountDown.ino
 
@@ -395,7 +395,7 @@ muif_t muif_list[]  MUI_PROGMEM = {
 ```
 
 The MUICountDown example contains several MUIF entries.
-MUIF entries are connected with a field macro inside FDS if both entries share the same identifier.
+MUIF entries are connected with a field macro inside FDS if both entries share the same identifier (two-char or number, see table).
 
 | MUIF |  FDS Macro | Identifier |
 |---|---|---|
@@ -442,7 +442,7 @@ The function `mui.LeaveForm` will close the current form.
 The "LV" button (`mui_u8g2_btn_exit_wm_fi` MUIF) will call `mui.LeaveForm` to close the current form and the complete menu system.
 As a result, `mui.isFormActive()` will return false.
 However: The content on the display is not modified and probably still displays the last form. It is the responsibility of the user code to clear the display.
-This could be done by checking whether the form is still active after handling of the user events:
+This could be done by checking whether the form is inactive after handling oll the user events:
 
 ``` C++
 void loop(void) {

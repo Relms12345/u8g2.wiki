@@ -44,9 +44,9 @@
     * Each field has a two char identifier, which connects the field to a field processing function (MUIF)
     * In other user interface libraries, fields are also called widgets
         
-  * **MUIF** (MUI Function)
+  * **MUIF** (MUI Field Function)
     * Each MUIF has a unique two char identifier
-    * Each MUIF is connected to a field processing function 
+    * Each MUIF is connected to a field callback function 
     * A MUIF can be connected to an outside variable (data pointer). Data input from the user can be stored in those variables.
     * A MUIF can be referenced by one or more fields
     * A MUIF can be a simple text output function, which is used by a label field.
@@ -623,7 +623,10 @@ For example the `mui_u8g2_btn_exit_wm_fi` (exit button) requires the `MUIF_VARIA
     different form (Limitation: The forms 0, 124 and 255 can't be used as jump target,
     because these number have special meanings in the text argument). 
     
-    This function will store the last two menu positions. A jump back to this form will restore the menu position.
+    If this function receives the "select" event then it will jump to the target form and 
+    additionally store the current menu cursor position. A jump back to this form 
+    (for example with the `mui_u8g2_btn_goto_xxx` MUIF) 
+    will restore the menu cursor position.  
  * **Field Functions (MUIF Table):**
     * `MUIF_RO("GP",mui_u8g2_goto_data)`: Create field for the definition of jump targets
     * `MUIF_BUTTON("GC", mui_u8g2_goto_form_w1_mse_pi)`: Buttons for "inverted text cursor"
@@ -664,7 +667,10 @@ For example the `mui_u8g2_btn_exit_wm_fi` (exit button) requires the `MUIF_VARIA
     different form (Limitation: The form 0 can't be used as jump target,
     because this number has a special meanings in strings). 
     
-    This function will store the last two menu positions. A jump back to this form will restore the menu position.
+    If this function receives the "select" event then it will jump to the target form and 
+    additionally store the current menu cursor position. A jump back to this form 
+    (for example with the `mui_u8g2_btn_goto_xxx` MUIF) 
+    will restore the menu cursor position.  
  * **Field Functions (MUIF Table):**
  
     MUIF entry: `MUIF_U8G2_U16_LIST(id, valptr, dataptr, getcb, cntcb, muif)`
