@@ -23,6 +23,8 @@
     * [SSD1306 128X64_ALT0](#ssd1306-128x64_alt0)
     * [SSD1306 72X40_ER](#ssd1306-72x40_er)
     * [SSD1306 72X40_ER](#ssd1306-72x40_er)
+    * [SSD1306 96X40](#ssd1306-96x40)
+    * [SSD1306 96X40](#ssd1306-96x40)
     * [SH1106 128X64_NONAME](#sh1106-128x64_noname)
     * [SH1106 128X64_VCOMH0](#sh1106-128x64_vcomh0)
     * [SH1106 128X64_WINSTAR](#sh1106-128x64_winstar)
@@ -462,6 +464,24 @@ depending on your display).
 | U8X8_SSD1306_72X40_ER_SW_I2C(clock,  data [,  reset]) |
 | U8X8_SSD1306_72X40_ER_HW_I2C([reset [, clock, data]]) |
 | U8X8_SSD1306_72X40_ER_2ND_HW_I2C([reset]) |
+
+## SSD1306 96X40
+| Controller "ssd1306", Display "96x40" |
+|---|
+| U8X8_SSD1306_96X40_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1306_96X40_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1306_96X40_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1306_96X40_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1306_96X40_3W_HW_SPI(cs [, reset]) |
+| U8X8_SSD1306_96X40_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1306_96X40_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SSD1306 96X40
+| Controller "ssd1306", Display "96x40" |
+|---|
+| U8X8_SSD1306_96X40_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SSD1306_96X40_HW_I2C([reset [, clock, data]]) |
+| U8X8_SSD1306_96X40_2ND_HW_I2C([reset]) |
 
 ## SH1106 128X64_NONAME
 | Controller "sh1106", Display "128x64_noname" |

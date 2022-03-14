@@ -27,6 +27,8 @@
     * [SSD1306 128X64_ALT0](#ssd1306-128x64_alt0)
     * [SSD1306 72X40_ER](#ssd1306-72x40_er)
     * [SSD1306 72X40_ER](#ssd1306-72x40_er)
+    * [SSD1306 96X40](#ssd1306-96x40)
+    * [SSD1306 96X40](#ssd1306-96x40)
     * [SH1106 128X64_NONAME](#sh1106-128x64_noname)
     * [SH1106 128X64_VCOMH0](#sh1106-128x64_vcomh0)
     * [SH1106 128X64_WINSTAR](#sh1106-128x64_winstar)
@@ -709,6 +711,42 @@ Controller "ssd1306", Display "72x40_er"  [Description]
  * U8G2_SSD1306_72X40_ER_1_2ND_HW_I2C(rotation, [reset]) [page buffer, size = 72 bytes]
  * U8G2_SSD1306_72X40_ER_2_2ND_HW_I2C(rotation, [reset]) [page buffer, size = 144 bytes]
  * U8G2_SSD1306_72X40_ER_F_2ND_HW_I2C(rotation, [reset]) [full framebuffer, size = 360 bytes]
+
+## SSD1306 96X40
+Controller "ssd1306", Display "96x40"  [Description]
+ * U8G2_SSD1306_96X40_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) [page buffer, size = 96 bytes]
+ * U8G2_SSD1306_96X40_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) [page buffer, size = 192 bytes]
+ * U8G2_SSD1306_96X40_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) [full framebuffer, size = 480 bytes]
+ * U8G2_SSD1306_96X40_1_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 96 bytes]
+ * U8G2_SSD1306_96X40_2_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 192 bytes]
+ * U8G2_SSD1306_96X40_F_4W_HW_SPI(rotation, cs, dc [, reset]) [full framebuffer, size = 480 bytes]
+ * U8G2_SSD1306_96X40_1_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 96 bytes]
+ * U8G2_SSD1306_96X40_2_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 192 bytes]
+ * U8G2_SSD1306_96X40_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [full framebuffer, size = 480 bytes]
+ * U8G2_SSD1306_96X40_1_3W_SW_SPI(rotation, clock, data, cs [, reset]) [page buffer, size = 96 bytes]
+ * U8G2_SSD1306_96X40_2_3W_SW_SPI(rotation, clock, data, cs [, reset]) [page buffer, size = 192 bytes]
+ * U8G2_SSD1306_96X40_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) [full framebuffer, size = 480 bytes]
+ * U8G2_SSD1306_96X40_1_3W_HW_SPI(rotation, cs [, reset]) [page buffer, size = 96 bytes]
+ * U8G2_SSD1306_96X40_2_3W_HW_SPI(rotation, cs [, reset]) [page buffer, size = 192 bytes]
+ * U8G2_SSD1306_96X40_F_3W_HW_SPI(rotation, cs [, reset]) [full framebuffer, size = 480 bytes]
+ * U8G2_SSD1306_96X40_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 96 bytes]
+ * U8G2_SSD1306_96X40_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 192 bytes]
+ * U8G2_SSD1306_96X40_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 480 bytes]
+ * U8G2_SSD1306_96X40_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 96 bytes]
+ * U8G2_SSD1306_96X40_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 192 bytes]
+ * U8G2_SSD1306_96X40_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 480 bytes]
+
+## SSD1306 96X40
+Controller "ssd1306", Display "96x40"  [Description]
+ * U8G2_SSD1306_96X40_1_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 96 bytes]
+ * U8G2_SSD1306_96X40_2_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 192 bytes]
+ * U8G2_SSD1306_96X40_F_SW_I2C(rotation, clock,  data [,  reset]) [full framebuffer, size = 480 bytes]
+ * U8G2_SSD1306_96X40_1_HW_I2C(rotation, [reset [, clock, data]]) [page buffer, size = 96 bytes]
+ * U8G2_SSD1306_96X40_2_HW_I2C(rotation, [reset [, clock, data]]) [page buffer, size = 192 bytes]
+ * U8G2_SSD1306_96X40_F_HW_I2C(rotation, [reset [, clock, data]]) [full framebuffer, size = 480 bytes]
+ * U8G2_SSD1306_96X40_1_2ND_HW_I2C(rotation, [reset]) [page buffer, size = 96 bytes]
+ * U8G2_SSD1306_96X40_2_2ND_HW_I2C(rotation, [reset]) [page buffer, size = 192 bytes]
+ * U8G2_SSD1306_96X40_F_2ND_HW_I2C(rotation, [reset]) [full framebuffer, size = 480 bytes]
 
 ## SH1106 128X64_NONAME
 Controller "sh1106", Display "128x64_noname"  [Description]
