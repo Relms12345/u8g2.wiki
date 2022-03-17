@@ -22,9 +22,9 @@
     * [SSD1306 128X64_NONAME](#ssd1306-128x64_noname)
     * [SSD1306 128X64_VCOMH0](#ssd1306-128x64_vcomh0)
     * [SSD1306 128X64_ALT0](#ssd1306-128x64_alt0)
-    * [SSD1306 128X64_NONAME](#ssd1306-128x64_noname)
-    * [SSD1306 128X64_VCOMH0](#ssd1306-128x64_vcomh0)
-    * [SSD1306 128X64_ALT0](#ssd1306-128x64_alt0)
+    * [SSD1306 128X64_NONAME](#ssd1306-128x64_noname-i2c)
+    * [SSD1306 128X64_VCOMH0](#ssd1306-128x64_vcomh0-i2c)
+    * [SSD1306 128X64_ALT0](#ssd1306-128x64_alt0-i2c)
     * [SSD1306 72X40_ER](#ssd1306-72x40_er)
     * [SSD1306 72X40_ER](#ssd1306-72x40_er)
     * [SSD1306 96X40](#ssd1306-96x40)
@@ -32,55 +32,55 @@
     * [SH1106 128X64_NONAME](#sh1106-128x64_noname)
     * [SH1106 128X64_VCOMH0](#sh1106-128x64_vcomh0)
     * [SH1106 128X64_WINSTAR](#sh1106-128x64_winstar)
-    * [SH1106 128X64_NONAME](#sh1106-128x64_noname)
-    * [SH1106 128X64_VCOMH0](#sh1106-128x64_vcomh0)
-    * [SH1106 128X64_WINSTAR](#sh1106-128x64_winstar)
+    * [SH1106 128X64_NONAME](#sh1106-128x64_noname-i2c)
+    * [SH1106 128X64_VCOMH0](#sh1106-128x64_vcomh0-i2c)
+    * [SH1106 128X64_WINSTAR](#sh1106-128x64_winstar-i2c)
     * [SH1106 72X40_WISE](#sh1106-72x40_wise)
-    * [SH1106 72X40_WISE](#sh1106-72x40_wise)
+    * [SH1106 72X40_WISE](#sh1106-72x40_wise-i2c)
     * [SH1106 64X32](#sh1106-64x32)
-    * [SH1106 64X32](#sh1106-64x32)
+    * [SH1106 64X32](#sh1106-64x32-i2c)
     * [SH1107 64X128](#sh1107-64x128)
-    * [SH1107 64X128](#sh1107-64x128)
+    * [SH1107 64X128](#sh1107-64x128-i2c)
     * [SH1107 SEEED_96X96](#sh1107-seeed_96x96)
-    * [SH1107 SEEED_96X96](#sh1107-seeed_96x96)
+    * [SH1107 SEEED_96X96](#sh1107-seeed_96x96-i2c)
     * [SH1107 128X80](#sh1107-128x80)
-    * [SH1107 128X80](#sh1107-128x80)
+    * [SH1107 128X80](#sh1107-128x80-i2c)
     * [SH1107 128X128](#sh1107-128x128)
     * [SH1107 PIMORONI_128X128](#sh1107-pimoroni_128x128)
     * [SH1107 SEEED_128X128](#sh1107-seeed_128x128)
-    * [SH1107 128X128](#sh1107-128x128)
-    * [SH1107 PIMORONI_128X128](#sh1107-pimoroni_128x128)
-    * [SH1107 SEEED_128X128](#sh1107-seeed_128x128)
+    * [SH1107 128X128](#sh1107-128x128-i2c)
+    * [SH1107 PIMORONI_128X128](#sh1107-pimoroni_128x128-i2c)
+    * [SH1107 SEEED_128X128](#sh1107-seeed_128x128-i2c)
     * [SH1108 160X160](#sh1108-160x160)
-    * [SH1108 160X160](#sh1108-160x160)
+    * [SH1108 160X160](#sh1108-160x160-i2c)
     * [SH1122 256X64](#sh1122-256x64)
-    * [SH1122 256X64](#sh1122-256x64)
+    * [SH1122 256X64](#sh1122-256x64-i2c)
     * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
     * [SSD1306 128X32_WINSTAR](#ssd1306-128x32_winstar)
-    * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
-    * [SSD1306 128X32_WINSTAR](#ssd1306-128x32_winstar)
+    * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision-i2c)
+    * [SSD1306 128X32_WINSTAR](#ssd1306-128x32_winstar-i2c)
     * [SSD1306 102X64_EA_OLEDS102](#ssd1306-102x64_ea_oleds102)
-    * [SSD1306 102X64_EA_OLEDS102](#ssd1306-102x64_ea_oleds102)
+    * [SSD1306 102X64_EA_OLEDS102](#ssd1306-102x64_ea_oleds102-i2c)
     * [SH1106 128X32_VISIONOX](#sh1106-128x32_visionox)
-    * [SH1106 128X32_VISIONOX](#sh1106-128x32_visionox)
+    * [SH1106 128X32_VISIONOX](#sh1106-128x32_visionox-i2c)
     * [SSD1306 64X48_ER](#ssd1306-64x48_er)
-    * [SSD1306 64X48_ER](#ssd1306-64x48_er)
+    * [SSD1306 64X48_ER](#ssd1306-64x48_er-i2c)
     * [SSD1306 48X64_WINSTAR](#ssd1306-48x64_winstar)
-    * [SSD1306 48X64_WINSTAR](#ssd1306-48x64_winstar)
+    * [SSD1306 48X64_WINSTAR](#ssd1306-48x64_winstar-i2c)
     * [SSD1306 64X32_NONAME](#ssd1306-64x32_noname)
     * [SSD1306 64X32_1F](#ssd1306-64x32_1f)
-    * [SSD1306 64X32_NONAME](#ssd1306-64x32_noname)
-    * [SSD1306 64X32_1F](#ssd1306-64x32_1f)
+    * [SSD1306 64X32_NONAME](#ssd1306-64x32_noname-i2c)
+    * [SSD1306 64X32_1F](#ssd1306-64x32_1f-i2c)
     * [SSD1306 96X16_ER](#ssd1306-96x16_er)
-    * [SSD1306 96X16_ER](#ssd1306-96x16_er)
+    * [SSD1306 96X16_ER](#ssd1306-96x16_er-i2c)
     * [SSD1309 128X64_NONAME2](#ssd1309-128x64_noname2)
-    * [SSD1309 128X64_NONAME2](#ssd1309-128x64_noname2)
+    * [SSD1309 128X64_NONAME2](#ssd1309-128x64_noname2-i2c)
     * [SSD1309 128X64_NONAME0](#ssd1309-128x64_noname0)
-    * [SSD1309 128X64_NONAME0](#ssd1309-128x64_noname0)
+    * [SSD1309 128X64_NONAME0](#ssd1309-128x64_noname0-i2c)
     * [SSD1316 128X32](#ssd1316-128x32)
-    * [SSD1316 128X32](#ssd1316-128x32)
+    * [SSD1316 128X32](#ssd1316-128x32-i2c)
     * [SSD1317 96X96](#ssd1317-96x96)
-    * [SSD1317 96X96](#ssd1317-96x96)
+    * [SSD1317 96X96](#ssd1317-96x96-i2c)
     * [SSD1318 128X96](#ssd1318-128x96)
     * [SSD1318 128X96_XCP](#ssd1318-128x96_xcp)
     * [SSD1318 128X96](#ssd1318-128x96)
@@ -640,7 +640,7 @@ Controller "ssd1306", Display "128x64_alt0"  [Description]
  * U8G2_SSD1306_128X64_ALT0_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 256 bytes]
  * U8G2_SSD1306_128X64_ALT0_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 1024 bytes]
 
-## SSD1306 128X64_NONAME
+## SSD1306 128X64_NONAME (I2C)
 Controller "ssd1306", Display "128x64_noname"  [Description]
  * U8G2_SSD1306_128X64_NONAME_1_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 128 bytes]
  * U8G2_SSD1306_128X64_NONAME_2_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 256 bytes]
@@ -652,7 +652,7 @@ Controller "ssd1306", Display "128x64_noname"  [Description]
  * U8G2_SSD1306_128X64_NONAME_2_2ND_HW_I2C(rotation, [reset]) [page buffer, size = 256 bytes]
  * U8G2_SSD1306_128X64_NONAME_F_2ND_HW_I2C(rotation, [reset]) [full framebuffer, size = 1024 bytes]
 
-## SSD1306 128X64_VCOMH0
+## SSD1306 128X64_VCOMH0 (I2C)
 Controller "ssd1306", Display "128x64_vcomh0"  [Description]
  * U8G2_SSD1306_128X64_VCOMH0_1_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 128 bytes]
  * U8G2_SSD1306_128X64_VCOMH0_2_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 256 bytes]
@@ -664,7 +664,7 @@ Controller "ssd1306", Display "128x64_vcomh0"  [Description]
  * U8G2_SSD1306_128X64_VCOMH0_2_2ND_HW_I2C(rotation, [reset]) [page buffer, size = 256 bytes]
  * U8G2_SSD1306_128X64_VCOMH0_F_2ND_HW_I2C(rotation, [reset]) [full framebuffer, size = 1024 bytes]
 
-## SSD1306 128X64_ALT0
+## SSD1306 128X64_ALT0 (I2C)
 Controller "ssd1306", Display "128x64_alt0"  [Description]
  * U8G2_SSD1306_128X64_ALT0_1_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 128 bytes]
  * U8G2_SSD1306_128X64_ALT0_2_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 256 bytes]
@@ -700,7 +700,7 @@ Controller "ssd1306", Display "72x40_er"  [Description]
  * U8G2_SSD1306_72X40_ER_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 144 bytes]
  * U8G2_SSD1306_72X40_ER_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 360 bytes]
 
-## SSD1306 72X40_ER
+## SSD1306 72X40_ER (I2C)
 Controller "ssd1306", Display "72x40_er"  [Description]
  * U8G2_SSD1306_72X40_ER_1_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 72 bytes]
  * U8G2_SSD1306_72X40_ER_2_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 144 bytes]
@@ -736,7 +736,7 @@ Controller "ssd1306", Display "96x40"  [Description]
  * U8G2_SSD1306_96X40_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 192 bytes]
  * U8G2_SSD1306_96X40_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 480 bytes]
 
-## SSD1306 96X40
+## SSD1306 96X40 (I2C)
 Controller "ssd1306", Display "96x40"  [Description]
  * U8G2_SSD1306_96X40_1_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 96 bytes]
  * U8G2_SSD1306_96X40_2_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 192 bytes]
@@ -820,7 +820,7 @@ Controller "sh1106", Display "128x64_winstar"  [Description]
  * U8G2_SH1106_128X64_WINSTAR_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 256 bytes]
  * U8G2_SH1106_128X64_WINSTAR_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 1024 bytes]
 
-## SH1106 128X64_NONAME
+## SH1106 128X64_NONAME (I2C)
 Controller "sh1106", Display "128x64_noname"  [Description]
  * U8G2_SH1106_128X64_NONAME_1_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 128 bytes]
  * U8G2_SH1106_128X64_NONAME_2_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 256 bytes]
@@ -832,7 +832,7 @@ Controller "sh1106", Display "128x64_noname"  [Description]
  * U8G2_SH1106_128X64_NONAME_2_2ND_HW_I2C(rotation, [reset]) [page buffer, size = 256 bytes]
  * U8G2_SH1106_128X64_NONAME_F_2ND_HW_I2C(rotation, [reset]) [full framebuffer, size = 1024 bytes]
 
-## SH1106 128X64_VCOMH0
+## SH1106 128X64_VCOMH0 (I2C)
 Controller "sh1106", Display "128x64_vcomh0"  [Description]
  * U8G2_SH1106_128X64_VCOMH0_1_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 128 bytes]
  * U8G2_SH1106_128X64_VCOMH0_2_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 256 bytes]
@@ -844,7 +844,7 @@ Controller "sh1106", Display "128x64_vcomh0"  [Description]
  * U8G2_SH1106_128X64_VCOMH0_2_2ND_HW_I2C(rotation, [reset]) [page buffer, size = 256 bytes]
  * U8G2_SH1106_128X64_VCOMH0_F_2ND_HW_I2C(rotation, [reset]) [full framebuffer, size = 1024 bytes]
 
-## SH1106 128X64_WINSTAR
+## SH1106 128X64_WINSTAR (I2C)
 Controller "sh1106", Display "128x64_winstar"  [Description]
  * U8G2_SH1106_128X64_WINSTAR_1_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 128 bytes]
  * U8G2_SH1106_128X64_WINSTAR_2_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 256 bytes]
@@ -880,7 +880,7 @@ Controller "sh1106", Display "72x40_wise"  [Description]
  * U8G2_SH1106_72X40_WISE_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 144 bytes]
  * U8G2_SH1106_72X40_WISE_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 360 bytes]
 
-## SH1106 72X40_WISE
+## SH1106 72X40_WISE (I2C)
 Controller "sh1106", Display "72x40_wise"  [Description]
  * U8G2_SH1106_72X40_WISE_1_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 72 bytes]
  * U8G2_SH1106_72X40_WISE_2_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 144 bytes]
@@ -916,7 +916,7 @@ Controller "sh1106", Display "64x32"  [Description]
  * U8G2_SH1106_64X32_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 128 bytes]
  * U8G2_SH1106_64X32_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 256 bytes]
 
-## SH1106 64X32
+## SH1106 64X32 (I2C)
 Controller "sh1106", Display "64x32"  [Description]
  * U8G2_SH1106_64X32_1_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 64 bytes]
  * U8G2_SH1106_64X32_2_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 128 bytes]
@@ -952,7 +952,7 @@ Controller "sh1107", Display "64x128"  [Description]
  * U8G2_SH1107_64X128_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 128 bytes]
  * U8G2_SH1107_64X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 1024 bytes]
 
-## SH1107 64X128
+## SH1107 64X128 (I2C)
 Controller "sh1107", Display "64x128"  [Description]
  * U8G2_SH1107_64X128_1_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 64 bytes]
  * U8G2_SH1107_64X128_2_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 128 bytes]
@@ -988,7 +988,7 @@ Controller "sh1107", Display "seeed_96x96"  [Description]
  * U8G2_SH1107_SEEED_96X96_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 192 bytes]
  * U8G2_SH1107_SEEED_96X96_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 1152 bytes]
 
-## SH1107 SEEED_96X96
+## SH1107 SEEED_96X96 (I2C)
 Controller "sh1107", Display "seeed_96x96"  [Description]
  * U8G2_SH1107_SEEED_96X96_1_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 96 bytes]
  * U8G2_SH1107_SEEED_96X96_2_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 192 bytes]
@@ -1024,7 +1024,7 @@ Controller "sh1107", Display "128x80"  [Description]
  * U8G2_SH1107_128X80_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 160 bytes]
  * U8G2_SH1107_128X80_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 1280 bytes]
 
-## SH1107 128X80
+## SH1107 128X80 (I2C)
 Controller "sh1107", Display "128x80"  [Description]
  * U8G2_SH1107_128X80_1_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 80 bytes]
  * U8G2_SH1107_128X80_2_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 160 bytes]
@@ -1108,7 +1108,7 @@ Controller "sh1107", Display "seeed_128x128"  [Description]
  * U8G2_SH1107_SEEED_128X128_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 256 bytes]
  * U8G2_SH1107_SEEED_128X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 2048 bytes]
 
-## SH1107 128X128
+## SH1107 128X128 (I2C)
 Controller "sh1107", Display "128x128"  [Description]
  * U8G2_SH1107_128X128_1_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 128 bytes]
  * U8G2_SH1107_128X128_2_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 256 bytes]
@@ -1120,7 +1120,7 @@ Controller "sh1107", Display "128x128"  [Description]
  * U8G2_SH1107_128X128_2_2ND_HW_I2C(rotation, [reset]) [page buffer, size = 256 bytes]
  * U8G2_SH1107_128X128_F_2ND_HW_I2C(rotation, [reset]) [full framebuffer, size = 2048 bytes]
 
-## SH1107 PIMORONI_128X128
+## SH1107 PIMORONI_128X128 (I2C)
 Controller "sh1107", Display "pimoroni_128x128"  [Description]
  * U8G2_SH1107_PIMORONI_128X128_1_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 128 bytes]
  * U8G2_SH1107_PIMORONI_128X128_2_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 256 bytes]
@@ -1132,7 +1132,7 @@ Controller "sh1107", Display "pimoroni_128x128"  [Description]
  * U8G2_SH1107_PIMORONI_128X128_2_2ND_HW_I2C(rotation, [reset]) [page buffer, size = 256 bytes]
  * U8G2_SH1107_PIMORONI_128X128_F_2ND_HW_I2C(rotation, [reset]) [full framebuffer, size = 2048 bytes]
 
-## SH1107 SEEED_128X128
+## SH1107 SEEED_128X128 (I2C)
 Controller "sh1107", Display "seeed_128x128"  [Description]
  * U8G2_SH1107_SEEED_128X128_1_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 128 bytes]
  * U8G2_SH1107_SEEED_128X128_2_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 256 bytes]
@@ -1168,7 +1168,7 @@ Controller "sh1108", Display "160x160"  [Description]
  * U8G2_SH1108_160X160_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 320 bytes]
  * U8G2_SH1108_160X160_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 3200 bytes]
 
-## SH1108 160X160
+## SH1108 160X160 (I2C)
 Controller "sh1108", Display "160x160"  [Description]
  * U8G2_SH1108_160X160_1_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 160 bytes]
  * U8G2_SH1108_160X160_2_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 320 bytes]
@@ -1204,7 +1204,7 @@ Controller "sh1122", Display "256x64"  [Description]
  * U8G2_SH1122_256X64_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 512 bytes]
  * U8G2_SH1122_256X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 2048 bytes]
 
-## SH1122 256X64
+## SH1122 256X64 (I2C)
 Controller "sh1122", Display "256x64"  [Description]
  * U8G2_SH1122_256X64_1_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 256 bytes]
  * U8G2_SH1122_256X64_2_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 512 bytes]
@@ -1264,7 +1264,7 @@ Controller "ssd1306", Display "128x32_winstar"  [Description]
  * U8G2_SSD1306_128X32_WINSTAR_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 256 bytes]
  * U8G2_SSD1306_128X32_WINSTAR_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 512 bytes]
 
-## SSD1306 128X32_UNIVISION
+## SSD1306 128X32_UNIVISION (I2C)
 Controller "ssd1306", Display "128x32_univision"  [Description]
  * U8G2_SSD1306_128X32_UNIVISION_1_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 128 bytes]
  * U8G2_SSD1306_128X32_UNIVISION_2_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 256 bytes]
@@ -1276,7 +1276,7 @@ Controller "ssd1306", Display "128x32_univision"  [Description]
  * U8G2_SSD1306_128X32_UNIVISION_2_2ND_HW_I2C(rotation, [reset]) [page buffer, size = 256 bytes]
  * U8G2_SSD1306_128X32_UNIVISION_F_2ND_HW_I2C(rotation, [reset]) [full framebuffer, size = 512 bytes]
 
-## SSD1306 128X32_WINSTAR
+## SSD1306 128X32_WINSTAR (I2C)
 Controller "ssd1306", Display "128x32_winstar"  [Description]
  * U8G2_SSD1306_128X32_WINSTAR_1_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 128 bytes]
  * U8G2_SSD1306_128X32_WINSTAR_2_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 256 bytes]
@@ -1312,7 +1312,7 @@ Controller "ssd1306", Display "102x64_ea_oleds102"  [Description]
  * U8G2_SSD1306_102X64_EA_OLEDS102_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 208 bytes]
  * U8G2_SSD1306_102X64_EA_OLEDS102_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 832 bytes]
 
-## SSD1306 102X64_EA_OLEDS102
+## SSD1306 102X64_EA_OLEDS102 (I2C)
 Controller "ssd1306", Display "102x64_ea_oleds102"  [Description]
  * U8G2_SSD1306_102X64_EA_OLEDS102_1_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 104 bytes]
  * U8G2_SSD1306_102X64_EA_OLEDS102_2_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 208 bytes]
@@ -1348,7 +1348,7 @@ Controller "sh1106", Display "128x32_visionox"  [Description]
  * U8G2_SH1106_128X32_VISIONOX_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 256 bytes]
  * U8G2_SH1106_128X32_VISIONOX_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 512 bytes]
 
-## SH1106 128X32_VISIONOX
+## SH1106 128X32_VISIONOX (I2C)
 Controller "sh1106", Display "128x32_visionox"  [Description]
  * U8G2_SH1106_128X32_VISIONOX_1_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 128 bytes]
  * U8G2_SH1106_128X32_VISIONOX_2_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 256 bytes]
@@ -1384,7 +1384,7 @@ Controller "ssd1306", Display "64x48_er"  [Description]
  * U8G2_SSD1306_64X48_ER_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 128 bytes]
  * U8G2_SSD1306_64X48_ER_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 384 bytes]
 
-## SSD1306 64X48_ER
+## SSD1306 64X48_ER (I2C)
 Controller "ssd1306", Display "64x48_er"  [Description]
  * U8G2_SSD1306_64X48_ER_1_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 64 bytes]
  * U8G2_SSD1306_64X48_ER_2_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 128 bytes]
@@ -1420,7 +1420,7 @@ Controller "ssd1306", Display "48x64_winstar"  [Description]
  * U8G2_SSD1306_48X64_WINSTAR_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 96 bytes]
  * U8G2_SSD1306_48X64_WINSTAR_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 384 bytes]
 
-## SSD1306 48X64_WINSTAR
+## SSD1306 48X64_WINSTAR (I2C)
 Controller "ssd1306", Display "48x64_winstar"  [Description]
  * U8G2_SSD1306_48X64_WINSTAR_1_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 48 bytes]
  * U8G2_SSD1306_48X64_WINSTAR_2_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 96 bytes]
@@ -1480,7 +1480,7 @@ Controller "ssd1306", Display "64x32_1f"  [Description]
  * U8G2_SSD1306_64X32_1F_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 128 bytes]
  * U8G2_SSD1306_64X32_1F_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 256 bytes]
 
-## SSD1306 64X32_NONAME
+## SSD1306 64X32_NONAME (I2C)
 Controller "ssd1306", Display "64x32_noname"  [Description]
  * U8G2_SSD1306_64X32_NONAME_1_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 64 bytes]
  * U8G2_SSD1306_64X32_NONAME_2_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 128 bytes]
@@ -1492,7 +1492,7 @@ Controller "ssd1306", Display "64x32_noname"  [Description]
  * U8G2_SSD1306_64X32_NONAME_2_2ND_HW_I2C(rotation, [reset]) [page buffer, size = 128 bytes]
  * U8G2_SSD1306_64X32_NONAME_F_2ND_HW_I2C(rotation, [reset]) [full framebuffer, size = 256 bytes]
 
-## SSD1306 64X32_1F
+## SSD1306 64X32_1F (I2C)
 Controller "ssd1306", Display "64x32_1f"  [Description]
  * U8G2_SSD1306_64X32_1F_1_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 64 bytes]
  * U8G2_SSD1306_64X32_1F_2_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 128 bytes]
@@ -1528,7 +1528,7 @@ Controller "ssd1306", Display "96x16_er"  [Description]
  * U8G2_SSD1306_96X16_ER_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 192 bytes]
  * U8G2_SSD1306_96X16_ER_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 192 bytes]
 
-## SSD1306 96X16_ER
+## SSD1306 96X16_ER (I2C)
 Controller "ssd1306", Display "96x16_er"  [Description]
  * U8G2_SSD1306_96X16_ER_1_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 96 bytes]
  * U8G2_SSD1306_96X16_ER_2_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 192 bytes]
@@ -1558,7 +1558,7 @@ Controller "ssd1309", Display "128x64_noname2"  [Description]
  * U8G2_SSD1309_128X64_NONAME2_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 256 bytes]
  * U8G2_SSD1309_128X64_NONAME2_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 1024 bytes]
 
-## SSD1309 128X64_NONAME2
+## SSD1309 128X64_NONAME2 (I2C)
 Controller "ssd1309", Display "128x64_noname2"  [Description]
  * U8G2_SSD1309_128X64_NONAME2_1_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 128 bytes]
  * U8G2_SSD1309_128X64_NONAME2_2_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 256 bytes]
@@ -1588,7 +1588,7 @@ Controller "ssd1309", Display "128x64_noname0"  [Description]
  * U8G2_SSD1309_128X64_NONAME0_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 256 bytes]
  * U8G2_SSD1309_128X64_NONAME0_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 1024 bytes]
 
-## SSD1309 128X64_NONAME0
+## SSD1309 128X64_NONAME0 (I2C)
 Controller "ssd1309", Display "128x64_noname0"  [Description]
  * U8G2_SSD1309_128X64_NONAME0_1_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 128 bytes]
  * U8G2_SSD1309_128X64_NONAME0_2_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 256 bytes]
