@@ -297,8 +297,8 @@ For example the `mui_u8g2_btn_exit_wm_fi` (exit button) requires the `MUIF_VARIA
  
     Input of a number between a lower and an upper limit. The input will be  
     stored in a `uint8_t` variable.
-      * `mse` mode: Select event selects the next number.
-      * `mud` mode: Select enters update mode. Within update mode use prev and next event to decrease/increase the number.
+      * `mse` mode: Select event selects the next number (2-button input).
+      * `mud` mode: Select enters update mode. Within update mode use prev and next event to decrease/increase the number (3-button and rotary encoder input).
  * **Field Functions (MUIF Table):**
  
     MUIF entry: `MUIF_U8G2_U8_MIN_MAX(id, valptr, min, max, muif)`
@@ -339,8 +339,8 @@ For example the `mui_u8g2_btn_exit_wm_fi` (exit button) requires the `MUIF_VARIA
     Input of a number between a lower and an upper limit. The input will be  
     stored in a `uint8_t` variable. The value is displayed as a horizontal bar graph. 
     The height of the bar graph is defined by the ascent (height) of the current font.
-      * `mse` mode: Select event selects the next number.
-      * `mud` mode: Select enters update mode. Within update mode use prev and next event to decrease/increase the number.
+      * `mse` mode: Select event selects the next number (2-button input).
+      * `mud` mode: Select enters update mode. Within update mode use prev and next event to decrease/increase the number (3-button and rotary encoder input).
  * **Field Functions (MUIF Table):**
  
     MUIF entry: `MUIF_U8G2_U8_MIN_MAX_STEP(id, valptr, min, max, step, flags, muif)`
@@ -418,8 +418,8 @@ For example the `mui_u8g2_btn_exit_wm_fi` (exit button) requires the `MUIF_VARIA
  * **Description:**
   Select one option out of a list of options.  The number of the selected option 
   will be stored in `variable` (`uint8_t`, first option in the list has the number 0).
-    * `mse` mode: Select event selects the next option.
-    * `mud` mode: Select enters update mode. Within update mode use prev and next event to cycle between options.
+    * `mse` mode: Select event selects the next option (2-button input).
+    * `mud` mode: Select enters update mode. Within update mode use prev and next event to cycle between options (3-button and rotary encoder input).
  * **Field Functions (MUIF Table):**
     * `MUIF_VARIABLE("ID",&variable,mui_u8g2_u8_opt_line_wa_mse_pi)`
     * `MUIF_VARIABLE("ID",&variable,mui_u8g2_u8_opt_line_wa_mse_pf)`
@@ -449,8 +449,8 @@ For example the `mui_u8g2_btn_exit_wm_fi` (exit button) requires the `MUIF_VARIA
   Select one option out of a list of options.  The number of the selected option 
   will be stored in `variable` (`uint16_t`, first option in the list has the number 0).
   The options are provided by callback functions.
-    * `mse` mode: Select event selects the next option.
-    * `mud` mode: Select enters update mode. Within update mode use prev and next event to cycle between options.
+    * `mse` mode: Select event selects the next option (2-button input).
+    * `mud` mode: Select enters update mode. Within update mode use prev and next event to cycle between options (3-button and rotary encoder input).
  * **Field Functions (MUIF Table):**
  
     MUIF entry: `MUIF_U8G2_U16_LIST(id, valptr, dataptr, getcb, cntcb, muif)`
