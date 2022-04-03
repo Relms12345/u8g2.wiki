@@ -501,10 +501,10 @@ For example the `mui_u8g2_btn_exit_wm_fi` (exit button) requires the `MUIF_VARIA
  * **Description:**
   Select one option out of a list of options. 
   
-    `mui_u8g2_u8_opt_parent_wm_mse_pi` 
+    `mui_u8g2_u8_opt_parent_wm_pi` 
     will show the selected option in the parent form. The option number is stored
     in `variable` (`uint8_t`). The select event 
-    for `mui_u8g2_u8_opt_parent_wm_mse_pi` will open a child form. A different
+    for `mui_u8g2_u8_opt_parent_wm_pi` will open a child form. A different
     option can be selected in the child form.
     
     The child form must include on or more child fields (`MUI_XYA()`). Only one type of
@@ -512,11 +512,11 @@ For example the `mui_u8g2_btn_exit_wm_fi` (exit button) requires the `MUIF_VARIA
     Other active elements than the child field should 
     not be used in the child form.
  * **Field Functions (MUIF Table):**
-    * `MUIF_VARIABLE("PP",&variable,mui_u8g2_u8_opt_parent_wm_mse_pi)`:
+    * `MUIF_VARIABLE("PP",&variable,mui_u8g2_u8_opt_parent_wm_pi)`:
       The parent field which should appear on the parent form.
-    * `MUIF_VARIABLE("CC",&variable,mui_u8g2_u8_opt_radio_child_w1_mse_pi)`:
+    * `MUIF_VARIABLE("CC",&variable,mui_u8g2_u8_opt_radio_child_w1_pi)`:
       The field for the child form. The current selected option is prefixed with a solid box.
-    * `MUIF_VARIABLE("CC",&variable,mui_u8g2_u8_opt_child_wm_mse_pi)`:
+    * `MUIF_VARIABLE("CC",&variable,mui_u8g2_u8_opt_child_wm_pi)`:
       The field for the child form. Options are just displayed.
  * **Form Definition String (FDS):** 
     *  `MUI_XYAT("PP", x, y, arg, "red|orange|yellow|green|cyan|azure|blue|violet|magenta|rose")`:
@@ -568,19 +568,19 @@ For example the `mui_u8g2_btn_exit_wm_fi` (exit button) requires the `MUIF_VARIA
     * `getcb`: A callback function, which should return a `\0` terminated string with the option name at the provided index. Prototype: `const char *get_str(void *data, uint16_t index)`
     * `cntcb`: A callback function, which should retun the total number of elements in the list. Prototype: `uint16_t get_cnt(void *data)`
     * `muif`: A muif function which can be one of the following:
-        * `mui_u8g2_u16_list_parent_wm_mse_pi`: Use this field on the parent form
-        * `mui_u8g2_u16_list_child_w1_mse_pi`: Use this field on the child form
+        * `mui_u8g2_u16_list_parent_wm_pi`: Use this field on the parent form
+        * `mui_u8g2_u16_list_child_w1_pi`: Use this field on the child form
     
  * **Form Definition String (FDS):** 
     *  `MUI_XYA("PP", x, y, arg)`:
       Defines a list of options, separated with `|`. The user can select one option. The
       first option has the number 0. `arg` defines the form number of the child form.
-      Use this for `mui_u8g2_u16_list_parent_wm_mse_pi`.
+      Use this for `mui_u8g2_u16_list_parent_wm_pi`.
     * `MUI_XYA("CC", x, y, n)`:
       Defines one or more fields on the child form. Each field must have the same
       id (here: "CC"), but must have a unique number `n` starting with 0. These fields
       define the scroll area for the list of options.
-      Use this for `mui_u8g2_u16_list_child_w1_mse_pi`.
+      Use this for `mui_u8g2_u16_list_child_w1_pi`.
  * **Example**:
     ``` C++
     static const char *animals[] = { 
@@ -597,8 +597,8 @@ For example the `mui_u8g2_btn_exit_wm_fi` (exit button) requires the `MUIF_VARIA
     uint16_t selection = 0;
     ```
     ```
-    MUIF_U8G2_U16_LIST("PP", &selection, NULL, animals_get_str, animals_get_cnt, mui_u8g2_u16_list_parent_wm_mse_pi)
-    MUIF_U8G2_U16_LIST("CC", &selection, NULL, animals_get_str, animals_get_cnt, mui_u8g2_u16_list_child_w1_mse_pi)
+    MUIF_U8G2_U16_LIST("PP", &selection, NULL, animals_get_str, animals_get_cnt, mui_u8g2_u16_list_parent_wm_pi)
+    MUIF_U8G2_U16_LIST("CC", &selection, NULL, animals_get_str, animals_get_cnt, mui_u8g2_u16_list_child_w1_pi)
     ```
     ```
     MUI_FORM(81)
@@ -629,8 +629,8 @@ For example the `mui_u8g2_btn_exit_wm_fi` (exit button) requires the `MUIF_VARIA
     will restore the menu cursor position.  
  * **Field Functions (MUIF Table):**
     * `MUIF_RO("GP",mui_u8g2_goto_data)`: Create field for the definition of jump targets
-    * `MUIF_BUTTON("GC", mui_u8g2_goto_form_w1_mse_pi)`: Buttons for "inverted text cursor"
-    * `MUIF_BUTTON("GC", mui_u8g2_goto_form_w1_mse_pf)`: Buttons for "frame around text cursor"
+    * `MUIF_BUTTON("GC", mui_u8g2_goto_form_w1_pi)`: Buttons for "inverted text cursor"
+    * `MUIF_BUTTON("GC", mui_u8g2_goto_form_w1_pf)`: Buttons for "frame around text cursor"
  * **Form Definition String (FDS):** 
     * `MUI_DATA("GP", ...)`:
       Defines a list of jump targets (form number and form name). Entries in this list
@@ -679,7 +679,7 @@ For example the `mui_u8g2_btn_exit_wm_fi` (exit button) requires the `MUIF_VARIA
     * `dataptr`: Optional data pointer which will be passed to the callback functions (use `NULL` if not used)
     * `getcb`: A callback function, which should return a `\0` terminated string with the form name at the provided index. The first char of this name must be the form number. Prototype: `const char *get_str(void *data, uint16_t index)`
     * `cntcb`: A callback function, which should retun the total number of elements in the list. Prototype: `uint16_t get_cnt(void *data)`
-    * `muif`: `mui_u8g2_u16_list_goto_w1_mse_pi`
+    * `muif`: `mui_u8g2_u16_list_goto_w1_pi`
  * **Form Definition String (FDS):** 
  
       `MUI_XYA("ID", x, y, n)`:
@@ -711,7 +711,7 @@ For example the `mui_u8g2_btn_exit_wm_fi` (exit button) requires the `MUIF_VARIA
     ...
     uint16_t selection = 0;
     ...
-    MUIF_U8G2_U16_LIST("ID", &selection, NULL, menu_get_str, menu_get_cnt, mui_u8g2_u16_list_goto_w1_mse_pi),
+    MUIF_U8G2_U16_LIST("ID", &selection, NULL, menu_get_str, menu_get_cnt, mui_u8g2_u16_list_goto_w1_pi),
     ```
     ```
     MUI_FORM(3)
