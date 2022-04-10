@@ -106,6 +106,17 @@ MUI_XYT("BN",64, 30, " Select Me ")
 
 ## MUI Functions
 
+MUI functions define properties (display style, behavior, etc) for a field on the form 
+(MUI Macro, see [above](#mui-macros-in-fds)): A MUI macro always requires a 
+corresponding MUI function (usually with same `muif_id` or same number) . 
+ 
+  * `MUI_XYT("BN",64, 30, " Button ")` will use `MUIF_BUTTON("BN", mui_u8g2_btn_exit_wm_fi)` because they share the same `muif_id` `"BN"`
+  * `MUI_STYLE(0)` will use `MUIF_U8G2_FONT_STYLE(0, u8g2_font_helvR08_tr)` because they share the same number.
+  * `MUI_LABEL(5, 15, "Hello U8g2")` will always use `MUIF_U8G2_LABEL()` 
+
+
+### Edit Mode
+
 Some field functions include a hint for the data change method for the field value:
 
 | hint | description |
@@ -119,7 +130,7 @@ a value (buttons) or the value change is trivial (checkbox). Examples:
  * `mui_u8g2_u8_chkbox_wm_pi`: There is no `mse` or `mud` mode for the checkbox, instead the select event will toggle the value directly.
  
  
- 
+### Field Display Style 
  
 Each MUI field functionname has a postfix, which denotes the display style of the field content. 
 ("mud" doesn't exist for buttons, so the styles "fi" and "if" don't have a proper edit mode style.)
@@ -131,7 +142,12 @@ Each MUI field functionname has a postfix, which denotes the display style of th
 | pf | frame around field | input elements | plain | frame | inverted+frame  |
 | if | frame around field | button elements | inverted | frame | (inverted + frame) |
 
-A MUI field function (`cb` in the below table) has to be added to the MUIF table as part of a MUIF macro. Possible MUIF macros are:
+### Field Registration
+
+A field can be used in a form only, if a MUI function is registered for that field.
+The registrations is collected in a list (often called MUIF list /`muif_list`).
+A MUI field function (`cb` in the below table) has to be added to the MUIF list 
+as part of a MUIF registration macro. Possible MUIF registration macros are:
 
 | MUIF Macro |  FDS Macros | Identifier | Description | 
 |---|---|---|---|
