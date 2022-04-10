@@ -90,8 +90,8 @@
       ```
       muif_t muif_list[] = {  
         MUIF_U8G2_FONT_STYLE(0, u8g2_font_helvR08_tr),  /* define style 0 */
-        MUIF_U8G2_LABEL(),                      /* allow MUI_LABEL FDS Macro */
-        MUIF_BUTTON("BN", mui_u8g2_btn_exit_wm_fi)        /* define exit button MUIF */
+        MUIF_U8G2_LABEL(),                            /* allow MUI_LABEL FDS Macro */
+        MUIF_BUTTON("BN", mui_u8g2_btn_exit_wm_fi)       /* define exit button MUIF */
       };
       ```
     
