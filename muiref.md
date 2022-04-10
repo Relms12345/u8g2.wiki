@@ -39,11 +39,12 @@
   
  * **Field**
     * A field is an element of a form.
-    * A field can be an interactive element, like a button or a selection box
-    * A field can be a static element, like a text label or an icon
-    * A field is placed at a specific XY position
-    * Each field has a two char identifier, which connects the field to a field processing function (**MUIF**)
-    * A field might have an extra argument, which could be used by the field processing function (**MUIF**)
+    * A field can be an interactive element, like a button or a selection box.
+    * A field can be a static element, like a text label or an icon.
+    * A field can modify a value (field value), like a field input for a numerical value.
+    * A field is placed at a specific XY position.
+    * Each field has a two char identifier, which connects the field to a field processing function (**MUIF**).
+    * A field might have an extra argument, which could be used by the field processing function (**MUIF**).
     * A Field is defined with a **FDS Macro** as part of a Form within the **FDS**.
     * Example: `MUI_LABEL(5, 15, "Hello U8g2")` is a **FDS Macro** which defines a read only text field. The **FDS Macro** `MUI_XYT("BN",64, 30, " Exit ")` places a button with the text " Exit " on a form.
             
@@ -76,7 +77,8 @@
     * A MUIF can be a complex interactive numeric value input, which is rendered as a number field and writes the number to a corresponding data variable.
     * An array with all MUIFs (**MUIF List**) for the current menu is passed to the menu system during initalization.
     * MUIF always starts with `MUIF_`.
-    * Example: `MUIF_BUTTON("BN", mui_u8g2_btn_exit_wm_fi)` is a MUIF with **MUIF callback** `mui_u8g2_btn_exit_wm_fi`. `MUIF_U8G2_LABEL()` is a MUIF without arguments and without **MUIF callback**. 
+    * A MUIF is a C Macro (MUIF Macro) which may have several arguments (like identifier, **MUIF callback** or the address of a variable).
+    * Example: `MUIF_BUTTON("BN", mui_u8g2_btn_exit_wm_fi)` is a MUIF with **MUIF callback** `mui_u8g2_btn_exit_wm_fi`. `MUIF_U8G2_LABEL()` is a MUIF without **MUIF callback**. 
 
   * **MUIF Callback** 
     * A **MUIF** (MUI Field Processing Function) might refer to a callback function (MUIF Callback).
@@ -168,17 +170,17 @@ The last section will provide an overview on the available **MUIF** (`MUIF_`).
 | hint | field width | example MUIF callback |
 |---|---|---|
 | `wm` |                minimum width (often defined by a text string)  | `mui_u8g2_btn_goto_wm_fi` |
-| `wa`  |              width can be provided via FDS argument | `mui_u8g2_u8_opt_line_wa_mse_pi` |
+| `wa`  |              width can be provided via **FDS Macro** argument | `mui_u8g2_u8_opt_line_wa_mse_pi` |
 | `w1`  |              full display width | `mui_u8g2_btn_goto_w1_pi` |
 | `w2`   |             half display size (minus some pixel) | `mui_u8g2_btn_goto_w2_fi` |
 | `w3`   |             one/third of the dispay width (minus some pixel) | (not yet implemented) |
 
-The field width hint is always part of the callback name (Only exceptions are field 
-functions for invisible fields, which do not display anything, like `mui_u8g2_goto_data`).
+The field width hint is always part of the MUIF callback name (Only exceptions are MUIF callbacks 
+for invisible fields, like `mui_u8g2_goto_data`).
 
-### MUI Function Callback Edit Mode
+### MUI Callback Edit Mode
 
-Some field function callbacks include a hint for the data change method for the field value:
+Some **MUIF callbacks** include a hint for the data change method for the field value:
 
 | hint | description |
 |---|---|
@@ -191,10 +193,10 @@ a value (buttons) or the value change is trivial (checkbox). Examples:
  * `mui_u8g2_u8_chkbox_wm_pi`: There is no `mse` or `mud` mode for the checkbox, instead the select event will toggle the value directly.
  
 
-### MUI Function Callback Display Style 
+### MUI Callback Display Style 
  
-Each MUI field functionname has a postfix, which denotes the display style of the field content. 
-("mud" doesn't exist for buttons, so the styles "fi" and "if" don't have a proper edit mode style.)
+Each **MUIF Callback** has a postfix, which describes the display style of the field in different modes (focus, no focus, mud edit mode). 
+Note: "mud" doesn't exist for buttons, so the styles "fi" and "if" don't have a separate "mud" edit mode style.
 
 | postfix | field selection style | usually used for... | unselected style | selected style | edit mode (mud) |
 |---|---|---|---|---|---|
@@ -203,12 +205,12 @@ Each MUI field functionname has a postfix, which denotes the display style of th
 | pf | frame around field | input elements | plain | frame | inverted+frame  |
 | if | frame around field | button elements | inverted | frame | (inverted + frame) |
 
-### MUIF Functions Overview
+### MUIF Overview
 
-A field can be used in a form only, if a MUI function exists for that field.
-All MUIF functions are collected in a list (often called MUIF list /`muif_list`).
-Most MUI field functions require a callback function (`cb` in the below table) as part of the
-MUIF function arguments. MUIF functions are:
+A field can be used in a form only, if a **MUIF** exists for that field.
+All **MUIF** are collected in a list (**MUIF list**).
+Most **MUIF** require a **MUIF callback** (`cb` in the below table) as part of the
+MUIF arguments. MUIF macros are:
 
 | MUIF Macro |  FDS Macros | Identifier | Description | 
 |---|---|---|---|
@@ -222,27 +224,27 @@ MUIF function arguments. MUIF functions are:
 | `MUIF_U8G2_U16_LIST(id, valptr, dataptr, getcb, cntcb, muif)` | MUI_XYA | Two chars in double quotes | List selection input field |
 
 
-There are some advanced MUIF functions, which are usually not required (because a simplified / predefined MUIF exists).
+There are some advanced MUIF macros, which are usually not required (because a simplified / predefined MUIF exists).
 
-| MUIF Macro |  FDS Macros | Identifier | Description | Simplified MUIF | 
+| MUIF Macro |  FDS Macros | Identifier | Description | Simplified MUIF Macro | 
 |---|---|---|---|---|
 | `MUIF_STYLE(n,cb)` | MUI_STYLE | Single number, no double quotes | Define a new generic style | `MUIF_U8G2_FONT_STYLE(n,font)` |
 | `MUIF_LABEL(cb)` | MUI_LABEL | No identifier required | Place a text on the form | `MUIF_U8G2_LABEL()` | 
 
 
-Each MUI field (FDS Macro) requires a corresponding and fitting MUIF Macro. 
-The reference part below describes which MUIF Macro (and MUIF callback) must be used for a MUI field.
-For example the `mui_u8g2_btn_exit_wm_fi` (exit button callback) should be used with the `MUIF_VARIABLE` MUI field function 
-so that the MUI_XYAT field can be used (see below).
+Each **FDS Macro** for a **field** requires a corresponding and fitting **MUIF** Macro. 
+The reference part below describes which **MUIF** Macro (and **MUIF callback**) must be used for a **FDS Macro** (field).
+For example the **MUIF Callback** `mui_u8g2_btn_exit_wm_fi` (exit button callback) should be used with the MUIF `MUIF_VARIABLE` 
+so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
 
-# MUI Field Reference
+# MUIF, MUIF Callback and FDS Macro Reference
 
 ## Generic Style
 
  * **Description:**
     
     Change the current drawing style. This will change the style for all MUI macros after this macro.
- * **Field Functions (MUIF Table):**
+ * **Field Functions (MUIF List):**
  
     `MUIF_STYLE(style_id, style_callback)`
  * **Form Definition String (FDS):** 
@@ -283,7 +285,7 @@ so that the MUI_XYAT field can be used (see below).
     The style MUI macro will change the style for all other MUI macros after the style change.
     The font style MUI macro will change the current U8g2 font. This is a more simpler version of `MUIF_STYLE` in cases where only the font needs to be changed. 
     The U8g2 font can be used as argument of the MUIF entry. No additional callback function is required.
- * **Field Functions (MUIF Table):**
+ * **Field Functions (MUIF List):**
  
     `MUIF_U8G2_FONT_STYLE(style_id, u8g2_font))`
  * **Form Definition String (FDS):** 
@@ -299,8 +301,9 @@ so that the MUI_XYAT field can be used (see below).
     ```
     ```
     ...
-    MUI_FORM(123)
-    MUI_STYLE(0)
+    MUI_FORM(1)                            /* This will start the definition of form 1 */
+    MUI_STYLE(0)                           /* select the font defined with style 0: u8g2_font_helvR08_tr */
+    MUI_LABEL(5, 15, "Hello U8g2")         /* place text at postion x=5, y=15, use style 0 */
     ...
     ```
 
@@ -310,7 +313,7 @@ so that the MUI_XYAT field can be used (see below).
  * **Description:**
     
     Write a text string on any position of the form. 
- * **Field Functions (MUIF Table):**
+ * **Field Functions (MUIF List):**
  
     * `MUIF_U8G2_LABEL()`: The standard label draw function
     * `MUIF_LABEL(mui_u8g2_draw_text)`: Same as `MUIF_U8G2_LABEL()` but you could exchange the standard label draw function `mui_u8g2_draw_text` with your own custom function.
@@ -345,7 +348,7 @@ so that the MUI_XYAT field can be used (see below).
  * **Description:**
     
     When selected, jump to the specified form
- * **Field Functions (MUIF Table):**
+ * **Field Functions (MUIF List):**
     * `MUIF_BUTTON("G0", mui_u8g2_btn_goto_wm_fi)`
     * `MUIF_BUTTON("G1", mui_u8g2_btn_goto_w1_fi)`
     * `MUIF_BUTTON("G2", mui_u8g2_btn_goto_w1_pi)`
@@ -366,7 +369,7 @@ so that the MUI_XYAT field can be used (see below).
  * **Description:**
     
     When selected, stop the menu system. 
- * **Field Functions (MUIF Table):** 
+ * **Field Functions (MUIF List):** 
     * `MUIF_VARIABLE("XX",&exit_code,mui_u8g2_btn_exit_wm_fi)`: Close the menu system, when selected. An exit code is stored in variable `exit_code` (`unit8_t`).    
     * `MUIF_BUTTON("XX", mui_u8g2_btn_exit_wm_fi)`: Can be used if the exit code is not required. 
  * **Form Definition String (FDS):** 
@@ -410,7 +413,7 @@ so that the MUI_XYAT field can be used (see below).
     * Radiobutton: A field which assigns the argument value (`MUI_XYA` or `MUI_XYAT`) to `variable`.
         If the field receives the select element, then this field is checked and all other radiobuttons on the same form with the same ID 
         are unchecked.  
- * **Field Functions (MUIF Table):**
+ * **Field Functions (MUIF List):**
     * `MUIF_VARIABLE("CB",&variable,mui_u8g2_u8_chkbox_wm_pi)`
     * `MUIF_VARIABLE("RB",&variable,mui_u8g2_u8_radio_wm_pi)`
  * **Form Definition String (FDS):** 
@@ -444,7 +447,7 @@ so that the MUI_XYAT field can be used (see below).
     stored in a `uint8_t` variable.
       * `mse` mode: Select event selects the next number (2-button input).
       * `mud` mode: Select enters update mode. Within update mode use prev and next event to decrease/increase the number (3-button and rotary encoder input).
- * **Field Functions (MUIF Table):**
+ * **Field Functions (MUIF List):**
  
     MUIF entry: `MUIF_U8G2_U8_MIN_MAX(id, valptr, min, max, muif)`
     * `id`: Unique id for this field
@@ -486,7 +489,7 @@ so that the MUI_XYAT field can be used (see below).
     The height of the bar graph is defined by the ascent (height) of the current font.
       * `mse` mode: Select event selects the next number (2-button input).
       * `mud` mode: Select enters update mode. Within update mode use prev and next event to decrease/increase the number (3-button and rotary encoder input).
- * **Field Functions (MUIF Table):**
+ * **Field Functions (MUIF List):**
  
     MUIF entry: `MUIF_U8G2_U8_MIN_MAX_STEP(id, valptr, min, max, step, flags, muif)`
     * `id`: Unique id for this field
@@ -534,7 +537,7 @@ so that the MUI_XYAT field can be used (see below).
     Multiple field functions with different IDs can be used to input a more than one
     character.
     
- * **Field Functions (MUIF Table):**
+ * **Field Functions (MUIF List):**
  
     `MUIF_VARIABLE("ID",&variable,mui_u8g2_u8_char_wm_mud_pi)`
  * **Form Definition String (FDS):** 
@@ -565,7 +568,7 @@ so that the MUI_XYAT field can be used (see below).
   will be stored in `variable` (`uint8_t`, first option in the list has the number 0).
     * `mse` mode: Select event selects the next option (2-button input).
     * `mud` mode: Select enters update mode. Within update mode use prev and next event to cycle between options (3-button and rotary encoder input).
- * **Field Functions (MUIF Table):**
+ * **Field Functions (MUIF List):**
     * `MUIF_VARIABLE("ID",&variable,mui_u8g2_u8_opt_line_wa_mse_pi)`
     * `MUIF_VARIABLE("ID",&variable,mui_u8g2_u8_opt_line_wa_mse_pf)`
     * `MUIF_VARIABLE("ID",&variable,mui_u8g2_u8_opt_line_wa_mud_pi)`
@@ -596,7 +599,7 @@ so that the MUI_XYAT field can be used (see below).
   The options are provided by callback functions.
     * `mse` mode: Select event selects the next option (2-button input).
     * `mud` mode: Select enters update mode. Within update mode use prev and next event to cycle between options (3-button and rotary encoder input).
- * **Field Functions (MUIF Table):**
+ * **Field Functions (MUIF List):**
  
     MUIF entry: `MUIF_U8G2_U16_LIST(id, valptr, dataptr, getcb, cntcb, muif)`
     * `id`: Unique id for this field
@@ -656,7 +659,7 @@ so that the MUI_XYAT field can be used (see below).
     child field is allowed (all active child fields must have the same ID). 
     Other active elements than the child field should 
     not be used in the child form.
- * **Field Functions (MUIF Table):**
+ * **Field Functions (MUIF List):**
     * `MUIF_VARIABLE("PP",&variable,mui_u8g2_u8_opt_parent_wm_pi)`:
       The parent field which should appear on the parent form.
     * `MUIF_VARIABLE("CC",&variable,mui_u8g2_u8_opt_radio_child_w1_pi)`:
@@ -704,7 +707,7 @@ so that the MUI_XYAT field can be used (see below).
     Other active elements than the child field should 
     not be used in the child form.
 
- * **Field Functions (MUIF Table):**
+ * **Field Functions (MUIF List):**
  
     MUIF entry: `MUIF_U8G2_U16_LIST(id, valptr, dataptr, getcb, cntcb, muif)`
     * `id`: Unique id for this field
@@ -772,7 +775,7 @@ so that the MUI_XYAT field can be used (see below).
     additionally store the current menu cursor position. A jump back to this form 
     (for example with the `mui_u8g2_btn_goto_xxx` MUIF) 
     will restore the menu cursor position.  
- * **Field Functions (MUIF Table):**
+ * **Field Functions (MUIF List):**
     * `MUIF_RO("GP",mui_u8g2_goto_data)`: Create field for the definition of jump targets
     * `MUIF_BUTTON("GC", mui_u8g2_goto_form_w1_pi)`: Buttons for "inverted text cursor"
     * `MUIF_BUTTON("GC", mui_u8g2_goto_form_w1_pf)`: Buttons for "frame around text cursor"
@@ -816,7 +819,7 @@ so that the MUI_XYAT field can be used (see below).
     additionally store the current menu cursor position. A jump back to this form 
     (for example with the `mui_u8g2_btn_goto_xxx` MUIF) 
     will restore the menu cursor position.  
- * **Field Functions (MUIF Table):**
+ * **Field Functions (MUIF List):**
  
     MUIF entry: `MUIF_U8G2_U16_LIST(id, valptr, dataptr, getcb, cntcb, muif)`
     * `id`: Unique id for this field
