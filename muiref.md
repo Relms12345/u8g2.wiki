@@ -214,7 +214,25 @@ For example the `mui_u8g2_btn_exit_wm_fi` (exit button) requires the `MUIF_VARIA
     `MUI_LABEL(x, y, "Text")`: The specified "Text" is placed at position x,y on the form.
  * **Example**:
     ```
-    MUI_LABEL(5,10, "Hello U8g2")
+    muif_t muif_list[] = {  
+      MUIF_U8G2_FONT_STYLE(0, u8g2_font_helvR08_tr),  /* define style 0 */
+      MUIF_U8G2_LABEL(),                                                    /* allow MUI_LABEL command */
+      MUIF_BUTTON("BN", mui_u8g2_btn_exit_wm_fi)        /* define exit button */
+    };
+    ```
+
+    ```
+    fds_t fds_data[] =                              /* Don't use comma between the commands! */
+    MUI_FORM(1)                                     /* This will start the definition of form 1 */
+    MUI_STYLE(0)                                    /* select the font defined with style 0 */
+    MUI_LABEL(5, 15, "Hello U8g2")          /* place text at postion x=5, y=15 */
+    MUI_XYT("BN",64, 30, " Exit ")     /* place the exit button at pos x=64, y=30 */
+    ;
+    ```
+
+    ```
+    mui.begin(u8g2, fds_data, muif_list, sizeof(muif_list)/sizeof(muif_t));
+    mui.gotoForm(/* form_id= */ 1, /* initial_cursor_position= */ 0);
     ```
 
 ## Jump Button
@@ -255,8 +273,27 @@ For example the `mui_u8g2_btn_exit_wm_fi` (exit button) requires the `MUIF_VARIA
       
  * **Example**:
     ```
-    MUI_XYAT("XX", 1, 42, 0, "Exit")
+    muif_t muif_list[] = {  
+      MUIF_U8G2_FONT_STYLE(0, u8g2_font_helvR08_tr),  /* define style 0 */
+      MUIF_U8G2_LABEL(),                                                    /* allow MUI_LABEL command */
+      MUIF_BUTTON("BN", mui_u8g2_btn_exit_wm_fi)        /* define exit button */
+    };
     ```
+
+    ```
+    fds_t fds_data[] =                              /* Don't use comma between the commands! */
+    MUI_FORM(1)                                     /* This will start the definition of form 1 */
+    MUI_STYLE(0)                                    /* select the font defined with style 0 */
+    MUI_LABEL(5, 15, "Hello U8g2")          /* place text at postion x=5, y=15 */
+    MUI_XYT("BN",64, 30, " Exit ")     /* place the exit button at pos x=64, y=30 */
+    ;
+    ```
+
+    ```
+    mui.begin(u8g2, fds_data, muif_list, sizeof(muif_list)/sizeof(muif_t));
+    mui.gotoForm(/* form_id= */ 1, /* initial_cursor_position= */ 0);
+    ```
+
 
 ## Checkbox and Radiobutton
  * **Animation:**
