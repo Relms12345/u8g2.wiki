@@ -165,13 +165,14 @@ Each MUI field functionname has a postfix, which denotes the display style of th
 ### MUIF Functions Overview
 
 A field can be used in a form only, if a MUI function is registered for that field.
-The registrations is collected in a list (often called MUIF list /`muif_list`).
-A MUI field function (`cb` in the below table) has to be added to the MUIF list 
-as part of a MUIF registration macro. Possible MUIF registration macros are:
+All registrations are collected in a list (often called MUIF list /`muif_list`).
+The MUI field function often requires a callback function (`cb` in the below table) as part of the
+registration line. MUIF registration macros are:
 
 | MUIF Macro |  FDS Macros | Identifier | Description | 
 |---|---|---|---|
-| `MUIF_STYLE(n,cb)` | MUI_STYLE | Single number, no double quotes | Define a new (font) style |
+| `MUIF_STYLE(n,cb)` | MUI_STYLE | Single number, no double quotes | Define a new generic style |
+| `MUIF_U8G2_FONT_STYLE(n,font)` | MUI_STYLE | Single number, no double quotes | Define a new font style |
 | `MUIF_VARIABLE(id,var,cb)` | MUI_XY, MUI_XYT, MUI_XYA, MUI_XYAT | Two chars in double quotes | Input field for the user |
 | `MUIF_BUTTON(id,cb)` | MUI_XYAT | Two chars in double quotes | User selectable field |
 | `MUIF_LABEL(cb)` | MUI_LABEL | No identifier required | Place a text on the form |
