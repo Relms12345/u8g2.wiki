@@ -42,16 +42,24 @@
     * A field can be an interactive element, like a button or a selection box
     * A field can be a static element, like a text label or an icon
     * A field is placed at a specific XY position
-    * A field might have an extra argument, which could be used by the MUIF
     * Each field has a two char identifier, which connects the field to a field processing function (**MUIF**)
-    * In other user interface libraries, fields are also called widgets
-    * A Field is defined with a **FDS Macro** as part of a Form within the FDS.
-    * Example: `MUI_LABEL(5, 15, "Hello U8g2")` is a **FDS Macro** which defines a read only text field. The FDS Macro `MUI_XYT("BN",64, 30, " Exit ")` places a button with the text " Exit " on a form.
+    * A field might have an extra argument, which could be used by the field processing function (**MUIF**)
+    * A Field is defined with a **FDS Macro** as part of a Form within the **FDS**.
+    * Example: `MUI_LABEL(5, 15, "Hello U8g2")` is a **FDS Macro** which defines a read only text field. The **FDS Macro** `MUI_XYT("BN",64, 30, " Exit ")` places a button with the text " Exit " on a form.
             
   * **FDS** (Form Definition String)
     * A normal C-String, which is usually composed with special macros (**FDS Macro**).
     * Defines all the forms along with all the fields.
     * The FDS is passed to the menu system during initalization (`mui.begin(u8g2, fds, muif_list, sizeof(muif_list)/sizeof(muif_t));` )
+    * Example:
+      ```
+      fds_t fds_data[] = 
+      MUI_FORM(1)                     // no comma allowed, because fds_data is a string
+      MUI_STYLE(0)
+      MUI_XYT("BN",64, 30, " Select Me ")
+      ;
+      ```
+    
     
   * **FDS Macro**
     * A C macro which is part of the **FDS** (Form Definition String).
