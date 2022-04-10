@@ -76,7 +76,7 @@
     * A MUIF can be a complex interactive numeric value input, which is rendered as a number field and writes the number to a corresponding data variable.
     * An array with all MUIFs (**MUIF List**) for the current menu is passed to the menu system during initalization.
     * MUIF always starts with `MUIF_`
-    * Example: `MUIF_BUTTON("BN", mui_u8g2_btn_exit_wm_fi)` is a MUIF with **MUIF callback**. `MUIF_U8G2_LABEL()` is a MUIF without arguments and without MUIF callback. 
+    * Example: `MUIF_BUTTON("BN", mui_u8g2_btn_exit_wm_fi)` is a MUIF with **MUIF callback** `mui_u8g2_btn_exit_wm_fi`. `MUIF_U8G2_LABEL()` is a MUIF without arguments and without **MUIF callback**. 
 
   * **MUIF Callback** 
     * A **MUIF** (MUI Field Processing Function) might refer to a callback function (MUIF Callback).
