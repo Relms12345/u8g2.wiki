@@ -164,22 +164,30 @@ Each MUI field functionname has a postfix, which denotes the display style of th
 
 ### MUIF Functions Overview
 
-A field can be used in a form only, if a MUI function is registered for that field.
-All registrations are collected in a list (often called MUIF list /`muif_list`).
-The MUI field function often requires a callback function (`cb` in the below table) as part of the
-registration line. MUIF registration macros are:
+A field can be used in a form only, if a MUI function exists for that field.
+All MUIF functions are collected in a list (often called MUIF list /`muif_list`).
+Most MUI field functions require a callback function (`cb` in the below table) as part of the
+MUIF function arguments. MUIF functions are:
 
 | MUIF Macro |  FDS Macros | Identifier | Description | 
 |---|---|---|---|
-| `MUIF_STYLE(n,cb)` | MUI_STYLE | Single number, no double quotes | Define a new generic style |
 | `MUIF_U8G2_FONT_STYLE(n,font)` | MUI_STYLE | Single number, no double quotes | Define a new font style |
-| `MUIF_VARIABLE(id,var,cb)` | MUI_XY, MUI_XYT, MUI_XYA, MUI_XYAT | Two chars in double quotes | Input field for the user |
+| `MUIF_VARIABLE(id,var,cb)` | MUI_XY, MUI_XYT, MUI_XYA, MUI_XYAT | Two chars in double quotes | Input field for the user ||
 | `MUIF_BUTTON(id,cb)` | MUI_XYAT | Two chars in double quotes | User selectable field |
-| `MUIF_LABEL(cb)` | MUI_LABEL | No identifier required | Place a text on the form |
+| `MUIF_U8G2_LABEL()` | MUI_LABEL | No identifier and no callback required | Place a text on the form |
 | `MUIF_RO(id,cb)` | MUI_DATA, MUI_AUX, MUI_XY | Two chars in double quotes | Inactive or hidden field |
 | `MUIF_U8G2_U8_MIN_MAX(id, var, min, max, cb)` | MUI_XY | Two chars in double quotes | Numeric input field |
 | `MUIF_U8G2_U8_MIN_MAX_STEP(id, var, min, max, step, flags, cb)` | MUI_XY | Two chars in double quotes | Numeric input field |
 | `MUIF_U8G2_U16_LIST(id, valptr, dataptr, getcb, cntcb, muif)` | MUI_XYA | Two chars in double quotes | List selection input field |
+
+
+There are some advanced MUIF functions, which are usually not required (because a simplified / predefined MUIF exists).
+
+| MUIF Macro |  FDS Macros | Identifier | Description | Simplified MUIF | 
+|---|---|---|---|
+| `MUIF_STYLE(n,cb)` | MUI_STYLE | Single number, no double quotes | Define a new generic style | `MUIF_U8G2_FONT_STYLE(n,font)` |
+| `MUIF_LABEL(cb)` | MUI_LABEL | No identifier required | Place a text on the form | `MUIF_U8G2_LABEL()` | 
+
 
 Each MUI field function requires a special MUIF Macro. The reference part below describes which MUIF Macro must be used for a field function.
 For example the `mui_u8g2_btn_exit_wm_fi` (exit button) requires the `MUIF_VARIABLE` macro (see below).
