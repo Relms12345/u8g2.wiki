@@ -450,12 +450,12 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
       * `mud` mode: Select enters "mud" update mode. Within "mud" update mode use prev and next event to decrease/increase the number (3-button and rotary encoder input).
  * **MUIF Macro:**
  
-    `MUIF_U8G2_U8_MIN_MAX(id, valptr, min, max, muif)`
+    `MUIF_U8G2_U8_MIN_MAX(id, valptr, min, max, cb)`
     * `id`: Unique id for this field
     * `valptr`: The address of the `uint8_t` variable
     * `min`: Minimum value of the number (lower limit)
     * `max`: Maximum value of the number (upper limit)
-    * `muif`: A muif function which can be one of the following:
+    * `cb`: One of the following **MUIF Callbacks**:
         * `mui_u8g2_u8_min_max_wm_mse_pi`
         * `mui_u8g2_u8_min_max_wm_mud_pi`
         * `mui_u8g2_u8_min_max_wm_mse_pf`
@@ -492,17 +492,17 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
       * `mud` mode: Select enters update mode. Within update mode use prev and next event to decrease/increase the number (3-button and rotary encoder input).
  * **MUIF Macro:**
  
-    MUIF entry: `MUIF_U8G2_U8_MIN_MAX_STEP(id, valptr, min, max, step, flags, muif)`
+    MUIF entry: `MUIF_U8G2_U8_MIN_MAX_STEP(id, valptr, min, max, step, flags, cb)`
     * `id`: Unique id for this field
     * `valptr`: The address of the `uint8_t` variable
     * `min`: Minimum value of the number (lower limit)
     * `max`: Maximum value of the number (upper limit)
     * `step`: Increment/decrement value
-    * `flags`: One or more of the following flags (multiple flags can be used with the "or" operator):
+    * `flags`: One or more of the following flags (multiple flags can be used with the "or" operator `|`):
         * `MUI_MMS_2X_BAR`: Horizontal scale by 2
         * `MUI_MMS_4X_BAR`: Horizontal scale by 4
         * `MUI_MMS_SHOW_VALUE`: Additionally show the current value
-    * `muif`: A muif function which can be one of the following:
+    * `cb`: One of the following **MUIF Callbacks**:
         * `mui_u8g2_u8_bar_wm_mse_pi`
         * `mui_u8g2_u8_bar_wm_mud_pi`
         * `mui_u8g2_u8_bar_wm_mse_pf`
@@ -535,8 +535,8 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
     
     Input field for a single character. Characters are limited to ' ', 'A'-'Z', 'a'-'z' and '0'-'9'.
     The character will be stored in the specified variable. 
-    Multiple field functions with different IDs can be used to input a more than one
-    character.
+    Multiple MUIF Macros with different IDs can be used to input more than one
+    character on the same form.
     
  * **MUIF Macro:**
  
@@ -547,6 +547,13 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
       Place the field a the specified x,y position. Use a monospaced font for this field (for example `u8g2_font_profont12_tr`).
  * **Example**:
     ```
+    char s[5] = "aaaa";
+    ...
+    MUIF_VARIABLE("T0",s+0,mui_u8g2_u8_char_wm_mud_pi),
+    MUIF_VARIABLE("T1",s+1,mui_u8g2_u8_char_wm_mud_pi),
+    MUIF_VARIABLE("T2",s+2,mui_u8g2_u8_char_wm_mud_pi),
+    MUIF_VARIABLE("T3",s+3,mui_u8g2_u8_char_wm_mud_pi),
+    ...
     MUI_FORM(61)
     MUI_STYLE(0)
     MUI_LABEL(5,40, "Text:")
@@ -602,13 +609,13 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
     * `mud` mode: Select enters update mode. Within update mode use prev and next event to cycle between options (3-button and rotary encoder input).
  * **MUIF Macro:**
  
-    MUIF entry: `MUIF_U8G2_U16_LIST(id, valptr, dataptr, getcb, cntcb, muif)`
+    MUIF entry: `MUIF_U8G2_U16_LIST(id, valptr, dataptr, getcb, cntcb, cb)`
     * `id`: Unique id for this field
     * `valptr`: The address of the `uint16_t` variable
     * `dataptr`: Optional data pointer which will be passed to the callback functions (use `NULL` if not used)
     * `getcb`: A callback function, which should return a `\0` terminated string with the option name at the provided index. Prototype: `const char *get_str(void *data, uint16_t index)`
     * `cntcb`: A callback function, which should retun the total number of elements in the list. Prototype: `uint16_t get_cnt(void *data)`
-    * `muif`: A muif function which can be one of the following:
+    * `cb`: One of the following **MUIF Callbacks**:
         * `mui_u8g2_u16_list_line_wa_mse_pi`
         * `mui_u8g2_u16_list_line_wa_mud_pi`
  
@@ -710,13 +717,13 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
 
  * **MUIF Macro:**
  
-    MUIF entry: `MUIF_U8G2_U16_LIST(id, valptr, dataptr, getcb, cntcb, muif)`
+    MUIF entry: `MUIF_U8G2_U16_LIST(id, valptr, dataptr, getcb, cntcb, cb)`
     * `id`: Unique id for this field
     * `valptr`: The address of the `uint16_t` variable
     * `dataptr`: Optional data pointer which will be passed to the callback functions (use `NULL` if not used)
     * `getcb`: A callback function, which should return a `\0` terminated string with the option name at the provided index. Prototype: `const char *get_str(void *data, uint16_t index)`
     * `cntcb`: A callback function, which should retun the total number of elements in the list. Prototype: `uint16_t get_cnt(void *data)`
-    * `muif`: A muif function which can be one of the following:
+    * `cb`: One of the following **MUIF Callbacks**:
         * `mui_u8g2_u16_list_parent_wm_pi`: Use this field on the parent form
         * `mui_u8g2_u16_list_child_w1_pi`: Use this field on the child form
     
@@ -774,7 +781,7 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
     
     If this function receives the "select" event then it will jump to the target form and 
     additionally store the current menu cursor position. A jump back to this form 
-    (for example with the `mui_u8g2_btn_goto_xxx` MUIF) 
+    (for example with the `mui_u8g2_btn_goto_xxx` MUIF Callback) 
     will restore the menu cursor position.  
  * **MUIF Macro:**
     * `MUIF_RO("GP",mui_u8g2_goto_data)`: Create field for the definition of jump targets
@@ -822,13 +829,13 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
     will restore the menu cursor position.  
  * **MUIF Macro:**
  
-    MUIF entry: `MUIF_U8G2_U16_LIST(id, valptr, dataptr, getcb, cntcb, muif)`
+    MUIF entry: `MUIF_U8G2_U16_LIST(id, valptr, dataptr, getcb, cntcb, muifcb)`
     * `id`: Unique id for this field
     * `valptr`: The address of a `uint16_t` variable (optional, use `NULL` if not used)
     * `dataptr`: Optional data pointer which will be passed to the callback functions (use `NULL` if not used)
     * `getcb`: A callback function, which should return a `\0` terminated string with the form name at the provided index. The first char of this name must be the form number. Prototype: `const char *get_str(void *data, uint16_t index)`
     * `cntcb`: A callback function, which should retun the total number of elements in the list. Prototype: `uint16_t get_cnt(void *data)`
-    * `muif`: `mui_u8g2_u16_list_goto_w1_pi`
+    * `muifcb`: `mui_u8g2_u16_list_goto_w1_pi`
  * **FDS Macro:** 
  
       `MUI_XYA("ID", x, y, n)`:
