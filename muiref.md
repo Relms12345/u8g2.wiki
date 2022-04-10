@@ -248,7 +248,7 @@ For example the `mui_u8g2_btn_exit_wm_fi` (exit button) requires the `MUIF_VARIA
     `MUIF_VARIABLE("XX",&exit_code,mui_u8g2_btn_exit_wm_fi)`: Close the menu system, when selected. An exit code is stored in variable `exit_code` (`unit8_t`).
  * **Form Definition String (FDS):** 
  
-    `MUI_XYAT("ID", x, y, exit_code, "Text")`: Draw the bottom at position x,y on the form. 
+    `MUI_XYAT("XX", x, y, exit_code, "Text")`: Draw the bottom at position x,y on the form. 
       If the button receives the select event, then the menu system will be closed. The exit code will be stored in the connected variable.
  * **Example**:
     ```
