@@ -45,8 +45,8 @@
     * In other user interface libraries, fields are also called widgets
         
   * **MUIF** (MUI Field Function)
-    * Each MUIF has a unique two char identifier
-    * Each MUIF is connected to a field callback function 
+    * Each MUIF has a unique two char identifier (Exceptions: `MUI_STYLE` will use a number, `MUI_LABEL` is always connected to `MUIF_U8G2_LABEL()`)
+    * A MUIF is often connected to a field callback function 
     * A MUIF can be connected to an outside variable (data pointer). Data input from the user can be stored in those variables.
     * A MUIF can be referenced by one or more fields
     * A MUIF can be a simple text output function, which is used by a label field.
@@ -104,7 +104,7 @@ MUI_XYT("BN",64, 30, " Select Me ")
 ```
 
 
-## MUI Functions
+## MUI Functions and Field Callbacks
 
 MUI functions define properties (display style, behavior, etc) for a field on the form 
 (MUI Macro, see [above](#mui-macros-in-fds)): A MUI macro always requires a 
@@ -112,25 +112,41 @@ corresponding MUI function (usually with same `muif_id` or same number) .
  
   * `MUI_XYT("BN",64, 30, " Button ")` will use `MUIF_BUTTON("BN", mui_u8g2_btn_exit_wm_fi)` because they share the same `muif_id` `"BN"`
   * `MUI_STYLE(0)` will use `MUIF_U8G2_FONT_STYLE(0, u8g2_font_helvR08_tr)` because they share the same number.
-  * `MUI_LABEL(5, 15, "Hello U8g2")` will always use `MUIF_U8G2_LABEL()` 
+  * `MUI_LABEL(5, 15, "Hello U8g2")` will always use `MUIF_U8G2_LABEL()`. 
 
+Some MUI functions require an additional field callback function. For example in the
+above list, the MUI function `MUIF_BUTTON("BN", mui_u8g2_btn_exit_wm_fi)` requires
+the callback `mui_u8g2_btn_exit_wm_fi` which defines the properties of the field.
 
-### Edit Mode
+The following sections will explain the naming convention for the MUIF function callbacks.
 
-Some field functions include a hint for the data change method for the field value:
+The last section will provide an overview on the available MUI functions (`MUIF_`).
+
+### MUI Function Callback Edit Mode
+
+Some field function callbacks include a hint for the data change method for the field value:
 
 | hint | description |
 |---|---|
-| mse | edit Mode SElect: The select event will increment the value. |
-| mud | edit Mode Up/Down: The select event will enter the edit mode for the field. Next/prev event will increment/decrement the value. |
+| `mse` | edit Mode SElect: The select event will increment the value. |
+| `mud` | edit Mode Up/Down: The select event will enter the edit mode for the field. Next/prev event will increment/decrement the value. |
 
 I the `mse` or `mud` hint is missing in the MUI function name, then this function either  doesn't change 
 a value (buttons) or the value change is trivial (checkbox). Examples:
  * `mui_u8g2_u8_min_max_wm_mse_pi`: The input function for a `uint8_t` value with `mse` input method .
  * `mui_u8g2_u8_chkbox_wm_pi`: There is no `mse` or `mud` mode for the checkbox, instead the select event will toggle the value directly.
  
- 
-### Field Display Style 
+### MUI Function Callback Field Width Property
+
+| hint | field width | example callback |
+|---|---|---|
+| `wm` |                minimum width (often defined by a text string)  | `mui_u8g2_btn_goto_wm_fi` |
+| `wa`  |              width can be provided via FDS argument | `mui_u8g2_u8_opt_line_wa_mse_pi` |
+| `w1`  |              full display width | `mui_u8g2_btn_goto_w1_pi` |
+| `w2`   |             half display size (minus some pixel) | `mui_u8g2_btn_goto_w2_fi` |
+| `w3`   |             one/third of the dispay width (minus some pixel) | (not yet implemented) |
+
+### MUI Function Callback Display Style 
  
 Each MUI field functionname has a postfix, which denotes the display style of the field content. 
 ("mud" doesn't exist for buttons, so the styles "fi" and "if" don't have a proper edit mode style.)
@@ -142,7 +158,7 @@ Each MUI field functionname has a postfix, which denotes the display style of th
 | pf | frame around field | input elements | plain | frame | inverted+frame  |
 | if | frame around field | button elements | inverted | frame | (inverted + frame) |
 
-### Field Registration
+### MUIF Functions Overview
 
 A field can be used in a form only, if a MUI function is registered for that field.
 The registrations is collected in a list (often called MUIF list /`muif_list`).
