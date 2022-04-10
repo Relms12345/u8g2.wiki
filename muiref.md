@@ -184,7 +184,7 @@ MUIF function arguments. MUIF functions are:
 There are some advanced MUIF functions, which are usually not required (because a simplified / predefined MUIF exists).
 
 | MUIF Macro |  FDS Macros | Identifier | Description | Simplified MUIF | 
-|---|---|---|---|
+|---|---|---|---|---|
 | `MUIF_STYLE(n,cb)` | MUI_STYLE | Single number, no double quotes | Define a new generic style | `MUIF_U8G2_FONT_STYLE(n,font)` |
 | `MUIF_LABEL(cb)` | MUI_LABEL | No identifier required | Place a text on the form | `MUIF_U8G2_LABEL()` | 
 
