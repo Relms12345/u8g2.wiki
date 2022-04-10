@@ -32,8 +32,10 @@
     * A form describes the content of one full display screen. 
     * The user interface must include at least one form. 
     * Each form includes one or more fields (see below). 
-    * MUI supports up to 256 forms. 
-    * Each form in MUI has a unique number (0..255).
+    * MUI supports up to 255 forms. 
+    * Each form in MUI has a unique number (1..255).
+    * All forms are defined in **FDS** (Form Definition String)
+    * Each form starts with the **FDS Macro** `MUI_FORM(x)` with x = 1..255.
   
  * **Field**
     * A field is an element of a form.
@@ -41,22 +43,41 @@
     * A field can be a static element, like a text label or an icon
     * A field is placed at a specific XY position
     * A field might have an extra argument, which could be used by the MUIF
-    * Each field has a two char identifier, which connects the field to a field processing function (MUIF)
+    * Each field has a two char identifier, which connects the field to a field processing function (**MUIF**)
     * In other user interface libraries, fields are also called widgets
-        
-  * **MUIF** (MUI Field Function)
-    * Each MUIF has a unique two char identifier (Exceptions: `MUI_STYLE` will use a number, `MUI_LABEL` is always connected to `MUIF_U8G2_LABEL()`)
-    * A MUIF is often connected to a field callback function 
-    * A MUIF can be connected to an outside variable (data pointer). Data input from the user can be stored in those variables.
-    * A MUIF can be referenced by one or more fields
-    * A MUIF can be a simple text output function, which is used by a label field.
-    * A MUIF can be a complex interactive numeric value input, which is rendered as a number field and writes the number to a corresponding data variable
-    * An array with all MUIFs for the current menu is passed to the menu system during initalization.
-
+    * A Field is defined with a **FDS Macro** as part of a Form within the FDS.
+    * Example: `MUI_LABEL(5, 15, "Hello U8g2")` is a **FDS Macro** which defines a read only text field. The FDS Macro `MUI_XYT("BN",64, 30, " Exit ")` places a button with the text " Exit " on a form.
+            
   * **FDS** (Form Definition String)
-    * A normal C-String, which is usually composed with special macros.
+    * A normal C-String, which is usually composed with special macros (**FDS Macro**).
     * Defines all the forms along with all the fields.
-    * The FDS is passed to the menu system during initalization.
+    * The FDS is passed to the menu system during initalization (`mui.begin(u8g2, fds, muif_list, sizeof(muif_list)/sizeof(muif_t));` )
+    
+  * **FDS Macro**
+    * A C macro which is part of the **FDS** (Form Definition String).
+    * All FDS Macros start with `MUI_`.
+    * A FDS Macro may define a field at a specific position on the form (for example `MUI_XYT("BN",64, 30, " Exit ")`).
+    * There are some other FDS Macros, for example to start a new form (`MUI_FORM()`) or to change the current style (`MUI_STYLE()`).
+    
+  * **MUIF** (MUI Field Processing Function)
+    * Each MUIF has a unique two char identifier (Exceptions: `MUIF_STYLE` will use a number,  `MUIF_U8G2_LABEL()` does not require a number or identifier)
+    * A MUIF is often connected to a **MUIF callback** function. 
+    * A MUIF can be connected to an outside variable (data pointer). Data input from the user can be stored in those variables.
+    * A MUIF can be referenced by one or more **fields** via the field's definition in the **FDS Macro**
+    * A MUIF can be a simple text output function such as `MUIF_U8G2_LABEL()`, which is placed with the **FDS Macro** `MUI_LABEL()` .
+    * A MUIF can be a complex interactive numeric value input, which is rendered as a number field and writes the number to a corresponding data variable.
+    * An array with all MUIFs (**MUIF List**) for the current menu is passed to the menu system during initalization.
+    * MUIF always starts with `MUIF_`
+    * Example: `MUIF_BUTTON("BN", mui_u8g2_btn_exit_wm_fi)` is a MUIF with **MUIF callback**. `MUIF_U8G2_LABEL()` is a MUIF without arguments and without MUIF callback. 
+
+  * **MUIF Callback** 
+    * A **MUIF** (MUI Field Processing Function) might refer to a callback function (MUIF Callback).
+    * The MUIF Callback defines additional characteristics and behaviour of the field.
+    * Example: In the MUIF `MUIF_BUTTON("BN", mui_u8g2_btn_exit_wm_fi)`, the identifier `mui_u8g2_btn_exit_wm_fi` is called the MUIF Callback.
+    
+  * **MUIF List**
+    *  A C array with all **MUIFs**, which are required for the menu system.
+    * The MUIF List is passed to the menu system during initalization (`mui.begin(u8g2, fds, muif_list, sizeof(muif_list)/sizeof(muif_t));`).
     
 
 ## MUI macros in FDS
