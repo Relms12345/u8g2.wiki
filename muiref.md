@@ -189,8 +189,10 @@ There are some advanced MUIF functions, which are usually not required (because 
 | `MUIF_LABEL(cb)` | MUI_LABEL | No identifier required | Place a text on the form | `MUIF_U8G2_LABEL()` | 
 
 
-Each MUI field function requires a special MUIF Macro. The reference part below describes which MUIF Macro must be used for a field function.
-For example the `mui_u8g2_btn_exit_wm_fi` (exit button) requires the `MUIF_VARIABLE` macro (see below).
+Each MUI field (FDS Macro) requires a corresponding and fitting MUIF Macro. 
+The reference part below describes which MUIF Macro (and MUIF callback) must be used for a MUI field.
+For example the `mui_u8g2_btn_exit_wm_fi` (exit button callback) should be used with the `MUIF_VARIABLE` MUI field function 
+so that the MUI_XYAT field can be used (see below).
 
 # MUI Field Reference
 
