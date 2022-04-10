@@ -75,7 +75,7 @@
     * A MUIF can be a simple text output function such as `MUIF_U8G2_LABEL()`, which is placed with the **FDS Macro** `MUI_LABEL()` .
     * A MUIF can be a complex interactive numeric value input, which is rendered as a number field and writes the number to a corresponding data variable.
     * An array with all MUIFs (**MUIF List**) for the current menu is passed to the menu system during initalization.
-    * MUIF always starts with `MUIF_`
+    * MUIF always starts with `MUIF_`.
     * Example: `MUIF_BUTTON("BN", mui_u8g2_btn_exit_wm_fi)` is a MUIF with **MUIF callback** `mui_u8g2_btn_exit_wm_fi`. `MUIF_U8G2_LABEL()` is a MUIF without arguments and without **MUIF callback**. 
 
   * **MUIF Callback** 
@@ -96,7 +96,10 @@
       ```
     
 
-## MUI macros in FDS
+## FDS macros
+
+This section describes all available **FDS Macros**.  The FDS Macros are used to describe the visual layout of the menu including the position of each text and button on a form.
+
 
   * `MUI_FORM(form_id)`: Start a new form with given `form_id` (0..255). A form ends with the next `MUI_FORM` or at the end of the FDS.
       * `form_id`: A value between 0..255. Value 0 is possible for `form_id` but should be avoided. The `form_id` is a plain number like `MUI_FORM(123)`.
@@ -129,7 +132,7 @@
       * `muif_id`: A string  with exactly two chars (like "G0"), which referes to the corresping field function in MUIF array.
     
 
-Note: FDS is a string, this means that there must be no comma to separate above macros.
+All FDS Macros are written in a sequence in the form definition string (FDS).
 
 Example:
 ```
@@ -140,28 +143,29 @@ MUI_XYT("BN",64, 30, " Select Me ")
 ;
 ```
 
+Note: FDS is a C string, this means that there must be no comma to separate above macros.
 
-## MUI Functions and Field Callbacks
 
-MUI functions define properties (display style, behavior, etc) for a field on the form 
-(MUI Macro, see [above](#mui-macros-in-fds)): A MUI macro always requires a 
-corresponding MUI function (usually with same `muif_id` or same number) . 
+## MUIF and MUIF Callbacks
+
+MUIF (MUI Field Processing Function) define properties (display style, behavior, etc) for a field on the form 
+(FDS Macro, see [above](#fds-macros)): Mosst FDS macros require a 
+corresponding MUIF (with same `muif_id` or same number) . 
  
-  * `MUI_XYT("BN",64, 30, " Button ")` will use `MUIF_BUTTON("BN", mui_u8g2_btn_exit_wm_fi)` because they share the same `muif_id` `"BN"`
-  * `MUI_STYLE(0)` will use `MUIF_U8G2_FONT_STYLE(0, u8g2_font_helvR08_tr)` because they share the same number.
-  * `MUI_LABEL(5, 15, "Hello U8g2")` will always use `MUIF_U8G2_LABEL()`. 
+  * FDS macro `MUI_XYT("BN",64, 30, " Button ")` will use MUIF `MUIF_BUTTON("BN", mui_u8g2_btn_exit_wm_fi)` because they share the same `muif_id` `"BN"`
+  * FDS macro `MUI_STYLE(0)` will use `MUIF_U8G2_FONT_STYLE(0, u8g2_font_helvR08_tr)` because they share the same number `0`.
+  * FDS macro `MUI_LABEL(5, 15, "Hello U8g2")` will always use MUIF `MUIF_U8G2_LABEL()`. 
 
-Some MUI functions require an additional field callback function. For example in the
-above list, the MUI function `MUIF_BUTTON("BN", mui_u8g2_btn_exit_wm_fi)` requires
-the callback `mui_u8g2_btn_exit_wm_fi` which defines the properties of the field.
+Some MUIF require an additional **MUIF callback** function. For example MUIF `MUIF_BUTTON("BN", mui_u8g2_btn_exit_wm_fi)` requires
+the MUIF callback `mui_u8g2_btn_exit_wm_fi` which defines additional properties for the field.
 
-The following sections will explain the naming convention for the MUIF function callbacks.
+The following sections will explain the naming convention for the **MUIF callbacks**.
 
-The last section will provide an overview on the available MUI functions (`MUIF_`).
+The last section will provide an overview on the available **MUIF** (`MUIF_`).
 
-### MUI Function Callback Field Width Property
+### MUIF Callback Field Width Property
 
-| hint | field width | example callback |
+| hint | field width | example MUIF callback |
 |---|---|---|
 | `wm` |                minimum width (often defined by a text string)  | `mui_u8g2_btn_goto_wm_fi` |
 | `wa`  |              width can be provided via FDS argument | `mui_u8g2_u8_opt_line_wa_mse_pi` |
