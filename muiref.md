@@ -50,7 +50,7 @@
   * **FDS** (Form Definition String)
     * A normal C-String, which is usually composed with special macros (**FDS Macro**).
     * Defines all the forms along with all the fields.
-    * The FDS is passed to the menu system during initalization (`mui.begin(u8g2, fds, muif_list, sizeof(muif_list)/sizeof(muif_t));` )
+    * The FDS is passed to the menu system during initalization (`mui.begin(u8g2, fds_data, muif_list, sizeof(muif_list)/sizeof(muif_t));` )
     * Example:
       ```
       fds_t fds_data[] = 
@@ -86,6 +86,14 @@
   * **MUIF List**
     *  A C array with all **MUIFs**, which are required for the menu system.
     * The MUIF List is passed to the menu system during initalization (`mui.begin(u8g2, fds, muif_list, sizeof(muif_list)/sizeof(muif_t));`).
+    * Example:
+      ```
+      muif_t muif_list[] = {  
+        MUIF_U8G2_FONT_STYLE(0, u8g2_font_helvR08_tr),  /* define style 0 */
+        MUIF_U8G2_LABEL(),                                                    /* allow MUI_LABEL FDS Macro */
+        MUIF_BUTTON("BN", mui_u8g2_btn_exit_wm_fi)        /* define exit button MUIF */
+      };
+      ```
     
 
 ## MUI macros in FDS
