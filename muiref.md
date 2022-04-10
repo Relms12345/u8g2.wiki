@@ -244,10 +244,10 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
  * **Description:**
     
     Change the current drawing style. This will change the style for all MUI macros after this macro.
- * **Field Functions (MUIF List):**
+ * **MUIF Macro:**
  
     `MUIF_STYLE(style_id, style_callback)`
- * **Form Definition String (FDS):** 
+ * **FDS Macro:** 
  
     `MUI_STYLE(style_id)`: Change the current drawing style (usually the text font).
  * **Note:**
@@ -285,10 +285,10 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
     The style MUI macro will change the style for all other MUI macros after the style change.
     The font style MUI macro will change the current U8g2 font. This is a more simpler version of `MUIF_STYLE` in cases where only the font needs to be changed. 
     The U8g2 font can be used as argument of the MUIF entry. No additional callback function is required.
- * **Field Functions (MUIF List):**
+ * **MUIF Macro:**
  
     `MUIF_U8G2_FONT_STYLE(style_id, u8g2_font))`
- * **Form Definition String (FDS):** 
+ * **FDS Macro:** 
  
     `MUI_STYLE(style_id)`: Change the current text font to the font which was assigned in the MUIF macro.
  * **Example**:
@@ -313,11 +313,11 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
  * **Description:**
     
     Write a text string on any position of the form. 
- * **Field Functions (MUIF List):**
+ * **MUIF Macro:**
  
     * `MUIF_U8G2_LABEL()`: The standard label draw function
     * `MUIF_LABEL(mui_u8g2_draw_text)`: Same as `MUIF_U8G2_LABEL()` but you could exchange the standard label draw function `mui_u8g2_draw_text` with your own custom function.
- * **Form Definition String (FDS):** 
+ * **FDS Macro:** 
  
     `MUI_LABEL(x, y, "Text")`: The specified "Text" is placed at position x,y on the form.
  * **Example**:
@@ -348,14 +348,14 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
  * **Description:**
     
     When selected, jump to the specified form
- * **Field Functions (MUIF List):**
+ * **MUIF Macro:**
     * `MUIF_BUTTON("G0", mui_u8g2_btn_goto_wm_fi)`
     * `MUIF_BUTTON("G1", mui_u8g2_btn_goto_w1_fi)`
     * `MUIF_BUTTON("G2", mui_u8g2_btn_goto_w1_pi)`
     * `MUIF_BUTTON("G3", mui_u8g2_btn_goto_w2_fi)`
     * `MUIF_BUTTON("G4", mui_u8g2_btn_goto_w2_if)`
     * `MUIF_BUTTON("G5", mui_u8g2_btn_goto_wm_if)`
- * **Form Definition String (FDS):** 
+ * **FDS Macro:** 
  
     `MUI_XYAT("ID", x, y, destination_form, "Text")`: Draw the bottom at position x,y on the form. 
       If the button receives the select event, then the new form specified by `destination_form` will be activated.
@@ -369,10 +369,10 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
  * **Description:**
     
     When selected, stop the menu system. 
- * **Field Functions (MUIF List):** 
+ * **MUIF Macro:** 
     * `MUIF_VARIABLE("XX",&exit_code,mui_u8g2_btn_exit_wm_fi)`: Close the menu system, when selected. An exit code is stored in variable `exit_code` (`unit8_t`).    
     * `MUIF_BUTTON("XX", mui_u8g2_btn_exit_wm_fi)`: Can be used if the exit code is not required. 
- * **Form Definition String (FDS):** 
+ * **FDS Macro:** 
  
     * `MUI_XYAT("XX", x, y, exit_code, "Text")`: Draw the bottom at position x,y on the form. 
       If the button receives the select event, then the menu system will be closed. The exit code will be stored in the connected variable.
@@ -413,10 +413,10 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
     * Radiobutton: A field which assigns the argument value (`MUI_XYA` or `MUI_XYAT`) to `variable`.
         If the field receives the select element, then this field is checked and all other radiobuttons on the same form with the same ID 
         are unchecked.  
- * **Field Functions (MUIF List):**
+ * **MUIF Macro:**
     * `MUIF_VARIABLE("CB",&variable,mui_u8g2_u8_chkbox_wm_pi)`
     * `MUIF_VARIABLE("RB",&variable,mui_u8g2_u8_radio_wm_pi)`
- * **Form Definition String (FDS):** 
+ * **FDS Macro:** 
     * `MUI_XY("CB", x, y)`: The check box field is placed at the specified x,y position. 
     * `MUI_XYAT("RB", x, y, value, "Radio Label")`:  The radiobutton is placed at x,y position. 
       `value` is assigned to `variable` if this field receives the select event. The "Radio Label" 
@@ -447,7 +447,7 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
     stored in a `uint8_t` variable.
       * `mse` mode: Select event selects the next number (2-button input).
       * `mud` mode: Select enters update mode. Within update mode use prev and next event to decrease/increase the number (3-button and rotary encoder input).
- * **Field Functions (MUIF List):**
+ * **MUIF Macro:**
  
     MUIF entry: `MUIF_U8G2_U8_MIN_MAX(id, valptr, min, max, muif)`
     * `id`: Unique id for this field
@@ -460,7 +460,7 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
         * `mui_u8g2_u8_min_max_wm_mse_pf`
         * `mui_u8g2_u8_min_max_wm_mud_pf`
  
- * **Form Definition String (FDS):** 
+ * **FDS Macro:** 
  
     `MUI_XY("ID", x, y)`: Position of the number input field on the target form.
  * **Example**:
@@ -489,7 +489,7 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
     The height of the bar graph is defined by the ascent (height) of the current font.
       * `mse` mode: Select event selects the next number (2-button input).
       * `mud` mode: Select enters update mode. Within update mode use prev and next event to decrease/increase the number (3-button and rotary encoder input).
- * **Field Functions (MUIF List):**
+ * **MUIF Macro:**
  
     MUIF entry: `MUIF_U8G2_U8_MIN_MAX_STEP(id, valptr, min, max, step, flags, muif)`
     * `id`: Unique id for this field
@@ -507,7 +507,7 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
         * `mui_u8g2_u8_bar_wm_mse_pf`
         * `mui_u8g2_u8_bar_wm_mud_pf`
  
- * **Form Definition String (FDS):** 
+ * **FDS Macro:** 
  
     `MUI_XY("ID", x, y)`: Position of the bar graph input field on the target form.
  * **Example**:
@@ -537,10 +537,10 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
     Multiple field functions with different IDs can be used to input a more than one
     character.
     
- * **Field Functions (MUIF List):**
+ * **MUIF Macro:**
  
     `MUIF_VARIABLE("ID",&variable,mui_u8g2_u8_char_wm_mud_pi)`
- * **Form Definition String (FDS):** 
+ * **FDS Macro:** 
  
     `MUI_XY("ID", x, y)`:
       Place the field a the specified x,y position. Use a monospaced font for this field (for example `u8g2_font_profont12_tr`).
@@ -568,12 +568,12 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
   will be stored in `variable` (`uint8_t`, first option in the list has the number 0).
     * `mse` mode: Select event selects the next option (2-button input).
     * `mud` mode: Select enters update mode. Within update mode use prev and next event to cycle between options (3-button and rotary encoder input).
- * **Field Functions (MUIF List):**
+ * **MUIF Macro:**
     * `MUIF_VARIABLE("ID",&variable,mui_u8g2_u8_opt_line_wa_mse_pi)`
     * `MUIF_VARIABLE("ID",&variable,mui_u8g2_u8_opt_line_wa_mse_pf)`
     * `MUIF_VARIABLE("ID",&variable,mui_u8g2_u8_opt_line_wa_mud_pi)`
     * `MUIF_VARIABLE("ID",&variable,mui_u8g2_u8_opt_line_wa_mud_pf)`
- * **Form Definition String (FDS):** 
+ * **FDS Macro:** 
  
     `MUI_XYAT("ID", x, y, arg, "Banana|Apple|Melon|Cranberry")`:
     Defines a list of options, separated with `|`. The user can select one option. The
@@ -599,7 +599,7 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
   The options are provided by callback functions.
     * `mse` mode: Select event selects the next option (2-button input).
     * `mud` mode: Select enters update mode. Within update mode use prev and next event to cycle between options (3-button and rotary encoder input).
- * **Field Functions (MUIF List):**
+ * **MUIF Macro:**
  
     MUIF entry: `MUIF_U8G2_U16_LIST(id, valptr, dataptr, getcb, cntcb, muif)`
     * `id`: Unique id for this field
@@ -611,7 +611,7 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
         * `mui_u8g2_u16_list_line_wa_mse_pi`
         * `mui_u8g2_u16_list_line_wa_mud_pi`
  
- * **Form Definition String (FDS):** 
+ * **FDS Macro:** 
  
     `MUI_XYA("ID", x, y, arg)`:
     The user can select one option (string returned by `getcb` function). The
@@ -659,14 +659,14 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
     child field is allowed (all active child fields must have the same ID). 
     Other active elements than the child field should 
     not be used in the child form.
- * **Field Functions (MUIF List):**
+ * **MUIF Macro:**
     * `MUIF_VARIABLE("PP",&variable,mui_u8g2_u8_opt_parent_wm_pi)`:
       The parent field which should appear on the parent form.
     * `MUIF_VARIABLE("CC",&variable,mui_u8g2_u8_opt_radio_child_w1_pi)`:
       The field for the child form. The current selected option is prefixed with a solid box.
     * `MUIF_VARIABLE("CC",&variable,mui_u8g2_u8_opt_child_wm_pi)`:
       The field for the child form. Options are just displayed.
- * **Form Definition String (FDS):** 
+ * **FDS Macro:** 
     *  `MUI_XYAT("PP", x, y, arg, "red|orange|yellow|green|cyan|azure|blue|violet|magenta|rose")`:
       Defines a list of options, separated with `|`. The user can select one option. The
       first option has the number 0. `arg` defines the form number of the child form.
@@ -707,7 +707,7 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
     Other active elements than the child field should 
     not be used in the child form.
 
- * **Field Functions (MUIF List):**
+ * **MUIF Macro:**
  
     MUIF entry: `MUIF_U8G2_U16_LIST(id, valptr, dataptr, getcb, cntcb, muif)`
     * `id`: Unique id for this field
@@ -719,7 +719,7 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
         * `mui_u8g2_u16_list_parent_wm_pi`: Use this field on the parent form
         * `mui_u8g2_u16_list_child_w1_pi`: Use this field on the child form
     
- * **Form Definition String (FDS):** 
+ * **FDS Macro:** 
     *  `MUI_XYA("PP", x, y, arg)`:
       Defines a list of options, separated with `|`. The user can select one option. The
       first option has the number 0. `arg` defines the form number of the child form.
@@ -775,11 +775,11 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
     additionally store the current menu cursor position. A jump back to this form 
     (for example with the `mui_u8g2_btn_goto_xxx` MUIF) 
     will restore the menu cursor position.  
- * **Field Functions (MUIF List):**
+ * **MUIF Macro:**
     * `MUIF_RO("GP",mui_u8g2_goto_data)`: Create field for the definition of jump targets
     * `MUIF_BUTTON("GC", mui_u8g2_goto_form_w1_pi)`: Buttons for "inverted text cursor"
     * `MUIF_BUTTON("GC", mui_u8g2_goto_form_w1_pf)`: Buttons for "frame around text cursor"
- * **Form Definition String (FDS):** 
+ * **FDS Macro:** 
     * `MUI_DATA("GP", ...)`:
       Defines a list of jump targets (form number and form name). Entries in this list
       are separated with the `|` symbol. Each entry starts with the form number prefixed 
@@ -819,7 +819,7 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
     additionally store the current menu cursor position. A jump back to this form 
     (for example with the `mui_u8g2_btn_goto_xxx` MUIF) 
     will restore the menu cursor position.  
- * **Field Functions (MUIF List):**
+ * **MUIF Macro:**
  
     MUIF entry: `MUIF_U8G2_U16_LIST(id, valptr, dataptr, getcb, cntcb, muif)`
     * `id`: Unique id for this field
@@ -828,7 +828,7 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
     * `getcb`: A callback function, which should return a `\0` terminated string with the form name at the provided index. The first char of this name must be the form number. Prototype: `const char *get_str(void *data, uint16_t index)`
     * `cntcb`: A callback function, which should retun the total number of elements in the list. Prototype: `uint16_t get_cnt(void *data)`
     * `muif`: `mui_u8g2_u16_list_goto_w1_pi`
- * **Form Definition String (FDS):** 
+ * **FDS Macro:** 
  
       `MUI_XYA("ID", x, y, n)`:
       Defines one or more fields on the form. Each field must have the same
