@@ -122,6 +122,19 @@ The following sections will explain the naming convention for the MUIF function 
 
 The last section will provide an overview on the available MUI functions (`MUIF_`).
 
+### MUI Function Callback Field Width Property
+
+| hint | field width | example callback |
+|---|---|---|
+| `wm` |                minimum width (often defined by a text string)  | `mui_u8g2_btn_goto_wm_fi` |
+| `wa`  |              width can be provided via FDS argument | `mui_u8g2_u8_opt_line_wa_mse_pi` |
+| `w1`  |              full display width | `mui_u8g2_btn_goto_w1_pi` |
+| `w2`   |             half display size (minus some pixel) | `mui_u8g2_btn_goto_w2_fi` |
+| `w3`   |             one/third of the dispay width (minus some pixel) | (not yet implemented) |
+
+The field width hint is always part of the callback name (Only exceptions are field 
+functions for invisible fields, which do not display anything, like `mui_u8g2_goto_data`).
+
 ### MUI Function Callback Edit Mode
 
 Some field function callbacks include a hint for the data change method for the field value:
@@ -136,15 +149,6 @@ a value (buttons) or the value change is trivial (checkbox). Examples:
  * `mui_u8g2_u8_min_max_wm_mse_pi`: The input function for a `uint8_t` value with `mse` input method .
  * `mui_u8g2_u8_chkbox_wm_pi`: There is no `mse` or `mud` mode for the checkbox, instead the select event will toggle the value directly.
  
-### MUI Function Callback Field Width Property
-
-| hint | field width | example callback |
-|---|---|---|
-| `wm` |                minimum width (often defined by a text string)  | `mui_u8g2_btn_goto_wm_fi` |
-| `wa`  |              width can be provided via FDS argument | `mui_u8g2_u8_opt_line_wa_mse_pi` |
-| `w1`  |              full display width | `mui_u8g2_btn_goto_w1_pi` |
-| `w2`   |             half display size (minus some pixel) | `mui_u8g2_btn_goto_w2_fi` |
-| `w3`   |             one/third of the dispay width (minus some pixel) | (not yet implemented) |
 
 ### MUI Function Callback Display Style 
  
