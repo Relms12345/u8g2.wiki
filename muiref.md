@@ -106,7 +106,23 @@ MUI_XYT("BN",64, 30, " Select Me ")
 
 ## MUI Functions
 
-Each MUI field functionname has a postfix, which denotes the display style of the field content.
+Some field functions include a hint for the data change method for the field value:
+
+| hint | description |
+|---|---|
+| mse | edit Mode SElect: The select event will increment the value. |
+| mud | edit Mode Up/Down: The select event will enter the edit mode for the field. Next/prev event will increment/decrement the value. |
+
+I the `mse` or `mud` hint is missing in the MUI function name, then this function either  doesn't change 
+a value (buttons) or the value change is trivial (checkbox). Examples:
+ * `mui_u8g2_u8_min_max_wm_mse_pi`: The input function for a `uint8_t` value with `mse` input method .
+ * `mui_u8g2_u8_chkbox_wm_pi`: There is no `mse` or `mud` mode for the checkbox, instead the select event will toggle the value directly.
+ 
+ 
+ 
+ 
+Each MUI field functionname has a postfix, which denotes the display style of the field content. 
+("mud" doesn't exist for buttons, so the styles "fi" and "if" don't have a proper edit mode style.)
 
 | postfix | field selection style | usually used for... | unselected style | selected style | edit mode (mud) |
 |---|---|---|---|---|---|
@@ -115,7 +131,7 @@ Each MUI field functionname has a postfix, which denotes the display style of th
 | pf | frame around field | input elements | plain | frame | inverted+frame  |
 | if | frame around field | button elements | inverted | frame | (inverted + frame) |
 
-A MUI field function has to be added to the MUIF table as part of a MUIF macro. Possible MUIF macros are:
+A MUI field function (`cb` in the below table) has to be added to the MUIF table as part of a MUIF macro. Possible MUIF macros are:
 
 | MUIF Macro |  FDS Macros | Identifier | Description | 
 |---|---|---|---|
@@ -137,7 +153,7 @@ For example the `mui_u8g2_btn_exit_wm_fi` (exit button) requires the `MUIF_VARIA
 
  * **Description:**
     
-    Change the current drawing style.
+    Change the current drawing style. This will change the style for all MUI macros after this macro.
  * **Field Functions (MUIF Table):**
  
     `MUIF_STYLE(style_id, style_callback)`
@@ -176,7 +192,8 @@ For example the `mui_u8g2_btn_exit_wm_fi` (exit button) requires the `MUIF_VARIA
 
  * **Description:**
     
-    Change the current U8g2 font. This is a more simpler version of `MUIF_STYLE` in cases where only the font needs to be changed. 
+    The style MUI macro will change the style for all other MUI macros after the style change.
+    The font style MUI macro will change the current U8g2 font. This is a more simpler version of `MUIF_STYLE` in cases where only the font needs to be changed. 
     The U8g2 font can be used as argument of the MUIF entry. No additional callback function is required.
  * **Field Functions (MUIF Table):**
  
@@ -216,7 +233,7 @@ For example the `mui_u8g2_btn_exit_wm_fi` (exit button) requires the `MUIF_VARIA
     ```
     muif_t muif_list[] = {  
       MUIF_U8G2_FONT_STYLE(0, u8g2_font_helvR08_tr),   /* define style 0 */
-      MUIF_U8G2_LABEL(),                               /* allow MUI_LABEL command */
+      MUIF_U8G2_LABEL(),                               /* allow MUI_LABEL macro */
       MUIF_BUTTON("BN", mui_u8g2_btn_exit_wm_fi)       /* define exit button */
     };
     ```
