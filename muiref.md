@@ -83,6 +83,7 @@
   * **MUIF Callback** 
     * A **MUIF** (MUI Field Processing Function) might refer to a callback function (MUIF Callback).
     * The MUIF Callback defines additional characteristics and behaviour of the field.
+    * Custom MUIF Callbacks can be created: Existing MUIF Callbacks can be extended or modified, but also complete new MUIF Callbacks can be implemented.
     * Example: In the MUIF `MUIF_BUTTON("BN", mui_u8g2_btn_exit_wm_fi)`, the identifier `mui_u8g2_btn_exit_wm_fi` is called the MUIF Callback.
     
   * **MUIF List**
@@ -282,9 +283,9 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
 
  * **Description:**
     
-    The style MUI macro will change the style for all other MUI macros after the style change.
-    The font style MUI macro will change the current U8g2 font. This is a more simpler version of `MUIF_STYLE` in cases where only the font needs to be changed. 
-    The U8g2 font can be used as argument of the MUIF entry. No additional callback function is required.
+    The style FDS macro will change the style for all other FDS macros listed after the style FDS macro.
+    The font style FDS macro will change the current U8g2 font. This is a more simpler version of `MUIF_STYLE` in cases where only the font needs to be changed. 
+    The U8g2 font can be used as argument of the corresponding (same style id) MUIF style entry. No additional callback function is required for the MUIF macro.
  * **MUIF Macro:**
  
     `MUIF_U8G2_FONT_STYLE(style_id, u8g2_font))`
@@ -315,8 +316,8 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
     Write a text string on any position of the form. 
  * **MUIF Macro:**
  
-    * `MUIF_U8G2_LABEL()`: The standard label draw function
-    * `MUIF_LABEL(mui_u8g2_draw_text)`: Same as `MUIF_U8G2_LABEL()` but you could exchange the standard label draw function `mui_u8g2_draw_text` with your own custom function.
+    * `MUIF_U8G2_LABEL()`: The standard label draw MUIF
+    * `MUIF_LABEL(mui_u8g2_draw_text)`: Same as `MUIF_U8G2_LABEL()` but you could exchange the standard label draw **MUIF Callback** `mui_u8g2_draw_text` with your own custom **MUIF Callback**.
  * **FDS Macro:** 
  
     `MUI_LABEL(x, y, "Text")`: The specified "Text" is placed at position x,y on the form.
@@ -347,7 +348,7 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
 
  * **Description:**
     
-    When selected, jump to the specified form
+    When selected, jump to the specified form. The form number is provided as argument to the **FDS Macro**.
  * **MUIF Macro:**
     * `MUIF_BUTTON("G0", mui_u8g2_btn_goto_wm_fi)`
     * `MUIF_BUTTON("G1", mui_u8g2_btn_goto_w1_fi)`
@@ -410,8 +411,8 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
 
  * **Description:**
     * Checkbox: A field which assignes 0 or 1 to `variable`.  If the field receives the select event, then the field value changes from 0 to 1 or from 1 to 0.
-    * Radiobutton: A field which assigns the argument value (`MUI_XYA` or `MUI_XYAT`) to `variable`.
-        If the field receives the select element, then this field is checked and all other radiobuttons on the same form with the same ID 
+    * Radiobutton: A field which assigns the **FDS Macro** argument value (`MUI_XYA` or `MUI_XYAT`) to `variable`.
+        If the field receives the select event, then this field is checked and all other radiobuttons on the same form with the same ID 
         are unchecked.  
  * **MUIF Macro:**
     * `MUIF_VARIABLE("CB",&variable,mui_u8g2_u8_chkbox_wm_pi)`
@@ -446,10 +447,10 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
     Input of a number between a lower and an upper limit. The input will be  
     stored in a `uint8_t` variable.
       * `mse` mode: Select event selects the next number (2-button input).
-      * `mud` mode: Select enters update mode. Within update mode use prev and next event to decrease/increase the number (3-button and rotary encoder input).
+      * `mud` mode: Select enters "mud" update mode. Within "mud" update mode use prev and next event to decrease/increase the number (3-button and rotary encoder input).
  * **MUIF Macro:**
  
-    MUIF entry: `MUIF_U8G2_U8_MIN_MAX(id, valptr, min, max, muif)`
+    `MUIF_U8G2_U8_MIN_MAX(id, valptr, min, max, muif)`
     * `id`: Unique id for this field
     * `valptr`: The address of the `uint8_t` variable
     * `min`: Minimum value of the number (lower limit)
