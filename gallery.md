@@ -1,6 +1,7 @@
 
 [tocstart]: # (toc start)
 
+  * [18 Apr 2022: SSD1320 160x80](#18-apr-2022-ssd1320-160x80)
   * [3 Oct 2021: UC1609 192x64](#3-oct-2021-uc1609-192x64)
   * [30 Jul 2021: HD44102 LM234](#30-jul-2021-hd44102-lm234)
   * [23 Jun 2021: SSD1329 96x96](#23-jun-2021-ssd1329-96x96)
@@ -61,6 +62,21 @@
   * [3 Dec 2015: SSD1306 Test board](#3-dec-2015-ssd1306-test-board)
 
 [tocend]: # (toc end)
+
+# 18 Apr 2022: SSD1320 160x80
+
+![img/u8g2_ssd1320.jpg](img/u8g2_ssd1320.jpg)
+
+Bright SSD1320 OLED with an unusual reflectingmirroring background. This background
+appears as orange grid on the image but looks really cool (and not at all orange) in reality.
+
+Constructor:
+```
+U8G2_SSD1320_160X80_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8); 	
+```
+
+Support for this display will be available with v2.33.
+
 
 # 3 Oct 2021: UC1609 192x64
 

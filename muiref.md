@@ -3,9 +3,9 @@
 
   * [MUI Naming Convention](#mui-naming-convention)
     * [Definitions](#definitions)
-    * [MUI macros in FDS](#mui-macros-in-fds)
-    * [MUI Functions](#mui-functions)
-  * [MUI Field Reference](#mui-field-reference)
+    * [FDS macros](#fds-macros)
+    * [MUIF and MUIF Callbacks](#muif-and-muif-callbacks)
+  * [MUIF, MUIF Callback and FDS Macro Reference](#muif-muif-callback-and-fds-macro-reference)
     * [Generic Style](#generic-style)
     * [Font Style](#font-style)
     * [Label](#label)

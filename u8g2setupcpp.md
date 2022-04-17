@@ -22,9 +22,11 @@
     * [SSD1306 128X64_NONAME](#ssd1306-128x64_noname)
     * [SSD1306 128X64_VCOMH0](#ssd1306-128x64_vcomh0)
     * [SSD1306 128X64_ALT0](#ssd1306-128x64_alt0)
-    * [SSD1306 128X64_NONAME](#ssd1306-128x64_noname-i2c)
-    * [SSD1306 128X64_VCOMH0](#ssd1306-128x64_vcomh0-i2c)
-    * [SSD1306 128X64_ALT0](#ssd1306-128x64_alt0-i2c)
+    * [SSD1306 128X64_NONAME](#ssd1306-128x64_noname)
+    * [SSD1306 128X64_VCOMH0](#ssd1306-128x64_vcomh0)
+    * [SSD1306 128X64_ALT0](#ssd1306-128x64_alt0)
+    * [SSD1312 128X64_NONAME](#ssd1312-128x64_noname)
+    * [SSD1312 128X64_NONAME](#ssd1312-128x64_noname)
     * [SSD1306 72X40_ER](#ssd1306-72x40_er)
     * [SSD1306 72X40_ER](#ssd1306-72x40_er)
     * [SSD1306 96X40](#ssd1306-96x40)
@@ -32,55 +34,55 @@
     * [SH1106 128X64_NONAME](#sh1106-128x64_noname)
     * [SH1106 128X64_VCOMH0](#sh1106-128x64_vcomh0)
     * [SH1106 128X64_WINSTAR](#sh1106-128x64_winstar)
-    * [SH1106 128X64_NONAME](#sh1106-128x64_noname-i2c)
-    * [SH1106 128X64_VCOMH0](#sh1106-128x64_vcomh0-i2c)
-    * [SH1106 128X64_WINSTAR](#sh1106-128x64_winstar-i2c)
+    * [SH1106 128X64_NONAME](#sh1106-128x64_noname)
+    * [SH1106 128X64_VCOMH0](#sh1106-128x64_vcomh0)
+    * [SH1106 128X64_WINSTAR](#sh1106-128x64_winstar)
     * [SH1106 72X40_WISE](#sh1106-72x40_wise)
-    * [SH1106 72X40_WISE](#sh1106-72x40_wise-i2c)
+    * [SH1106 72X40_WISE](#sh1106-72x40_wise)
     * [SH1106 64X32](#sh1106-64x32)
-    * [SH1106 64X32](#sh1106-64x32-i2c)
+    * [SH1106 64X32](#sh1106-64x32)
     * [SH1107 64X128](#sh1107-64x128)
-    * [SH1107 64X128](#sh1107-64x128-i2c)
+    * [SH1107 64X128](#sh1107-64x128)
     * [SH1107 SEEED_96X96](#sh1107-seeed_96x96)
-    * [SH1107 SEEED_96X96](#sh1107-seeed_96x96-i2c)
+    * [SH1107 SEEED_96X96](#sh1107-seeed_96x96)
     * [SH1107 128X80](#sh1107-128x80)
-    * [SH1107 128X80](#sh1107-128x80-i2c)
+    * [SH1107 128X80](#sh1107-128x80)
     * [SH1107 128X128](#sh1107-128x128)
     * [SH1107 PIMORONI_128X128](#sh1107-pimoroni_128x128)
     * [SH1107 SEEED_128X128](#sh1107-seeed_128x128)
-    * [SH1107 128X128](#sh1107-128x128-i2c)
-    * [SH1107 PIMORONI_128X128](#sh1107-pimoroni_128x128-i2c)
-    * [SH1107 SEEED_128X128](#sh1107-seeed_128x128-i2c)
+    * [SH1107 128X128](#sh1107-128x128)
+    * [SH1107 PIMORONI_128X128](#sh1107-pimoroni_128x128)
+    * [SH1107 SEEED_128X128](#sh1107-seeed_128x128)
     * [SH1108 160X160](#sh1108-160x160)
-    * [SH1108 160X160](#sh1108-160x160-i2c)
+    * [SH1108 160X160](#sh1108-160x160)
     * [SH1122 256X64](#sh1122-256x64)
-    * [SH1122 256X64](#sh1122-256x64-i2c)
+    * [SH1122 256X64](#sh1122-256x64)
     * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
     * [SSD1306 128X32_WINSTAR](#ssd1306-128x32_winstar)
-    * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision-i2c)
-    * [SSD1306 128X32_WINSTAR](#ssd1306-128x32_winstar-i2c)
+    * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
+    * [SSD1306 128X32_WINSTAR](#ssd1306-128x32_winstar)
     * [SSD1306 102X64_EA_OLEDS102](#ssd1306-102x64_ea_oleds102)
-    * [SSD1306 102X64_EA_OLEDS102](#ssd1306-102x64_ea_oleds102-i2c)
+    * [SSD1306 102X64_EA_OLEDS102](#ssd1306-102x64_ea_oleds102)
     * [SH1106 128X32_VISIONOX](#sh1106-128x32_visionox)
-    * [SH1106 128X32_VISIONOX](#sh1106-128x32_visionox-i2c)
+    * [SH1106 128X32_VISIONOX](#sh1106-128x32_visionox)
     * [SSD1306 64X48_ER](#ssd1306-64x48_er)
-    * [SSD1306 64X48_ER](#ssd1306-64x48_er-i2c)
+    * [SSD1306 64X48_ER](#ssd1306-64x48_er)
     * [SSD1306 48X64_WINSTAR](#ssd1306-48x64_winstar)
-    * [SSD1306 48X64_WINSTAR](#ssd1306-48x64_winstar-i2c)
+    * [SSD1306 48X64_WINSTAR](#ssd1306-48x64_winstar)
     * [SSD1306 64X32_NONAME](#ssd1306-64x32_noname)
     * [SSD1306 64X32_1F](#ssd1306-64x32_1f)
-    * [SSD1306 64X32_NONAME](#ssd1306-64x32_noname-i2c)
-    * [SSD1306 64X32_1F](#ssd1306-64x32_1f-i2c)
+    * [SSD1306 64X32_NONAME](#ssd1306-64x32_noname)
+    * [SSD1306 64X32_1F](#ssd1306-64x32_1f)
     * [SSD1306 96X16_ER](#ssd1306-96x16_er)
-    * [SSD1306 96X16_ER](#ssd1306-96x16_er-i2c)
+    * [SSD1306 96X16_ER](#ssd1306-96x16_er)
     * [SSD1309 128X64_NONAME2](#ssd1309-128x64_noname2)
-    * [SSD1309 128X64_NONAME2](#ssd1309-128x64_noname2-i2c)
+    * [SSD1309 128X64_NONAME2](#ssd1309-128x64_noname2)
     * [SSD1309 128X64_NONAME0](#ssd1309-128x64_noname0)
-    * [SSD1309 128X64_NONAME0](#ssd1309-128x64_noname0-i2c)
+    * [SSD1309 128X64_NONAME0](#ssd1309-128x64_noname0)
     * [SSD1316 128X32](#ssd1316-128x32)
-    * [SSD1316 128X32](#ssd1316-128x32-i2c)
+    * [SSD1316 128X32](#ssd1316-128x32)
     * [SSD1317 96X96](#ssd1317-96x96)
-    * [SSD1317 96X96](#ssd1317-96x96-i2c)
+    * [SSD1317 96X96](#ssd1317-96x96)
     * [SSD1318 128X96](#ssd1318-128x96)
     * [SSD1318 128X96_XCP](#ssd1318-128x96_xcp)
     * [SSD1318 128X96](#ssd1318-128x96)
@@ -183,6 +185,10 @@
     * [ST7567 ENH_DG128064](#st7567-enh_dg128064)
     * [ST7567 ENH_DG128064I](#st7567-enh_dg128064i)
     * [ST7567 OS12864](#st7567-os12864)
+    * [ST7567 JLX12864](#st7567-jlx12864)
+    * [ST7567 ENH_DG128064](#st7567-enh_dg128064)
+    * [ST7567 ENH_DG128064I](#st7567-enh_dg128064i)
+    * [ST7567 OS12864](#st7567-os12864)
     * [ST7567 64X32](#st7567-64x32)
     * [ST7567 HEM6432](#st7567-hem6432)
     * [ST7567 122X32](#st7567-122x32)
@@ -238,6 +244,8 @@
     * [T6963 160X80](#t6963-160x80)
     * [SSD1320 160X32](#ssd1320-160x32)
     * [SSD1320 160X132](#ssd1320-160x132)
+    * [SSD1320 160X80](#ssd1320-160x80)
+    * [SSD1320 160X80](#ssd1320-160x80)
     * [SSD1322 NHD_256X64](#ssd1322-nhd_256x64)
     * [SSD1322 NHD_128X64](#ssd1322-nhd_128x64)
     * [SSD1606 172X72](#ssd1606-172x72)
@@ -4329,6 +4337,42 @@ Controller "ssd1320", Display "160x132"  [Description]
  * U8G2_SSD1320_160X132_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 160 bytes]
  * U8G2_SSD1320_160X132_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 320 bytes]
  * U8G2_SSD1320_160X132_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 2720 bytes]
+
+## SSD1320 160X80
+Controller "ssd1320", Display "160x80"  [Description]
+ * U8G2_SSD1320_160X80_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) [page buffer, size = 160 bytes]
+ * U8G2_SSD1320_160X80_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) [page buffer, size = 320 bytes]
+ * U8G2_SSD1320_160X80_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) [full framebuffer, size = 1600 bytes]
+ * U8G2_SSD1320_160X80_1_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 160 bytes]
+ * U8G2_SSD1320_160X80_2_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 320 bytes]
+ * U8G2_SSD1320_160X80_F_4W_HW_SPI(rotation, cs, dc [, reset]) [full framebuffer, size = 1600 bytes]
+ * U8G2_SSD1320_160X80_1_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 160 bytes]
+ * U8G2_SSD1320_160X80_2_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 320 bytes]
+ * U8G2_SSD1320_160X80_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [full framebuffer, size = 1600 bytes]
+ * U8G2_SSD1320_160X80_1_3W_SW_SPI(rotation, clock, data, cs [, reset]) [page buffer, size = 160 bytes]
+ * U8G2_SSD1320_160X80_2_3W_SW_SPI(rotation, clock, data, cs [, reset]) [page buffer, size = 320 bytes]
+ * U8G2_SSD1320_160X80_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) [full framebuffer, size = 1600 bytes]
+ * U8G2_SSD1320_160X80_1_3W_HW_SPI(rotation, cs [, reset]) [page buffer, size = 160 bytes]
+ * U8G2_SSD1320_160X80_2_3W_HW_SPI(rotation, cs [, reset]) [page buffer, size = 320 bytes]
+ * U8G2_SSD1320_160X80_F_3W_HW_SPI(rotation, cs [, reset]) [full framebuffer, size = 1600 bytes]
+ * U8G2_SSD1320_160X80_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 160 bytes]
+ * U8G2_SSD1320_160X80_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 320 bytes]
+ * U8G2_SSD1320_160X80_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 1600 bytes]
+ * U8G2_SSD1320_160X80_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 160 bytes]
+ * U8G2_SSD1320_160X80_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 320 bytes]
+ * U8G2_SSD1320_160X80_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 1600 bytes]
+
+## SSD1320 160X80
+Controller "ssd1320", Display "160x80"  [Description]
+ * U8G2_SSD1320_160X80_1_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 160 bytes]
+ * U8G2_SSD1320_160X80_2_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 320 bytes]
+ * U8G2_SSD1320_160X80_F_SW_I2C(rotation, clock,  data [,  reset]) [full framebuffer, size = 1600 bytes]
+ * U8G2_SSD1320_160X80_1_HW_I2C(rotation, [reset [, clock, data]]) [page buffer, size = 160 bytes]
+ * U8G2_SSD1320_160X80_2_HW_I2C(rotation, [reset [, clock, data]]) [page buffer, size = 320 bytes]
+ * U8G2_SSD1320_160X80_F_HW_I2C(rotation, [reset [, clock, data]]) [full framebuffer, size = 1600 bytes]
+ * U8G2_SSD1320_160X80_1_2ND_HW_I2C(rotation, [reset]) [page buffer, size = 160 bytes]
+ * U8G2_SSD1320_160X80_2_2ND_HW_I2C(rotation, [reset]) [page buffer, size = 320 bytes]
+ * U8G2_SSD1320_160X80_F_2ND_HW_I2C(rotation, [reset]) [full framebuffer, size = 1600 bytes]
 
 ## SSD1322 NHD_256X64
 Controller "ssd1322", Display "nhd_256x64"  [Description]

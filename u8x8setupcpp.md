@@ -21,6 +21,8 @@
     * [SSD1306 128X64_NONAME](#ssd1306-128x64_noname)
     * [SSD1306 128X64_VCOMH0](#ssd1306-128x64_vcomh0)
     * [SSD1306 128X64_ALT0](#ssd1306-128x64_alt0)
+    * [SSD1312 128X64_NONAME](#ssd1312-128x64_noname)
+    * [SSD1312 128X64_NONAME](#ssd1312-128x64_noname)
     * [SSD1306 72X40_ER](#ssd1306-72x40_er)
     * [SSD1306 72X40_ER](#ssd1306-72x40_er)
     * [SSD1306 96X40](#ssd1306-96x40)
@@ -160,6 +162,10 @@
     * [ST7567 ENH_DG128064](#st7567-enh_dg128064)
     * [ST7567 ENH_DG128064I](#st7567-enh_dg128064i)
     * [ST7567 OS12864](#st7567-os12864)
+    * [ST7567 JLX12864](#st7567-jlx12864)
+    * [ST7567 ENH_DG128064](#st7567-enh_dg128064)
+    * [ST7567 ENH_DG128064I](#st7567-enh_dg128064i)
+    * [ST7567 OS12864](#st7567-os12864)
     * [ST7567 64X32](#st7567-64x32)
     * [ST7567 HEM6432](#st7567-hem6432)
     * [ST7567 122X32](#st7567-122x32)
@@ -202,6 +208,8 @@
     * [HD44102 100X64](#hd44102-100x64)
     * [SSD1320 160X32](#ssd1320-160x32)
     * [SSD1320 160X132](#ssd1320-160x132)
+    * [SSD1320 160X80](#ssd1320-160x80)
+    * [SSD1320 160X80](#ssd1320-160x80)
     * [SSD1322 NHD_256X64](#ssd1322-nhd_256x64)
     * [SSD1322 NHD_128X64](#ssd1322-nhd_128x64)
     * [SSD1606 172X72](#ssd1606-172x72)
@@ -2117,6 +2125,24 @@ depending on your display).
 | U8X8_SSD1320_160X132_3W_HW_SPI(cs [, reset]) |
 | U8X8_SSD1320_160X132_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1320_160X132_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SSD1320 160X80
+| Controller "ssd1320", Display "160x80" |
+|---|
+| U8X8_SSD1320_160X80_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1320_160X80_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1320_160X80_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1320_160X80_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1320_160X80_3W_HW_SPI(cs [, reset]) |
+| U8X8_SSD1320_160X80_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1320_160X80_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SSD1320 160X80
+| Controller "ssd1320", Display "160x80" |
+|---|
+| U8X8_SSD1320_160X80_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SSD1320_160X80_HW_I2C([reset [, clock, data]]) |
+| U8X8_SSD1320_160X80_2ND_HW_I2C([reset]) |
 
 ## SSD1322 NHD_256X64
 | Controller "ssd1322", Display "nhd_256x64" |
