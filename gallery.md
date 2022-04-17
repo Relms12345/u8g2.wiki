@@ -67,8 +67,8 @@
 
 ![img/u8g2_ssd1320.jpg](img/u8g2_ssd1320.jpg)
 
-Bright SSD1320 OLED with an unusual reflectingmirroring background. This background
-appears as orange grid on the image but looks really cool (and not at all orange) in reality.
+Bright SSD1320 OLED with an unusual reflecting (mirror-like) background. This background
+appears as orange grid on the image, but looks really cool (and not at all orange) in reality.
 
 Constructor:
 ```
