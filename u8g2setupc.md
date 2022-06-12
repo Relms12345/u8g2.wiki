@@ -108,6 +108,9 @@
     * [ST7920 256X32](#st7920-256x32)
     * [ST7920 256X32](#st7920-256x32)
     * [ST7920 256X32](#st7920-256x32)
+    * [ST7920 160X32](#st7920-160x32)
+    * [ST7920 160X32](#st7920-160x32)
+    * [ST7920 160X32](#st7920-160x32)
     * [ST7920 192X32](#st7920-192x32)
     * [ST7920 192X32](#st7920-192x32)
     * [ST7920 192X32](#st7920-192x32)
@@ -186,6 +189,7 @@
     * [ST7567 64X32](#st7567-64x32)
     * [ST7567 HEM6432](#st7567-hem6432)
     * [ST7567 122X32](#st7567-122x32)
+    * [ST7567 ERC13232](#st7567-erc13232)
     * [ST7571 128X128](#st7571-128x128)
     * [ST7571 128X128](#st7571-128x128)
     * [ST7571 128X96](#st7571-128x96)
@@ -1822,6 +1826,30 @@ Controller "st7920", Display "256x32"  [Description]
  * u8g2_Setup_st7920_s_256x32_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 256 bytes]
  * u8g2_Setup_st7920_s_256x32_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 512 bytes]
  * u8g2_Setup_st7920_s_256x32_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 1024 bytes]
+
+## ST7920 160X32
+Controller "st7920", Display "160x32"  [Description]
+ * u8g2_Setup_st7920_p_160x32_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 160 bytes]
+ * u8g2_Setup_st7920_p_160x32_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 320 bytes]
+ * u8g2_Setup_st7920_p_160x32_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [full framebuffer, size = 640 bytes]
+
+## ST7920 160X32
+Controller "st7920", Display "160x32"  [Description]
+ * u8g2_Setup_st7920_160x32_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 160 bytes]
+ * u8g2_Setup_st7920_160x32_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 320 bytes]
+ * u8g2_Setup_st7920_160x32_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [full framebuffer, size = 640 bytes]
+
+## ST7920 160X32
+Controller "st7920", Display "160x32"  [Description]
+ * u8g2_Setup_st7920_s_160x32_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 160 bytes]
+ * u8g2_Setup_st7920_s_160x32_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 320 bytes]
+ * u8g2_Setup_st7920_s_160x32_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [full framebuffer, size = 640 bytes]
+ * u8g2_Setup_st7920_s_160x32_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 160 bytes]
+ * u8g2_Setup_st7920_s_160x32_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 320 bytes]
+ * u8g2_Setup_st7920_s_160x32_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 640 bytes]
+ * u8g2_Setup_st7920_s_160x32_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 160 bytes]
+ * u8g2_Setup_st7920_s_160x32_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 320 bytes]
+ * u8g2_Setup_st7920_s_160x32_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 640 bytes]
 
 ## ST7920 192X32
 Controller "st7920", Display "192x32"  [Description]
