@@ -1799,6 +1799,15 @@ depending on your display).
 | U8X8_ST7567_122X32_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7567_122X32_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
+## ST7567 ERC13232
+| Controller "st7567", Display "erc13232" |
+|---|
+| U8X8_ST7567_ERC13232_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_ST7567_ERC13232_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7567_ERC13232_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7567_ERC13232_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_ST7567_ERC13232_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
 ## ST7571 128X128
 | Controller "st7571", Display "128x128" |
 |---|

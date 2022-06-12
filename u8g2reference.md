@@ -327,6 +327,7 @@ void u8g2_DrawButtonUTF8(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, u8g2_uint_t
     * `padding_v`: Extra space above and below the text.
     * `text`: UTF8 encoded string which will be drawn on the display.
   * **Returns:**
+  * **Note:** Font mode is set to 1 by this function (see [setFontMode](u8g2reference#setfontmode))
   * **See also:** [setFont](u8g2reference#setfont) [drawUTF8](u8g2reference#drawutf8)
   * **Example 1:** Left adjusted text with 2 pixel space (`padding_h=2` and `padding_v=2`)  around the text and a 2 pixel border (`BW2`).
 ```
