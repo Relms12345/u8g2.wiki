@@ -493,12 +493,28 @@
 | u8x8_Setup(u8x8, u8x8_d_sh1107_seeed_96x96, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_sh1107_seeed_96x96, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
 
+## SH1107 HJR_OEL1M0201_96X96
+| Controller "sh1107", Display "hjr_oel1m0201_96x96" |
+|---|
+| u8x8_Setup(u8x8, u8x8_d_sh1107_hjr_oel1m0201_96x96, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_sh1107_hjr_oel1m0201_96x96, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_sh1107_hjr_oel1m0201_96x96, u8x8_cad_001, uc specific, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_sh1107_hjr_oel1m0201_96x96, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_sh1107_hjr_oel1m0201_96x96, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
 ## SH1107 SEEED_96X96
 | Controller "sh1107", Display "seeed_96x96" |
 |---|
 | u8x8_Setup(u8x8, u8x8_d_sh1107_seeed_96x96, u8x8_cad_ssd13xx_fast_i2c, u8x8_byte_sw_i2c, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_sh1107_seeed_96x96, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_sh1107_seeed_96x96, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
+
+## SH1107 HJR_OEL1M0201_96X96
+| Controller "sh1107", Display "hjr_oel1m0201_96x96" |
+|---|
+| u8x8_Setup(u8x8, u8x8_d_sh1107_hjr_oel1m0201_96x96, u8x8_cad_ssd13xx_fast_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_sh1107_hjr_oel1m0201_96x96, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_sh1107_hjr_oel1m0201_96x96, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
 
 ## SH1107 128X80
 | Controller "sh1107", Display "128x80" |
@@ -509,12 +525,28 @@
 | u8x8_Setup(u8x8, u8x8_d_sh1107_128x80, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_sh1107_128x80, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
 
+## SH1107 TK078F288_80X128
+| Controller "sh1107", Display "tk078f288_80x128" |
+|---|
+| u8x8_Setup(u8x8, u8x8_d_sh1107_tk078f288_80x128, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_sh1107_tk078f288_80x128, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_sh1107_tk078f288_80x128, u8x8_cad_001, uc specific, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_sh1107_tk078f288_80x128, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_sh1107_tk078f288_80x128, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
 ## SH1107 128X80
 | Controller "sh1107", Display "128x80" |
 |---|
 | u8x8_Setup(u8x8, u8x8_d_sh1107_128x80, u8x8_cad_ssd13xx_fast_i2c, u8x8_byte_sw_i2c, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_sh1107_128x80, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_sh1107_128x80, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
+
+## SH1107 TK078F288_80X128
+| Controller "sh1107", Display "tk078f288_80x128" |
+|---|
+| u8x8_Setup(u8x8, u8x8_d_sh1107_tk078f288_80x128, u8x8_cad_ssd13xx_fast_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_sh1107_tk078f288_80x128, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_sh1107_tk078f288_80x128, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
 
 ## SH1107 128X128
 | Controller "sh1107", Display "128x128" |
@@ -1902,6 +1934,16 @@
 | u8x8_Setup(u8x8, u8x8_d_gu800_128x64, u8x8_gu800_cad_110, u8x8_byte_4wire_sw_spi, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_gu800_128x64, u8x8_gu800_cad_110, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_gu800_128x64, u8x8_gu800_cad_110, u8x8_byte_8bit_8080mode, uC specific) |
+
+## GP1287AI 256X50
+| Controller "gp1287ai", Display "256x50" |
+|---|
+| u8x8_Setup(u8x8, u8x8_d_gp1287ai_256x50, u8x8_cad_empty, u8x8_byte_4wire_sw_spi, uC specific) |
+
+## GP1247AI 253X63
+| Controller "gp1247ai", Display "253x63" |
+|---|
+| u8x8_Setup(u8x8, u8x8_d_gp1247ai_253x63, u8x8_cad_empty, u8x8_byte_4wire_sw_spi, uC specific) |
 
 # Links
  * [U8g2 C Setup](u8g2setupc)

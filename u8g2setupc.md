@@ -855,6 +855,24 @@ Controller "sh1107", Display "seeed_96x96"  [Description]
  * u8g2_Setup_sh1107_seeed_96x96_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 192 bytes]
  * u8g2_Setup_sh1107_seeed_96x96_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [full framebuffer, size = 1152 bytes]
 
+## SH1107 HJR_OEL1M0201_96X96
+Controller "sh1107", Display "hjr_oel1m0201_96x96"  [Description]
+ * u8g2_Setup_sh1107_hjr_oel1m0201_96x96_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 96 bytes]
+ * u8g2_Setup_sh1107_hjr_oel1m0201_96x96_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 192 bytes]
+ * u8g2_Setup_sh1107_hjr_oel1m0201_96x96_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [full framebuffer, size = 1152 bytes]
+ * u8g2_Setup_sh1107_hjr_oel1m0201_96x96_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) [page buffer, size = 96 bytes]
+ * u8g2_Setup_sh1107_hjr_oel1m0201_96x96_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) [page buffer, size = 192 bytes]
+ * u8g2_Setup_sh1107_hjr_oel1m0201_96x96_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) [full framebuffer, size = 1152 bytes]
+ * u8g2_Setup_sh1107_hjr_oel1m0201_96x96_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 96 bytes]
+ * u8g2_Setup_sh1107_hjr_oel1m0201_96x96_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 192 bytes]
+ * u8g2_Setup_sh1107_hjr_oel1m0201_96x96_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 1152 bytes]
+ * u8g2_Setup_sh1107_hjr_oel1m0201_96x96_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 96 bytes]
+ * u8g2_Setup_sh1107_hjr_oel1m0201_96x96_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 192 bytes]
+ * u8g2_Setup_sh1107_hjr_oel1m0201_96x96_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [full framebuffer, size = 1152 bytes]
+ * u8g2_Setup_sh1107_hjr_oel1m0201_96x96_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 96 bytes]
+ * u8g2_Setup_sh1107_hjr_oel1m0201_96x96_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 192 bytes]
+ * u8g2_Setup_sh1107_hjr_oel1m0201_96x96_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [full framebuffer, size = 1152 bytes]
+
 ## SH1107 SEEED_96X96
 Controller "sh1107", Display "seeed_96x96"  [Description]
  * u8g2_Setup_sh1107_i2c_seeed_96x96_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) [page buffer, size = 96 bytes]
@@ -866,6 +884,18 @@ Controller "sh1107", Display "seeed_96x96"  [Description]
  * u8g2_Setup_sh1107_i2c_seeed_96x96_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 96 bytes]
  * u8g2_Setup_sh1107_i2c_seeed_96x96_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 192 bytes]
  * u8g2_Setup_sh1107_i2c_seeed_96x96_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 1152 bytes]
+
+## SH1107 HJR_OEL1M0201_96X96
+Controller "sh1107", Display "hjr_oel1m0201_96x96"  [Description]
+ * u8g2_Setup_sh1107_i2c_hjr_oel1m0201_96x96_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) [page buffer, size = 96 bytes]
+ * u8g2_Setup_sh1107_i2c_hjr_oel1m0201_96x96_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) [page buffer, size = 192 bytes]
+ * u8g2_Setup_sh1107_i2c_hjr_oel1m0201_96x96_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) [full framebuffer, size = 1152 bytes]
+ * u8g2_Setup_sh1107_i2c_hjr_oel1m0201_96x96_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 96 bytes]
+ * u8g2_Setup_sh1107_i2c_hjr_oel1m0201_96x96_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 192 bytes]
+ * u8g2_Setup_sh1107_i2c_hjr_oel1m0201_96x96_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 1152 bytes]
+ * u8g2_Setup_sh1107_i2c_hjr_oel1m0201_96x96_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 96 bytes]
+ * u8g2_Setup_sh1107_i2c_hjr_oel1m0201_96x96_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 192 bytes]
+ * u8g2_Setup_sh1107_i2c_hjr_oel1m0201_96x96_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 1152 bytes]
 
 ## SH1107 128X80
 Controller "sh1107", Display "128x80"  [Description]
@@ -885,6 +915,24 @@ Controller "sh1107", Display "128x80"  [Description]
  * u8g2_Setup_sh1107_128x80_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 160 bytes]
  * u8g2_Setup_sh1107_128x80_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [full framebuffer, size = 1280 bytes]
 
+## SH1107 TK078F288_80X128
+Controller "sh1107", Display "tk078f288_80x128"  [Description]
+ * u8g2_Setup_sh1107_tk078f288_80x128_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 80 bytes]
+ * u8g2_Setup_sh1107_tk078f288_80x128_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 160 bytes]
+ * u8g2_Setup_sh1107_tk078f288_80x128_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [full framebuffer, size = 1280 bytes]
+ * u8g2_Setup_sh1107_tk078f288_80x128_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) [page buffer, size = 80 bytes]
+ * u8g2_Setup_sh1107_tk078f288_80x128_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) [page buffer, size = 160 bytes]
+ * u8g2_Setup_sh1107_tk078f288_80x128_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) [full framebuffer, size = 1280 bytes]
+ * u8g2_Setup_sh1107_tk078f288_80x128_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 80 bytes]
+ * u8g2_Setup_sh1107_tk078f288_80x128_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 160 bytes]
+ * u8g2_Setup_sh1107_tk078f288_80x128_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 1280 bytes]
+ * u8g2_Setup_sh1107_tk078f288_80x128_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 80 bytes]
+ * u8g2_Setup_sh1107_tk078f288_80x128_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 160 bytes]
+ * u8g2_Setup_sh1107_tk078f288_80x128_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [full framebuffer, size = 1280 bytes]
+ * u8g2_Setup_sh1107_tk078f288_80x128_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 80 bytes]
+ * u8g2_Setup_sh1107_tk078f288_80x128_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 160 bytes]
+ * u8g2_Setup_sh1107_tk078f288_80x128_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [full framebuffer, size = 1280 bytes]
+
 ## SH1107 128X80
 Controller "sh1107", Display "128x80"  [Description]
  * u8g2_Setup_sh1107_i2c_128x80_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) [page buffer, size = 80 bytes]
@@ -896,6 +944,18 @@ Controller "sh1107", Display "128x80"  [Description]
  * u8g2_Setup_sh1107_i2c_128x80_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 80 bytes]
  * u8g2_Setup_sh1107_i2c_128x80_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 160 bytes]
  * u8g2_Setup_sh1107_i2c_128x80_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 1280 bytes]
+
+## SH1107 TK078F288_80X128
+Controller "sh1107", Display "tk078f288_80x128"  [Description]
+ * u8g2_Setup_sh1107_i2c_tk078f288_80x128_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) [page buffer, size = 80 bytes]
+ * u8g2_Setup_sh1107_i2c_tk078f288_80x128_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) [page buffer, size = 160 bytes]
+ * u8g2_Setup_sh1107_i2c_tk078f288_80x128_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) [full framebuffer, size = 1280 bytes]
+ * u8g2_Setup_sh1107_i2c_tk078f288_80x128_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 80 bytes]
+ * u8g2_Setup_sh1107_i2c_tk078f288_80x128_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 160 bytes]
+ * u8g2_Setup_sh1107_i2c_tk078f288_80x128_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 1280 bytes]
+ * u8g2_Setup_sh1107_i2c_tk078f288_80x128_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 80 bytes]
+ * u8g2_Setup_sh1107_i2c_tk078f288_80x128_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 160 bytes]
+ * u8g2_Setup_sh1107_i2c_tk078f288_80x128_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 1280 bytes]
 
 ## SH1107 128X128
 Controller "sh1107", Display "128x128"  [Description]
@@ -3417,6 +3477,18 @@ Controller "ist3020", Display "erc19264"  [Description]
  * u8g2_Setup_ist3020_erc19264_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 384 bytes]
  * u8g2_Setup_ist3020_erc19264_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [full framebuffer, size = 1536 bytes]
 
+## IST3088 320X240
+Controller "ist3088", Display "320x240"  [Description]
+ * u8g2_Setup_ist3088_320x240_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 320 bytes]
+ * u8g2_Setup_ist3088_320x240_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 640 bytes]
+ * u8g2_Setup_ist3088_320x240_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [full framebuffer, size = 9600 bytes]
+ * u8g2_Setup_ist3088_320x240_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 320 bytes]
+ * u8g2_Setup_ist3088_320x240_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 640 bytes]
+ * u8g2_Setup_ist3088_320x240_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [full framebuffer, size = 9600 bytes]
+ * u8g2_Setup_ist3088_320x240_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 320 bytes]
+ * u8g2_Setup_ist3088_320x240_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 640 bytes]
+ * u8g2_Setup_ist3088_320x240_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [full framebuffer, size = 9600 bytes]
+
 ## IST7920 128X128
 Controller "ist7920", Display "128x128"  [Description]
  * u8g2_Setup_ist7920_128x128_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 128 bytes]
@@ -3779,6 +3851,18 @@ Controller "gu800", Display "128x64"  [Description]
  * u8g2_Setup_gu800_128x64_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 128 bytes]
  * u8g2_Setup_gu800_128x64_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 256 bytes]
  * u8g2_Setup_gu800_128x64_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [full framebuffer, size = 1024 bytes]
+
+## GP1287AI 256X50
+Controller "gp1287ai", Display "256x50"  [Description]
+ * u8g2_Setup_gp1287ai_256x50_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_gp1287ai_256x50_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 512 bytes]
+ * u8g2_Setup_gp1287ai_256x50_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [full framebuffer, size = 1792 bytes]
+
+## GP1247AI 253X63
+Controller "gp1247ai", Display "253x63"  [Description]
+ * u8g2_Setup_gp1247ai_253x63_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_gp1247ai_253x63_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 512 bytes]
+ * u8g2_Setup_gp1247ai_253x63_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [full framebuffer, size = 2048 bytes]
 
 ## A2PRINTER 384X240
 Controller "a2printer", Display "384x240"  [Description]

@@ -629,12 +629,30 @@ depending on your display).
 | U8X8_SH1107_SEEED_96X96_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SH1107_SEEED_96X96_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
+## SH1107 HJR_OEL1M0201_96X96
+| Controller "sh1107", Display "hjr_oel1m0201_96x96" |
+|---|
+| U8X8_SH1107_HJR_OEL1M0201_96X96_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SH1107_HJR_OEL1M0201_96X96_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SH1107_HJR_OEL1M0201_96X96_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SH1107_HJR_OEL1M0201_96X96_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SH1107_HJR_OEL1M0201_96X96_3W_HW_SPI(cs [, reset]) |
+| U8X8_SH1107_HJR_OEL1M0201_96X96_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SH1107_HJR_OEL1M0201_96X96_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
 ## SH1107 SEEED_96X96
 | Controller "sh1107", Display "seeed_96x96" |
 |---|
 | U8X8_SH1107_SEEED_96X96_SW_I2C(clock,  data [,  reset]) |
 | U8X8_SH1107_SEEED_96X96_HW_I2C([reset [, clock, data]]) |
 | U8X8_SH1107_SEEED_96X96_2ND_HW_I2C([reset]) |
+
+## SH1107 HJR_OEL1M0201_96X96
+| Controller "sh1107", Display "hjr_oel1m0201_96x96" |
+|---|
+| U8X8_SH1107_HJR_OEL1M0201_96X96_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SH1107_HJR_OEL1M0201_96X96_HW_I2C([reset [, clock, data]]) |
+| U8X8_SH1107_HJR_OEL1M0201_96X96_2ND_HW_I2C([reset]) |
 
 ## SH1107 128X80
 | Controller "sh1107", Display "128x80" |
@@ -647,12 +665,30 @@ depending on your display).
 | U8X8_SH1107_128X80_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SH1107_128X80_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
+## SH1107 TK078F288_80X128
+| Controller "sh1107", Display "tk078f288_80x128" |
+|---|
+| U8X8_SH1107_TK078F288_80X128_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SH1107_TK078F288_80X128_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SH1107_TK078F288_80X128_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SH1107_TK078F288_80X128_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SH1107_TK078F288_80X128_3W_HW_SPI(cs [, reset]) |
+| U8X8_SH1107_TK078F288_80X128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SH1107_TK078F288_80X128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
 ## SH1107 128X80
 | Controller "sh1107", Display "128x80" |
 |---|
 | U8X8_SH1107_128X80_SW_I2C(clock,  data [,  reset]) |
 | U8X8_SH1107_128X80_HW_I2C([reset [, clock, data]]) |
 | U8X8_SH1107_128X80_2ND_HW_I2C([reset]) |
+
+## SH1107 TK078F288_80X128
+| Controller "sh1107", Display "tk078f288_80x128" |
+|---|
+| U8X8_SH1107_TK078F288_80X128_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SH1107_TK078F288_80X128_HW_I2C([reset [, clock, data]]) |
+| U8X8_SH1107_TK078F288_80X128_2ND_HW_I2C([reset]) |
 
 ## SH1107 128X128
 | Controller "sh1107", Display "128x128" |
@@ -2256,6 +2292,20 @@ depending on your display).
 | U8X8_GU800_128X64_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_GU800_128X64_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_GU800_128X64_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## GP1287AI 256X50
+| Controller "gp1287ai", Display "256x50" |
+|---|
+| U8X8_GP1287AI_256X50_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_GP1287AI_256X50_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_GP1287AI_256X50_2ND_4W_HW_SPI(cs, dc [, reset]) |
+
+## GP1247AI 253X63
+| Controller "gp1247ai", Display "253x63" |
+|---|
+| U8X8_GP1247AI_253X63_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_GP1247AI_253X63_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_GP1247AI_253X63_2ND_4W_HW_SPI(cs, dc [, reset]) |
 
 # Links 
  * [U8g2 C Setup](u8g2setupc)
