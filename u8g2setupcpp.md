@@ -4390,6 +4390,12 @@ Controller "lc7981", Display "240x64"  [Description]
  * U8G2_LC7981_240X64_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 480 bytes]
  * U8G2_LC7981_240X64_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 1920 bytes]
 
+## LC7981 128X128
+Controller "lc7981", Display "128x128"  [Description]
+ * U8G2_LC7981_128X128_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 128 bytes]
+ * U8G2_LC7981_128X128_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 256 bytes]
+ * U8G2_LC7981_128X128_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 2048 bytes]
+
 ## T6963 240X128
 Controller "t6963", Display "240x128"  [Description]
  * U8G2_T6963_240X128_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 240 bytes]

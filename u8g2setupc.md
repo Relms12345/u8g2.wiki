@@ -287,8 +287,21 @@ u8g2_Setup_ssd1306_i2c_128x64_noname_2(&u8g2, U8G2_R0, u8x8_byte_sw_i2c, u8x8_gp
 u8g2_InitInterface(&u8g2); // just init the interface, do not reset the display, do not send any data to the display
 ```
 
+# Setup Procedure List
 
 
+## Setup Naming Convention
+
+Each setup procedure name has the following naming convention:
+
+`u8g2_Setup_<display>_<i2c>_<memory>`
+
+ * `<display>`: Describes the display name and subtype (dimention, configuration options)
+ * `<i2c>`: I2C protocol requires special care. If the display supports I2C communication interface, 
+  then there is a special setup procedure for I2C, which includes the string "i2c" in the procedure name.
+ * `<memory>`: This is `1`, `2` or `f` for one page, two page or full page mode.
+
+## Setup Arguments
 
 All available setup procedure are listed in the rest of the document. Each setup 
 procedure requires four arguments:
@@ -324,7 +337,8 @@ the SPI interface with a display which does not support SPI.
 
 The last argument is discussed here: [Porting-to-new-MCU-platform](Porting-to-new-MCU-platform)
 
-## Using dynamically allocated page buffers
+# Using dynamically allocated page buffers
+
 To use dynamically allocated page buffers, a slightly modified setup sequence must be followed and the following line must be uncommented in _u8g2.h_: `//#define U8G2_USE_DYNAMIC_ALLOC`.
 
 The corresponding setup sequence could look as follows:
@@ -3560,6 +3574,12 @@ Controller "lc7981", Display "240x64"  [Description]
  * u8g2_Setup_lc7981_240x64_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 240 bytes]
  * u8g2_Setup_lc7981_240x64_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 480 bytes]
  * u8g2_Setup_lc7981_240x64_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [full framebuffer, size = 1920 bytes]
+
+## LC7981 128X128
+Controller "lc7981", Display "128x128"  [Description]
+ * u8g2_Setup_lc7981_128x128_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_lc7981_128x128_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_lc7981_128x128_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [full framebuffer, size = 2048 bytes]
 
 ## T6963 240X128
 Controller "t6963", Display "240x128"  [Description]
