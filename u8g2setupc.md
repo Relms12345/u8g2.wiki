@@ -2,10 +2,7 @@
 [tocstart]: # (toc start)
 
   * [Introduction](#introduction)
-  * [Setup Procedure List](#setup-procedure-list)
-    * [Setup Naming Convention](#setup-naming-convention)
-    * [Setup Arguments](#setup-arguments)
-  * [Using dynamically allocated page buffers](#using-dynamically-allocated-page-buffers)
+    * [Using dynamically allocated page buffers](#using-dynamically-allocated-page-buffers)
   * [Setup Function Reference](#setup-function-reference)
     * [SSD1305 128X32_NONAME](#ssd1305-128x32_noname)
     * [SSD1305 128X32_ADAFRUIT](#ssd1305-128x32_adafruit)
@@ -41,13 +38,9 @@
     * [SH1107 64X128](#sh1107-64x128)
     * [SH1107 64X128](#sh1107-64x128)
     * [SH1107 SEEED_96X96](#sh1107-seeed_96x96)
-    * [SH1107 HJR_OEL1M0201_96X96](#sh1107-hjr_oel1m0201_96x96)
     * [SH1107 SEEED_96X96](#sh1107-seeed_96x96)
-    * [SH1107 HJR_OEL1M0201_96X96](#sh1107-hjr_oel1m0201_96x96)
     * [SH1107 128X80](#sh1107-128x80)
-    * [SH1107 TK078F288_80X128](#sh1107-tk078f288_80x128)
     * [SH1107 128X80](#sh1107-128x80)
-    * [SH1107 TK078F288_80X128](#sh1107-tk078f288_80x128)
     * [SH1107 128X128](#sh1107-128x128)
     * [SH1107 PIMORONI_128X128](#sh1107-pimoroni_128x128)
     * [SH1107 SEEED_128X128](#sh1107-seeed_128x128)
@@ -230,7 +223,6 @@
     * [ST75320 JLX320240](#st75320-jlx320240)
     * [NT7534 TG12864R](#nt7534-tg12864r)
     * [IST3020 ERC19264](#ist3020-erc19264)
-    * [IST3088 320X240](#ist3088-320x240)
     * [IST7920 128X128](#ist7920-128x128)
     * [SBN1661 122X32](#sbn1661-122x32)
     * [SED1520 122X32](#sed1520-122x32)
@@ -242,7 +234,6 @@
     * [LC7981 160X160](#lc7981-160x160)
     * [LC7981 240X128](#lc7981-240x128)
     * [LC7981 240X64](#lc7981-240x64)
-    * [LC7981 128X128](#lc7981-128x128)
     * [T6963 240X128](#t6963-240x128)
     * [T6963 240X64](#t6963-240x64)
     * [T6963 256X64](#t6963-256x64)
@@ -270,8 +261,6 @@
     * [S1D15E06 160100](#s1d15e06-160100)
     * [S1D15721 240X64](#s1d15721-240x64)
     * [GU800 128X64](#gu800-128x64)
-    * [GP1287AI 256X50](#gp1287ai-256x50)
-    * [GP1247AI 253X63](#gp1247ai-253x63)
     * [A2PRINTER 384X240](#a2printer-384x240)
   * [Links](#links)
 
@@ -310,6 +299,7 @@ Each setup procedure name has the following naming convention:
  * `<display>`: Describes the display name and subtype (dimention, configuration options)
  * `<i2c>`: I2C protocol requires special care. If the display supports I2C communication interface, 
   then there is a special setup procedure for I2C, which includes the string "i2c" in the procedure name.
+  For SPI or parallel communication, use the setup procedure without "i2c" in the procedure name.
  * `<memory>`: This is `1`, `2` or `f` for one page, two page or full page mode.
 
 ## Setup Arguments
