@@ -877,3 +877,44 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
     MUI_XYA("ID", 5, 49, 2) 
     MUI_XYA("ID", 5, 61, 3) 
     ```
+# MUI API
+
+## begin
+
+  * **C++/Arduino Prototype:**
+```
+void MUI::begin(U8G2 &u8g2, fds_t *fds, muif_t *muif_list, size_t muif_cnt)
+void mui_Init(mui_t *ui, void *graphics_data, fds_t *fds, muif_t *muif_list, size_t muif_cnt)
+ ```
+  * **Description:** Setup MUI and connect MUI to u8g2.
+  * **Arguments:** -
+    * `u8g2` : Pointer to the `u8g2` structure (C interface only).
+    * `fds`: Address of the field definition string
+    * `muif_list`: Address of the MUIF list
+    * `muif_list`: Number of entries in the MUIF list
+    * `ui`: Address of an empty and unused `mui_t` object.
+    * `graphics_data`: Address of the u8g2 C structure (C++/Arduino: `(void *)u8g2.getU8g2()`).
+  * **Returns:** -
+  * **See also:** [Minimal Example](muimanual#minimal-example) 
+  * **Example:**
+```
+U8G2_UC1701_EA_DOGS102_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
+MUIU8G2 mui;
+
+muif_t muif_list[] = {  
+  MUIF_VARIABLE("BN", NULL, mui_u8g2_btn_exit_wm_fi)
+};
+
+fds_t fds_data[] = 
+MUI_FORM(1)
+MUI_XYT("BN", 64, 30, " Select Me ")
+;
+
+void setup(void) {
+  u8g2.begin(/* menu_select_pin= */ 5, /* menu_next_pin= */ 4, /* menu_prev_pin= */ 2, /* menu_up_pin= */ U8X8_PIN_NONE, /* menu_down_pin= */ U8X8_PIN_NONE, /* menu_home_pin= */ 3);  
+  mui.begin(u8g2, fds_data, muif_list, sizeof(muif_list)/sizeof(muif_t));
+  mui.gotoForm(/* form_id= */ 1, /* initial_cursor_position= */ 0);
+}
+```
+
+

@@ -546,7 +546,7 @@ u8g2_uint_t u8g2_DrawGlyphX2(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, uint16_
 The character is placed at the specified pixel posion `x` and `y`.
 U8g2 supports the lower 16 bit of the unicode character range (plane 0/Basic Multilingual Plane): The `encoding` can be any value from 0 to 65535.
 The glyph can be drawn only, if the encoding exists in the active font.
-The `X2` variant of this function will double the size of the glyph.
+The `X2` variant of this function will double the size of the glyph  but will ignore the font direction setting.
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
     * `x`, `y`: Position of the character on the display.
