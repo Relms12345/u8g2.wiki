@@ -943,6 +943,36 @@ uint8_t mui_GotoForm(mui_t *ui, uint8_t form_id, uint8_t initial_cursor_position
   * **Returns:** 0, if the form with `id` doesn't exist.
   * **See also:** [Minimal Example](muimanual#minimal-example) 
 
+## nextField
+
+  * **C++/Arduino Prototype:**
+```
+void MUI::nextField(void)
+void mui_NextField(mui_t *ui)
+```
+  * **Description:** 
+    Send a "next field" event to the current form of the menu system. Usually this should be done, if the user hits the "next" button.
+    The menu system will usually move the cursor to the next field on the form or increment a field value.
+  * **Arguments:** -
+    * `ui` : Pointer to the `mui` structure (C interface only).
+  * **Returns:** -
+  * **See also:** [Event Mapping](muimanual#event-mapping-and-action-execution) 
+
+## prevField
+
+  * **C++/Arduino Prototype:**
+```
+void MUI::prevField(void)
+void mui_PrevField(mui_t *ui)
+```
+  * **Description:** 
+    Send a "prev field" event to the current form of the menu system. Usually this should be done, if the user hits the "previous" button.
+    The menu system will usually move the cursor to the previous field on the form or decrement a field value.
+  * **Arguments:** -
+    * `ui` : Pointer to the `mui` structure (C interface only).
+  * **Returns:** -
+  * **See also:** [Event Mapping](muimanual#event-mapping-and-action-execution) 
+
 ## restoreForm
 
   * **C++/Arduino Prototype:**
@@ -972,7 +1002,7 @@ void mui_SendSelect(mui_t *ui)
   * **Arguments:** -
     * `ui` : Pointer to the `mui` structure (C interface only).
   * **Returns:** -
-  * **See also:** [Minimal Example](muimanual#minimal-example) 
+  * **See also:** [Minimal Example](muimanual#minimal-example), [Event Mapping](muimanual#event-mapping-and-action-execution) 
 
 ## sendSelectWithExecuteOnSelectFieldSearch
 
@@ -984,11 +1014,11 @@ void mui_SendSelectWithExecuteOnSelectFieldSearch(mui_t *ui)
   * **Description:** 
     This call will search for a EXECUTE_ON_SELECT button (a button which has been defined with `MUIF_EXECUTE_ON_SELECT_BUTTON`).
     Then the "select" event is sent to this button.
-    If a EXECUTE_ON_SELECT button is not available on the form, then this function behaves like [sendSelect](#sendselect)
+    If a EXECUTE_ON_SELECT button is not available on the form, then this function behaves like [sendSelect](#sendselect).
   * **Arguments:** -
     * `ui` : Pointer to the `mui` structure (C interface only).
   * **Returns:** -
-  * **See also:** [sendSelect](#sendselect), `MUIInputVersatileRotaryEncoder.ino`
+  * **See also:** [sendSelect](#sendselect), [Event Mapping](muimanual#event-mapping-and-action-execution) , `MUIInputVersatileRotaryEncoder.ino`
 
 
 
