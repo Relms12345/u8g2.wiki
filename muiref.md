@@ -932,6 +932,7 @@ uint8_t mui_GotoForm(mui_t *ui, uint8_t form_id, uint8_t initial_cursor_position
       are enumerated in the sequence as they are defined in the FDS string.
       The value 0 will place the cursor forcus on the first selectable element of the
       given form with form number `id`. 
+      
       Additionally: If MUI is inactive, then this call will activate MUI. 
       `gotoForm` is usually called after MUI [begin](#begin).
   * **Arguments:** -
@@ -952,7 +953,7 @@ void mui_RestoreForm(mui_t *ui)
     Jump to a previously saved form and cursor position. This is identical to [gotoForm](#gotoform) 
     except that a previously saved location is used. 
     
-    The current form and cursor position is saved by the exit buttons.
+    The current form and cursor position is saved by the "exit" buttons.
   * **Arguments:** -
     * `ui` : Pointer to the `mui` structure (C interface only).
   * **Returns:** -
