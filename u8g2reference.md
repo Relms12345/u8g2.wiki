@@ -535,15 +535,18 @@ u8g2.drawFrame(3,7,25,15);
   * **C++/Arduino Prototype:**
 ```
 u8g2_uint_t U8G2::drawGlyph(u8g2_uint_t x, u8g2_uint_t y, uint16_t encoding)
+u8g2_uint_t U8G2::drawGlyphX2(u8g2_uint_t x, u8g2_uint_t y, uint16_t encoding)
 ```
   * **C Prototype:**
 ```
 u8g2_uint_t u8g2_DrawGlyph(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, uint16_t encoding);
+u8g2_uint_t u8g2_DrawGlyphX2(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, uint16_t encoding);
 ```
   * **Description:** Draw a single character. 
 The character is placed at the specified pixel posion `x` and `y`.
 U8g2 supports the lower 16 bit of the unicode character range (plane 0/Basic Multilingual Plane): The `encoding` can be any value from 0 to 65535.
 The glyph can be drawn only, if the encoding exists in the active font.
+The `X2` variant of this function will double the size of the glyph.
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
     * `x`, `y`: Position of the character on the display.
@@ -666,10 +669,12 @@ This procedure uses the current color index to draw the box. For a monochrome di
   * **C++/Arduino Prototype:**
 ```
 u8g2_uint_t U8g2::drawStr(u8g2_uint_t x, u8g2_uint_t y, const char *s)    
+u8g2_uint_t U8g2::drawStrX2(u8g2_uint_t x, u8g2_uint_t y, const char *s)    
 ```
   * **C Prototype:**
 ```
 u8g2_uint_t u8g2_DrawStr(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, const char *s);
+u8g2_uint_t u8g2_DrawStrX2(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, const char *s);
 ```
   * **Description:** Draw a string. The first character is placed at position `x` and`y`.
 Use [setFont](u8x8reference#setFont) to assign a font before 
@@ -679,6 +684,7 @@ To draw a character with encoding 127 to 255, use the C/C++/Arduino escape seque
 or equal to 256. Use [drawUTF8](u8g2reference#drawutf8) 
 or [drawGlyph](u8g2reference#drawglyph) to access glyphs with encoding 
 greater or equal to 256.
+The `X2` variant will double the size of the sting but will ignore the font direction setting.
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
     * `x`, `y`: Position of the first character on the display.
@@ -728,10 +734,12 @@ u8g2.drawTriangle(20,5, 27,50, 5,32);
   * **C++/Arduino Prototype:**
 ```
 u8g2_uint_t U8g2::drawUTF8(u8g2_uint_t x, u8g2_uint_t y, const char *s)    
+u8g2_uint_t U8g2::drawUTF8X2(u8g2_uint_t x, u8g2_uint_t y, const char *s)    
 ```
   * **C Prototype:**
 ```
 u8g2_uint_t u8g2_DrawUTF8(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, const char *s);
+u8g2_uint_t u8g2_DrawUTF8X2(u8g2_t *u8g2, u8g2_uint_t x, u8g2_uint_t y, const char *s);
 ```
   * **Description:** Draw a string which is encoded as UTF-8. There are two
 preconditions for the use of this function: (A) the C/C++/Arduino compiler must support
@@ -746,6 +754,7 @@ and the source code is more readable. The glyph can be copied and paste into the
 editor from a "char set" tool. Disadvantage: The code is less portable
 and the `strlen` function will not return the number of visible characters. Use 
 [getUTF8Len](u8x8reference#getutf8len) instead of `strlen`.
+The `X2` variant will double the size of the UTF8 sting but will ignore the font direction setting.
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
     * `x`, `y`: Position of the first character on the display.

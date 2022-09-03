@@ -76,6 +76,8 @@
     * [SSD1309 128X64_NONAME0](#ssd1309-128x64_noname0)
     * [SSD1316 128X32](#ssd1316-128x32)
     * [SSD1316 128X32](#ssd1316-128x32)
+    * [SSD1316 96X32](#ssd1316-96x32)
+    * [SSD1316 96X32](#ssd1316-96x32)
     * [SSD1317 96X96](#ssd1317-96x96)
     * [SSD1317 96X96](#ssd1317-96x96)
     * [SSD1318 128X96](#ssd1318-128x96)
@@ -159,6 +161,7 @@
     * [UC1601 128X64](#uc1601-128x64)
     * [ST7565 EA_DOGM132](#st7565-ea_dogm132)
     * [ST7567 PI_132X64](#st7567-pi_132x64)
+    * [ST7567 PI_132X64](#st7567-pi_132x64)
     * [ST7567 JLX12864](#st7567-jlx12864)
     * [ST7567 ENH_DG128064](#st7567-enh_dg128064)
     * [ST7567 ENH_DG128064I](#st7567-enh_dg128064i)
@@ -167,10 +170,14 @@
     * [ST7567 ENH_DG128064](#st7567-enh_dg128064)
     * [ST7567 ENH_DG128064I](#st7567-enh_dg128064i)
     * [ST7567 OS12864](#st7567-os12864)
+    * [ST7567 ERC13232](#st7567-erc13232)
+    * [ST7567 ERC13232](#st7567-erc13232)
+    * [ST7567 122X32](#st7567-122x32)
+    * [ST7567 122X32](#st7567-122x32)
     * [ST7567 64X32](#st7567-64x32)
     * [ST7567 HEM6432](#st7567-hem6432)
-    * [ST7567 122X32](#st7567-122x32)
-    * [ST7567 ERC13232](#st7567-erc13232)
+    * [ST7567 64X32](#st7567-64x32)
+    * [ST7567 HEM6432](#st7567-hem6432)
     * [ST7571 128X128](#st7571-128x128)
     * [ST7571 128X128](#st7571-128x128)
     * [ST7571 128X96](#st7571-128x96)
@@ -803,6 +810,20 @@
 | u8x8_Setup(u8x8, u8x8_d_ssd1316_128x32, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_ssd1316_128x32, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_ssd1316_128x32, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+
+## SSD1316 96X32
+| Controller "ssd1316", Display "96x32" |
+|---|
+| u8x8_Setup(u8x8, u8x8_d_ssd1316_96x32, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_ssd1316_96x32, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_ssd1316_96x32, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
+## SSD1316 96X32
+| Controller "ssd1316", Display "96x32" |
+|---|
+| u8x8_Setup(u8x8, u8x8_d_ssd1316_96x32, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_ssd1316_96x32, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_ssd1316_96x32, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 
 ## SSD1317 96X96
 | Controller "ssd1317", Display "96x96" |
@@ -1468,13 +1489,24 @@
 | Controller "st7567", Display "pi_132x64" |
 |---|
 | u8x8_Setup(u8x8, u8x8_d_st7567_pi_132x64, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_pi_132x64, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_pi_132x64, u8x8_cad_001, uc specific, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_st7567_pi_132x64, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_st7567_pi_132x64, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
+## ST7567 PI_132X64
+| Controller "st7567", Display "pi_132x64" |
+|---|
+| u8x8_Setup(u8x8, u8x8_d_st7567_pi_132x64, u8x8_cad_ssd13xx_fast_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_pi_132x64, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_pi_132x64, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
 
 ## ST7567 JLX12864
 | Controller "st7567", Display "jlx12864" |
 |---|
 | u8x8_Setup(u8x8, u8x8_d_st7567_jlx12864, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_jlx12864, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_jlx12864, u8x8_cad_001, uc specific, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_st7567_jlx12864, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_st7567_jlx12864, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
 
@@ -1482,6 +1514,8 @@
 | Controller "st7567", Display "enh_dg128064" |
 |---|
 | u8x8_Setup(u8x8, u8x8_d_st7567_enh_dg128064, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_enh_dg128064, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_enh_dg128064, u8x8_cad_001, uc specific, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_st7567_enh_dg128064, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_st7567_enh_dg128064, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
 
@@ -1489,6 +1523,8 @@
 | Controller "st7567", Display "enh_dg128064i" |
 |---|
 | u8x8_Setup(u8x8, u8x8_d_st7567_enh_dg128064i, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_enh_dg128064i, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_enh_dg128064i, u8x8_cad_001, uc specific, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_st7567_enh_dg128064i, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_st7567_enh_dg128064i, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
 
@@ -1496,6 +1532,8 @@
 | Controller "st7567", Display "os12864" |
 |---|
 | u8x8_Setup(u8x8, u8x8_d_st7567_os12864, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_os12864, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_os12864, u8x8_cad_001, uc specific, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_st7567_os12864, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_st7567_os12864, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
 
@@ -1527,10 +1565,44 @@
 | u8x8_Setup(u8x8, u8x8_d_st7567_os12864, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_st7567_os12864, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
 
+## ST7567 ERC13232
+| Controller "st7567", Display "erc13232" |
+|---|
+| u8x8_Setup(u8x8, u8x8_d_st7567_erc13232, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_erc13232, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_erc13232, u8x8_cad_001, uc specific, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_erc13232, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_erc13232, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
+## ST7567 ERC13232
+| Controller "st7567", Display "erc13232" |
+|---|
+| u8x8_Setup(u8x8, u8x8_d_st7567_erc13232, u8x8_cad_ssd13xx_fast_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_erc13232, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_erc13232, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
+
+## ST7567 122X32
+| Controller "st7567", Display "122x32" |
+|---|
+| u8x8_Setup(u8x8, u8x8_d_st7567_122x32, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_122x32, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_122x32, u8x8_cad_001, uc specific, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_122x32, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_122x32, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
+## ST7567 122X32
+| Controller "st7567", Display "122x32" |
+|---|
+| u8x8_Setup(u8x8, u8x8_d_st7567_122x32, u8x8_cad_ssd13xx_fast_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_122x32, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_122x32, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
+
 ## ST7567 64X32
 | Controller "st7567", Display "64x32" |
 |---|
 | u8x8_Setup(u8x8, u8x8_d_st7567_64x32, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_64x32, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_64x32, u8x8_cad_001, uc specific, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_st7567_64x32, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_st7567_64x32, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
 
@@ -1538,22 +1610,24 @@
 | Controller "st7567", Display "hem6432" |
 |---|
 | u8x8_Setup(u8x8, u8x8_d_st7567_hem6432, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_hem6432, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_hem6432, u8x8_cad_001, uc specific, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_st7567_hem6432, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_st7567_hem6432, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
 
-## ST7567 122X32
-| Controller "st7567", Display "122x32" |
+## ST7567 64X32
+| Controller "st7567", Display "64x32" |
 |---|
-| u8x8_Setup(u8x8, u8x8_d_st7567_122x32, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
-| u8x8_Setup(u8x8, u8x8_d_st7567_122x32, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
-| u8x8_Setup(u8x8, u8x8_d_st7567_122x32, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_64x32, u8x8_cad_ssd13xx_fast_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_64x32, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_64x32, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
 
-## ST7567 ERC13232
-| Controller "st7567", Display "erc13232" |
+## ST7567 HEM6432
+| Controller "st7567", Display "hem6432" |
 |---|
-| u8x8_Setup(u8x8, u8x8_d_st7567_erc13232, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
-| u8x8_Setup(u8x8, u8x8_d_st7567_erc13232, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
-| u8x8_Setup(u8x8, u8x8_d_st7567_erc13232, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_hem6432, u8x8_cad_ssd13xx_fast_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_hem6432, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_hem6432, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
 
 ## ST7571 128X128
 | Controller "st7571", Display "128x128" |
