@@ -218,7 +218,7 @@ MUIF arguments. MUIF macros are:
 | `MUIF_U8G2_FONT_STYLE(n,font)` | MUI_STYLE | Single number, no double quotes | Define a new font style |
 | `MUIF_VARIABLE(id,var,cb)` | MUI_XY, MUI_XYT, MUI_XYA, MUI_XYAT | Two chars in double quotes | Input field for the user ||
 | `MUIF_BUTTON(id,cb)` | MUI_XYAT | Two chars in double quotes | User selectable field |
-| `MUIF_EXECUTE_ON_SELECT_BUTTON(id,cb)` | MUI_XYAT | Two chars in double quotes | User selectable field, see [here] (sendselectwithexecuteonselectfieldsearch)|
+| `MUIF_EXECUTE_ON_SELECT_BUTTON(id,cb)` | MUI_XYAT | Two chars in double quotes | User selectable field, see [here] (#sendselectwithexecuteonselectfieldsearch)|
 | `MUIF_U8G2_LABEL()` | MUI_LABEL | No identifier and no callback required | Place a text on the form |
 | `MUIF_RO(id,cb)` | MUI_DATA, MUI_AUX, MUI_XY | Two chars in double quotes | Inactive or hidden field |
 | `MUIF_U8G2_U8_MIN_MAX(id, var, min, max, cb)` | MUI_XY | Two chars in double quotes | Numeric input field |
@@ -959,5 +959,38 @@ void mui_RestoreForm(mui_t *ui)
     * `ui` : Pointer to the `mui` structure (C interface only).
   * **Returns:** -
   * **See also:** [gotoForm](#gotoform) [Exit Button](#exit-button)
+
+## sendSelect
+
+  * **C++/Arduino Prototype:**
+```
+void MUI::sendSelect(void)
+void mui_SendSelect(mui_t *ui)
+```
+  * **Description:** 
+    Send a "select" event to field which has the current cursor focus in the menu system. Usually this should be done, if the user hits the select button.
+  * **Arguments:** -
+    * `ui` : Pointer to the `mui` structure (C interface only).
+  * **Returns:** -
+  * **See also:** [Minimal Example](muimanual#minimal-example) 
+
+## sendSelectWithExecuteOnSelectFieldSearch
+
+  * **C++/Arduino Prototype:**
+```
+void MUI::sendSelectWithExecuteOnSelectFieldSearch(void)
+void mui_SendSelectWithExecuteOnSelectFieldSearch(mui_t *ui)
+```
+  * **Description:** 
+    This call will search for a EXECUTE_ON_SELECT button (a button which has been defined with `MUIF_EXECUTE_ON_SELECT_BUTTON`).
+    Then the "select" event is sent to this button.
+    If a EXECUTE_ON_SELECT button is not available on the form, then this function behaves like [sendSelect](#sendselect)
+  * **Arguments:** -
+    * `ui` : Pointer to the `mui` structure (C interface only).
+  * **Returns:** -
+  * **See also:** [sendSelect](#sendselect), `MUIInputVersatileRotaryEncoder.ino`
+
+
+
 
 
