@@ -887,7 +887,7 @@ void MUI::begin(U8G2 &u8g2, fds_t *fds, muif_t *muif_list, size_t muif_cnt)
 void mui_Init(mui_t *ui, void *graphics_data, fds_t *fds, muif_t *muif_list, size_t muif_cnt)
  ```
   * **Description:** Setup MUI and connect MUI to u8g2. After the setup of MUI, the menu
-    system is still inactive and a call to [gotoForm](#gotoform) is required to activate MUI.
+    system is inactive and has no current form assigned. A call to [gotoForm](#gotoform) is required to activate MUI.
   * **Arguments:** -
     * `u8g2` : Pointer to the `u8g2` structure (C interface only).
     * `fds`: Address of the field definition string
@@ -920,5 +920,19 @@ void setup(void) {
 
 ## gotoForm
 
-
+  * **C++/Arduino Prototype:**
+```
+uint8_t MUI::gotoForm(uint8_t form_id, uint8_t initial_cursor_position)
+uint8_t mui_GotoForm(mui_t *ui, uint8_t form_id, uint8_t initial_cursor_position)
+```
+  * **Description:** 
+    Change the current form and cursor position. The cursor pos assigned to the 
+    `initial_cursor_position`-th location which can receive cursor focus. Field locations 
+      are enumerated in the sequence as they are defined in the FDS string.
+      The value 0 will place the cursor forcus on the first selectable element of the
+      given form with number `id`. 
+      Additionally: If MUI is inactive, then this call will activate MUI. 
+  * **Arguments:** -
+    * `ui` : Pointer to the `mui` structure (C interface only).
+    * `form_id` :  The form number (defined by FDS macro [`MUI_FORM`](muiref#fds-macros)
 
