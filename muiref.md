@@ -886,7 +886,8 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
 void MUI::begin(U8G2 &u8g2, fds_t *fds, muif_t *muif_list, size_t muif_cnt)
 void mui_Init(mui_t *ui, void *graphics_data, fds_t *fds, muif_t *muif_list, size_t muif_cnt)
  ```
-  * **Description:** Setup MUI and connect MUI to u8g2.
+  * **Description:** Setup MUI and connect MUI to u8g2. After the setup of MUI, the menu
+    system is still inactive and a call to [gotoForm](#gotoform) is required to activate MUI.
   * **Arguments:** -
     * `u8g2` : Pointer to the `u8g2` structure (C interface only).
     * `fds`: Address of the field definition string
@@ -916,5 +917,8 @@ void setup(void) {
   mui.gotoForm(/* form_id= */ 1, /* initial_cursor_position= */ 0);
 }
 ```
+
+## gotoForm
+
 
 
