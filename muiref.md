@@ -369,7 +369,8 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
 
  * **Description:**
     
-    When selected, stop the menu system. 
+    When selected, stop the menu system. The current form and cursor position is stored and
+    MUI can be reactivated with [restoreForm](#restoreForm).
  * **MUIF Macro:** 
     * `MUIF_VARIABLE("XX",&exit_code,mui_u8g2_btn_exit_wm_fi)`: Close the menu system, when selected. An exit code is stored in variable `exit_code` (`unit8_t`).    
     * `MUIF_BUTTON("XX", mui_u8g2_btn_exit_wm_fi)`: Can be used if the exit code is not required. 
@@ -926,13 +927,35 @@ uint8_t MUI::gotoForm(uint8_t form_id, uint8_t initial_cursor_position)
 uint8_t mui_GotoForm(mui_t *ui, uint8_t form_id, uint8_t initial_cursor_position)
 ```
   * **Description:** 
-    Change the current form and cursor position. The cursor pos assigned to the 
+    Change the current form and cursor position. The cursor focus will be assigned to the 
     `initial_cursor_position`-th location which can receive cursor focus. Field locations 
       are enumerated in the sequence as they are defined in the FDS string.
       The value 0 will place the cursor forcus on the first selectable element of the
-      given form with number `id`. 
+      given form with form number `id`. 
       Additionally: If MUI is inactive, then this call will activate MUI. 
+      `gotoForm` is usually called after MUI [begin](#begin).
   * **Arguments:** -
     * `ui` : Pointer to the `mui` structure (C interface only).
     * `form_id` :  The form number (defined by FDS macro [`MUI_FORM`](muiref#fds-macros)
+    * `initial_cursor_position` : The selectable field which should receive the cursor focus.  
+  * **Returns:** 0, if the form with `id` doesn't exist.
+  * **See also:** [Minimal Example](muimanual#minimal-example) 
+
+## restoreForm
+
+  * **C++/Arduino Prototype:**
+```
+void MUI::restoreForm(void)
+void mui_RestoreForm(mui_t *ui)
+```
+  * **Description:** 
+    Jump to a previously saved form and cursor position. This is identical to [gotoForm](#gotoform) 
+    except that a previously saved location is used. 
+    
+    The current form and cursor position is saved by the exit buttons.
+  * **Arguments:** -
+    * `ui` : Pointer to the `mui` structure (C interface only).
+  * **Returns:** -
+  * **See also:** [gotoForm](#gotoform) [Exit Button](#exit-button)
+
 
