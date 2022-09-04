@@ -21,6 +21,14 @@
     * [List Selection (Child form, uint16, dynamic list)](#list-selection-child-form-uint16-dynamic-list)
     * [Scrollable Jump Table (static)](#scrollable-jump-table-static)
     * [Scrollable Jump Table (dynamic)](#scrollable-jump-table-dynamic)
+  * [MUI API](#mui-api)
+    * [begin](#begin)
+    * [gotoForm](#gotoform)
+    * [nextField](#nextfield)
+    * [prevField](#prevfield)
+    * [restoreForm](#restoreform)
+    * [sendSelect](#sendselect)
+    * [sendSelectWithExecuteOnSelectFieldSearch](#sendselectwithexecuteonselectfieldsearch)
 
 [tocend]: # (toc end)
 
