@@ -20,6 +20,7 @@
     * [Raspberry Pi Library Package](#raspberry-pi-library-package)
     * [RT-Thread](#rtthread)
     * [nRF52](#nrf52)
+    * [RISCV](#riscv)
 
 [tocend]: # (toc end)
 
@@ -412,3 +413,7 @@ Code: https://github.com/olikraus/u8g2/tree/master/sys/rt-thread
 
 I2C, see here: https://github.com/olikraus/u8g2/issues/1377
 SPI, see here: https://github.com/olikraus/u8g2/issues/1381
+
+## RISCV
+
+https://github.com/M-Minhaj/u8g2-with-RISC-V-MCU---CH32V305-7-MCU (https://github.com/olikraus/u8g2/discussions/1963)
