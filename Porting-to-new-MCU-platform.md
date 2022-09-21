@@ -355,6 +355,7 @@ Discussion: https://github.com/olikraus/u8g2/issues/117
   * Software SPI example here https://github.com/olikraus/u8g2/issues/175.
   * Video Tutorial (I2C SSD1306): https://youtu.be/TO7-yxT6Gvw (see also [issue 1578](https://github.com/olikraus/u8g2/issues/1578))
   * Video Tutorial AVR, HW SPI: https://www.youtube.com/watch?v=LapgGY27OD8
+  * Hardware SPI with ST7920: https://github.com/olikraus/u8g2/issues/1954
 
 ## STM32
 
