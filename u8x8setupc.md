@@ -394,12 +394,28 @@
 | u8x8_Setup(u8x8, u8x8_d_ssd1306_96x40, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_ssd1306_96x40, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
 
+## SSD1306 96X39
+| Controller "ssd1306", Display "96x39" |
+|---|
+| u8x8_Setup(u8x8, u8x8_d_ssd1306_96x39, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_ssd1306_96x39, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_ssd1306_96x39, u8x8_cad_001, uc specific, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_ssd1306_96x39, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_ssd1306_96x39, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
 ## SSD1306 96X40
 | Controller "ssd1306", Display "96x40" |
 |---|
 | u8x8_Setup(u8x8, u8x8_d_ssd1306_96x40, u8x8_cad_ssd13xx_fast_i2c, u8x8_byte_sw_i2c, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_ssd1306_96x40, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_ssd1306_96x40, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
+
+## SSD1306 96X39
+| Controller "ssd1306", Display "96x39" |
+|---|
+| u8x8_Setup(u8x8, u8x8_d_ssd1306_96x39, u8x8_cad_ssd13xx_fast_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_ssd1306_96x39, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_ssd1306_96x39, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
 
 ## SH1106 128X64_NONAME
 | Controller "sh1106", Display "128x64_noname" |
@@ -608,6 +624,22 @@
 | u8x8_Setup(u8x8, u8x8_d_sh1107_seeed_128x128, u8x8_cad_ssd13xx_fast_i2c, u8x8_byte_sw_i2c, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_sh1107_seeed_128x128, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_sh1107_seeed_128x128, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
+
+## SH1108 128X160
+| Controller "sh1108", Display "128x160" |
+|---|
+| u8x8_Setup(u8x8, u8x8_d_sh1108_128x160, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_sh1108_128x160, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_sh1108_128x160, u8x8_cad_001, uc specific, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_sh1108_128x160, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_sh1108_128x160, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
+## SH1108 128X160
+| Controller "sh1108", Display "128x160" |
+|---|
+| u8x8_Setup(u8x8, u8x8_d_sh1108_128x160, u8x8_cad_ssd13xx_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_sh1108_128x160, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_sh1108_128x160, u8x8_cad_ssd13xx_i2c, uc specific, uC specific) |
 
 ## SH1108 160X160
 | Controller "sh1108", Display "160x160" |
@@ -968,6 +1000,15 @@
 | u8x8_Setup(u8x8, u8x8_d_ssd1327_midas_128x128, u8x8_cad_001, uc specific, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_ssd1327_midas_128x128, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_ssd1327_midas_128x128, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
+## SSD1327 ZJY_128X128
+| Controller "ssd1327", Display "zjy_128x128" |
+|---|
+| u8x8_Setup(u8x8, u8x8_d_ssd1327_zjy_128x128, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_ssd1327_zjy_128x128, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_ssd1327_zjy_128x128, u8x8_cad_001, uc specific, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_ssd1327_zjy_128x128, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_ssd1327_zjy_128x128, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
 
 ## SSD1327 WS_128X128
 | Controller "ssd1327", Display "ws_128x128" |
@@ -2014,6 +2055,13 @@
 | u8x8_Setup(u8x8, u8x8_d_gu800_128x64, u8x8_gu800_cad_110, u8x8_byte_4wire_sw_spi, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_gu800_128x64, u8x8_gu800_cad_110, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_gu800_128x64, u8x8_gu800_cad_110, u8x8_byte_8bit_8080mode, uC specific) |
+
+## GU800 160X16
+| Controller "gu800", Display "160x16" |
+|---|
+| u8x8_Setup(u8x8, u8x8_d_gu800_160x16, u8x8_gu800_cad_110, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_gu800_160x16, u8x8_gu800_cad_110, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_gu800_160x16, u8x8_gu800_cad_110, u8x8_byte_8bit_8080mode, uC specific) |
 
 ## GP1287AI 256X50
 | Controller "gp1287ai", Display "256x50" |
