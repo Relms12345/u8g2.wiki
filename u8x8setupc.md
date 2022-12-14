@@ -23,7 +23,9 @@
     * [SSD1306 72X40_ER](#ssd1306-72x40_er)
     * [SSD1306 72X40_ER](#ssd1306-72x40_er)
     * [SSD1306 96X40](#ssd1306-96x40)
+    * [SSD1306 96X39](#ssd1306-96x39)
     * [SSD1306 96X40](#ssd1306-96x40)
+    * [SSD1306 96X39](#ssd1306-96x39)
     * [SH1106 128X64_NONAME](#sh1106-128x64_noname)
     * [SH1106 128X64_VCOMH0](#sh1106-128x64_vcomh0)
     * [SH1106 128X64_WINSTAR](#sh1106-128x64_winstar)
@@ -50,6 +52,8 @@
     * [SH1107 128X128](#sh1107-128x128)
     * [SH1107 PIMORONI_128X128](#sh1107-pimoroni_128x128)
     * [SH1107 SEEED_128X128](#sh1107-seeed_128x128)
+    * [SH1108 128X160](#sh1108-128x160)
+    * [SH1108 128X160](#sh1108-128x160)
     * [SH1108 160X160](#sh1108-160x160)
     * [SH1108 160X160](#sh1108-160x160)
     * [SSD1306 128X32_UNIVISION](#ssd1306-128x32_univision)
@@ -96,6 +100,7 @@
     * [SSD1327 SEEED_96X96](#ssd1327-seeed_96x96)
     * [SSD1327 EA_W128128](#ssd1327-ea_w128128)
     * [SSD1327 MIDAS_128X128](#ssd1327-midas_128x128)
+    * [SSD1327 ZJY_128X128](#ssd1327-zjy_128x128)
     * [SSD1327 WS_128X128](#ssd1327-ws_128x128)
     * [SSD1327 EA_W128128](#ssd1327-ea_w128128)
     * [SSD1327 MIDAS_128X128](#ssd1327-midas_128x128)
@@ -221,6 +226,7 @@
     * [SSD1320 160X80](#ssd1320-160x80)
     * [SSD1322 NHD_256X64](#ssd1322-nhd_256x64)
     * [SSD1322 NHD_128X64](#ssd1322-nhd_128x64)
+    * [SSD1362 WS_256X64](#ssd1362-ws_256x64)
     * [SSD1606 172X72](#ssd1606-172x72)
     * [SSD1607 200X200](#ssd1607-200x200)
     * [SSD1607 GD_200X200](#ssd1607-gd_200x200)
@@ -230,6 +236,7 @@
     * [S1D15E06 160100](#s1d15e06-160100)
     * [S1D15721 240X64](#s1d15721-240x64)
     * [GU800 128X64](#gu800-128x64)
+    * [GU800 160X16](#gu800-160x16)
     * [GP1287AI 256X50](#gp1287ai-256x50)
     * [GP1247AI 253X63](#gp1247ai-253x63)
   * [Links](#links)
@@ -1992,6 +1999,15 @@
 | u8x8_Setup(u8x8, u8x8_d_ssd1322_nhd_128x64, u8x8_cad_011, uc specific, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_ssd1322_nhd_128x64, u8x8_cad_011, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_ssd1322_nhd_128x64, u8x8_cad_011, u8x8_byte_8bit_8080mode, uC specific) |
+
+## SSD1362 WS_256X64
+| Controller "ssd1362", Display "ws_256x64" |
+|---|
+| u8x8_Setup(u8x8, u8x8_d_ssd1362_ws_256x64, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_ssd1362_ws_256x64, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_ssd1362_ws_256x64, u8x8_cad_001, uc specific, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_ssd1362_ws_256x64, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_ssd1362_ws_256x64, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
 
 ## SSD1606 172X72
 | Controller "ssd1606", Display "172x72" |
