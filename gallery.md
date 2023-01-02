@@ -1,7 +1,6 @@
 
 [tocstart]: # (toc start)
 
-  * [3 Jan 2023: SSD1362 256x64 and 206x36](#3-jan-2023-ssd1362-256x64-and-206x36)
   * [18 Apr 2022: SSD1320 160x80](#18-apr-2022-ssd1320-160x80)
   * [3 Oct 2021: UC1609 192x64](#3-oct-2021-uc1609-192x64)
   * [30 Jul 2021: HD44102 LM234](#30-jul-2021-hd44102-lm234)
@@ -66,9 +65,9 @@
 
 # 3 Jan 2023: SSD1362 256x64 and 206x36
 
-![img/ssd1362_256x64.jpg](img/ssd1362_256x64.jpg)
+![img/ssd1362_zjy_256x64.jpg](img/ssd1362_zjy_256x64.jpg)
 
-![img/ssd1362_206x36.jpg](img/ssd1362_206x36.jpg)
+![img/ssd1362_zjy_206x36.jpg](img/ssd1362_zjy_206x36.jpg)
 
 Both nice and clear OLED displays. Both had been ordered as "white" displays, 
 however the bigger display appears a little bit more as blue compared to the smaller display.
