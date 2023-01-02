@@ -63,6 +63,24 @@
 
 [tocend]: # (toc end)
 
+# 3 Jan 2023: SSD1362 256x64 and 206x36
+
+![img/ssd1362_256x64.jpg](img/ssd1362_256x64.jpg)
+
+![img/ssd1362_206x36.jpg](img/ssd1362_206x36.jpg)
+
+Both nice and clear OLED displays. Both had been ordered as "white" displays, 
+however the bigger display appears a little bit more as blue compared to the smaller display.
+
+Constructors:
+```
+U8G2_SSD1362_256X64_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8); 	
+U8G2_SSD1362_206X36_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8); 	
+```
+
+Support for this display will be available with v2.34.
+
+
 # 18 Apr 2022: SSD1320 160x80
 
 ![img/u8g2_ssd1320.jpg](img/u8g2_ssd1320.jpg)
