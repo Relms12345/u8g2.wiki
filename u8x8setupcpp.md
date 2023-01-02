@@ -2211,6 +2211,24 @@ depending on your display).
 | U8X8_ST75256_JLX19296_HW_I2C([reset [, clock, data]]) |
 | U8X8_ST75256_JLX19296_2ND_HW_I2C([reset]) |
 
+## ST75256 JLX16080
+| Controller "st75256", Display "jlx16080" |
+|---|
+| U8X8_ST75256_JLX16080_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_ST75256_JLX16080_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST75256_JLX16080_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST75256_JLX16080_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST75256_JLX16080_3W_HW_SPI(cs [, reset]) |
+| U8X8_ST75256_JLX16080_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_ST75256_JLX16080_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## ST75256 JLX16080
+| Controller "st75256", Display "jlx16080" |
+|---|
+| U8X8_ST75256_JLX16080_SW_I2C(clock,  data [,  reset]) |
+| U8X8_ST75256_JLX16080_HW_I2C([reset [, clock, data]]) |
+| U8X8_ST75256_JLX16080_2ND_HW_I2C([reset]) |
+
 ## ST75320 JLX320240
 | Controller "st75320", Display "jlx320240" |
 |---|
@@ -2348,16 +2366,41 @@ depending on your display).
 | U8X8_SSD1322_NHD_128X64_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1322_NHD_128X64_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
-## SSD1362 WS_256X64
-| Controller "ssd1362", Display "ws_256x64" |
+## SSD1362 256X64
+| Controller "ssd1362", Display "256x64" |
 |---|
-| U8X8_SSD1362_WS_256X64_4W_SW_SPI(clock, data, cs, dc [, reset]) |
-| U8X8_SSD1362_WS_256X64_4W_HW_SPI(cs, dc [, reset]) |
-| U8X8_SSD1362_WS_256X64_2ND_4W_HW_SPI(cs, dc [, reset]) |
-| U8X8_SSD1362_WS_256X64_3W_SW_SPI(clock, data, cs [, reset]) |
-| U8X8_SSD1362_WS_256X64_3W_HW_SPI(cs [, reset]) |
-| U8X8_SSD1362_WS_256X64_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
-| U8X8_SSD1362_WS_256X64_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1362_256X64_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1362_256X64_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1362_256X64_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1362_256X64_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1362_256X64_3W_HW_SPI(cs [, reset]) |
+| U8X8_SSD1362_256X64_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1362_256X64_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SSD1362 256X64
+| Controller "ssd1362", Display "256x64" |
+|---|
+| U8X8_SSD1362_256X64_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SSD1362_256X64_HW_I2C([reset [, clock, data]]) |
+| U8X8_SSD1362_256X64_2ND_HW_I2C([reset]) |
+
+## SSD1362 206X36
+| Controller "ssd1362", Display "206x36" |
+|---|
+| U8X8_SSD1362_206X36_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1362_206X36_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1362_206X36_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1362_206X36_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1362_206X36_3W_HW_SPI(cs [, reset]) |
+| U8X8_SSD1362_206X36_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1362_206X36_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SSD1362 206X36
+| Controller "ssd1362", Display "206x36" |
+|---|
+| U8X8_SSD1362_206X36_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SSD1362_206X36_HW_I2C([reset [, clock, data]]) |
+| U8X8_SSD1362_206X36_2ND_HW_I2C([reset]) |
 
 ## SSD1606 172X72
 | Controller "ssd1606", Display "172x72" |
@@ -2412,6 +2455,15 @@ depending on your display).
 | U8X8_IL3820_V2_296X128_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_IL3820_V2_296X128_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_IL3820_V2_296X128_3W_HW_SPI(cs [, reset]) |
+
+## S1D15300 LM6023
+| Controller "s1d15300", Display "lm6023" |
+|---|
+| U8X8_S1D15300_LM6023_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_S1D15300_LM6023_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_S1D15300_LM6023_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_S1D15300_LM6023_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_S1D15300_LM6023_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
 ## S1D15E06 160100
 | Controller "s1d15e06", Display "160100" |
