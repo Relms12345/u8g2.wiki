@@ -1,17 +1,4 @@
 
-[tocstart]: # (toc start)
-
-  * [Reference](#reference)
-  * [Copyright](#copyright)
-  * [Font Pictures](#font-pictures)
-    * [NokiaLargeBold](#nokialargebold)
-    * [NokiaSmallBold](#nokiasmallbold)
-    * [NokiaSmallPlain](#nokiasmallplain)
-    * [12x6LED](#12x6led)
-    * [9x6LED](#9x6led)
-
-[tocend]: # (toc end)
-
 # Reference
 
 This page contains fonts from http://www.pentacom.jp/pentacom/bitfontmaker2/gallery

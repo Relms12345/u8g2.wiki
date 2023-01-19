@@ -1,16 +1,4 @@
 
-[tocstart]: # (toc start)
-
-  * [U8g2 Font List](#u8g2-font-list)
-  * [U8g2 Font Names](#u8g2-font-names)
-  * [U8g2 Fonts, Capital A Height 9..12](#u8g2-fonts-capital-a-height-912)
-    * [9 Pixel Height](#9-pixel-height)
-    * [10 Pixel Height](#10-pixel-height)
-    * [11 Pixel Height](#11-pixel-height)
-    * [12 Pixel Height](#12-pixel-height)
-
-[tocend]: # (toc end)
-
 # U8g2 Font List
 
  * [Font List 3-8 Pixel Height](fntlist8)
@@ -393,6 +381,8 @@
 
 ![fntpic/u8g2_font_9x6LED_mn_short.png](fntpic/u8g2_font_9x6LED_mn_short.png) u8g2_font_9x6LED_mn  [HasanKazan](fntgrphasankazan)
 
+![fntpic/u8g2_font_spleen6x12_mn_short.png](fntpic/u8g2_font_spleen6x12_mn_short.png) u8g2_font_spleen6x12_mn  [Spleen](fntgrpspleen)
+
 ![fntpic/u8g2_font_etl14thai_t_short.png](fntpic/u8g2_font_etl14thai_t_short.png) u8g2_font_etl14thai_t  [Tlwg (Thai-Fonts)](fntgrptlwg)
 
 ![fntpic/u8g2_font_crox1cb_tf_short.png](fntpic/u8g2_font_crox1cb_tf_short.png) u8g2_font_crox1cb_tf  [crox](fntgrpcrox)
@@ -739,6 +729,14 @@
 ![fntpic/u8g2_font_pxclassic_te_short.png](fntpic/u8g2_font_pxclassic_te_short.png) u8g2_font_pxclassic_te  [bitfontmaker2](fntgrpbitfontmaker2)
 
 ![fntpic/u8g2_font_CursivePixel_tr_short.png](fntpic/u8g2_font_CursivePixel_tr_short.png) u8g2_font_CursivePixel_tr  [JapanYoshi](fntgrpjapanyoshi)
+
+![fntpic/u8g2_font_spleen8x16_mf_short.png](fntpic/u8g2_font_spleen8x16_mf_short.png) u8g2_font_spleen8x16_mf  [Spleen](fntgrpspleen)
+
+![fntpic/u8g2_font_spleen8x16_mr_short.png](fntpic/u8g2_font_spleen8x16_mr_short.png) u8g2_font_spleen8x16_mr  [Spleen](fntgrpspleen)
+
+![fntpic/u8g2_font_spleen8x16_mu_short.png](fntpic/u8g2_font_spleen8x16_mu_short.png) u8g2_font_spleen8x16_mu  [Spleen](fntgrpspleen)
+
+![fntpic/u8g2_font_spleen8x16_me_short.png](fntpic/u8g2_font_spleen8x16_me_short.png) u8g2_font_spleen8x16_me  [Spleen](fntgrpspleen)
 
 ![fntpic/u8g2_font_DigitalDiscoThin_tf_short.png](fntpic/u8g2_font_DigitalDiscoThin_tf_short.png) u8g2_font_DigitalDiscoThin_tf  [dafont](fntgrpdafont)
 
@@ -1509,6 +1507,8 @@
 ![fntpic/u8g2_font_12x6LED_tr_short.png](fntpic/u8g2_font_12x6LED_tr_short.png) u8g2_font_12x6LED_tr  [HasanKazan](fntgrphasankazan)
 
 ![fntpic/u8g2_font_12x6LED_mn_short.png](fntpic/u8g2_font_12x6LED_mn_short.png) u8g2_font_12x6LED_mn  [HasanKazan](fntgrphasankazan)
+
+![fntpic/u8g2_font_spleen8x16_mn_short.png](fntpic/u8g2_font_spleen8x16_mn_short.png) u8g2_font_spleen8x16_mn  [Spleen](fntgrpspleen)
 
 ![fntpic/u8g2_font_crox3cb_tf_short.png](fntpic/u8g2_font_crox3cb_tf_short.png) u8g2_font_crox3cb_tf  [crox](fntgrpcrox)
 

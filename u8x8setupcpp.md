@@ -1479,6 +1479,24 @@ depending on your display).
 | U8X8_UC1638_192X96_HW_I2C([reset [, clock, data]]) |
 | U8X8_UC1638_192X96_2ND_HW_I2C([reset]) |
 
+## UC1638 240X128
+| Controller "uc1638", Display "240x128" |
+|---|
+| U8X8_UC1638_240X128_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_UC1638_240X128_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1638_240X128_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1638_240X128_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_UC1638_240X128_3W_HW_SPI(cs [, reset]) |
+| U8X8_UC1638_240X128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_UC1638_240X128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## UC1638 240X128
+| Controller "uc1638", Display "240x128" |
+|---|
+| U8X8_UC1638_240X128_SW_I2C(clock,  data [,  reset]) |
+| U8X8_UC1638_240X128_HW_I2C([reset [, clock, data]]) |
+| U8X8_UC1638_240X128_2ND_HW_I2C([reset]) |
+
 ## UC1610 EA_DOGXL160
 | Controller "uc1610", Display "ea_dogxl160" |
 |---|

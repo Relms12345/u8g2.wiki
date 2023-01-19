@@ -1243,6 +1243,22 @@
 | u8x8_Setup(u8x8, u8x8_d_uc1638_192x96, u8x8_cad_uc1638_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_uc1638_192x96, u8x8_cad_uc1638_i2c, uc specific, uC specific) |
 
+## UC1638 240X128
+| Controller "uc1638", Display "240x128" |
+|---|
+| u8x8_Setup(u8x8, u8x8_d_uc1638_240x128, u8x8_cad_011, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_uc1638_240x128, u8x8_cad_011, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_uc1638_240x128, u8x8_cad_011, uc specific, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_uc1638_240x128, u8x8_cad_011, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_uc1638_240x128, u8x8_cad_011, u8x8_byte_8bit_8080mode, uC specific) |
+
+## UC1638 240X128
+| Controller "uc1638", Display "240x128" |
+|---|
+| u8x8_Setup(u8x8, u8x8_d_uc1638_240x128, u8x8_cad_uc1638_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_uc1638_240x128, u8x8_cad_uc1638_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_uc1638_240x128, u8x8_cad_uc1638_i2c, uc specific, uC specific) |
+
 ## UC1610 EA_DOGXL160
 | Controller "uc1610", Display "ea_dogxl160" |
 |---|

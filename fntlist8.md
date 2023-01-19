@@ -1,18 +1,4 @@
 
-[tocstart]: # (toc start)
-
-  * [U8g2 Font List](#u8g2-font-list)
-  * [U8g2 Font Names](#u8g2-font-names)
-  * [U8g2 Fonts, Capital A Height 3..8](#u8g2-fonts-capital-a-height-38)
-    * [3 Pixel Height](#3-pixel-height)
-    * [4 Pixel Height](#4-pixel-height)
-    * [5 Pixel Height](#5-pixel-height)
-    * [6 Pixel Height](#6-pixel-height)
-    * [7 Pixel Height](#7-pixel-height)
-    * [8 Pixel Height](#8-pixel-height)
-
-[tocend]: # (toc end)
-
 # U8g2 Font List
 
  * Font List 3-8 Pixel Height (this page)
@@ -264,6 +250,14 @@
 
 ![fntpic/u8g2_font_PixelTheatre_te_short.png](fntpic/u8g2_font_PixelTheatre_te_short.png) u8g2_font_PixelTheatre_te  [JapanYoshi](fntgrpjapanyoshi)
 
+![fntpic/u8g2_font_spleen5x8_mf_short.png](fntpic/u8g2_font_spleen5x8_mf_short.png) u8g2_font_spleen5x8_mf  [Spleen](fntgrpspleen)
+
+![fntpic/u8g2_font_spleen5x8_mr_short.png](fntpic/u8g2_font_spleen5x8_mr_short.png) u8g2_font_spleen5x8_mr  [Spleen](fntgrpspleen)
+
+![fntpic/u8g2_font_spleen5x8_mu_short.png](fntpic/u8g2_font_spleen5x8_mu_short.png) u8g2_font_spleen5x8_mu  [Spleen](fntgrpspleen)
+
+![fntpic/u8g2_font_spleen5x8_me_short.png](fntpic/u8g2_font_spleen5x8_me_short.png) u8g2_font_spleen5x8_me  [Spleen](fntgrpspleen)
+
 ![fntpic/u8g2_font_pixelpoiiz_tr_short.png](fntpic/u8g2_font_pixelpoiiz_tr_short.png) u8g2_font_pixelpoiiz_tr  [dafont](fntgrpdafont)
 
 ![fntpic/u8g2_font_b10_t_japanese1_short.png](fntpic/u8g2_font_b10_t_japanese1_short.png) u8g2_font_b10_t_japanese1  [efont](fntgrpefont)
@@ -474,6 +468,8 @@
 ![fntpic/u8g2_font_NokiaSmallPlain_tr_short.png](fntpic/u8g2_font_NokiaSmallPlain_tr_short.png) u8g2_font_NokiaSmallPlain_tr  [HasanKazan](fntgrphasankazan)
 
 ![fntpic/u8g2_font_NokiaSmallPlain_te_short.png](fntpic/u8g2_font_NokiaSmallPlain_te_short.png) u8g2_font_NokiaSmallPlain_te  [HasanKazan](fntgrphasankazan)
+
+![fntpic/u8g2_font_spleen5x8_mn_short.png](fntpic/u8g2_font_spleen5x8_mn_short.png) u8g2_font_spleen5x8_mn  [Spleen](fntgrpspleen)
 
 ![fntpic/u8g2_font_nokiafc22_tf_short.png](fntpic/u8g2_font_nokiafc22_tf_short.png) u8g2_font_nokiafc22_tf  [dafont](fntgrpdafont)
 
@@ -733,6 +729,14 @@
 ![fntpic/u8g2_font_HelvetiPixel_tr_short.png](fntpic/u8g2_font_HelvetiPixel_tr_short.png) u8g2_font_HelvetiPixel_tr  [Pentacom](fntgrppentacom)
 
 ![fntpic/u8g2_font_Wizzard_tr_short.png](fntpic/u8g2_font_Wizzard_tr_short.png) u8g2_font_Wizzard_tr  [Pentacom](fntgrppentacom)
+
+![fntpic/u8g2_font_spleen6x12_mf_short.png](fntpic/u8g2_font_spleen6x12_mf_short.png) u8g2_font_spleen6x12_mf  [Spleen](fntgrpspleen)
+
+![fntpic/u8g2_font_spleen6x12_mr_short.png](fntpic/u8g2_font_spleen6x12_mr_short.png) u8g2_font_spleen6x12_mr  [Spleen](fntgrpspleen)
+
+![fntpic/u8g2_font_spleen6x12_mu_short.png](fntpic/u8g2_font_spleen6x12_mu_short.png) u8g2_font_spleen6x12_mu  [Spleen](fntgrpspleen)
+
+![fntpic/u8g2_font_spleen6x12_me_short.png](fntpic/u8g2_font_spleen6x12_me_short.png) u8g2_font_spleen6x12_me  [Spleen](fntgrpspleen)
 
 ![fntpic/u8g2_font_wqy12_t_chinese1_short.png](fntpic/u8g2_font_wqy12_t_chinese1_short.png) u8g2_font_wqy12_t_chinese1  [Wqy (Chinese Font)](fntgrpwqy)
 

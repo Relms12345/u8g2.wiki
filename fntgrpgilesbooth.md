@@ -1,16 +1,4 @@
 
-[tocstart]: # (toc start)
-
-  * [Reference](#reference)
-  * [Copyright](#copyright)
-  * [Font Pictures](#font-pictures)
-    * [bauhaus2015](#bauhaus2015)
-    * [finderskeepers](#finderskeepers)
-    * [sirclivethebold](#sirclivethebold)
-    * [sirclive](#sirclive)
-
-[tocend]: # (toc end)
-
 # Reference
 
 This page contains fonts from http://www.pentacom.jp/pentacom/bitfontmaker2/gallery

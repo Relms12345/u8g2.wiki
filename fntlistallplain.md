@@ -1,65 +1,3 @@
-
-[tocstart]: # (toc start)
-
-  * [U8g2 Font List](#u8g2-font-list)
-  * [U8g2 Font names](#u8g2-font-names)
-  * [All U8g2 Fonts, Capital A Height](#all-u8g2-fonts-capital-a-height)
-    * [3 Pixel Height](#3-pixel-height)
-    * [4 Pixel Height](#4-pixel-height)
-    * [5 Pixel Height](#5-pixel-height)
-    * [6 Pixel Height](#6-pixel-height)
-    * [7 Pixel Height](#7-pixel-height)
-    * [8 Pixel Height](#8-pixel-height)
-    * [9 Pixel Height](#9-pixel-height)
-    * [10 Pixel Height](#10-pixel-height)
-    * [11 Pixel Height](#11-pixel-height)
-    * [12 Pixel Height](#12-pixel-height)
-    * [13 Pixel Height](#13-pixel-height)
-    * [14 Pixel Height](#14-pixel-height)
-    * [15 Pixel Height](#15-pixel-height)
-    * [16 Pixel Height](#16-pixel-height)
-    * [17 Pixel Height](#17-pixel-height)
-    * [18 Pixel Height](#18-pixel-height)
-    * [19 Pixel Height](#19-pixel-height)
-    * [20 Pixel Height](#20-pixel-height)
-    * [21 Pixel Height](#21-pixel-height)
-    * [22 Pixel Height](#22-pixel-height)
-    * [23 Pixel Height](#23-pixel-height)
-    * [24 Pixel Height](#24-pixel-height)
-    * [25 Pixel Height](#25-pixel-height)
-    * [26 Pixel Height](#26-pixel-height)
-    * [27 Pixel Height](#27-pixel-height)
-    * [28 Pixel Height](#28-pixel-height)
-    * [29 Pixel Height](#29-pixel-height)
-    * [30 Pixel Height](#30-pixel-height)
-    * [32 Pixel Height](#32-pixel-height)
-    * [33 Pixel Height](#33-pixel-height)
-    * [34 Pixel Height](#34-pixel-height)
-    * [35 Pixel Height](#35-pixel-height)
-    * [36 Pixel Height](#36-pixel-height)
-    * [38 Pixel Height](#38-pixel-height)
-    * [39 Pixel Height](#39-pixel-height)
-    * [41 Pixel Height](#41-pixel-height)
-    * [42 Pixel Height](#42-pixel-height)
-    * [43 Pixel Height](#43-pixel-height)
-    * [46 Pixel Height](#46-pixel-height)
-    * [48 Pixel Height](#48-pixel-height)
-    * [49 Pixel Height](#49-pixel-height)
-    * [50 Pixel Height](#50-pixel-height)
-    * [53 Pixel Height](#53-pixel-height)
-    * [54 Pixel Height](#54-pixel-height)
-    * [56 Pixel Height](#56-pixel-height)
-    * [57 Pixel Height](#57-pixel-height)
-    * [58 Pixel Height](#58-pixel-height)
-    * [61 Pixel Height](#61-pixel-height)
-    * [62 Pixel Height](#62-pixel-height)
-    * [63 Pixel Height](#63-pixel-height)
-    * [64 Pixel Height](#64-pixel-height)
-    * [78 Pixel Height](#78-pixel-height)
-    * [92 Pixel Height](#92-pixel-height)
-
-[tocend]: # (toc end)
-
 # U8g2 Font List
 
 This page contains the name of all existing fonts.
@@ -319,6 +257,14 @@ u8g2_font_PixelTheatre_tr  [JapanYoshi](fntgrpjapanyoshi)
 
 u8g2_font_PixelTheatre_te  [JapanYoshi](fntgrpjapanyoshi)
 
+u8g2_font_spleen5x8_mf  [Spleen](fntgrpspleen)
+
+u8g2_font_spleen5x8_mr  [Spleen](fntgrpspleen)
+
+u8g2_font_spleen5x8_mu  [Spleen](fntgrpspleen)
+
+u8g2_font_spleen5x8_me  [Spleen](fntgrpspleen)
+
 u8g2_font_pixelpoiiz_tr  [dafont](fntgrpdafont)
 
 u8g2_font_b10_t_japanese1  [efont](fntgrpefont)
@@ -529,6 +475,8 @@ u8g2_font_NokiaSmallPlain_tf  [HasanKazan](fntgrphasankazan)
 u8g2_font_NokiaSmallPlain_tr  [HasanKazan](fntgrphasankazan)
 
 u8g2_font_NokiaSmallPlain_te  [HasanKazan](fntgrphasankazan)
+
+u8g2_font_spleen5x8_mn  [Spleen](fntgrpspleen)
 
 u8g2_font_nokiafc22_tf  [dafont](fntgrpdafont)
 
@@ -788,6 +736,14 @@ u8g2_font_littlemissloudonbold_te  [bitfontmaker2](fntgrpbitfontmaker2)
 u8g2_font_HelvetiPixel_tr  [Pentacom](fntgrppentacom)
 
 u8g2_font_Wizzard_tr  [Pentacom](fntgrppentacom)
+
+u8g2_font_spleen6x12_mf  [Spleen](fntgrpspleen)
+
+u8g2_font_spleen6x12_mr  [Spleen](fntgrpspleen)
+
+u8g2_font_spleen6x12_mu  [Spleen](fntgrpspleen)
+
+u8g2_font_spleen6x12_me  [Spleen](fntgrpspleen)
 
 u8g2_font_wqy12_t_chinese1  [Wqy (Chinese Font)](fntgrpwqy)
 
@@ -1232,6 +1188,8 @@ u8g2_font_9x6LED_tr  [HasanKazan](fntgrphasankazan)
 
 u8g2_font_9x6LED_mn  [HasanKazan](fntgrphasankazan)
 
+u8g2_font_spleen6x12_mn  [Spleen](fntgrpspleen)
+
 u8g2_font_etl14thai_t  [Tlwg (Thai-Fonts)](fntgrptlwg)
 
 u8g2_font_crox1cb_tf  [crox](fntgrpcrox)
@@ -1578,6 +1536,14 @@ u8g2_font_pxclassic_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 u8g2_font_pxclassic_te  [bitfontmaker2](fntgrpbitfontmaker2)
 
 u8g2_font_CursivePixel_tr  [JapanYoshi](fntgrpjapanyoshi)
+
+u8g2_font_spleen8x16_mf  [Spleen](fntgrpspleen)
+
+u8g2_font_spleen8x16_mr  [Spleen](fntgrpspleen)
+
+u8g2_font_spleen8x16_mu  [Spleen](fntgrpspleen)
+
+u8g2_font_spleen8x16_me  [Spleen](fntgrpspleen)
 
 u8g2_font_DigitalDiscoThin_tf  [dafont](fntgrpdafont)
 
@@ -2349,6 +2315,8 @@ u8g2_font_12x6LED_tr  [HasanKazan](fntgrphasankazan)
 
 u8g2_font_12x6LED_mn  [HasanKazan](fntgrphasankazan)
 
+u8g2_font_spleen8x16_mn  [Spleen](fntgrpspleen)
+
 u8g2_font_crox3cb_tf  [crox](fntgrpcrox)
 
 u8g2_font_crox3cb_tr  [crox](fntgrpcrox)
@@ -2746,6 +2714,14 @@ u8g2_font_fur14_t_symbol  [Free Universal](fntgrpfreeuniversal)
 
 ## 15 Pixel Height
 
+u8g2_font_spleen12x24_mf  [Spleen](fntgrpspleen)
+
+u8g2_font_spleen12x24_mr  [Spleen](fntgrpspleen)
+
+u8g2_font_spleen12x24_mu  [Spleen](fntgrpspleen)
+
+u8g2_font_spleen12x24_me  [Spleen](fntgrpspleen)
+
 u8g2_font_VCR_OSD_tf  [dafont](fntgrpdafont)
 
 u8g2_font_VCR_OSD_tr  [dafont](fntgrpdafont)
@@ -3072,6 +3048,8 @@ u8g2_font_profont29_mr  [Profont](fntgrpprofont)
 
 u8g2_font_profont29_mn  [Profont](fntgrpprofont)
 
+u8g2_font_spleen12x24_mn  [Spleen](fntgrpspleen)
+
 u8g2_font_crox4hb_tn  [crox](fntgrpcrox)
 
 u8g2_font_crox4h_tn  [crox](fntgrpcrox)
@@ -3202,6 +3180,14 @@ u8g2_font_streamline_interface_essential_link_t  [streamline](fntgrpstreamline)
 u8g2_font_streamline_technology_t  [streamline](fntgrpstreamline)
 
 u8g2_font_streamline_travel_wayfinding_t  [streamline](fntgrpstreamline)
+
+u8g2_font_spleen16x32_mf  [Spleen](fntgrpspleen)
+
+u8g2_font_spleen16x32_mr  [Spleen](fntgrpspleen)
+
+u8g2_font_spleen16x32_mu  [Spleen](fntgrpspleen)
+
+u8g2_font_spleen16x32_me  [Spleen](fntgrpspleen)
 
 u8g2_font_courB24_tf  [Adobe X11](fntgrpadobex11)
 
@@ -3549,6 +3535,8 @@ u8g2_font_freedoomr25_mn  [U8glib](fntgrpu8g)
 
 u8g2_font_calblk36_tr  [Integrated Mapping Ltd](fntgrpim)
 
+u8g2_font_spleen16x32_mn  [Spleen](fntgrpspleen)
+
 u8g2_font_osb26_tf  [Old Standard](fntgrpoldstandard)
 
 u8g2_font_osb26_tr  [Old Standard](fntgrpoldstandard)
@@ -3785,6 +3773,17 @@ u8g2_font_inr38_mn  [Inconsolata](fntgrpinconsolata)
 u8g2_font_inr38_t_cyrillic  [Inconsolata](fntgrpinconsolata)
 
 
+## 40 Pixel Height
+
+u8g2_font_spleen32x64_mf  [Spleen](fntgrpspleen)
+
+u8g2_font_spleen32x64_mr  [Spleen](fntgrpspleen)
+
+u8g2_font_spleen32x64_mu  [Spleen](fntgrpspleen)
+
+u8g2_font_spleen32x64_me  [Spleen](fntgrpspleen)
+
+
 ## 41 Pixel Height
 
 u8g2_font_osb41_tf  [Old Standard](fntgrpoldstandard)
@@ -3934,6 +3933,11 @@ u8g2_font_logisoso50_tf  [Logisoso](fntgrplogisoso)
 u8g2_font_logisoso50_tr  [Logisoso](fntgrplogisoso)
 
 u8g2_font_logisoso50_tn  [Logisoso](fntgrplogisoso)
+
+
+## 52 Pixel Height
+
+u8g2_font_spleen32x64_mn  [Spleen](fntgrpspleen)
 
 
 ## 53 Pixel Height

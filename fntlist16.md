@@ -1,16 +1,4 @@
 
-[tocstart]: # (toc start)
-
-  * [U8g2 Font List](#u8g2-font-list)
-  * [U8g2 Font Names](#u8g2-font-names)
-  * [U8g2 Fonts, Capital A Height 13..16](#u8g2-fonts-capital-a-height-1316)
-    * [13 Pixel Height](#13-pixel-height)
-    * [14 Pixel Height](#14-pixel-height)
-    * [15 Pixel Height](#15-pixel-height)
-    * [16 Pixel Height](#16-pixel-height)
-
-[tocend]: # (toc end)
-
 # U8g2 Font List
 
  * [Font List 3-8 Pixel Height](fntlist8)
@@ -342,6 +330,14 @@
 
 
 ## 15 Pixel Height
+
+![fntpic/u8g2_font_spleen12x24_mf_short.png](fntpic/u8g2_font_spleen12x24_mf_short.png) u8g2_font_spleen12x24_mf  [Spleen](fntgrpspleen)
+
+![fntpic/u8g2_font_spleen12x24_mr_short.png](fntpic/u8g2_font_spleen12x24_mr_short.png) u8g2_font_spleen12x24_mr  [Spleen](fntgrpspleen)
+
+![fntpic/u8g2_font_spleen12x24_mu_short.png](fntpic/u8g2_font_spleen12x24_mu_short.png) u8g2_font_spleen12x24_mu  [Spleen](fntgrpspleen)
+
+![fntpic/u8g2_font_spleen12x24_me_short.png](fntpic/u8g2_font_spleen12x24_me_short.png) u8g2_font_spleen12x24_me  [Spleen](fntgrpspleen)
 
 ![fntpic/u8g2_font_VCR_OSD_tf_short.png](fntpic/u8g2_font_VCR_OSD_tf_short.png) u8g2_font_VCR_OSD_tf  [dafont](fntgrpdafont)
 
