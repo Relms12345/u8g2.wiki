@@ -139,6 +139,10 @@ Click on the group name to see all details to the fonts.
 
 ![fntgrpprofont_word_cloud.png](word_cloud/fntgrpprofont_word_cloud.png)
 
+[Spleen](fntgrpspleen): Spleen monospace font
+
+![fntgrpspleen_word_cloud.png](word_cloud/fntgrpspleen_word_cloud.png)
+
 [Thai Fonts](fntgrptlwg)
 
 ![fntgrptlwg_word_cloud.png](word_cloud/fntgrptlwg_word_cloud.png)
