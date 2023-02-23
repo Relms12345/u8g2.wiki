@@ -158,6 +158,8 @@
     * [UC1638 160X128](#uc1638-160x128)
     * [UC1638 192X96](#uc1638-192x96)
     * [UC1638 192X96](#uc1638-192x96)
+    * [UC1638 240X128](#uc1638-240x128)
+    * [UC1638 240X128](#uc1638-240x128)
     * [UC1610 EA_DOGXL160](#uc1610-ea_dogxl160)
     * [UC1610 EA_DOGXL160](#uc1610-ea_dogxl160)
     * [UC1611 EA_DOGM240](#uc1611-ea_dogm240)
@@ -271,6 +273,7 @@
     * [SSD1320 160X132](#ssd1320-160x132)
     * [SSD1320 160X80](#ssd1320-160x80)
     * [SSD1320 160X80](#ssd1320-160x80)
+    * [SSD1322 240X128](#ssd1322-240x128)
     * [SSD1322 NHD_256X64](#ssd1322-nhd_256x64)
     * [SSD1322 NHD_128X64](#ssd1322-nhd_128x64)
     * [SSD1362 256X64](#ssd1362-256x64)
@@ -284,6 +287,7 @@
     * [IL3820 296X128](#il3820-296x128)
     * [IL3820 V2_296X128](#il3820-v2_296x128)
     * [SED1330 240X128](#sed1330-240x128)
+    * [SED1330 256X128](#sed1330-256x128)
     * [RA8835 NHD_240X128](#ra8835-nhd_240x128)
     * [RA8835 320X240](#ra8835-320x240)
     * [MAX7219 64X8](#max7219-64x8)
@@ -4869,6 +4873,30 @@ Controller "ssd1320", Display "160x80"  [Description]
  * U8G2_SSD1320_160X80_2_2ND_HW_I2C(rotation, [reset]) [page buffer, size = 320 bytes]
  * U8G2_SSD1320_160X80_F_2ND_HW_I2C(rotation, [reset]) [full framebuffer, size = 1600 bytes]
 
+## SSD1322 240X128
+Controller "ssd1322", Display "240x128"  [Description]
+ * U8G2_SSD1322_240X128_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) [page buffer, size = 240 bytes]
+ * U8G2_SSD1322_240X128_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) [page buffer, size = 480 bytes]
+ * U8G2_SSD1322_240X128_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) [full framebuffer, size = 3840 bytes]
+ * U8G2_SSD1322_240X128_1_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 240 bytes]
+ * U8G2_SSD1322_240X128_2_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 480 bytes]
+ * U8G2_SSD1322_240X128_F_4W_HW_SPI(rotation, cs, dc [, reset]) [full framebuffer, size = 3840 bytes]
+ * U8G2_SSD1322_240X128_1_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 240 bytes]
+ * U8G2_SSD1322_240X128_2_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 480 bytes]
+ * U8G2_SSD1322_240X128_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [full framebuffer, size = 3840 bytes]
+ * U8G2_SSD1322_240X128_1_3W_SW_SPI(rotation, clock, data, cs [, reset]) [page buffer, size = 240 bytes]
+ * U8G2_SSD1322_240X128_2_3W_SW_SPI(rotation, clock, data, cs [, reset]) [page buffer, size = 480 bytes]
+ * U8G2_SSD1322_240X128_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) [full framebuffer, size = 3840 bytes]
+ * U8G2_SSD1322_240X128_1_3W_HW_SPI(rotation, cs [, reset]) [page buffer, size = 240 bytes]
+ * U8G2_SSD1322_240X128_2_3W_HW_SPI(rotation, cs [, reset]) [page buffer, size = 480 bytes]
+ * U8G2_SSD1322_240X128_F_3W_HW_SPI(rotation, cs [, reset]) [full framebuffer, size = 3840 bytes]
+ * U8G2_SSD1322_240X128_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 240 bytes]
+ * U8G2_SSD1322_240X128_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 480 bytes]
+ * U8G2_SSD1322_240X128_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 3840 bytes]
+ * U8G2_SSD1322_240X128_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 240 bytes]
+ * U8G2_SSD1322_240X128_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 480 bytes]
+ * U8G2_SSD1322_240X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 3840 bytes]
+
 ## SSD1322 NHD_256X64
 Controller "ssd1322", Display "nhd_256x64"  [Description]
  * U8G2_SSD1322_NHD_256X64_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) [page buffer, size = 256 bytes]
@@ -5105,6 +5133,15 @@ Controller "sed1330", Display "240x128"  [Description]
  * U8G2_SED1330_240X128_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 240 bytes]
  * U8G2_SED1330_240X128_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 480 bytes]
  * U8G2_SED1330_240X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 3840 bytes]
+
+## SED1330 256X128
+Controller "sed1330", Display "256x128"  [Description]
+ * U8G2_SED1330_256X128_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 256 bytes]
+ * U8G2_SED1330_256X128_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 512 bytes]
+ * U8G2_SED1330_256X128_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 4096 bytes]
+ * U8G2_SED1330_256X128_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 256 bytes]
+ * U8G2_SED1330_256X128_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 512 bytes]
+ * U8G2_SED1330_256X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 4096 bytes]
 
 ## RA8835 NHD_240X128
 Controller "ra8835", Display "nhd_240x128"  [Description]

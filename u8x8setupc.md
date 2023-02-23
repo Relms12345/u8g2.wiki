@@ -129,6 +129,8 @@
     * [UC1638 160X128](#uc1638-160x128)
     * [UC1638 192X96](#uc1638-192x96)
     * [UC1638 192X96](#uc1638-192x96)
+    * [UC1638 240X128](#uc1638-240x128)
+    * [UC1638 240X128](#uc1638-240x128)
     * [UC1610 EA_DOGXL160](#uc1610-ea_dogxl160)
     * [UC1610 EA_DOGXL160](#uc1610-ea_dogxl160)
     * [UC1611 EA_DOGM240](#uc1611-ea_dogm240)
@@ -226,6 +228,7 @@
     * [SSD1320 160X132](#ssd1320-160x132)
     * [SSD1320 160X80](#ssd1320-160x80)
     * [SSD1320 160X80](#ssd1320-160x80)
+    * [SSD1322 240X128](#ssd1322-240x128)
     * [SSD1322 NHD_256X64](#ssd1322-nhd_256x64)
     * [SSD1322 NHD_128X64](#ssd1322-nhd_128x64)
     * [SSD1362 256X64](#ssd1362-256x64)
@@ -2019,6 +2022,15 @@
 | u8x8_Setup(u8x8, u8x8_d_ssd1320_160x80, u8x8_cad_ssd13xx_fast_i2c, u8x8_byte_sw_i2c, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_ssd1320_160x80, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_ssd1320_160x80, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
+
+## SSD1322 240X128
+| Controller "ssd1322", Display "240x128" |
+|---|
+| u8x8_Setup(u8x8, u8x8_d_ssd1322_240x128, u8x8_cad_011, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_ssd1322_240x128, u8x8_cad_011, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_ssd1322_240x128, u8x8_cad_011, uc specific, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_ssd1322_240x128, u8x8_cad_011, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_ssd1322_240x128, u8x8_cad_011, u8x8_byte_8bit_8080mode, uC specific) |
 
 ## SSD1322 NHD_256X64
 | Controller "ssd1322", Display "nhd_256x64" |

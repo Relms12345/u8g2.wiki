@@ -155,6 +155,8 @@
     * [UC1638 160X128](#uc1638-160x128)
     * [UC1638 192X96](#uc1638-192x96)
     * [UC1638 192X96](#uc1638-192x96)
+    * [UC1638 240X128](#uc1638-240x128)
+    * [UC1638 240X128](#uc1638-240x128)
     * [UC1610 EA_DOGXL160](#uc1610-ea_dogxl160)
     * [UC1610 EA_DOGXL160](#uc1610-ea_dogxl160)
     * [UC1611 EA_DOGM240](#uc1611-ea_dogm240)
@@ -268,6 +270,7 @@
     * [SSD1320 160X132](#ssd1320-160x132)
     * [SSD1320 160X80](#ssd1320-160x80)
     * [SSD1320 160X80](#ssd1320-160x80)
+    * [SSD1322 240X128](#ssd1322-240x128)
     * [SSD1322 NHD_256X64](#ssd1322-nhd_256x64)
     * [SSD1322 NHD_128X64](#ssd1322-nhd_128x64)
     * [SSD1362 256X64](#ssd1362-256x64)
@@ -281,6 +284,7 @@
     * [IL3820 296X128](#il3820-296x128)
     * [IL3820 V2_296X128](#il3820-v2_296x128)
     * [SED1330 240X128](#sed1330-240x128)
+    * [SED1330 256X128](#sed1330-256x128)
     * [RA8835 NHD_240X128](#ra8835-nhd_240x128)
     * [RA8835 320X240](#ra8835-320x240)
     * [MAX7219 64X8](#max7219-64x8)
@@ -3998,6 +4002,24 @@ Controller "ssd1320", Display "160x80"  [Description]
  * u8g2_Setup_ssd1320_i2c_160x80_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 320 bytes]
  * u8g2_Setup_ssd1320_i2c_160x80_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 1600 bytes]
 
+## SSD1322 240X128
+Controller "ssd1322", Display "240x128"  [Description]
+ * u8g2_Setup_ssd1322_240x128_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 240 bytes]
+ * u8g2_Setup_ssd1322_240x128_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 480 bytes]
+ * u8g2_Setup_ssd1322_240x128_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [full framebuffer, size = 3840 bytes]
+ * u8g2_Setup_ssd1322_240x128_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) [page buffer, size = 240 bytes]
+ * u8g2_Setup_ssd1322_240x128_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) [page buffer, size = 480 bytes]
+ * u8g2_Setup_ssd1322_240x128_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) [full framebuffer, size = 3840 bytes]
+ * u8g2_Setup_ssd1322_240x128_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 240 bytes]
+ * u8g2_Setup_ssd1322_240x128_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 480 bytes]
+ * u8g2_Setup_ssd1322_240x128_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 3840 bytes]
+ * u8g2_Setup_ssd1322_240x128_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 240 bytes]
+ * u8g2_Setup_ssd1322_240x128_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 480 bytes]
+ * u8g2_Setup_ssd1322_240x128_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [full framebuffer, size = 3840 bytes]
+ * u8g2_Setup_ssd1322_240x128_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 240 bytes]
+ * u8g2_Setup_ssd1322_240x128_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 480 bytes]
+ * u8g2_Setup_ssd1322_240x128_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [full framebuffer, size = 3840 bytes]
+
 ## SSD1322 NHD_256X64
 Controller "ssd1322", Display "nhd_256x64"  [Description]
  * u8g2_Setup_ssd1322_nhd_256x64_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 256 bytes]
@@ -4174,6 +4196,15 @@ Controller "sed1330", Display "240x128"  [Description]
  * u8g2_Setup_sed1330_240x128_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 240 bytes]
  * u8g2_Setup_sed1330_240x128_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 480 bytes]
  * u8g2_Setup_sed1330_240x128_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [full framebuffer, size = 3840 bytes]
+
+## SED1330 256X128
+Controller "sed1330", Display "256x128"  [Description]
+ * u8g2_Setup_sed1330_256x128_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_sed1330_256x128_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 512 bytes]
+ * u8g2_Setup_sed1330_256x128_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [full framebuffer, size = 4096 bytes]
+ * u8g2_Setup_sed1330_256x128_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_sed1330_256x128_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 512 bytes]
+ * u8g2_Setup_sed1330_256x128_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [full framebuffer, size = 4096 bytes]
 
 ## RA8835 NHD_240X128
 Controller "ra8835", Display "nhd_240x128"  [Description]

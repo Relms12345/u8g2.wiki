@@ -1,4 +1,18 @@
 
+[tocstart]: # (toc start)
+
+  * [Reference](#reference)
+  * [Copyright](#copyright)
+  * [Font Pictures](#font-pictures)
+    * [spleen5x8](#spleen5x8)
+    * [spleen6x12](#spleen6x12)
+    * [spleen8x16](#spleen8x16)
+    * [spleen12x24](#spleen12x24)
+    * [spleen16x32](#spleen16x32)
+    * [spleen32x64](#spleen32x64)
+
+[tocend]: # (toc end)
+
 # Reference
 
 Monospaced Bitmap Font https://github.com/fcambus/spleen

@@ -1,4 +1,18 @@
 
+[tocstart]: # (toc start)
+
+  * [Reference](#reference)
+  * [Copyright](#copyright)
+  * [Font Pictures](#font-pictures)
+    * [fewture](#fewture)
+    * [halftone](#halftone)
+    * [nerhoe](#nerhoe)
+    * [oskool](#oskool)
+    * [tinytim](#tinytim)
+    * [tooseornament](#tooseornament)
+
+[tocend]: # (toc end)
+
 # Reference
 
 This page contains fonts from http://www.pentacom.jp/pentacom/bitfontmaker2/gallery
