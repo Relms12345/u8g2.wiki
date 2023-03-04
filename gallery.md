@@ -72,7 +72,7 @@
 
 A nice and inexpensive 128x64 LCD, see here: https://github.com/olikraus/u8g2/issues/2125
 
-Constructors:
+Constructor:
 ```
 U8G2_ST7567_ENH_DG128064I_F_4W_HW_SPI u8g2(U8G2_MIRROR, /* cs=/ 10, / dc=/ 9, / reset=*/ 8);
 ```
