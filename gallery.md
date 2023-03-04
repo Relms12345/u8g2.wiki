@@ -1,6 +1,7 @@
 
 [tocstart]: # (toc start)
 
+  * [4 Mar 2023: ST7567 128x64](#4-Mar-2023-ST7567-128x64)
   * [3 Jan 2023: SSD1362 256x64 and 206x36](#3-jan-2023-ssd1362-256x64-and-206x36)
   * [18 Apr 2022: SSD1320 160x80](#18-apr-2022-ssd1320-160x80)
   * [3 Oct 2021: UC1609 192x64](#3-oct-2021-uc1609-192x64)
@@ -63,6 +64,19 @@
   * [3 Dec 2015: SSD1306 Test board](#3-dec-2015-ssd1306-test-board)
 
 [tocend]: # (toc end)
+
+
+# 4 Mar 2023: ST7567 128x64
+
+![https://user-images.githubusercontent.com/35426186/222906938-36fb09f9-1dce-4cb3-b3fe-c7f0feb2bbb7.jpg](https://user-images.githubusercontent.com/35426186/222906938-36fb09f9-1dce-4cb3-b3fe-c7f0feb2bbb7.jpg)
+
+A nice and inexpensive 128x64 LCD, see here: https://github.com/olikraus/u8g2/issues/2125
+
+Constructors:
+```
+U8G2_ST7567_ENH_DG128064I_F_4W_HW_SPI u8g2(U8G2_MIRROR, /* cs=/ 10, / dc=/ 9, / reset=*/ 8);
+```
+
 
 # 3 Jan 2023: SSD1362 256x64 and 206x36
 
