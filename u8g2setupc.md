@@ -119,6 +119,8 @@
     * [LD7032 60X32_ALT](#ld7032-60x32_alt)
     * [LD7032 60X32](#ld7032-60x32)
     * [LD7032 60X32_ALT](#ld7032-60x32_alt)
+    * [LD7032 128X36](#ld7032-128x36)
+    * [LD7032 128X36](#ld7032-128x36)
     * [ST7920 256X32](#st7920-256x32)
     * [ST7920 256X32](#st7920-256x32)
     * [ST7920 256X32](#st7920-256x32)
@@ -188,6 +190,8 @@
     * [ST7565 NHD_C12864](#st7565-nhd_c12864)
     * [ST7565 JLX12864](#st7565-jlx12864)
     * [ST7565 NHD_C12832](#st7565-nhd_c12832)
+    * [ST7539 192X64](#st7539-192x64)
+    * [ST7539 192X64](#st7539-192x64)
     * [UC1601 128X32](#uc1601-128x32)
     * [UC1601 128X32](#uc1601-128x32)
     * [UC1601 128X64](#uc1601-128x64)
@@ -2016,6 +2020,24 @@ Controller "ld7032", Display "60x32_alt"  [Description]
  * u8g2_Setup_ld7032_i2c_60x32_alt_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 128 bytes]
  * u8g2_Setup_ld7032_i2c_60x32_alt_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 256 bytes]
 
+## LD7032 128X36
+Controller "ld7032", Display "128x36"  [Description]
+ * u8g2_Setup_ld7032_128x36_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_ld7032_128x36_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_ld7032_128x36_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [full framebuffer, size = 640 bytes]
+
+## LD7032 128X36
+Controller "ld7032", Display "128x36"  [Description]
+ * u8g2_Setup_ld7032_i2c_128x36_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_ld7032_i2c_128x36_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_ld7032_i2c_128x36_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) [full framebuffer, size = 640 bytes]
+ * u8g2_Setup_ld7032_i2c_128x36_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_ld7032_i2c_128x36_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_ld7032_i2c_128x36_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 640 bytes]
+ * u8g2_Setup_ld7032_i2c_128x36_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_ld7032_i2c_128x36_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_ld7032_i2c_128x36_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 640 bytes]
+
 ## ST7920 256X32
 Controller "st7920", Display "256x32"  [Description]
  * u8g2_Setup_st7920_p_256x32_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 256 bytes]
@@ -2951,6 +2973,36 @@ Controller "st7565", Display "nhd_c12832"  [Description]
  * u8g2_Setup_st7565_nhd_c12832_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 128 bytes]
  * u8g2_Setup_st7565_nhd_c12832_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 256 bytes]
  * u8g2_Setup_st7565_nhd_c12832_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [full framebuffer, size = 512 bytes]
+
+## ST7539 192X64
+Controller "st7539", Display "192x64"  [Description]
+ * u8g2_Setup_st7539_192x64_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 192 bytes]
+ * u8g2_Setup_st7539_192x64_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 384 bytes]
+ * u8g2_Setup_st7539_192x64_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [full framebuffer, size = 1536 bytes]
+ * u8g2_Setup_st7539_192x64_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) [page buffer, size = 192 bytes]
+ * u8g2_Setup_st7539_192x64_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) [page buffer, size = 384 bytes]
+ * u8g2_Setup_st7539_192x64_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) [full framebuffer, size = 1536 bytes]
+ * u8g2_Setup_st7539_192x64_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 192 bytes]
+ * u8g2_Setup_st7539_192x64_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 384 bytes]
+ * u8g2_Setup_st7539_192x64_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 1536 bytes]
+ * u8g2_Setup_st7539_192x64_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 192 bytes]
+ * u8g2_Setup_st7539_192x64_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 384 bytes]
+ * u8g2_Setup_st7539_192x64_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [full framebuffer, size = 1536 bytes]
+ * u8g2_Setup_st7539_192x64_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 192 bytes]
+ * u8g2_Setup_st7539_192x64_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 384 bytes]
+ * u8g2_Setup_st7539_192x64_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [full framebuffer, size = 1536 bytes]
+
+## ST7539 192X64
+Controller "st7539", Display "192x64"  [Description]
+ * u8g2_Setup_st7539_i2c_192x64_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) [page buffer, size = 192 bytes]
+ * u8g2_Setup_st7539_i2c_192x64_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) [page buffer, size = 384 bytes]
+ * u8g2_Setup_st7539_i2c_192x64_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) [full framebuffer, size = 1536 bytes]
+ * u8g2_Setup_st7539_i2c_192x64_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 192 bytes]
+ * u8g2_Setup_st7539_i2c_192x64_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 384 bytes]
+ * u8g2_Setup_st7539_i2c_192x64_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 1536 bytes]
+ * u8g2_Setup_st7539_i2c_192x64_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 192 bytes]
+ * u8g2_Setup_st7539_i2c_192x64_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 384 bytes]
+ * u8g2_Setup_st7539_i2c_192x64_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 1536 bytes]
 
 ## UC1601 128X32
 Controller "uc1601", Display "128x32"  [Description]

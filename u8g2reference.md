@@ -37,6 +37,8 @@
     * [getMaxCharWidth](#getmaxcharwidth)
     * [getMenuEvent](#getmenuevent)
     * [getStrWidth](#getstrwidth)
+    * [getU8g2](#getu8g2)
+    * [getU8x8](#getu8x8)
     * [getUTF8Width](#getutf8width)
     * [home](#home)
     * [initDisplay](#initdisplay)
@@ -1063,6 +1065,32 @@ u8g2_uint_t u8g2_GetStrWidth(u8g2_t *u8g2, const char *s);
 
 ```
 ![ref/u8g2_c_frame.png](ref/u8g2_c_frame.png)
+
+## getU8g2
+  * **C++/Arduino Prototype:**
+```
+u8g2_t *U8G2::getU8g2(void)    
+```
+  * **Description:** Return a pointer to the u8g2 c structure. This pointer can be used as first argument for the U8g2 C functions.
+  * **Arguments:** -
+  * **Returns:** A pointer to the internal u8g2 structure
+  * **See also:** 
+  * **Example:**
+
+## getU8x8
+  * **C++/Arduino Prototype:**
+```
+u8x8_t *U8G2::getU8x8(void)    
+```
+  * **C Prototype:**
+```
+u8x8_t *u8g2_GetU8x8(u8g2_t *u8g2);
+```
+  * **Description:** Return a pointer to the u8x8 c structure. This pointer can be used as first argument for the U8x8 C functions.
+  * **Arguments:** -
+  * **Returns:** A pointer to the internal u8x8 structure
+  * **See also:** 
+  * **Example:**
 
 ## getUTF8Width
   * **C++/Arduino Prototype:**

@@ -165,6 +165,8 @@
     * [ST7565 NHD_C12864](#st7565-nhd_c12864)
     * [ST7565 JLX12864](#st7565-jlx12864)
     * [ST7565 NHD_C12832](#st7565-nhd_c12832)
+    * [ST7539 192X64](#st7539-192x64)
+    * [ST7539 192X64](#st7539-192x64)
     * [UC1601 128X32](#uc1601-128x32)
     * [UC1601 128X32](#uc1601-128x32)
     * [UC1601 128X64](#uc1601-128x64)
@@ -1798,6 +1800,24 @@ depending on your display).
 | U8X8_ST7565_NHD_C12832_3W_HW_SPI(cs [, reset]) |
 | U8X8_ST7565_NHD_C12832_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7565_NHD_C12832_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## ST7539 192X64
+| Controller "st7539", Display "192x64" |
+|---|
+| U8X8_ST7539_192X64_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_ST7539_192X64_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7539_192X64_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7539_192X64_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST7539_192X64_3W_HW_SPI(cs [, reset]) |
+| U8X8_ST7539_192X64_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_ST7539_192X64_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## ST7539 192X64
+| Controller "st7539", Display "192x64" |
+|---|
+| U8X8_ST7539_192X64_SW_I2C(clock,  data [,  reset]) |
+| U8X8_ST7539_192X64_HW_I2C([reset [, clock, data]]) |
+| U8X8_ST7539_192X64_2ND_HW_I2C([reset]) |
 
 ## UC1601 128X32
 | Controller "uc1601", Display "128x32" |

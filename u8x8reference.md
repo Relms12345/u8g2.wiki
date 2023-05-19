@@ -367,7 +367,7 @@ uint8_t u8x8_GetRows(u8x8_t *u8x8);
 ## getU8x8
   * **C++ Prototype:**
 ```
-void U8X8::getU8x8(void)    
+u8x8_t *U8X8::getU8x8(void)    
 ```
   * **Description:** Return a pointer to the u8x8 c structure. This pointer can be used as first argument for the C functions.
   * **Arguments:** -
