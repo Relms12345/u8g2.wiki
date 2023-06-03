@@ -1250,8 +1250,11 @@ This means, that this procedure could be used for partial
 updates on paged devices (constructor with buffer option "1" or "2").
 However, this will only work for LCDs. It 
 will **not** work with most e-Paper/e-Ink devices because of the buffer switch 
-in the display controller. Conclusion: Use this command only together with full
-buffer constructors. It will then work with all LCDs and e-Paper/e-Ink devices.
+in the display controller. Conclusion: *Use this command only together with full
+buffer constructors*. It will then work with all LCDs and e-Paper/e-Ink devices.
+  * **Warning:** Do not use `sendBuffer` with constructor with buffer option "1" or "2". It
+will not work as expected! Always use the "F" buffer constructors with `sendBuffer`. 
+See also: https://github.com/olikraus/u8g2/wiki/u8g2setupcpp#constructor-name
   * **See also:** [clearBuffer](u8g2reference#clearbuffer), [updateDisplay](u8g2reference#updateDisplay) 
   * **Example:**
 ```
