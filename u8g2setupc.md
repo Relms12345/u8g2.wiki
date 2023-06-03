@@ -4276,6 +4276,15 @@ Controller "ra8835", Display "320x240"  [Description]
  * u8g2_Setup_ra8835_320x240_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 640 bytes]
  * u8g2_Setup_ra8835_320x240_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [full framebuffer, size = 9600 bytes]
 
+## SED1330 320X200
+Controller "sed1330", Display "320x200"  [Description]
+ * u8g2_Setup_sed1330_320x200_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 320 bytes]
+ * u8g2_Setup_sed1330_320x200_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 640 bytes]
+ * u8g2_Setup_sed1330_320x200_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [full framebuffer, size = 8000 bytes]
+ * u8g2_Setup_sed1330_320x200_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 320 bytes]
+ * u8g2_Setup_sed1330_320x200_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 640 bytes]
+ * u8g2_Setup_sed1330_320x200_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [full framebuffer, size = 8000 bytes]
+
 ## MAX7219 64X8
 Controller "max7219", Display "64x8"  [Description]
  * u8g2_Setup_max7219_64x8_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 64 bytes]

@@ -389,6 +389,9 @@ All available constructor names are listed in the [reference](#reference) sectio
 The full buffer `F` option can be used only, if there is sufficient RAM available in the microcontroller. Use option `1` or `2` on a microcontroller with a small amount of RAM. 
 The [u8x8 API](u8x8setupcpp) can be used if there is not even RAM for one page.
 
+Warning: Using [clearBuffer()](u8g2reference#clearbuffer) and [sendBuffer()](u8g2reference#sendbuffer) with the `1` or `2` buffer constructors will not work. 
+Only the first 8 or 16 rows of the display will be written.
+
 ## Communication
 
 The communication protocol is part of the constructor name (see above).
@@ -5224,6 +5227,15 @@ Controller "ra8835", Display "320x240"  [Description]
  * U8G2_RA8835_320X240_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 320 bytes]
  * U8G2_RA8835_320X240_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 640 bytes]
  * U8G2_RA8835_320X240_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 9600 bytes]
+
+## SED1330 320X200
+Controller "sed1330", Display "320x200"  [Description]
+ * U8G2_SED1330_320X200_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 320 bytes]
+ * U8G2_SED1330_320X200_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 640 bytes]
+ * U8G2_SED1330_320X200_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 8000 bytes]
+ * U8G2_SED1330_320X200_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 320 bytes]
+ * U8G2_SED1330_320X200_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 640 bytes]
+ * U8G2_SED1330_320X200_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 8000 bytes]
 
 ## MAX7219 64X8
 Controller "max7219", Display "64x8"  [Description]
