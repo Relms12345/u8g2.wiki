@@ -208,7 +208,7 @@ Some **MUIF callbacks** include a hint for the data change method for the field 
 | `mse` | edit Mode SElect: The select event will increment the value. |
 | `mud` | edit Mode Up/Down: The select event will enter the edit mode for the field. Next/prev event will increment/decrement the value. |
 
-I the `mse` or `mud` hint is missing in the MUI function name, then this function either  doesn't change 
+If the `mse` or `mud` hint is missing in the MUI function name, then this function either  doesn't change 
 a value (buttons) or the value change is trivial (checkbox). Examples:
  * `mui_u8g2_u8_min_max_wm_mse_pi`: The input function for a `uint8_t` value with `mse` input method .
  * `mui_u8g2_u8_chkbox_wm_pi`: There is no `mse` or `mud` mode for the checkbox, instead the select event will toggle the value directly.
@@ -370,7 +370,7 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
  * **Description:**
     
     When selected, jump to the specified form. The form number is provided as argument to the **FDS Macro**.
- * **MUIF Macro:**
+ * **MUIF Macro:** ([pi/fi](muiref#mui-callback-display-style))
     * `MUIF_BUTTON("G0", mui_u8g2_btn_goto_wm_fi)`
     * `MUIF_BUTTON("G1", mui_u8g2_btn_goto_w1_fi)`
     * `MUIF_BUTTON("G2", mui_u8g2_btn_goto_w1_pi)`
@@ -392,7 +392,7 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
     
     When selected, stop the menu system. The current form and cursor position is stored and
     MUI can be reactivated with [restoreForm](#restoreForm).
- * **MUIF Macro:** 
+ * **MUIF Macro:** ([fi](muiref#mui-callback-display-style))
     * `MUIF_VARIABLE("XX",&exit_code,mui_u8g2_btn_exit_wm_fi)`: Close the menu system, when selected. An exit code is stored in variable `exit_code` (`unit8_t`).    
     * `MUIF_BUTTON("XX", mui_u8g2_btn_exit_wm_fi)`: Can be used if the exit code is not required. 
  * **FDS Macro:** 
@@ -477,7 +477,7 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
     * `valptr`: The address of the `uint8_t` variable
     * `min`: Minimum value of the number (lower limit)
     * `max`: Maximum value of the number (upper limit)
-    * `cb`: One of the following **MUIF Callbacks**:
+    * `cb`: One of the following **MUIF Callbacks** ([mse/mud](muiref#mui-callback-edit-mode), [pi/pf](muiref#mui-callback-display-style)):
         * `mui_u8g2_u8_min_max_wm_mse_pi`
         * `mui_u8g2_u8_min_max_wm_mud_pi`
         * `mui_u8g2_u8_min_max_wm_mse_pf`
@@ -532,7 +532,7 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
         * `MUI_MMS_4X_BAR`: Horizontal scale by 4
         * `MUI_MMS_SHOW_VALUE`: Additionally show the current value
         * `MUI_MMS_NO_WRAP`: Increment (decrement) the max value (min value) will force the bar graph to stay at the max (min) value. Available with v2.34.
-    * `cb`: One of the following **MUIF Callbacks**:
+    * `cb`: One of the following **MUIF Callbacks** ([mse/mud](muiref#mui-callback-edit-mode), [pi/pf](muiref#mui-callback-display-style)):
         * `mui_u8g2_u8_bar_wm_mse_pi`
         * `mui_u8g2_u8_bar_wm_mud_pi`
         * `mui_u8g2_u8_bar_wm_mse_pf`
@@ -623,7 +623,7 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
     Multiple MUIF Macros with different IDs can be used to input more than one
     character on the same form.
     
- * **MUIF Macro:**
+ * **MUIF Macro:** ([mud](muiref#mui-callback-edit-mode), [pi](muiref#mui-callback-display-style))
  
     `MUIF_VARIABLE("ID",&variable,mui_u8g2_u8_char_wm_mud_pi)`
  * **FDS Macro:** 
@@ -661,7 +661,7 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
   will be stored in `variable` (`uint8_t`, first option in the list has the number 0).
     * `mse` mode: Select event selects the next option (2-button input).
     * `mud` mode: Select enters update mode. Within update mode use prev and next event to cycle between options (3-button and rotary encoder input).
- * **MUIF Macro:**
+ * **MUIF Macro:** ([mse/mud](muiref#mui-callback-edit-mode), [pi/pf](muiref#mui-callback-display-style))
     * `MUIF_VARIABLE("ID",&variable,mui_u8g2_u8_opt_line_wa_mse_pi)`
     * `MUIF_VARIABLE("ID",&variable,mui_u8g2_u8_opt_line_wa_mse_pf)`
     * `MUIF_VARIABLE("ID",&variable,mui_u8g2_u8_opt_line_wa_mud_pi)`
@@ -700,7 +700,7 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
     * `dataptr`: Optional data pointer which will be passed to the callback functions (use `NULL` if not used)
     * `getcb`: A callback function, which should return a `\0` terminated string with the option name at the provided index. Prototype: `const char *get_str(void *data, uint16_t index)`
     * `cntcb`: A callback function, which should retun the total number of elements in the list. Prototype: `uint16_t get_cnt(void *data)`
-    * `cb`: One of the following **MUIF Callbacks**:
+    * `cb`: One of the following **MUIF Callbacks** ([mse/mud](muiref#mui-callback-edit-mode), [pi](muiref#mui-callback-display-style)):
         * `mui_u8g2_u16_list_line_wa_mse_pi`
         * `mui_u8g2_u16_list_line_wa_mud_pi`
  
@@ -752,7 +752,7 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
     child field is allowed (all active child fields must have the same ID). 
     Other active elements than the child field should 
     not be used in the child form.
- * **MUIF Macro:**
+ * **MUIF Macro:** ([pi](muiref#mui-callback-display-style))
     * `MUIF_VARIABLE("PP",&variable,mui_u8g2_u8_opt_parent_wm_pi)`:
       The parent field which should appear on the parent form.
     * `MUIF_VARIABLE("CC",&variable,mui_u8g2_u8_opt_radio_child_w1_pi)`:
@@ -808,7 +808,7 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
     * `dataptr`: Optional data pointer which will be passed to the callback functions (use `NULL` if not used)
     * `getcb`: A callback function, which should return a `\0` terminated string with the option name at the provided index. Prototype: `const char *get_str(void *data, uint16_t index)`
     * `cntcb`: A callback function, which should retun the total number of elements in the list. Prototype: `uint16_t get_cnt(void *data)`
-    * `cb`: One of the following **MUIF Callbacks**:
+    * `cb`: One of the following **MUIF Callbacks** ([pi](muiref#mui-callback-display-style)):
         * `mui_u8g2_u16_list_parent_wm_pi`: Use this field on the parent form
         * `mui_u8g2_u16_list_child_w1_pi`: Use this field on the child form
     
@@ -868,7 +868,7 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
     additionally store the current menu cursor position. A jump back to this form 
     (for example with the `mui_u8g2_btn_goto_xxx` MUIF Callback) 
     will restore the menu cursor position.  
- * **MUIF Macro:**
+ * **MUIF Macro:** ([pi](muiref#mui-callback-display-style))
     * `MUIF_RO("GP",mui_u8g2_goto_data)`: Create field for the definition of jump targets
     * `MUIF_BUTTON("GC", mui_u8g2_goto_form_w1_pi)`: Buttons for "inverted text cursor"
     * `MUIF_BUTTON("GC", mui_u8g2_goto_form_w1_pf)`: Buttons for "frame around text cursor"
@@ -920,7 +920,7 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
     * `dataptr`: Optional data pointer which will be passed to the callback functions (use `NULL` if not used)
     * `getcb`: A callback function, which should return a `\0` terminated string with the form name at the provided index. The first char of this name must be the form number. Prototype: `const char *get_str(void *data, uint16_t index)`
     * `cntcb`: A callback function, which should retun the total number of elements in the list. Prototype: `uint16_t get_cnt(void *data)`
-    * `muifcb`: `mui_u8g2_u16_list_goto_w1_pi`
+    * `muifcb`: `mui_u8g2_u16_list_goto_w1_pi` ([pi](muiref#mui-callback-display-style))
  * **FDS Macro:** 
  
       `MUI_XYA("ID", x, y, n)`:
