@@ -497,6 +497,7 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
  
     Input of a number between a lower and an upper limit. The input will be  
     stored in a `uint8_t` variable. The value is displayed as a horizontal bar graph. 
+    
     Incrementing the max value will wrap over to the min value and
     decrementing the min value will wrap over to the max value. This can be avoided with the
       `MUI_MMS_NO_WRAP` option (Note: Using the `MUI_MMS_NO_WRAP` in two button "mse" mode does NOT make sense).
