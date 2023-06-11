@@ -1,7 +1,7 @@
 
 [tocstart]: # (toc start)
 
-  * [4 Mar 2023: ST7567 128x64](#4-Mar-2023-ST7567-128x64)
+  * [4 Mar 2023: ST7567 128x64](#4-mar-2023-st7567-128x64)
   * [3 Jan 2023: SSD1362 256x64 and 206x36](#3-jan-2023-ssd1362-256x64-and-206x36)
   * [18 Apr 2022: SSD1320 160x80](#18-apr-2022-ssd1320-160x80)
   * [3 Oct 2021: UC1609 192x64](#3-oct-2021-uc1609-192x64)
@@ -64,7 +64,6 @@
   * [3 Dec 2015: SSD1306 Test board](#3-dec-2015-ssd1306-test-board)
 
 [tocend]: # (toc end)
-
 
 # 4 Mar 2023: ST7567 128x64
 

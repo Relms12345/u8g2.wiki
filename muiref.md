@@ -14,6 +14,7 @@
     * [Checkbox and Radiobutton](#checkbox-and-radiobutton)
     * [Numbers (uint8)](#numbers-uint8)
     * [Bar Graph (uint8)](#bar-graph-uint8)
+    * [Fixed Width Bar Graph (uint8)](#fixed-width-bar-graph-uint8)
     * [Character Input](#character-input)
     * [One of Many Selection (Cycle, uint8, static list)](#one-of-many-selection-cycle-uint8-static-list)
     * [One of Many Selection (Cycle, uint16, dynamic list)](#one-of-many-selection-cycle-uint16-dynamic-list)
