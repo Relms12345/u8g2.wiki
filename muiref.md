@@ -14,7 +14,6 @@
     * [Checkbox and Radiobutton](#checkbox-and-radiobutton)
     * [Numbers (uint8)](#numbers-uint8)
     * [Bar Graph (uint8)](#bar-graph-uint8)
-    * [Fixed Width Bar Graph (uint8)](#fixed-width-bar-graph-uint8)
     * [Character Input](#character-input)
     * [One of Many Selection (Cycle, uint8, static list)](#one-of-many-selection-cycle-uint8-static-list)
     * [One of Many Selection (Cycle, uint16, dynamic list)](#one-of-many-selection-cycle-uint16-dynamic-list)
@@ -51,6 +50,7 @@
     * A field can be an interactive element, like a button or a selection box.
     * A field can be a static element, like a text label or an icon.
     * A field can modify a value (field value), like a field input for a numerical value.
+    * A field often supports two different edit modes: **MSE** and **MUD**
     * A field is placed at a specific XY position.
     * Each field has a two char identifier, which connects the field to a field processing function (**MUIF**).
     * A field might have an extra argument, which could be used by the field processing function (**MUIF**).
@@ -106,6 +106,16 @@
         MUIF_BUTTON("BN", mui_u8g2_btn_exit_wm_fi)      /* define exit button MUIF */
       };
       ```
+      
+  * **MUD**
+    * Modify Up Down
+    * **Field** data entry mode, where the user has to (a) select the field, (b) use prev/next button to change the value and (c) press select again to confirm the value and leave the value chang mode
+    * See [MUI Callback Edit Mode](mui-callback-edit-mode)
+  
+  * **MSE**
+    * Modify with SElect
+    * **Field** data entry mode, where the user just moves the focus cursor into the field. Pressing "select" will increment the value
+    * See [MUI Callback Edit Mode](mui-callback-edit-mode)
     
 
 ## FDS macros
