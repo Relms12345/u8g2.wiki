@@ -502,6 +502,8 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
     decrementing the min value will wrap over to the max value. This can be avoided with the
       `MUI_MMS_NO_WRAP` option (Note: Using the `MUI_MMS_NO_WRAP` in two button "mse" mode does NOT make sense).
       
+    The width of the bar graph is equal to the `max` value.
+      
     The height of the bar graph is defined by the ascent (height) of the current font.
       * `mse` mode: Select event selects the next number (2-button input).
       * `mud` mode: Select enters update mode. Within update mode use prev and next event to decrease/increase the number (3-button and rotary encoder input).
