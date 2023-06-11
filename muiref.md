@@ -497,6 +497,10 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
  
     Input of a number between a lower and an upper limit. The input will be  
     stored in a `uint8_t` variable. The value is displayed as a horizontal bar graph. 
+    Incrementing the max value will wrap over to the min value and
+    decrementing the min value will wrap over to the max value. This can be avoided with the
+      `MUI_MMS_NO_WRAP` option (Note: Using the `MUI_MMS_NO_WRAP` in two button "mse" mode does NOT make sense).
+      
     The height of the bar graph is defined by the ascent (height) of the current font.
       * `mse` mode: Select event selects the next number (2-button input).
       * `mud` mode: Select enters update mode. Within update mode use prev and next event to decrease/increase the number (3-button and rotary encoder input).
@@ -512,6 +516,7 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
         * `MUI_MMS_2X_BAR`: Horizontal scale by 2
         * `MUI_MMS_4X_BAR`: Horizontal scale by 4
         * `MUI_MMS_SHOW_VALUE`: Additionally show the current value
+        * `MUI_MMS_NO_WRAP`: Increment (decrement) the max value (min value) will force the bar graph to stay at the max (min) value.
     * `cb`: One of the following **MUIF Callbacks**:
         * `mui_u8g2_u8_bar_wm_mse_pi`
         * `mui_u8g2_u8_bar_wm_mud_pi`
