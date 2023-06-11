@@ -585,7 +585,7 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
         * `MUI_MMS_4X_BAR`: Multiply `width` with factor 4
         * `MUI_MMS_SHOW_VALUE`: Additionally show the current value
         * `MUI_MMS_NO_WRAP`: Increment (decrement) the max value (min value) will force the bar graph to stay at the max (min) value. 
-    * `cb`: One of the following **MUIF Callbacks**:
+    * `cb`: One of the following **MUIF Callbacks** ([mse/mud](muiref#mui-callback-edit-mode), [pi/pf](muiref#mui-callback-edit-mode)):
         * `mui_u8g2_u8_fixed_width_bar_wm_mse_pi`
         * `mui_u8g2_u8_fixed_width_bar_wm_mud_pi`
         * `mui_u8g2_u8_fixed_width_bar_wm_mse_pf`
