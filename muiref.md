@@ -14,6 +14,7 @@
     * [Checkbox and Radiobutton](#checkbox-and-radiobutton)
     * [Numbers (uint8)](#numbers-uint8)
     * [Bar Graph (uint8)](#bar-graph-uint8)
+    * [Fixed Width Bar Graph (uint8)](#fixed-width-bar-graph-uint8)
     * [Character Input](#character-input)
     * [One of Many Selection (Cycle, uint8, static list)](#one-of-many-selection-cycle-uint8-static-list)
     * [One of Many Selection (Cycle, uint16, dynamic list)](#one-of-many-selection-cycle-uint16-dynamic-list)
@@ -110,12 +111,12 @@
   * **MUD**
     * Modify Up Down
     * **Field** data entry mode, where the user has to (a) select the field, (b) use prev/next button to change the value and (c) press select again to confirm the value and leave the value chang mode
-    * See [MUI Callback Edit Mode](mui-callback-edit-mode)
+    * See [MUI Callback Edit Mode](muiref#mui-callback-edit-mode)
   
   * **MSE**
     * Modify with SElect
     * **Field** data entry mode, where the user just moves the focus cursor into the field. Pressing "select" will increment the value
-    * See [MUI Callback Edit Mode](mui-callback-edit-mode)
+    * See [MUI Callback Edit Mode](muiref#mui-callback-edit-mode)
     
 
 ## FDS macros
