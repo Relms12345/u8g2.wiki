@@ -337,11 +337,14 @@ Each setup procedure name has the following naming convention:
 
 `u8g2_Setup_<display>_<i2c>_<memory>`
 
- * `<display>`: Describes the display name and subtype (dimention, configuration options)
+ * `<display>`: Describes the display name and subtype (dimention, configuration options).  
  * `<i2c>`: I2C protocol requires special care. If the display supports I2C communication interface, 
   then there is a special setup procedure for I2C, which includes the string "i2c" in the procedure name.
   For SPI or parallel communication, use the setup procedure without "i2c" in the procedure name.
  * `<memory>`: This is `1`, `2` or `f` for one page, two page or full page mode.
+ 
+ The naming convention is just a rough idea for the function names. Function names
+ and their possible arguments are listed below.
 
 ## Setup Arguments
 
