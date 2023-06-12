@@ -27,6 +27,7 @@
     * [drawUTF8](#drawutf8)
     * [drawVLine](#drawvline)
     * [drawXBM](#drawxbm)
+    * [drawXBMP](#drawxbmp)
     * [enableUTF8Print](#enableutf8print)
     * [firstPage](#firstpage)
     * [getAscent](#getascent)
@@ -794,6 +795,8 @@ The `X2` variant will double the size of the UTF8 sting but will ignore the font
   * **See also:** [setDrawColor](u8g2reference#setdrawcolor), [drawHLine](u8g2reference#drawhline)
 
 ## drawXBM
+
+## drawXBMP
   * **C++/Arduino:**
 ```
 void U8G2::drawXBM(u8g2_uint_t x, u8g2_uint_t y, u8g2_uint_t w, u8g2_uint_t h, const uint8_t *bitmap)
