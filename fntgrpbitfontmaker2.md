@@ -13,7 +13,6 @@
     * [tallpix](#tallpix)
     * [botmaker](#botmaker)
     * [efraneextracondensed](#efraneextracondensed)
-    * [minimal3x3](#minimal3x3)
     * [3x3basic](#3x3basic)
     * [tiny_gk](#tiny_gk)
     * [threepix](#threepix)
@@ -22,7 +21,6 @@
     * [tiny_simon](#tiny_simon)
     * [smolfont](#smolfont)
     * [tinyunicode](#tinyunicode)
-    * [micropixel](#micropixel)
     * [tinypixie2](#tinypixie2)
     * [standardized3x5](#standardized3x5)
     * [fivepx](#fivepx)
@@ -376,9 +374,6 @@ https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=1608
 ## efraneextracondensed
 ![fntpic/u8g2_font_efraneextracondensed_te.png](fntpic/u8g2_font_efraneextracondensed_te.png)
 
-## minimal3x3
-![fntpic/u8g2_font_minimal3x3_tu.png](fntpic/u8g2_font_minimal3x3_tu.png)
-
 ## 3x3basic
 ![fntpic/u8g2_font_3x3basic_tr.png](fntpic/u8g2_font_3x3basic_tr.png)
 
@@ -410,11 +405,6 @@ https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=1608
 ![fntpic/u8g2_font_tinyunicode_tf.png](fntpic/u8g2_font_tinyunicode_tf.png)
 ![fntpic/u8g2_font_tinyunicode_tr.png](fntpic/u8g2_font_tinyunicode_tr.png)
 ![fntpic/u8g2_font_tinyunicode_te.png](fntpic/u8g2_font_tinyunicode_te.png)
-
-## micropixel
-![fntpic/u8g2_font_micropixel_tf.png](fntpic/u8g2_font_micropixel_tf.png)
-![fntpic/u8g2_font_micropixel_tr.png](fntpic/u8g2_font_micropixel_tr.png)
-![fntpic/u8g2_font_micropixel_te.png](fntpic/u8g2_font_micropixel_te.png)
 
 ## tinypixie2
 ![fntpic/u8g2_font_tinypixie2_tr.png](fntpic/u8g2_font_tinypixie2_tr.png)
