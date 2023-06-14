@@ -1106,7 +1106,50 @@ void mui_SendSelectWithExecuteOnSelectFieldSearch(mui_t *ui)
   * **Returns:** -
   * **See also:** [sendSelect](#sendselect), [Event Mapping](muimanual#event-mapping-and-action-execution) , `MUIInputVersatileRotaryEncoder.ino`
 
+# MUIF Helper Functions
+
+The functions below should be used only within a field function (MUIF):
+```
+  typedef uint8_t (*muif_cb)(mui_t *ui, uint8_t msg);
+```
+
+## mui_get_U8g2
+
+  * **Prototype:**
+```
+u8g2_t *mui_get_U8g2(mui_t *ui)
+```
+  * **Description:** 
+    Return a pointer to the `u8g2_t` structure.
+  * **Arguments:** -
+    * `ui` : Pointer to the `mui` structure..
+  * **Returns:**  Pointer to the `u8g2_t` structure
+  * **See also:** [Stopwatch Example](muimanual#stopwatch-example) 
+
+## mui_get_x
+
+  * **Prototype:**
+```
+u8g2_uint_t mui_get_x(mui_t *ui)
+```
+  * **Description:** 
+    Return the `x` position of a field (usually provided by `MUI_XY()`)
+  * **Arguments:** -
+    * `ui` : Pointer to the `mui` structure..
+  * **Returns:** `x` position
+  * **See also:** [Stopwatch Example](muimanual#stopwatch-example) 
 
 
+## mui_get_y
 
+  * **Prototype:**
+```
+u8g2_uint_t mui_get_y(mui_t *ui)
+```
+  * **Description:** 
+    Return the `y` position of a field (usually provided by `MUI_XY()`)
+  * **Arguments:** -
+    * `ui` : Pointer to the `mui` structure..
+  * **Returns:** `y` position
+  * **See also:** [Stopwatch Example](muimanual#stopwatch-example) 
 
