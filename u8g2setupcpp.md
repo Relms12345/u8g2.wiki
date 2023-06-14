@@ -2475,6 +2475,30 @@ Controller "st7920", Display "256x32"  [Description]
  * U8G2_ST7920_256X32_2_2ND_HW_SPI(rotation, cs [, reset]) [page buffer, size = 512 bytes]
  * U8G2_ST7920_256X32_F_2ND_HW_SPI(rotation, cs [, reset]) [full framebuffer, size = 1024 bytes]
 
+## ST7920 144X32
+Controller "st7920", Display "144x32"  [Description]
+ * U8G2_ST7920_144X32_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 144 bytes]
+ * U8G2_ST7920_144X32_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 288 bytes]
+ * U8G2_ST7920_144X32_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 576 bytes]
+
+## ST7920 144X32
+Controller "st7920", Display "144x32"  [Description]
+ * U8G2_ST7920_144X32_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 144 bytes]
+ * U8G2_ST7920_144X32_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 288 bytes]
+ * U8G2_ST7920_144X32_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 576 bytes]
+
+## ST7920 144X32
+Controller "st7920", Display "144x32"  [Description]
+ * U8G2_ST7920_144X32_1_SW_SPI(rotation, clock, data, cs [, reset]) [page buffer, size = 144 bytes]
+ * U8G2_ST7920_144X32_2_SW_SPI(rotation, clock, data, cs [, reset]) [page buffer, size = 288 bytes]
+ * U8G2_ST7920_144X32_F_SW_SPI(rotation, clock, data, cs [, reset]) [full framebuffer, size = 576 bytes]
+ * U8G2_ST7920_144X32_1_HW_SPI(rotation, cs [, reset]) [page buffer, size = 144 bytes]
+ * U8G2_ST7920_144X32_2_HW_SPI(rotation, cs [, reset]) [page buffer, size = 288 bytes]
+ * U8G2_ST7920_144X32_F_HW_SPI(rotation, cs [, reset]) [full framebuffer, size = 576 bytes]
+ * U8G2_ST7920_144X32_1_2ND_HW_SPI(rotation, cs [, reset]) [page buffer, size = 144 bytes]
+ * U8G2_ST7920_144X32_2_2ND_HW_SPI(rotation, cs [, reset]) [page buffer, size = 288 bytes]
+ * U8G2_ST7920_144X32_F_2ND_HW_SPI(rotation, cs [, reset]) [full framebuffer, size = 576 bytes]
+
 ## ST7920 160X32
 Controller "st7920", Display "160x32"  [Description]
  * U8G2_ST7920_160X32_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 160 bytes]
