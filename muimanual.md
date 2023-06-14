@@ -588,3 +588,40 @@ muif_t muif_list[] = {
 };
 ```
 
+`MUIF_RO` (RO=read only) registers a simple function, which does not get any further data, but receives all the messages.
+The above registered functions `mui_start_current_timer` and `mui_stop_current_timer` are placed as hidden fields on the form with `MUI_AUX()`.
+`MUI_XY` is used for `mui_draw_current_timer` to provide the `x` and `y` values for `mui_draw_current_timer`. 
+
+The main loop for this example is a little bit unusual: It will force a permanent screen update once the stopwatch timer runs. 
+
+``` C++
+void loop(void) {
+
+  /* check whether the menu is active */
+  if ( mui.isFormActive() ) {
+    /* if so, then draw the menu */
+    if ( is_redraw ) {
+      u8g2.firstPage();
+      do {
+          mui.draw();
+      } while( u8g2.nextPage() );
+      is_redraw = 0;
+    }
+    
+    /* handle events */
+    switch(u8g2.getMenuEvent()) {
+      ...
+    }
+    
+    /* update the stop watch timer */
+    if ( is_stop_watch_running != 0 ) {
+      stop_watch_timer = millis() - stop_watch_millis;
+      is_redraw = 1;            // always redraw the screen so that the timer gets updated
+    }
+      
+  } else {
+      /* the menu should never become inactive, but if so, then restart the menu system */
+      mui.gotoForm(/* form_id= */ 1, /* initial_cursor_position= */ 0);
+  }
+}
+```
