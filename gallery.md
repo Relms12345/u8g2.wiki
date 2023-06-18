@@ -78,8 +78,8 @@ MUI (Monochrome Minimal User Interface) is part of U8g2:
  * MUI Reference: https://github.com/olikraus/u8g2/wiki/muiref
 
 The above test shield includes a SH1106 OLED with some buttons and the KY-040 rotary encoder. 
-The KY-040 is connected  to the Arduino board with an additional low pass filter (10K ohm resistor and 10nF capacitor)
-U8g2. Any external button and rotary encoder library can be combined with MUI and U8g2:
+The KY-040 is connected  to the Arduino board with an additional low pass filter (10K ohm resistor and 10nF capacitor). 
+Any external button and rotary encoder library can be combined with MUI and U8g2:
 
  * Bounce2 Lib: https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8g2_page_buffer/MUIInput3BtnBounce2/MUIInput3BtnBounce2.ino
  * Simple Rotary Lib: https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8g2_page_buffer/MUIInputSimpleRotary/MUIInputSimpleRotary.ino
