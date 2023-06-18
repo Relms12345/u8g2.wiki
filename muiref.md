@@ -30,6 +30,10 @@
     * [restoreForm](#restoreform)
     * [sendSelect](#sendselect)
     * [sendSelectWithExecuteOnSelectFieldSearch](#sendselectwithexecuteonselectfieldsearch)
+  * [MUIF Helper Functions](#muif-helper-functions)
+    * [mui_get_U8g2](#mui_get_u8g2)
+    * [mui_get_x](#mui_get_x)
+    * [mui_get_y](#mui_get_y)
 
 [tocend]: # (toc end)
 

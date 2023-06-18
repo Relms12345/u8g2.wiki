@@ -1,6 +1,7 @@
 
 [tocstart]: # (toc start)
 
+  * [18 Jun 2023: MUI Shield with Rotary Encoder and SH1106 OLED](#18-jun-2023-mui-shield-with-rotary-encoder-and-sh1106-oled)
   * [4 Mar 2023: ST7567 128x64](#4-mar-2023-st7567-128x64)
   * [3 Jan 2023: SSD1362 256x64 and 206x36](#3-jan-2023-ssd1362-256x64-and-206x36)
   * [18 Apr 2022: SSD1320 160x80](#18-apr-2022-ssd1320-160x80)
@@ -64,6 +65,27 @@
   * [3 Dec 2015: SSD1306 Test board](#3-dec-2015-ssd1306-test-board)
 
 [tocend]: # (toc end)
+
+# 18 Jun 2023: MUI Shield with Rotary Encoder and SH1106 OLED
+
+![img/mui_shield_with_sh1106.jpg](img/mui_shield_with_sh1106.jpg)
+
+![img/mui_ky_040.jpg](img/mui_ky_040.jpg)
+
+MUI (Monochrome Minimal User Interface) is part of U8g2:
+
+ * MUI Manual: https://github.com/olikraus/u8g2/wiki/muimanual
+ * MUI Reference: https://github.com/olikraus/u8g2/wiki/muiref
+
+The above test shield includes a SH1106 OLED with some buttons and the KY-040 rotary encoder. 
+The KY-040 is connected  to the Arduino board with an additional low pass filter (10K ohm resistor and 10nF capacitor)
+U8g2. Any external button and rotary encoder library can be combined with MUI and U8g2:
+
+ * Bounce2 Lib: https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8g2_page_buffer/MUIInput3BtnBounce2/MUIInput3BtnBounce2.ino
+ * Simple Rotary Lib: https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8g2_page_buffer/MUIInputSimpleRotary/MUIInputSimpleRotary.ino
+ * Versatile Rotary Lib: https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8g2_page_buffer/MUIInputVersatileRotaryEncoder/MUIInputVersatileRotaryEncoder.ino
+ 
+
 
 # 4 Mar 2023: ST7567 128x64
 
