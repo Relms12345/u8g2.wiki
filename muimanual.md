@@ -48,7 +48,7 @@ Key features:
  * Static menu definitions
  * Small code size
  * Optimized for monochrome displays
- * User Manual: https://github.com/olikraus/u8g2/wiki/muiref
+ * MUI Reference: https://github.com/olikraus/u8g2/wiki/muiref
  
  
 ## Graphical User Interface
