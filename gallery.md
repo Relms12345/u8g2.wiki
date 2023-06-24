@@ -773,6 +773,23 @@ I did not spent much time on performance, but it works as expected.
 U8G2_LC7981_160X80_1_6800 u8g2(U8G2_R0, 8, 9, 10, 11, 4, 5, 6, 7, /*enable=*/ 18, /*cs=*/ 14, /*dc=*/ 15, /*reset=*/ 16); 
 ```
 
+Display Pin Header Description
+| Pin | Name | Function |
+|---|---|---|
+| 1 | VSS   |  Ground   |
+| 2 | VDD  |   5V  |
+| 3 | V0  |  Contrast adjustment   |
+| 4 |  RS  | Register Select, Command / Data Input    |
+| 5 |  R/W  |   H=Read, L=Write  |
+| 6 |  E |  Data Latch   |
+| 7 - 14 |  DB0-DB7 |  Data Bus   |
+| 15 |  /CS | Chip Select    |
+| 16 |  /RES | Reset input    |
+| 17 |  VEE |  Negative power output (-10)   |
+| 18 |  /DISPOFF |   Display off signal  |
+| 19 |  LEDA  |  LED Supply (5V)   |
+| 20 |  LEDK  |  LED Supply (GND)   |
+
 
 # 30 Dec 2016: SSD1606 GDE021A1 172x72 eInk
 
