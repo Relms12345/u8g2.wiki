@@ -779,7 +779,7 @@ Display Pin Header Description
 | 1 | VSS   |  Ground   |
 | 2 | VDD  |   5V  |
 | 3 | V0  |  Contrast adjustment   |
-| 4 |  RS  | Register Select, Command / Data Input    |
+| 4 |  RS  | Register Select, Data/Command Input    |
 | 5 |  R/W  |   H=Read, L=Write  |
 | 6 |  E |  Data Latch   |
 | 7 - 14 |  DB0-DB7 |  Data Bus   |
@@ -1038,6 +1038,21 @@ the backlight LED.
 ```
 U8G2_T6963_240X128_1_8080 u8g2(U8G2_R0, 8, 9, 10, 11, 4, 5, 6, 7, /*enable=*/ 17, /*cs=*/ 14, /*dc=*/ 15, /*reset=*/ 16); // Connect RD with +5V, FS0 and FS1 with GND
 ```
+
+Display Pin Header Description
+| Pin | Name | Function |
+|---|---|---|
+| 1 | FG   |  Frame Ground   |
+| 2 | VSS  |  Ground  |
+| 3 | VDD  | 5V  |
+| 4 |  V0 |  Contrast adjustment     |
+| 5 |  /WR  |  Write |
+| 6 |  /RD | Read  (U8g2: Connect to 5V) |
+| 7 | /CE |  Chip Select  |
+| 8 |  C/D | Command/Data Input    |
+| 9 |  /RST |   Reset |
+| 10-17 |   DB0-DB7 | Data Bus    |
+| 18 |  FS |  Font Select  (U8g2: Connect to 0V)  |
 
 
 # 25 Jun 2016: ST7920 128x64 LCD
