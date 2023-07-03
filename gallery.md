@@ -1,6 +1,7 @@
 
 [tocstart]: # (toc start)
 
+  * [4 Jul 2023: ST7586S JLX320160](#4-jul-2023-st7586s-jlx320160)
   * [18 Jun 2023: MUI Shield with Rotary Encoder and SH1106 OLED](#18-jun-2023-mui-shield-with-rotary-encoder-and-sh1106-oled)
   * [4 Mar 2023: ST7567 128x64](#4-mar-2023-st7567-128x64)
   * [3 Jan 2023: SSD1362 256x64 and 206x36](#3-jan-2023-ssd1362-256x64-and-206x36)
@@ -65,6 +66,22 @@
   * [3 Dec 2015: SSD1306 Test board](#3-dec-2015-ssd1306-test-board)
 
 [tocend]: # (toc end)
+
+# 4 Jul 2023: ST7586S JLX320160
+
+![https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/st7586s_jlx320160.jpg](https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/st7586s_jlx320160.jpg)
+
+The ST7586 controller has a very unusual internal memory architection.
+As a consequence, there is no support for u8x8 and hardware flip mode (use u8g2 rotation instead).
+
+The above image shows the display with reduced backlight. It is probably much brighter if driven with 
+the full 200mA. The protection foil is still attached.
+Constructor will be there with u8g2 v2.35.
+
+```
+U8G2_ST7586S_JLX320160_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);             // Uno: Enable U8g2 16 bit mode for this display
+```
+
 
 # 18 Jun 2023: MUI Shield with Rotary Encoder and SH1106 OLED
 
