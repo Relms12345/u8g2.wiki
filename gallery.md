@@ -71,7 +71,7 @@
 
 ![https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/st7586s_jlx320160.jpg](https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/st7586s_jlx320160.jpg)
 
-The ST7586 controller has a very unusual internal memory architection.
+The ST7586 controller has a very unusual internal memory architecture.
 As a consequence, there is no support for u8x8 and hardware flip mode (use u8g2 rotation instead).
 
 The above image shows the display with reduced backlight. It is probably much brighter if driven with 
