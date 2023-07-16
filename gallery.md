@@ -1,7 +1,6 @@
 
 [tocstart]: # (toc start)
 
-  * [16 Jul 2023: T6963 240x128 with I2C Converter Board](#16-jul-2023-t6963-240x128-with-i2c-converter-board)
   * [4 Jul 2023: ST7586S JLX320160](#4-jul-2023-st7586s-jlx320160)
   * [18 Jun 2023: MUI Shield with Rotary Encoder and SH1106 OLED](#18-jun-2023-mui-shield-with-rotary-encoder-and-sh1106-oled)
   * [4 Mar 2023: ST7567 128x64](#4-mar-2023-st7567-128x64)
@@ -72,10 +71,10 @@
 
 ![https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/t6963_240x128_i2c_board.jpg](https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/t6963_240x128_i2c_board.jpg)
 
-User [xygax](https://github.com/xygax) has created a nice board to connect 5V 8-Bit parallel displays.
-The above picture shows my old T6963 display, which is driven by the I2C LCD converter (below the display) and
+User [xygax](https://github.com/xygax) has created a nice I2C converter board to connect 5V 8-Bit parallel displays.
+The above picture shows my old T6963 display, which is driven by the I2C converter (below the display) and
 an Adafruit Feather M0 board (left).
-The power input for the I2C board is connected to the USB power (5V).
+The power input for the I2C converter board is connected to the USB power (5V) of the Adafruit Feather board.
 
  * Less wires, just requires a I2C bus connection (5V or 3.3V voltage level for I2C bus)
  * Works with 5V and 3.3V Arduino boards (connect the I2C board always to 5V power supply)
