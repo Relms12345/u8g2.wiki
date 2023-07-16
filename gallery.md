@@ -72,7 +72,8 @@
 ![https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/t6963_240x128_i2c_board.jpg](https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/t6963_240x128_i2c_board.jpg)
 
 User [xygax](https://github.com/xygax) has created a nice board to connect 5V 8-Bit parallel displays.
-The above picture shows my old T6963 display, which is driven by an Adafruit Feather M0 board.
+The above picture shows my old T6963 display, which is driven by the I2C LCD converter (below the display) and
+an Adafruit Feather M0 board (left).
 The power input for the I2C board is connected to the USB power (5V).
 
  * Less wires, just requires a I2C bus connection (5V or 3.3V voltage level for I2C bus)
@@ -86,6 +87,10 @@ The power input for the I2C board is connected to the USB power (5V).
  
 Leave a comment at issue [2191](https://github.com/olikraus/u8g2/issues/2191) for further
 questions. 
+
+The I2C LCD convert looks like this:
+
+![https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/i2c_to_parallel_lcd_board_1024.png](https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/i2c_to_parallel_lcd_board_1024.png)
 
 
 # 4 Jul 2023: ST7586S JLX320160
