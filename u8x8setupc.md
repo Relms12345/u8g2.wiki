@@ -1720,6 +1720,22 @@
 | u8x8_Setup(u8x8, u8x8_d_st7567_hem6432, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_st7567_hem6432, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
 
+## ST7567 LW12832
+| Controller "st7567", Display "lw12832" |
+|---|
+| u8x8_Setup(u8x8, u8x8_d_st7567_lw12832, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_lw12832, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_lw12832, u8x8_cad_001, uc specific, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_lw12832, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_lw12832, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
+## ST7567 LW12832
+| Controller "st7567", Display "lw12832" |
+|---|
+| u8x8_Setup(u8x8, u8x8_d_st7567_lw12832, u8x8_cad_ssd13xx_fast_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_lw12832, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_lw12832, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
+
 ## ST7571 128X128
 | Controller "st7571", Display "128x128" |
 |---|
@@ -2186,6 +2202,11 @@
 | Controller "gp1247ai", Display "253x63" |
 |---|
 | u8x8_Setup(u8x8, u8x8_d_gp1247ai_253x63, u8x8_cad_empty, u8x8_byte_4wire_sw_spi, uC specific) |
+
+## GP1294AI 256X48
+| Controller "gp1294ai", Display "256x48" |
+|---|
+| u8x8_Setup(u8x8, u8x8_d_gp1294ai_256x48, u8x8_cad_empty, u8x8_byte_4wire_sw_spi, uC specific) |
 
 # Links
  * [U8g2 C Setup](u8g2setupc)

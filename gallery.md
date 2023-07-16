@@ -67,6 +67,27 @@
 
 [tocend]: # (toc end)
 
+# 16 Jul 2023: T6963 240x128 with I2C Converter Board
+
+![https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/t6963_240x128_i2c_board.jpg](https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/t6963_240x128_i2c_board.jpg)
+
+User [xygax](https://github.com/xygax) has created a nice board to connect 5V 8-Bit parallel displays.
+The above picture shows my old T6963 display, which is driven by an Adafruit Feather M0 board.
+The power input for the I2C board is connected to the USB power (5V).
+
+ * Less wires, just requires a I2C bus connection (5V or 3.3V voltage level for I2C bus)
+ * Works with 5V and 3.3V Arduino boards (connect the I2C board always to 5V power supply)
+ * I2C Pull-Up resistors included
+ * Adjustable negative voltage generator 
+ * Fits to many existing 5V displays
+ * Support for T6963, LC7981, SBN1661 and SED1520
+ * Example Code: https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8g2_page_buffer/I2CLCDBoard/I2CLCDBoard.ino
+ * Issue: https://github.com/olikraus/u8g2/issues/2191
+ 
+Leave a comment at issue [2191](https://github.com/olikraus/u8g2/issues/2191) for further
+questions. 
+
+
 # 4 Jul 2023: ST7586S JLX320160
 
 ![https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/st7586s_jlx320160.jpg](https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/st7586s_jlx320160.jpg)
