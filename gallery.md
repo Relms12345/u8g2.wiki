@@ -1,6 +1,7 @@
 
 [tocstart]: # (toc start)
 
+  * [16 Jul 2023: T6963 240x128 with I2C Converter Board](#16-jul-2023-t6963-240x128-with-i2c-converter-board)
   * [4 Jul 2023: ST7586S JLX320160](#4-jul-2023-st7586s-jlx320160)
   * [18 Jun 2023: MUI Shield with Rotary Encoder and SH1106 OLED](#18-jun-2023-mui-shield-with-rotary-encoder-and-sh1106-oled)
   * [4 Mar 2023: ST7567 128x64](#4-mar-2023-st7567-128x64)
@@ -88,7 +89,7 @@ The power input for the I2C board is connected to the USB power (5V).
 Leave a comment at issue [2191](https://github.com/olikraus/u8g2/issues/2191) for further
 questions. 
 
-The I2C LCD convert looks like this:
+Top view of the I2C LCD converter board:
 
 ![https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/i2c_to_parallel_lcd_board_1024.png](https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/i2c_to_parallel_lcd_board_1024.png)
 
