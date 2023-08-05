@@ -87,7 +87,9 @@ The power input for the I2C converter board is connected to the USB power (5V) o
  * Issue: https://github.com/olikraus/u8g2/issues/2191
  
 Leave a comment at issue [2191](https://github.com/olikraus/u8g2/issues/2191) for further
-questions. 
+questions. I think [xygax](https://github.com/xygax) has some of the I2C GFX covnerter 
+boards (and also some displays) available for sale. Either contact [xygax](https://github.com/xygax)
+directly or drop a note at issue [2191](https://github.com/olikraus/u8g2/issues/2191).
 
 Top view of the I2C LCD converter board:
 
