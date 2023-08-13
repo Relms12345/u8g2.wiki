@@ -74,10 +74,12 @@
 
 ![https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/t6963_128x128_i2c_front.jpg](https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/t6963_128x128_i2c_front.jpg)
 
-Another T6963 display (128x128), which is supported by the I2C converter board, see also 
+Front and back side of another T6963 display (128x128), which is supported by the I2C converter board, see also 
 the next gallery entry below.
 
-The u8g2 code fror this display is here: https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8g2_page_buffer/I2CLCDBoard/I2CLCDBoard.ino
+The u8g2 code fror this display is here: 
+
+https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8g2_page_buffer/I2CLCDBoard/I2CLCDBoard.ino
 
 # 16 Jul 2023: T6963 240x128 with I2C Converter Board
 
