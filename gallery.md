@@ -1,8 +1,6 @@
 
 [tocstart]: # (toc start)
 
-  * [4 Sep 2023: UC1628 256x128 ](#4-sep-2023-uc1628-256x128-)
-  * [13 Aug 2023: T6963 128x128 with I2C Converter Board](#13-aug-2023-t6963-128x128-with-i2c-converter-board)
   * [16 Jul 2023: T6963 240x128 with I2C Converter Board](#16-jul-2023-t6963-240x128-with-i2c-converter-board)
   * [4 Jul 2023: ST7586S JLX320160](#4-jul-2023-st7586s-jlx320160)
   * [18 Jun 2023: MUI Shield with Rotary Encoder and SH1106 OLED](#18-jun-2023-mui-shield-with-rotary-encoder-and-sh1106-oled)
@@ -76,6 +74,8 @@
 
 The UC1628 controller is a pure monochrome 163x256 controller which drives a 256x128 LCD 
 (ENH-DG256128-01) in this case. 
+
+The max backlight current is unknown, I have applied 50mA for the above picture, but I assume it can be up to 100mA to 200mA.
 
 The pin description of the flex cable is provided here: https://github.com/olikraus/u8g2/issues/2260
 
