@@ -1,6 +1,8 @@
 
 [tocstart]: # (toc start)
 
+  * [4 Sep 2023: UC1628 256x128 ](#4-sep-2023-uc1628-256x128-)
+  * [13 Aug 2023: T6963 128x128 with I2C Converter Board](#13-aug-2023-t6963-128x128-with-i2c-converter-board)
   * [16 Jul 2023: T6963 240x128 with I2C Converter Board](#16-jul-2023-t6963-240x128-with-i2c-converter-board)
   * [4 Jul 2023: ST7586S JLX320160](#4-jul-2023-st7586s-jlx320160)
   * [18 Jun 2023: MUI Shield with Rotary Encoder and SH1106 OLED](#18-jun-2023-mui-shield-with-rotary-encoder-and-sh1106-oled)
@@ -67,6 +69,21 @@
   * [3 Dec 2015: SSD1306 Test board](#3-dec-2015-ssd1306-test-board)
 
 [tocend]: # (toc end)
+
+# 4 Sep 2023: UC1628 256x128 
+
+![https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/uc1628_256x128.jpg](https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/uc1628_256x128.jpg)
+
+The UC1628 controller is a pure monochrome 163x256 controller which drives a 256x128 LCD 
+(ENH-DG256128-01) in this case. 
+
+The pin description of the flex cable is provided here: https://github.com/olikraus/u8g2/issues/2260
+
+Constructor will be added in u8g2 v2.35.
+
+```
+U8G2_UC1628_256X128_1_4W_SW_SPI u8g2(U8G2_R0, /* clock=*/ 13, /* data=*/ 11, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
+```
 
 # 13 Aug 2023: T6963 128x128 with I2C Converter Board
 

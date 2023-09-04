@@ -126,6 +126,8 @@
     * [UC1608 240X128](#uc1608-240x128)
     * [UC1609 SLG19264](#uc1609-slg19264)
     * [UC1609 SLG19264](#uc1609-slg19264)
+    * [UC1628 256X128](#uc1628-256x128)
+    * [UC1628 256X128](#uc1628-256x128)
     * [UC1638 160X128](#uc1638-160x128)
     * [UC1638 192X96](#uc1638-192x96)
     * [UC1638 192X96](#uc1638-192x96)
@@ -1225,6 +1227,20 @@
 | u8x8_Setup(u8x8, u8x8_d_uc1609_slg19264, u8x8_cad_uc16xx_i2c, u8x8_byte_sw_i2c, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_uc1609_slg19264, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_uc1609_slg19264, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
+
+## UC1628 256X128
+| Controller "uc1628", Display "256x128" |
+|---|
+| u8x8_Setup(u8x8, u8x8_d_uc1628_256x128, u8x8_cad_011, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_uc1628_256x128, u8x8_cad_011, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_uc1628_256x128, u8x8_cad_011, u8x8_byte_8bit_8080mode, uC specific) |
+
+## UC1628 256X128
+| Controller "uc1628", Display "256x128" |
+|---|
+| u8x8_Setup(u8x8, u8x8_d_uc1628_256x128, u8x8_cad_uc16xx_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_uc1628_256x128, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_uc1628_256x128, u8x8_cad_uc16xx_i2c, uc specific, uC specific) |
 
 ## UC1638 160X128
 | Controller "uc1638", Display "160x128" |
