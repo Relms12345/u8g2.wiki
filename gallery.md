@@ -75,7 +75,7 @@
 The UC1628 controller is a pure monochrome 163x256 controller which drives a 256x128 LCD 
 (ENH-DG256128-01) in this case. 
 
-The max backlight current is unknown, I have applied 50mA for the above picture, but I assume it can be up to 100mA to 200mA.
+The max backlight current is unknown, I have applied 50mA for the above picture, but I assume it can be up to 100mA or even 200mA.
 
 The pin description of the flex cable is provided here: https://github.com/olikraus/u8g2/issues/2260
 
