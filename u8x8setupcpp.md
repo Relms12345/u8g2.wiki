@@ -129,6 +129,8 @@
     * [UC1608 240X128](#uc1608-240x128)
     * [UC1609 SLG19264](#uc1609-slg19264)
     * [UC1609 SLG19264](#uc1609-slg19264)
+    * [UC1628 128X64](#uc1628-128x64)
+    * [UC1628 128X64](#uc1628-128x64)
     * [UC1628 256X128](#uc1628-256x128)
     * [UC1628 256X128](#uc1628-256x128)
     * [UC1638 160X128](#uc1638-160x128)
@@ -1459,6 +1461,22 @@ depending on your display).
 | U8X8_UC1609_SLG19264_SW_I2C(clock,  data [,  reset]) |
 | U8X8_UC1609_SLG19264_HW_I2C([reset [, clock, data]]) |
 | U8X8_UC1609_SLG19264_2ND_HW_I2C([reset]) |
+
+## UC1628 128X64
+| Controller "uc1628", Display "128x64" |
+|---|
+| U8X8_UC1628_128X64_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_UC1628_128X64_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1628_128X64_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1628_128X64_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_UC1628_128X64_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## UC1628 128X64
+| Controller "uc1628", Display "128x64" |
+|---|
+| U8X8_UC1628_128X64_SW_I2C(clock,  data [,  reset]) |
+| U8X8_UC1628_128X64_HW_I2C([reset [, clock, data]]) |
+| U8X8_UC1628_128X64_2ND_HW_I2C([reset]) |
 
 ## UC1628 256X128
 | Controller "uc1628", Display "256x128" |

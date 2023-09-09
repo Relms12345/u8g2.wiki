@@ -157,6 +157,8 @@
     * [UC1608 240X128](#uc1608-240x128)
     * [UC1609 SLG19264](#uc1609-slg19264)
     * [UC1609 SLG19264](#uc1609-slg19264)
+    * [UC1628 128X64](#uc1628-128x64)
+    * [UC1628 128X64](#uc1628-128x64)
     * [UC1628 256X128](#uc1628-256x128)
     * [UC1628 256X128](#uc1628-256x128)
     * [UC1638 160X128](#uc1638-160x128)
@@ -2447,6 +2449,30 @@ Controller "uc1609", Display "slg19264"  [Description]
  * u8g2_Setup_uc1609_i2c_slg19264_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 192 bytes]
  * u8g2_Setup_uc1609_i2c_slg19264_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 384 bytes]
  * u8g2_Setup_uc1609_i2c_slg19264_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 1536 bytes]
+
+## UC1628 128X64
+Controller "uc1628", Display "128x64"  [Description]
+ * u8g2_Setup_uc1628_128x64_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_uc1628_128x64_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_uc1628_128x64_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [full framebuffer, size = 1024 bytes]
+ * u8g2_Setup_uc1628_128x64_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_uc1628_128x64_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_uc1628_128x64_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [full framebuffer, size = 1024 bytes]
+ * u8g2_Setup_uc1628_128x64_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_uc1628_128x64_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_uc1628_128x64_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [full framebuffer, size = 1024 bytes]
+
+## UC1628 128X64
+Controller "uc1628", Display "128x64"  [Description]
+ * u8g2_Setup_uc1628_i2c_128x64_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_uc1628_i2c_128x64_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_uc1628_i2c_128x64_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) [full framebuffer, size = 1024 bytes]
+ * u8g2_Setup_uc1628_i2c_128x64_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_uc1628_i2c_128x64_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_uc1628_i2c_128x64_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 1024 bytes]
+ * u8g2_Setup_uc1628_i2c_128x64_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_uc1628_i2c_128x64_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_uc1628_i2c_128x64_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 1024 bytes]
 
 ## UC1628 256X128
 Controller "uc1628", Display "256x128"  [Description]
