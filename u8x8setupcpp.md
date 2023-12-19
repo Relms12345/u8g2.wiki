@@ -1494,6 +1494,22 @@ depending on your display).
 | U8X8_UC1628_256X128_HW_I2C([reset [, clock, data]]) |
 | U8X8_UC1628_256X128_2ND_HW_I2C([reset]) |
 
+## UC1628 256X32
+| Controller "uc1628", Display "256x32" |
+|---|
+| U8X8_UC1628_256X32_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_UC1628_256X32_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1628_256X32_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1628_256X32_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_UC1628_256X32_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## UC1628 256X32
+| Controller "uc1628", Display "256x32" |
+|---|
+| U8X8_UC1628_256X32_SW_I2C(clock,  data [,  reset]) |
+| U8X8_UC1628_256X32_HW_I2C([reset [, clock, data]]) |
+| U8X8_UC1628_256X32_2ND_HW_I2C([reset]) |
+
 ## UC1638 160X128
 | Controller "uc1638", Display "160x128" |
 |---|
@@ -2458,6 +2474,17 @@ depending on your display).
 | U8X8_SSD1322_240X128_3W_HW_SPI(cs [, reset]) |
 | U8X8_SSD1322_240X128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1322_240X128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SSD1322 TOPWIN_240X128
+| Controller "ssd1322", Display "topwin_240x128" |
+|---|
+| U8X8_SSD1322_TOPWIN_240X128_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1322_TOPWIN_240X128_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1322_TOPWIN_240X128_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1322_TOPWIN_240X128_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1322_TOPWIN_240X128_3W_HW_SPI(cs [, reset]) |
+| U8X8_SSD1322_TOPWIN_240X128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1322_TOPWIN_240X128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
 ## SSD1322 NHD_256X64
 | Controller "ssd1322", Display "nhd_256x64" |

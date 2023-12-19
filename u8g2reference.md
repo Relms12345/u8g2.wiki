@@ -2046,7 +2046,7 @@ by multiplying the tile row and tile column with 8 to get the x and y position.
 ## getBufferSize
   * **C++/Arduino Prototype:**
 ```
-uint16_t *U8G2::getBufferSize()
+uint16_t U8G2::getBufferSize()
 ```
   * **C Prototype:**
 ```

@@ -2102,6 +2102,30 @@ Controller "st7920", Display "144x32"  [Description]
  * u8g2_Setup_st7920_s_144x32_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 288 bytes]
  * u8g2_Setup_st7920_s_144x32_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 576 bytes]
 
+## ST7920 128X32
+Controller "st7920", Display "128x32"  [Description]
+ * u8g2_Setup_st7920_p_128x32_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_st7920_p_128x32_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_st7920_p_128x32_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [full framebuffer, size = 512 bytes]
+
+## ST7920 128X32
+Controller "st7920", Display "128x32"  [Description]
+ * u8g2_Setup_st7920_128x32_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_st7920_128x32_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_st7920_128x32_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [full framebuffer, size = 512 bytes]
+
+## ST7920 128X32
+Controller "st7920", Display "128x32"  [Description]
+ * u8g2_Setup_st7920_s_128x32_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_st7920_s_128x32_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_st7920_s_128x32_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [full framebuffer, size = 512 bytes]
+ * u8g2_Setup_st7920_s_128x32_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_st7920_s_128x32_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_st7920_s_128x32_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 512 bytes]
+ * u8g2_Setup_st7920_s_128x32_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_st7920_s_128x32_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_st7920_s_128x32_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 512 bytes]
+
 ## ST7920 160X32
 Controller "st7920", Display "160x32"  [Description]
  * u8g2_Setup_st7920_p_160x32_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 160 bytes]
@@ -2497,6 +2521,30 @@ Controller "uc1628", Display "256x128"  [Description]
  * u8g2_Setup_uc1628_i2c_256x128_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 256 bytes]
  * u8g2_Setup_uc1628_i2c_256x128_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 512 bytes]
  * u8g2_Setup_uc1628_i2c_256x128_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 4096 bytes]
+
+## UC1628 256X32
+Controller "uc1628", Display "256x32"  [Description]
+ * u8g2_Setup_uc1628_256x32_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_uc1628_256x32_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 512 bytes]
+ * u8g2_Setup_uc1628_256x32_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [full framebuffer, size = 1024 bytes]
+ * u8g2_Setup_uc1628_256x32_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_uc1628_256x32_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 512 bytes]
+ * u8g2_Setup_uc1628_256x32_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [full framebuffer, size = 1024 bytes]
+ * u8g2_Setup_uc1628_256x32_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_uc1628_256x32_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 512 bytes]
+ * u8g2_Setup_uc1628_256x32_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [full framebuffer, size = 1024 bytes]
+
+## UC1628 256X32
+Controller "uc1628", Display "256x32"  [Description]
+ * u8g2_Setup_uc1628_i2c_256x32_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_uc1628_i2c_256x32_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) [page buffer, size = 512 bytes]
+ * u8g2_Setup_uc1628_i2c_256x32_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) [full framebuffer, size = 1024 bytes]
+ * u8g2_Setup_uc1628_i2c_256x32_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_uc1628_i2c_256x32_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 512 bytes]
+ * u8g2_Setup_uc1628_i2c_256x32_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 1024 bytes]
+ * u8g2_Setup_uc1628_i2c_256x32_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_uc1628_i2c_256x32_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 512 bytes]
+ * u8g2_Setup_uc1628_i2c_256x32_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 1024 bytes]
 
 ## UC1638 160X128
 Controller "uc1638", Display "160x128"  [Description]
@@ -4213,6 +4261,24 @@ Controller "ssd1322", Display "240x128"  [Description]
  * u8g2_Setup_ssd1322_240x128_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 240 bytes]
  * u8g2_Setup_ssd1322_240x128_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 480 bytes]
  * u8g2_Setup_ssd1322_240x128_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [full framebuffer, size = 3840 bytes]
+
+## SSD1322 TOPWIN_240X128
+Controller "ssd1322", Display "topwin_240x128"  [Description]
+ * u8g2_Setup_ssd1322_topwin_240x128_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 240 bytes]
+ * u8g2_Setup_ssd1322_topwin_240x128_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 480 bytes]
+ * u8g2_Setup_ssd1322_topwin_240x128_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [full framebuffer, size = 3840 bytes]
+ * u8g2_Setup_ssd1322_topwin_240x128_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) [page buffer, size = 240 bytes]
+ * u8g2_Setup_ssd1322_topwin_240x128_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) [page buffer, size = 480 bytes]
+ * u8g2_Setup_ssd1322_topwin_240x128_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) [full framebuffer, size = 3840 bytes]
+ * u8g2_Setup_ssd1322_topwin_240x128_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 240 bytes]
+ * u8g2_Setup_ssd1322_topwin_240x128_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 480 bytes]
+ * u8g2_Setup_ssd1322_topwin_240x128_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 3840 bytes]
+ * u8g2_Setup_ssd1322_topwin_240x128_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 240 bytes]
+ * u8g2_Setup_ssd1322_topwin_240x128_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 480 bytes]
+ * u8g2_Setup_ssd1322_topwin_240x128_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [full framebuffer, size = 3840 bytes]
+ * u8g2_Setup_ssd1322_topwin_240x128_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 240 bytes]
+ * u8g2_Setup_ssd1322_topwin_240x128_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 480 bytes]
+ * u8g2_Setup_ssd1322_topwin_240x128_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [full framebuffer, size = 3840 bytes]
 
 ## SSD1322 NHD_256X64
 Controller "ssd1322", Display "nhd_256x64"  [Description]
