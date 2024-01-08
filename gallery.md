@@ -49,7 +49,7 @@
   * [18 Dec 2016: UC1604 JLX19264](#18-dec-2016-uc1604-jlx19264)
   * [16 Dec 2016: ST7565 128x64 LCD](#16-dec-2016-st7565-128x64-lcd)
   * [15 Dec 2016: PCD8544 84x48 (Nokia 5110) LCD](#15-dec-2016-pcd8544-84x48-nokia-5110-lcd)
-  * [15 Dec 2016: KS0108 128x64 LCD ](#15-dec-2016-ks0108-128x64-lcd-)
+  * [15 Dec 2016: KS0108 128x64 LCD ](#15-dec-2016-ks0108-128x64-lcd)
   * [26 Nov 2016: ST7920 128x64 LCD in 8080 parallel mode](#26-nov-2016-st7920-128x64-lcd-in-8080-parallel-mode)
   * [22 Nov 2016: UC1608 240x64 LCD](#22-nov-2016-uc1608-240x64-lcd)
   * [20 Nov 2016: SSD1306 64x48 OLED (EastRising 0.66")](#20-nov-2016-ssd1306-64x48-oled-eastrising-066)
@@ -941,7 +941,7 @@ U8G2_PCD8544_84X48_1_4W_SW_SPI u8g2(U8G2_R0, /* clock=*/ 13, /* data=*/ 11, /* c
 ```
 
 
-# 15 Dec 2016: KS0108 128x64 LCD 
+# 15 Dec 2016: KS0108 128x64 LCD
 
 ![img/ks0108_128x64.jpg](img/ks0108_128x64.jpg)
 
