@@ -69,7 +69,7 @@ need to coexist. Both parts may share the same display:
 
   1. Check if the user interface is active or inactive
   2. If user interface is active: Draw UI, handle events, execute actions (see above)
-  3. If user interface is inactive: Draw custum code, check whether user wants to return to the menu system
+  3. If user interface is inactive: Draw custom code, check whether user wants to return to the menu system
 
 ### Definitions
 
