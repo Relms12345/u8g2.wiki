@@ -390,8 +390,9 @@ The name of the Arduino C++ constructor has the following parts:
 | 1 | Prefix | `U8G2` |
 | 2 | Display Controller | `UC1701` |
 | 3 | Display Name | `DOGS102` |
-| 4 | Buffer Size | `1`, `2` or `F` (full frame buffer) |
-| 5 | Communication | `4W_SW_SPI` |
+| 4 | Variant (optional) | `ALT` |
+| 5 | Buffer Size | `1`, `2` or `F` (full frame buffer) |
+| 6 | Communication | `4W_SW_SPI` |
 
 These parts are connect with `_`. The full constructor name for the example will be `U8G2_UC1701_DOGS102_1_4W_SW_SPI`.
 All available constructor names are listed in the [reference](#reference) section below.
