@@ -1033,6 +1033,42 @@ depending on your display).
 | U8X8_SSD1309_128X64_NONAME0_HW_I2C([reset [, clock, data]]) |
 | U8X8_SSD1309_128X64_NONAME0_2ND_HW_I2C([reset]) |
 
+## SSD1312 128X32
+| Controller "ssd1312", Display "128x32" |
+|---|
+| U8X8_SSD1312_128X32_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1312_128X32_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1312_128X32_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1312_128X32_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1312_128X32_3W_HW_SPI(cs [, reset]) |
+| U8X8_SSD1312_128X32_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1312_128X32_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SSD1312 128X32
+| Controller "ssd1312", Display "128x32" |
+|---|
+| U8X8_SSD1312_128X32_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SSD1312_128X32_HW_I2C([reset [, clock, data]]) |
+| U8X8_SSD1312_128X32_2ND_HW_I2C([reset]) |
+
+## SSD1312 120X32
+| Controller "ssd1312", Display "120x32" |
+|---|
+| U8X8_SSD1312_120X32_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1312_120X32_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1312_120X32_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1312_120X32_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1312_120X32_3W_HW_SPI(cs [, reset]) |
+| U8X8_SSD1312_120X32_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1312_120X32_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SSD1312 120X32
+| Controller "ssd1312", Display "120x32" |
+|---|
+| U8X8_SSD1312_120X32_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SSD1312_120X32_HW_I2C([reset [, clock, data]]) |
+| U8X8_SSD1312_120X32_2ND_HW_I2C([reset]) |
+
 ## SSD1316 128X32
 | Controller "ssd1316", Display "128x32" |
 |---|
@@ -1265,6 +1301,13 @@ depending on your display).
 | U8X8_SSD1327_MIDAS_128X128_HW_I2C([reset [, clock, data]]) |
 | U8X8_SSD1327_MIDAS_128X128_2ND_HW_I2C([reset]) |
 
+## SSD1327 ZJY_128X128
+| Controller "ssd1327", Display "zjy_128x128" |
+|---|
+| U8X8_SSD1327_ZJY_128X128_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SSD1327_ZJY_128X128_HW_I2C([reset [, clock, data]]) |
+| U8X8_SSD1327_ZJY_128X128_2ND_HW_I2C([reset]) |
+
 ## SSD1327 WS_128X128
 | Controller "ssd1327", Display "ws_128x128" |
 |---|
@@ -1347,6 +1390,15 @@ depending on your display).
 | U8X8_PCF8812_96X65_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_PCF8812_96X65_3W_SW_SPI(clock, data, cs [, reset]) |
 | U8X8_PCF8812_96X65_3W_HW_SPI(cs [, reset]) |
+
+## PCF8812 101X64
+| Controller "pcf8812", Display "101x64" |
+|---|
+| U8X8_PCF8812_101X64_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_PCF8812_101X64_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_PCF8812_101X64_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_PCF8812_101X64_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_PCF8812_101X64_3W_HW_SPI(cs [, reset]) |
 
 ## HX1230 96X68
 | Controller "hx1230", Display "96x68" |
@@ -2032,6 +2084,24 @@ depending on your display).
 | U8X8_ST7567_ERC13232_HW_I2C([reset [, clock, data]]) |
 | U8X8_ST7567_ERC13232_2ND_HW_I2C([reset]) |
 
+## ST7567 96X65
+| Controller "st7567", Display "96x65" |
+|---|
+| U8X8_ST7567_96X65_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_ST7567_96X65_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7567_96X65_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7567_96X65_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST7567_96X65_3W_HW_SPI(cs [, reset]) |
+| U8X8_ST7567_96X65_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_ST7567_96X65_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## ST7567 96X65
+| Controller "st7567", Display "96x65" |
+|---|
+| U8X8_ST7567_96X65_SW_I2C(clock,  data [,  reset]) |
+| U8X8_ST7567_96X65_HW_I2C([reset [, clock, data]]) |
+| U8X8_ST7567_96X65_2ND_HW_I2C([reset]) |
+
 ## ST7567 122X32
 | Controller "st7567", Display "122x32" |
 |---|
@@ -2609,6 +2679,33 @@ depending on your display).
 | U8X8_S1D15300_LM6023_2ND_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_S1D15300_LM6023_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_S1D15300_LM6023_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## S1D15300 97X32
+| Controller "s1d15300", Display "97x32" |
+|---|
+| U8X8_S1D15300_97X32_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_S1D15300_97X32_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_S1D15300_97X32_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_S1D15300_97X32_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_S1D15300_97X32_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## S1D15300 100X32
+| Controller "s1d15300", Display "100x32" |
+|---|
+| U8X8_S1D15300_100X32_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_S1D15300_100X32_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_S1D15300_100X32_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_S1D15300_100X32_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_S1D15300_100X32_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## S1D15300 100X32I
+| Controller "s1d15300", Display "100x32i" |
+|---|
+| U8X8_S1D15300_100X32I_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_S1D15300_100X32I_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_S1D15300_100X32I_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_S1D15300_100X32I_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_S1D15300_100X32I_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
 ## S1D15E06 160100
 | Controller "s1d15e06", Display "160100" |
