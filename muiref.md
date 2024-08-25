@@ -401,7 +401,7 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
  * **Description:**
     
     When selected, jump to a previously stored form. Forms are stored by the  [goto](#(#jump-button)) button and the 
-    [Scrollable Jump Table (static)](#scrollable-jump-table-static)
+    [Scrollable Jump Table](#scrollable-jump-table-static)
     
  * **MUIF Macro:** ([pi/fi](muiref#mui-callback-display-style))
     * `MUIF_BUTTON("G0", mui_u8g2_btn_back_wm_fi)`
@@ -413,7 +413,7 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
     
  * **FDS Macro:** 
  
-    `MUI_XYT("ID", x, y, form, "Text")`: Draw the bottom at position x,y on the form. 
+    `MUI_XYT("ID", x, y, "Text")`: Draw the bottom at position x,y on the form. 
       If the button receives the select event, then the previously stored form will be activated.
       
  * **Example**:
