@@ -246,6 +246,33 @@ void U8G2::disableUTF8Print(void)
   * **Returns:** -
   * **See also:** [print](u8g2reference#print), [enableUTF8Print](u8g2reference#enableutf8print)
 
+## drawArc
+  * **C++/Arduino:**
+```
+void U8G2::drawArc(u8g2_uint_t x0, u8g2_uint_t y0, u8g2_uint_t rad, uint8_t start, uint8_t end)
+```
+  * **C:**
+```
+void u8g2_DrawArc(u8g2_t *u8g2, u8g2_uint_t x0, u8g2_uint_t y0, u8g2_uint_t rad, uint8_t start, uint8_t end)
+```
+  * **Description:** Draw an arc (a part of a circle). The position x0/y0 is the center of the circle and 'rad' the radius of the circle.
+'start' and 'end' are the start and end angle of the arc. 'start'=0 is the right corner of the circle (3 o'clock). 
+'start' and 'end' are scaled from 0 (0 degree) to 256 (360 degree). So for example 'start'=0 and 'end'=64 is a 90 degree arc.
+The arc is drawn counter clock wise, so 'start'=0 and 'end'=64 is a 90 degree arc at the upper right 
+This procedure will use the current color ([setDrawColor](u8g2reference#setdrawcolor)).
+  * **Arguments:**
+    * `u8g2` : Pointer to the `u8g2` structure (C interface only).
+    * `x0`:  X-position of the circle center.
+    * `y0`:  Y-position of the circle center.
+    * `rad`:  Radius of the arc.
+    * `start`:  Start angle of the arc (0..255).
+    * `end`:  End angle of the arc (0..255).
+  * **Returns:**
+  * **See also:**  [setDrawColor](u8g2reference#setdrawcolor) 
+  * **Example:**
+[https://motla.github.io/arc-algorithm/](https://motla.github.io/arc-algorithm/)
+
+
 
 ## drawBitmap
   * **C++/Arduino:**
