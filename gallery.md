@@ -73,7 +73,7 @@
 
 # 27 Aug 2024: ST75161 JLX160160
 
-![https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/uc1628_256x128.jpg](https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/st75161_jlx160160.jpg)
+![https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/st75161_jlx160160.jpg](https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/st75161_jlx160160.jpg)
 
 The ST75161 controller is a 4-gray-level controller with monochrome mode (as usual U8g2 will only use the monochrome mode). Commands are similar to the ST75160 controller.  
 There is almost no documentation in the internet, so the exact RAM size of the display controller is unknown.
