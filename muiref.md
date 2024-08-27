@@ -493,9 +493,10 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
       MUIF_VARIABLE("RB", &rb_variable, mui_u8g2_u8_radio_wm_pi),
     ...
     }
-  ```
     ```
-    fds_t fds_data[] =                              /* Don't use comma between the commands! */
+  
+    ```
+    fds_t fds_data[] =                    /* Don't use comma between the commands! */
     ...
     MUI_FORM(31)
     MUI_STYLE(0)
