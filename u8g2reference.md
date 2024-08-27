@@ -272,6 +272,8 @@ This procedure will use the current color ([setDrawColor](u8g2reference#setdrawc
   * **See also:**  [setDrawColor](u8g2reference#setdrawcolor) 
   * **Example:**
 [https://motla.github.io/arc-algorithm/](https://motla.github.io/arc-algorithm/)
+  * **Note:** This function will be available with u8g2 v2.35
+  
 
 
 
