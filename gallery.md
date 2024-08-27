@@ -1,6 +1,7 @@
 
 [tocstart]: # (toc start)
 
+  * [27 Aug 2024: ST75161 JLX160160](#27-aug-2024-st75161-jlx160160)
   * [4 Sep 2023: UC1628 256x128 ](#4-sep-2023-uc1628-256x128-)
   * [13 Aug 2023: T6963 128x128 with I2C Converter Board](#13-aug-2023-t6963-128x128-with-i2c-converter-board)
   * [16 Jul 2023: T6963 240x128 with I2C Converter Board](#16-jul-2023-t6963-240x128-with-i2c-converter-board)
@@ -69,6 +70,21 @@
   * [3 Dec 2015: SSD1306 Test board](#3-dec-2015-ssd1306-test-board)
 
 [tocend]: # (toc end)
+
+# 27 Aug 2024: ST75161 JLX160160
+
+![https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/uc1628_256x128.jpg](https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/st75161_jlx160160.jpg)
+
+The ST75161 controller is a 4-gray-level controller with monochrome mode (as usual U8g2 will only use the monochrome mode). Commands are similar to the ST75160 controller.  
+There is almost no documentation in the internet, so the exact RAM size of the display controller is unknown.
+
+Constructor will be added in u8g2 v2.35.
+
+```
+U8G2_ST75161_JLX160160_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
+```
+
+
 
 # 4 Sep 2023: UC1628 256x128 
 

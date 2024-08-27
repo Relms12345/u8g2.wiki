@@ -250,6 +250,8 @@
     * [ST7588 JLX12864](#st7588-jlx12864)
     * [ST75160 JM16096](#st75160-jm16096)
     * [ST75160 JM16096](#st75160-jm16096)
+    * [ST75161 JLX160160](#st75161-jlx160160)
+    * [ST75161 JLX160160](#st75161-jlx160160)
     * [ST75256 JLX256128](#st75256-jlx256128)
     * [ST75256 WO256X128](#st75256-wo256x128)
     * [ST75256 JLX256128](#st75256-jlx256128)
@@ -3813,15 +3815,45 @@ Controller "st75160", Display "jm16096"  [Description]
 
 ## ST75160 JM16096
 Controller "st75160", Display "jm16096"  [Description]
- * u8g2_Setup_st75160_i2c_jm16096_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) [page buffer, size = 256 bytes]
- * u8g2_Setup_st75160_i2c_jm16096_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) [page buffer, size = 512 bytes]
- * u8g2_Setup_st75160_i2c_jm16096_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) [full framebuffer, size = 4096 bytes]
- * u8g2_Setup_st75160_i2c_jm16096_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 256 bytes]
- * u8g2_Setup_st75160_i2c_jm16096_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 512 bytes]
- * u8g2_Setup_st75160_i2c_jm16096_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 4096 bytes]
- * u8g2_Setup_st75160_i2c_jm16096_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 256 bytes]
- * u8g2_Setup_st75160_i2c_jm16096_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 512 bytes]
- * u8g2_Setup_st75160_i2c_jm16096_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 4096 bytes]
+ * u8g2_Setup_st75160_i2c_jm16096_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) [page buffer, size = 160 bytes]
+ * u8g2_Setup_st75160_i2c_jm16096_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) [page buffer, size = 320 bytes]
+ * u8g2_Setup_st75160_i2c_jm16096_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) [full framebuffer, size = 1920 bytes]
+ * u8g2_Setup_st75160_i2c_jm16096_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 160 bytes]
+ * u8g2_Setup_st75160_i2c_jm16096_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 320 bytes]
+ * u8g2_Setup_st75160_i2c_jm16096_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 1920 bytes]
+ * u8g2_Setup_st75160_i2c_jm16096_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 160 bytes]
+ * u8g2_Setup_st75160_i2c_jm16096_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 320 bytes]
+ * u8g2_Setup_st75160_i2c_jm16096_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 1920 bytes]
+
+## ST75161 JLX160160
+Controller "st75161", Display "jlx160160"  [Description]
+ * u8g2_Setup_st75161_jlx160160_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 160 bytes]
+ * u8g2_Setup_st75161_jlx160160_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 320 bytes]
+ * u8g2_Setup_st75161_jlx160160_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [full framebuffer, size = 3200 bytes]
+ * u8g2_Setup_st75161_jlx160160_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) [page buffer, size = 160 bytes]
+ * u8g2_Setup_st75161_jlx160160_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) [page buffer, size = 320 bytes]
+ * u8g2_Setup_st75161_jlx160160_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) [full framebuffer, size = 3200 bytes]
+ * u8g2_Setup_st75161_jlx160160_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 160 bytes]
+ * u8g2_Setup_st75161_jlx160160_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 320 bytes]
+ * u8g2_Setup_st75161_jlx160160_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 3200 bytes]
+ * u8g2_Setup_st75161_jlx160160_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 160 bytes]
+ * u8g2_Setup_st75161_jlx160160_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 320 bytes]
+ * u8g2_Setup_st75161_jlx160160_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [full framebuffer, size = 3200 bytes]
+ * u8g2_Setup_st75161_jlx160160_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 160 bytes]
+ * u8g2_Setup_st75161_jlx160160_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 320 bytes]
+ * u8g2_Setup_st75161_jlx160160_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [full framebuffer, size = 3200 bytes]
+
+## ST75161 JLX160160
+Controller "st75161", Display "jlx160160"  [Description]
+ * u8g2_Setup_st75161_i2c_jlx160160_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) [page buffer, size = 160 bytes]
+ * u8g2_Setup_st75161_i2c_jlx160160_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) [page buffer, size = 320 bytes]
+ * u8g2_Setup_st75161_i2c_jlx160160_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) [full framebuffer, size = 3200 bytes]
+ * u8g2_Setup_st75161_i2c_jlx160160_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 160 bytes]
+ * u8g2_Setup_st75161_i2c_jlx160160_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 320 bytes]
+ * u8g2_Setup_st75161_i2c_jlx160160_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 3200 bytes]
+ * u8g2_Setup_st75161_i2c_jlx160160_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 160 bytes]
+ * u8g2_Setup_st75161_i2c_jlx160160_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 320 bytes]
+ * u8g2_Setup_st75161_i2c_jlx160160_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 3200 bytes]
 
 ## ST75256 JLX256128
 Controller "st75256", Display "jlx256128"  [Description]

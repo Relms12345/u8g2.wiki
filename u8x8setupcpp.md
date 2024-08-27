@@ -214,6 +214,8 @@
     * [ST7588 JLX12864](#st7588-jlx12864)
     * [ST75160 JM16096](#st75160-jm16096)
     * [ST75160 JM16096](#st75160-jm16096)
+    * [ST75161 JLX160160](#st75161-jlx160160)
+    * [ST75161 JLX160160](#st75161-jlx160160)
     * [ST75256 JLX256128](#st75256-jlx256128)
     * [ST75256 WO256X128](#st75256-wo256x128)
     * [ST75256 JLX256128](#st75256-jlx256128)
@@ -2252,6 +2254,24 @@ depending on your display).
 | U8X8_ST75160_JM16096_SW_I2C(clock,  data [,  reset]) |
 | U8X8_ST75160_JM16096_HW_I2C([reset [, clock, data]]) |
 | U8X8_ST75160_JM16096_2ND_HW_I2C([reset]) |
+
+## ST75161 JLX160160
+| Controller "st75161", Display "jlx160160" |
+|---|
+| U8X8_ST75161_JLX160160_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_ST75161_JLX160160_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST75161_JLX160160_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST75161_JLX160160_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST75161_JLX160160_3W_HW_SPI(cs [, reset]) |
+| U8X8_ST75161_JLX160160_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_ST75161_JLX160160_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## ST75161 JLX160160
+| Controller "st75161", Display "jlx160160" |
+|---|
+| U8X8_ST75161_JLX160160_SW_I2C(clock,  data [,  reset]) |
+| U8X8_ST75161_JLX160160_HW_I2C([reset [, clock, data]]) |
+| U8X8_ST75161_JLX160160_2ND_HW_I2C([reset]) |
 
 ## ST75256 JLX256128
 | Controller "st75256", Display "jlx256128" |

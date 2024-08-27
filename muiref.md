@@ -14,6 +14,7 @@
     * [Exit Button](#exit-button)
     * [Checkbox and Radiobutton](#checkbox-and-radiobutton)
     * [Numbers (uint8)](#numbers-uint8)
+    * [Numbers (int8)](#numbers-int8)
     * [Bar Graph (uint8)](#bar-graph-uint8)
     * [Fixed Width Bar Graph (uint8)](#fixed-width-bar-graph-uint8)
     * [Character Input](#character-input)
