@@ -470,8 +470,8 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
     ![ref/mui_uint8_checkbox_radio.gif](ref/mui_uint8_checkbox_radio.gif)
 
  * **Description:**
-    * Checkbox: A field which assignes 0 or 1 to `variable`.  If the field receives the select event, then the field value changes from 0 to 1 or from 1 to 0.
-    * Radiobutton: A field which assigns the **FDS Macro** argument value (`MUI_XYA` or `MUI_XYAT`) to `variable`.
+    * Checkbox: A field which assignes 0 or 1 to a `uint8_t` `variable`.  If the field receives the select event, then the field value changes from 0 to 1 or from 1 to 0.
+    * Radiobutton: A field which assigns the **FDS Macro** argument value (`MUI_XYA` or `MUI_XYAT`) to the `uint8_t` `variable`.
         If the field receives the select event, then this field is checked and all other radiobuttons on the same form with the same ID 
         are unchecked.  
  * **MUIF Macro:**
@@ -484,6 +484,19 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
       text is placed after the radio checkbox but is optional (Use `MUI_XYA` if "Radio Label" is not required).
  * **Example**:
     ```
+    uint8_t cb_variable = 0;
+    uint8_t rb_variable = 0;
+    ...
+    muif_t muif_list[] = {  
+    ...
+      MUIF_VARIABLE("CB", &cb_variable, mui_u8g2_u8_chkbox_wm_pi),
+      MUIF_VARIABLE("RB", &rb_variable, mui_u8g2_u8_radio_wm_pi),
+    ...
+    }
+  ```
+    ```
+    fds_t fds_data[] =                              /* Don't use comma between the commands! */
+    ...
     MUI_FORM(31)
     MUI_STYLE(0)
     MUI_LABEL(1,40, "Checkbox 1: ")
@@ -495,6 +508,8 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
     MUI_XYAT("RB", 1, 40, 1, "Radio 1")
     MUI_XYAT("RB", 1, 55, 2, "Radio 2")
     MUI_GOTO(110, 54, 30, "OK")
+    ...
+    ;
     ```
 
 ## Numbers (uint8)
@@ -529,7 +544,7 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
     uint8_t number = 0;
     ...
     MUIF_U8G2_U8_MIN_MAX("NR", &number, 0, 9, mui_u8g2_u8_min_max_wm_mse_pi),
-    ```
+  ```
     ```
     MUI_FORM(21)
     MUI_STYLE(0)
