@@ -538,6 +538,44 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
     MUI_GOTO(64, 59, 20, " Ok ")
     ```
 
+## Numbers (int8)
+ * **Description:**
+ 
+    Input of a signed number between a lower and an upper limit. The input will be  
+    stored in a `int8_t` variable. This input is very similar to the `uint8` number input from above.
+      * `mse` mode: Select event selects the next number (2-button input).
+      * `mud` mode: Select enters "mud" update mode. Within "mud" update mode use prev and next event to decrease/increase the number (3-button and rotary encoder input).
+ * **MUIF Macro:**
+ 
+    `MUIF_U8G2_S8_MIN_MAX(id, valptr, min, max, cb)`
+    * `id`: Unique id for this field
+    * `valptr`: The address of the `int8_t` variable
+    * `min`: Minimum (signed `int8_t`) value of the number (lower limit)
+    * `max`: Maximum (signed `int8_t`) value of the number (upper limit)
+    * `cb`: One of the following **MUIF Callbacks** ([mse/mud](muiref#mui-callback-edit-mode), [pi/pf](muiref#mui-callback-display-style)):
+        * `mui_u8g2_s8_min_max_wm_mse_pi`
+        * `mui_u8g2_s8_min_max_wm_mud_pi`
+        * `mui_u8g2_s8_min_max_wm_mse_pf`
+        * `mui_u8g2_s8_min_max_wm_mud_pf`
+ 
+ * **FDS Macro:** 
+ 
+    `MUI_XY("ID", x, y)`: Position of the number input field on the target form.
+ * **Example**:
+    ```
+    int8_t number = 0;
+    ...
+    MUIF_U8G2_S8_MIN_MAX("NR", &number, -9, 9, mui_u8g2_s8_min_max_wm_mse_pi),
+    ```
+    ```
+    MUI_FORM(21)
+    MUI_STYLE(0)
+    MUI_LABEL(1,40, "Number: ")
+    MUI_XY("NR",70, 40)
+    MUI_GOTO(64, 59, 20, " Ok ")
+    ```
+
+
 ## Bar Graph (uint8)
  * **Animation:**
  
