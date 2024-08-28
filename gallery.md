@@ -1,6 +1,7 @@
 
 [tocstart]: # (toc start)
 
+  * [29 Aug 2024: SSD1363 256x128 OLED](#29-aug-2024-ssd1363-256x128-oled)
   * [27 Aug 2024: ST75161 JLX160160](#27-aug-2024-st75161-jlx160160)
   * [4 Sep 2023: UC1628 256x128 ](#4-sep-2023-uc1628-256x128-)
   * [13 Aug 2023: T6963 128x128 with I2C Converter Board](#13-aug-2023-t6963-128x128-with-i2c-converter-board)
@@ -71,12 +72,26 @@
 
 [tocend]: # (toc end)
 
+# 29 Aug 2024: SSD1363 256x128 OLED
+
+![https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/ssd1363_256x128.jpg](https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/ssd1363_256x128.jpg)
+
+The SSD1363 controller for this 256x128 display is a pure 4-gray-level controller. There is no monochrome mode, so u8g2 has to transfer 4 bit per pixel, which will reduce speed for this OLED.
+Contrast is excellent, power consumption is higher than for comparable LCDs.
+
+Constructor will be added in u8g2 v2.35.
+
+```
+U8G2_SSD1363_256X128_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
+```
+
+
 # 27 Aug 2024: ST75161 JLX160160
 
 ![https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/st75161_jlx160160.jpg](https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/st75161_jlx160160.jpg)
 
 The ST75161 controller is a 4-gray-level controller with monochrome mode (as usual U8g2 will only use the monochrome mode). Commands are similar to the ST75160 controller.  
-There is almost no documentation in the internet, so the exact RAM size of the display controller is unknown.
+There is almost no documentation in the internet, but it looks like, that the ST75161 is just a variant of the ST75160 controller.
 
 Constructor will be added in u8g2 v2.35.
 

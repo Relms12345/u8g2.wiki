@@ -311,6 +311,8 @@
     * [SSD1362 256X64](#ssd1362-256x64)
     * [SSD1362 206X36](#ssd1362-206x36)
     * [SSD1362 206X36](#ssd1362-206x36)
+    * [SSD1363 256X128](#ssd1363-256x128)
+    * [SSD1363 256X128](#ssd1363-256x128)
     * [SSD1606 172X72](#ssd1606-172x72)
     * [SSD1607 200X200](#ssd1607-200x200)
     * [SSD1607 GD_200X200](#ssd1607-gd_200x200)
@@ -5518,6 +5520,42 @@ Controller "ssd1362", Display "206x36"  [Description]
  * U8G2_SSD1362_206X36_1_2ND_HW_I2C(rotation, [reset]) [page buffer, size = 208 bytes]
  * U8G2_SSD1362_206X36_2_2ND_HW_I2C(rotation, [reset]) [page buffer, size = 416 bytes]
  * U8G2_SSD1362_206X36_F_2ND_HW_I2C(rotation, [reset]) [full framebuffer, size = 1040 bytes]
+
+## SSD1363 256X128
+Controller "ssd1363", Display "256x128"  [Description]
+ * U8G2_SSD1363_256X128_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) [page buffer, size = 256 bytes]
+ * U8G2_SSD1363_256X128_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) [page buffer, size = 512 bytes]
+ * U8G2_SSD1363_256X128_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) [full framebuffer, size = 4096 bytes]
+ * U8G2_SSD1363_256X128_1_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 256 bytes]
+ * U8G2_SSD1363_256X128_2_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 512 bytes]
+ * U8G2_SSD1363_256X128_F_4W_HW_SPI(rotation, cs, dc [, reset]) [full framebuffer, size = 4096 bytes]
+ * U8G2_SSD1363_256X128_1_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 256 bytes]
+ * U8G2_SSD1363_256X128_2_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 512 bytes]
+ * U8G2_SSD1363_256X128_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [full framebuffer, size = 4096 bytes]
+ * U8G2_SSD1363_256X128_1_3W_SW_SPI(rotation, clock, data, cs [, reset]) [page buffer, size = 256 bytes]
+ * U8G2_SSD1363_256X128_2_3W_SW_SPI(rotation, clock, data, cs [, reset]) [page buffer, size = 512 bytes]
+ * U8G2_SSD1363_256X128_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) [full framebuffer, size = 4096 bytes]
+ * U8G2_SSD1363_256X128_1_3W_HW_SPI(rotation, cs [, reset]) [page buffer, size = 256 bytes]
+ * U8G2_SSD1363_256X128_2_3W_HW_SPI(rotation, cs [, reset]) [page buffer, size = 512 bytes]
+ * U8G2_SSD1363_256X128_F_3W_HW_SPI(rotation, cs [, reset]) [full framebuffer, size = 4096 bytes]
+ * U8G2_SSD1363_256X128_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 256 bytes]
+ * U8G2_SSD1363_256X128_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 512 bytes]
+ * U8G2_SSD1363_256X128_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 4096 bytes]
+ * U8G2_SSD1363_256X128_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 256 bytes]
+ * U8G2_SSD1363_256X128_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 512 bytes]
+ * U8G2_SSD1363_256X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 4096 bytes]
+
+## SSD1363 256X128
+Controller "ssd1363", Display "256x128"  [Description]
+ * U8G2_SSD1363_256X128_1_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 256 bytes]
+ * U8G2_SSD1363_256X128_2_SW_I2C(rotation, clock,  data [,  reset]) [page buffer, size = 512 bytes]
+ * U8G2_SSD1363_256X128_F_SW_I2C(rotation, clock,  data [,  reset]) [full framebuffer, size = 4096 bytes]
+ * U8G2_SSD1363_256X128_1_HW_I2C(rotation, [reset [, clock, data]]) [page buffer, size = 256 bytes]
+ * U8G2_SSD1363_256X128_2_HW_I2C(rotation, [reset [, clock, data]]) [page buffer, size = 512 bytes]
+ * U8G2_SSD1363_256X128_F_HW_I2C(rotation, [reset [, clock, data]]) [full framebuffer, size = 4096 bytes]
+ * U8G2_SSD1363_256X128_1_2ND_HW_I2C(rotation, [reset]) [page buffer, size = 256 bytes]
+ * U8G2_SSD1363_256X128_2_2ND_HW_I2C(rotation, [reset]) [page buffer, size = 512 bytes]
+ * U8G2_SSD1363_256X128_F_2ND_HW_I2C(rotation, [reset]) [full framebuffer, size = 4096 bytes]
 
 ## SSD1606 172X72
 Controller "ssd1606", Display "172x72"  [Description]

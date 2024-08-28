@@ -259,6 +259,8 @@
     * [SSD1362 256X64](#ssd1362-256x64)
     * [SSD1362 206X36](#ssd1362-206x36)
     * [SSD1362 206X36](#ssd1362-206x36)
+    * [SSD1363 256X128](#ssd1363-256x128)
+    * [SSD1363 256X128](#ssd1363-256x128)
     * [SSD1606 172X72](#ssd1606-172x72)
     * [SSD1607 200X200](#ssd1607-200x200)
     * [SSD1607 GD_200X200](#ssd1607-gd_200x200)
@@ -2647,6 +2649,24 @@ depending on your display).
 | U8X8_SSD1362_206X36_SW_I2C(clock,  data [,  reset]) |
 | U8X8_SSD1362_206X36_HW_I2C([reset [, clock, data]]) |
 | U8X8_SSD1362_206X36_2ND_HW_I2C([reset]) |
+
+## SSD1363 256X128
+| Controller "ssd1363", Display "256x128" |
+|---|
+| U8X8_SSD1363_256X128_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1363_256X128_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1363_256X128_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1363_256X128_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1363_256X128_3W_HW_SPI(cs [, reset]) |
+| U8X8_SSD1363_256X128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1363_256X128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SSD1363 256X128
+| Controller "ssd1363", Display "256x128" |
+|---|
+| U8X8_SSD1363_256X128_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SSD1363_256X128_HW_I2C([reset [, clock, data]]) |
+| U8X8_SSD1363_256X128_2ND_HW_I2C([reset]) |
 
 ## SSD1606 172X72
 | Controller "ssd1606", Display "172x72" |
