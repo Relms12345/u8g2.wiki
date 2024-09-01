@@ -125,6 +125,8 @@
     * [HX1230 96X68](#hx1230-96x68)
     * [UC1604 JLX19264](#uc1604-jlx19264)
     * [UC1604 JLX19264](#uc1604-jlx19264)
+    * [UC1604 JLX12864](#uc1604-jlx12864)
+    * [UC1604 JLX12864](#uc1604-jlx12864)
     * [UC1608 ERC24064](#uc1608-erc24064)
     * [UC1608 DEM240064](#uc1608-dem240064)
     * [UC1608 ERC24064](#uc1608-erc24064)
@@ -205,6 +207,7 @@
     * [ST7567 64X32](#st7567-64x32)
     * [ST7567 HEM6432](#st7567-hem6432)
     * [ST7567 LW12832](#st7567-lw12832)
+    * [ST7567 YXD12832](#st7567-yxd12832)
     * [ST7567 LW12832](#st7567-lw12832)
     * [ST7571 128X128](#st7571-128x128)
     * [ST7571 128X128](#st7571-128x128)
@@ -1442,6 +1445,24 @@ depending on your display).
 | U8X8_UC1604_JLX19264_HW_I2C([reset [, clock, data]]) |
 | U8X8_UC1604_JLX19264_2ND_HW_I2C([reset]) |
 
+## UC1604 JLX12864
+| Controller "uc1604", Display "jlx12864" |
+|---|
+| U8X8_UC1604_JLX12864_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_UC1604_JLX12864_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1604_JLX12864_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_UC1604_JLX12864_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_UC1604_JLX12864_3W_HW_SPI(cs [, reset]) |
+| U8X8_UC1604_JLX12864_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_UC1604_JLX12864_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## UC1604 JLX12864
+| Controller "uc1604", Display "jlx12864" |
+|---|
+| U8X8_UC1604_JLX12864_SW_I2C(clock,  data [,  reset]) |
+| U8X8_UC1604_JLX12864_HW_I2C([reset [, clock, data]]) |
+| U8X8_UC1604_JLX12864_2ND_HW_I2C([reset]) |
+
 ## UC1608 ERC24064
 | Controller "uc1608", Display "erc24064" |
 |---|
@@ -2181,6 +2202,17 @@ depending on your display).
 | U8X8_ST7567_LW12832_3W_HW_SPI(cs [, reset]) |
 | U8X8_ST7567_LW12832_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7567_LW12832_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## ST7567 YXD12832
+| Controller "st7567", Display "yxd12832" |
+|---|
+| U8X8_ST7567_YXD12832_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_ST7567_YXD12832_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7567_YXD12832_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7567_YXD12832_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_ST7567_YXD12832_3W_HW_SPI(cs [, reset]) |
+| U8X8_ST7567_YXD12832_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_ST7567_YXD12832_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
 ## ST7567 LW12832
 | Controller "st7567", Display "lw12832" |

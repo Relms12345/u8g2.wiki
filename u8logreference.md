@@ -7,6 +7,7 @@
     * [U8g2 with Automatic Display Update](#u8g2-with-automatic-display-update)
     * [U8g2 Minimal Example with Automatic Display Update](#u8g2-minimal-example-with-automatic-display-update)
     * [U8g2 with Manual Update](#u8g2-with-manual-update)
+    * [Additional Log to Serial](#additional-log-to-serial)
   * [Reference](#reference)
     * [begin](#begin)
     * [Init](#init)
@@ -71,7 +72,7 @@ The size of the static memory depends on the number of chars which may fit on
 the display. For U8x8 just devide the display width and height by 8 to get
 the corresponding width and height for the text window.
 
-```
+```  C++
 // U8x8 constructor for your display
 U8X8_SSD1306_128X64_NONAME_4W_HW_SPI u8x8(/* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
 
@@ -144,7 +145,7 @@ Example:
  * Height for the text window: 64 / 6 = 10 chars
 
 
-```
+```  C++
 // U8g2 constructor
 U8G2_SSD1306_128X64_NONAME_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
 
@@ -187,7 +188,7 @@ This example is available as .ino file
  
  Without further description, this is just a minimal U8g2 example:
  
-```
+```  C++
 U8G2_SSD1306_128X64_NONAME_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
 U8G2LOG u8g2log;
 uint8_t u8log_buffer[32*10];
@@ -217,7 +218,9 @@ The main difference to the previous examples is:
  * Use `u8g2.drawLog()` to draw the u8g2log object.
 
 
-```
+
+
+``` C++
 U8G2_SSD1306_128X64_NONAME_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
 
 #define U8LOG_WIDTH 20
@@ -250,6 +253,47 @@ void loop(void) {
 
 This example is available as .ino file
 [here](https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8g2_page_buffer/DrawLog/DrawLog.ino).
+
+
+## Additional Log to Serial
+
+Idea is to have one log statement which will print to both u8x8log and Serial.
+This example has been written for u8x8, but should be valid also for u8g2.
+
+``` C++
+#define U8LOG_WIDTH 16
+#define U8LOG_HEIGHT 8
+uint8_t u8log_buffer[U8LOG_WIDTH*U8LOG_HEIGHT];
+U8X8LOG u8x8log;
+
+class extendedSerialLog : public Print {  // create a new class, derived from Arduino Print class
+  size_t write(uint8_t v) {
+    Serial.write(v);                                    // call Serial and do what Serial.Print would do
+    u8x8log.write(v);                                   // additionally call u8x8log
+    return 1;
+  }
+};
+
+extendedSerialLog xlog;         // create a new object for our new class
+
+void setup(void) {
+  Serial.begin(9600);
+  u8x8.begin();
+  u8x8.setFont(u8x8_font_chroma48medium8_r);
+  
+  u8x8log.begin(u8x8, U8LOG_WIDTH, U8LOG_HEIGHT, u8log_buffer);
+  u8x8log.setRedrawMode(1);   // 0: Update screen with newline, 1: Update screen for every char  
+}
+
+void loop(void) {
+  xlog.print("millis=");
+  xlog.print(millis());
+  xlog.print("\n");
+  delay(500);
+}
+
+```
+
 
 
 # Reference
