@@ -1,10 +1,3 @@
-
-[tocstart]: # (toc start)
-
-  * [Fonts for U8x8](#fonts-for-u8x8)
-
-[tocend]: # (toc end)
-
 # Fonts for U8x8
 
 ![fntpic/u8x8_font_amstrad_cpc_extended_f_short.png](fntpic/u8x8_font_amstrad_cpc_extended_f_short.png) u8x8_font_amstrad_cpc_extended_f  [Fontstruct](fntgrpfontstruct)

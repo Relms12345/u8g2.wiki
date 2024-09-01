@@ -1,19 +1,4 @@
 
-[tocstart]: # (toc start)
-
-  * [Reference](#reference)
-  * [Copyright](#copyright)
-  * [Font Pictures](#font-pictures)
-    * [mystery_quest_24](#mystery_quest_24)
-    * [mystery_quest_28](#mystery_quest_28)
-    * [mystery_quest_32](#mystery_quest_32)
-    * [mystery_quest_36](#mystery_quest_36)
-    * [mystery_quest_42](#mystery_quest_42)
-    * [mystery_quest_48](#mystery_quest_48)
-    * [mystery_quest_56](#mystery_quest_56)
-
-[tocend]: # (toc end)
-
 # Reference
 
 Mystery Quest Regular, downloaded from https://www.1001fonts.com/mystery-quest-font.html

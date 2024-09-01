@@ -1,16 +1,4 @@
 
-[tocstart]: # (toc start)
-
-  * [U8g2 Font List](#u8g2-font-list)
-  * [U8g2 Font Names](#u8g2-font-names)
-  * [U8g2 Fonts, Capital A Height 9..12](#u8g2-fonts-capital-a-height-912)
-    * [9 Pixel Height](#9-pixel-height)
-    * [10 Pixel Height](#10-pixel-height)
-    * [11 Pixel Height](#11-pixel-height)
-    * [12 Pixel Height](#12-pixel-height)
-
-[tocend]: # (toc end)
-
 # U8g2 Font List
 
  * [Font List 3-8 Pixel Height](fntlist8)

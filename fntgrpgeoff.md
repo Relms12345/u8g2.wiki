@@ -1,22 +1,4 @@
 
-[tocstart]: # (toc start)
-
-  * [Reference](#reference)
-  * [Copyright](#copyright)
-  * [Font Pictures](#font-pictures)
-    * [bitcasual](#bitcasual)
-    * [koleeko](#koleeko)
-    * [tenfatguys](#tenfatguys)
-    * [tenstamps](#tenstamps)
-    * [tenthinguys](#tenthinguys)
-    * [tenthinnerguys](#tenthinnerguys)
-    * [twelvedings](#twelvedings)
-    * [frigidaire](#frigidaire)
-    * [lord](#lord)
-    * [abel](#abel)
-
-[tocend]: # (toc end)
-
 # Reference
 
 This page contains fonts from http://www.pentacom.jp/pentacom/bitfontmaker2/gallery

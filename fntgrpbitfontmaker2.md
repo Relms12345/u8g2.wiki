@@ -1,73 +1,4 @@
 
-[tocstart]: # (toc start)
-
-  * [Reference](#reference)
-  * [Copyright](#copyright)
-  * [Font Pictures](#font-pictures)
-    * [adventurer](#adventurer)
-    * [bracketedbabies](#bracketedbabies)
-    * [frikativ](#frikativ)
-    * [fancypixels](#fancypixels)
-    * [heavybottom](#heavybottom)
-    * [iconquadpix](#iconquadpix)
-    * [tallpix](#tallpix)
-    * [botmaker](#botmaker)
-    * [efraneextracondensed](#efraneextracondensed)
-    * [3x3basic](#3x3basic)
-    * [tiny_gk](#tiny_gk)
-    * [threepix](#threepix)
-    * [eventhrees](#eventhrees)
-    * [fourmat](#fourmat)
-    * [tiny_simon](#tiny_simon)
-    * [smolfont](#smolfont)
-    * [tinyunicode](#tinyunicode)
-    * [tinypixie2](#tinypixie2)
-    * [standardized3x5](#standardized3x5)
-    * [fivepx](#fivepx)
-    * [3x5im](#3x5im)
-    * [wedge](#wedge)
-    * [kibibyte](#kibibyte)
-    * [tinyface](#tinyface)
-    * [smallsimple](#smallsimple)
-    * [simple1](#simple1)
-    * [likeminecraft](#likeminecraft)
-    * [medsans](#medsans)
-    * [heisans](#heisans)
-    * [originalsans](#originalsans)
-    * [minicute](#minicute)
-    * [scrum](#scrum)
-    * [stylishcharm](#stylishcharm)
-    * [sisterserif](#sisterserif)
-    * [princess](#princess)
-    * [dystopia](#dystopia)
-    * [lastapprenticethin](#lastapprenticethin)
-    * [lastapprenticebold](#lastapprenticebold)
-    * [bpixel](#bpixel)
-    * [bpixeldouble](#bpixeldouble)
-    * [mildras](#mildras)
-    * [minuteconsole](#minuteconsole)
-    * [busdisplay11x5](#busdisplay11x5)
-    * [busdisplay8x5](#busdisplay8x5)
-    * [sticker100complete](#sticker100complete)
-    * [doomalpha04](#doomalpha04)
-    * [greenbloodserif2](#greenbloodserif2)
-    * [eckpixel](#eckpixel)
-    * [elispe](#elispe)
-    * [neuecraft](#neuecraft)
-    * [8bitclassic](#8bitclassic)
-    * [littlemissloudonbold](#littlemissloudonbold)
-    * [commodore64](#commodore64)
-    * [new3x9pixelfont](#new3x9pixelfont)
-    * [sonicmania](#sonicmania)
-    * [bytesize](#bytesize)
-    * [pixzillav1](#pixzillav1)
-    * [ciircle13](#ciircle13)
-    * [pxclassic](#pxclassic)
-    * [moosenooks](#moosenooks)
-    * [tallpixelextended](#tallpixelextended)
-
-[tocend]: # (toc end)
-
 # Reference
 
 This page contains fonts from http://www.pentacom.jp/pentacom/bitfontmaker2/gallery
@@ -374,6 +305,9 @@ https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=1608
 ## efraneextracondensed
 ![fntpic/u8g2_font_efraneextracondensed_te.png](fntpic/u8g2_font_efraneextracondensed_te.png)
 
+## minimal3x3
+![fntpic/u8g2_font_minimal3x3_tu.png](fntpic/u8g2_font_minimal3x3_tu.png)
+
 ## 3x3basic
 ![fntpic/u8g2_font_3x3basic_tr.png](fntpic/u8g2_font_3x3basic_tr.png)
 
@@ -405,6 +339,11 @@ https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=1608
 ![fntpic/u8g2_font_tinyunicode_tf.png](fntpic/u8g2_font_tinyunicode_tf.png)
 ![fntpic/u8g2_font_tinyunicode_tr.png](fntpic/u8g2_font_tinyunicode_tr.png)
 ![fntpic/u8g2_font_tinyunicode_te.png](fntpic/u8g2_font_tinyunicode_te.png)
+
+## micropixel
+![fntpic/u8g2_font_micropixel_tf.png](fntpic/u8g2_font_micropixel_tf.png)
+![fntpic/u8g2_font_micropixel_tr.png](fntpic/u8g2_font_micropixel_tr.png)
+![fntpic/u8g2_font_micropixel_te.png](fntpic/u8g2_font_micropixel_te.png)
 
 ## tinypixie2
 ![fntpic/u8g2_font_tinypixie2_tr.png](fntpic/u8g2_font_tinypixie2_tr.png)

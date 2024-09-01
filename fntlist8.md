@@ -1,18 +1,4 @@
 
-[tocstart]: # (toc start)
-
-  * [U8g2 Font List](#u8g2-font-list)
-  * [U8g2 Font Names](#u8g2-font-names)
-  * [U8g2 Fonts, Capital A Height 3..8](#u8g2-fonts-capital-a-height-38)
-    * [3 Pixel Height](#3-pixel-height)
-    * [4 Pixel Height](#4-pixel-height)
-    * [5 Pixel Height](#5-pixel-height)
-    * [6 Pixel Height](#6-pixel-height)
-    * [7 Pixel Height](#7-pixel-height)
-    * [8 Pixel Height](#8-pixel-height)
-
-[tocend]: # (toc end)
-
 # U8g2 Font List
 
  * Font List 3-8 Pixel Height (this page)
@@ -44,6 +30,8 @@
 # U8g2 Fonts, Capital A Height 3..8
 
 ## 3 Pixel Height
+
+![fntpic/u8g2_font_minimal3x3_tu_short.png](fntpic/u8g2_font_minimal3x3_tu_short.png) u8g2_font_minimal3x3_tu  [bitfontmaker2](fntgrpbitfontmaker2)
 
 ![fntpic/u8g2_font_3x3basic_tr_short.png](fntpic/u8g2_font_3x3basic_tr_short.png) u8g2_font_3x3basic_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 
@@ -86,6 +74,10 @@
 ![fntpic/u8g2_font_tiny5_tf_short.png](fntpic/u8g2_font_tiny5_tf_short.png) u8g2_font_tiny5_tf  [U8glib](fntgrpu8g)
 
 ![fntpic/u8g2_font_tiny5_tr_short.png](fntpic/u8g2_font_tiny5_tr_short.png) u8g2_font_tiny5_tr  [U8glib](fntgrpu8g)
+
+![fntpic/u8g2_font_tiny5_te_short.png](fntpic/u8g2_font_tiny5_te_short.png) u8g2_font_tiny5_te  [U8glib](fntgrpu8g)
+
+![fntpic/u8g2_font_tiny5_t_all_short.png](fntpic/u8g2_font_tiny5_t_all_short.png) u8g2_font_tiny5_t_all  [U8glib](fntgrpu8g)
 
 ![fntpic/u8g2_font_04b_03b_tr_short.png](fntpic/u8g2_font_04b_03b_tr_short.png) u8g2_font_04b_03b_tr  [U8glib](fntgrpu8g)
 
@@ -152,6 +144,12 @@
 ![fntpic/u8g2_font_tinyunicode_tr_short.png](fntpic/u8g2_font_tinyunicode_tr_short.png) u8g2_font_tinyunicode_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 
 ![fntpic/u8g2_font_tinyunicode_te_short.png](fntpic/u8g2_font_tinyunicode_te_short.png) u8g2_font_tinyunicode_te  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_micropixel_tf_short.png](fntpic/u8g2_font_micropixel_tf_short.png) u8g2_font_micropixel_tf  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_micropixel_tr_short.png](fntpic/u8g2_font_micropixel_tr_short.png) u8g2_font_micropixel_tr  [bitfontmaker2](fntgrpbitfontmaker2)
+
+![fntpic/u8g2_font_micropixel_te_short.png](fntpic/u8g2_font_micropixel_te_short.png) u8g2_font_micropixel_te  [bitfontmaker2](fntgrpbitfontmaker2)
 
 ![fntpic/u8g2_font_tinypixie2_tr_short.png](fntpic/u8g2_font_tinypixie2_tr_short.png) u8g2_font_tinypixie2_tr  [bitfontmaker2](fntgrpbitfontmaker2)
 

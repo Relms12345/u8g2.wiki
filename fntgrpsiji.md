@@ -1,13 +1,4 @@
 
-[tocstart]: # (toc start)
-
-  * [Siji icon font](#siji-icon-font)
-  * [Waffle icon font](#waffle-icon-font)
-  * [Font Details](#font-details)
-    * [siji](#siji)
-    * [waffle](#waffle)
-
-[tocend]: # (toc end)
 
 # Siji icon font
 

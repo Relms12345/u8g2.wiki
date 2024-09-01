@@ -1,31 +1,4 @@
 
-[tocstart]: # (toc start)
-
-  * [Reference](#reference)
-  * [Copyright](#copyright)
-  * [Font Details](#font-details)
-    * [u8glib_4](#u8glib_4)
-    * [m2icon_5](#m2icon_5)
-    * [m2icon_7](#m2icon_7)
-    * [m2icon_9](#m2icon_9)
-    * [emoticons21](#emoticons21)
-    * [battery19](#battery19)
-    * [battery24](#battery24)
-    * [squeezed_r6](#squeezed_r6)
-    * [squeezed_b6](#squeezed_b6)
-    * [squeezed_r7](#squeezed_r7)
-    * [squeezed_b7](#squeezed_b7)
-    * [percent_circle_25](#percent_circle_25)
-    * [freedoomr10](#freedoomr10)
-    * [freedoomr25](#freedoomr25)
-    * [7Segments_26x42](#7segments_26x42)
-    * [7_Seg_33x19](#7_seg_33x19)
-    * [7_Seg_41x21](#7_seg_41x21)
-    * [tiny5](#tiny5)
-    * [04b_03b](#04b_03b)
-    * [04b_03](#04b_03)
-
-[tocend]: # (toc end)
 
 # Reference
 
@@ -43,7 +16,7 @@ freedoomr25n: Contributed to u8glib, ported to u8g2. Copyright: Feel free to do 
 
 7_Seg_33x19 and 7_Seg_41x21: Contributed via issue https://github.com/olikraus/u8g2/issues/1769
 
-tiny5 : Contributed via issue https://github.com/olikraus/u8g2/issues/2185
+tiny5 : Contributed via issues https://github.com/olikraus/u8g2/issues/2185 https://github.com/olikraus/u8g2/issues/2375, see also https://github.com/Gissio/font_tiny5
 
 04b_03 and 04b_03b: Freeware! You may use them as you like, http://www.04.jp.org/, Copyright 1998-2003 YuJi Oshimoto
 
@@ -119,6 +92,9 @@ tiny5 : Contributed via issue https://github.com/olikraus/u8g2/issues/2185
 ## tiny5
 ![fntpic/u8g2_font_tiny5_tf.png](fntpic/u8g2_font_tiny5_tf.png)
 ![fntpic/u8g2_font_tiny5_tr.png](fntpic/u8g2_font_tiny5_tr.png)
+![fntpic/u8g2_font_tiny5_te.png](fntpic/u8g2_font_tiny5_te.png)
+
+![fntpic/u8g2_font_tiny5_t_all.png](fntpic/u8g2_font_tiny5_t_all.png)
 
 ## 04b_03b
 ![fntpic/u8g2_font_04b_03b_tr.png](fntpic/u8g2_font_04b_03b_tr.png)
