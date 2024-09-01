@@ -1,4 +1,14 @@
 
+[tocstart]: # (toc start)
+
+  * [Reference](#reference)
+  * [Copyright](#copyright)
+  * [Font Pictures](#font-pictures)
+    * [calblk36](#calblk36)
+    * [callite24](#callite24)
+
+[tocend]: # (toc end)
+
 # Reference
 
 Contributed via issue https://github.com/olikraus/u8g2/issues/1263

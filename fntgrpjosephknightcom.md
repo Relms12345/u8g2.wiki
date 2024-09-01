@@ -1,4 +1,17 @@
 
+[tocstart]: # (toc start)
+
+  * [Reference](#reference)
+  * [Copyright](#copyright)
+  * [Font Pictures](#font-pictures)
+    * [diodesemimono](#diodesemimono)
+    * [questgiver](#questgiver)
+    * [seraphimb1](#seraphimb1)
+    * [resoledbold](#resoledbold)
+    * [resoledmedium](#resoledmedium)
+
+[tocend]: # (toc end)
+
 # Reference
 
 This page contains fonts from http://www.pentacom.jp/pentacom/bitfontmaker2/gallery
