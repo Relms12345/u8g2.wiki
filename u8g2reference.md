@@ -1155,7 +1155,8 @@ int8_t u8g2_GetXOffsetUTF8(u8g2_t *u8g2, const char *utf8);
 ```
   * **Description:** Return the horizontal (x) offset of a character. The offset will move the character relative to the x/y draw position. 
   For example if the first character of a string has an offset of 1 and the string should be placed at position x=6 and y=12, then the string starts at x=7 and y=12.
-  Usually this offset is zero, but sometimes it can deviate from this (see picture below for some examples).
+  Usually this offset is zero, but sometimes it can deviate from this (see picture below for some examples). The offset is part of the font itself and it had been
+  a decision of the font author to introduce that offset.
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
     * `encoding`: Unicode value.
@@ -1164,6 +1165,15 @@ int8_t u8g2_GetXOffsetUTF8(u8g2_t *u8g2, const char *utf8);
   * **See also:** [setFont](u8g2reference#setfont) [drawStr](u8g2reference#drawutf8) [getStrWidth](u8g2reference#getstrwidth)
   * **Note:** Available with v2.35
   * **Example:** The offset of the glyph "A" of the `helv08R` font is zero, however the offset of the "C" in the same font is `1`. In font `ncen08B`, "A" has an offset of "-1"
+  In all the cases below the blue arrow points to the x/y position of the corresponding draw command:
+``` C++
+u8g2.setFont(&u8g2, u8g2_font_helvR08_te);
+u8g2.drawUTF8(&u8g2, 6, 12, "A helvR08");
+u8g2.drawUTF8(&u8g2, 6, 24, "C helvR08");
+u8g2.drawUTF8(&u8g2, 6, 36, "Ĉ helvR08");
+u8g2.setFont(&u8g2, u8g2_font_ncenB08_te);
+u8g2.drawUTF8(&u8g2, 6, 48, "A ncenB08");
+```
   
 ![ref/u8g2_x_offset.png](ref/u8g2_x_offset.png)
 
