@@ -42,7 +42,8 @@
     * [getU8g2](#getu8g2)
     * [getU8x8](#getu8x8)
     * [getUTF8Width](#getutf8width)
-    * [getUTF8Width](#getutf8width)
+    * [getXOffsetGlyph](#getxoffsetglyph)
+    * [getXOffsetUTF8](#getxoffsetutf8)
     * [home](#home)
     * [initDisplay](#initdisplay)
     * [initInterface](#initinterface)
@@ -1142,7 +1143,8 @@ u8g2_uint_t u8g2_GetUTF8Width(u8g2_t *u8g2, const char *s);
   * **Returns:** Width of the string if drawn with the current font ([setFont](u8g2reference#setfont)). 
   * **See also:** [setFont](u8g2reference#setfont) [drawStr](u8g2reference#drawutf8) [getStrWidth](u8g2reference#getstrwidth)
 
-## getUTF8Width
+## getXOffsetGlyph
+## getXOffsetUTF8
   * **C++/Arduino Prototype:**
 ```
 int_t U8G2::getXOffsetGlyph(uint16_t encoding)
