@@ -42,8 +42,6 @@
     * [getU8g2](#getu8g2)
     * [getU8x8](#getu8x8)
     * [getUTF8Width](#getutf8width)
-    * [getXOffsetGlyph](#getxoffsetglyph)
-    * [getXOffsetUTF8](#getxoffsetutf8)
     * [home](#home)
     * [initDisplay](#initdisplay)
     * [initInterface](#initinterface)
@@ -1166,6 +1164,7 @@ int8_t u8g2_GetXOffsetUTF8(u8g2_t *u8g2, const char *utf8);
   * **See also:** [setFont](u8g2reference#setfont) [drawStr](u8g2reference#drawutf8) [getStrWidth](u8g2reference#getstrwidth)
   * **Note:** Available with v2.35
   * **Example:** The offset of the glyph "A" of the `helv08R` font is zero, however the offset of the "C" in the same font is `1`. In font `ncen08B`, "A" has an offset of "-1"
+  
 ![ref/u8g2_x_offset.png](ref/u8g2_x_offset.png)
 
 
