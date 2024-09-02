@@ -42,6 +42,7 @@
     * [getU8g2](#getu8g2)
     * [getU8x8](#getu8x8)
     * [getUTF8Width](#getutf8width)
+    * [getUTF8Width](#getutf8width)
     * [home](#home)
     * [initDisplay](#initdisplay)
     * [initInterface](#initinterface)
@@ -1140,6 +1141,30 @@ u8g2_uint_t u8g2_GetUTF8Width(u8g2_t *u8g2, const char *s);
     * `s`:  UTF-8 encoded text.
   * **Returns:** Width of the string if drawn with the current font ([setFont](u8g2reference#setfont)). 
   * **See also:** [setFont](u8g2reference#setfont) [drawStr](u8g2reference#drawutf8) [getStrWidth](u8g2reference#getstrwidth)
+
+## getUTF8Width
+  * **C++/Arduino Prototype:**
+```
+int_t U8G2::getXOffsetGlyph(uint16_t encoding)
+int_t U8G2::getXOffsetUTF8(const char *utf8)
+```
+  * **C Prototype:**
+```
+int8_t u8g2_GetXOffsetGlyph(u8g2_t *u8g2, uint16_t encoding);
+int8_t u8g2_GetXOffsetUTF8(u8g2_t *u8g2, const char *utf8);
+```
+  * **Description:** Return the horizontal (x) offset of a character. The offset will move the character relative to the x/y draw position. 
+  For example if the first character of a string has an offset of 1 and the string should be placed at position x=6 and y=12, then the string starts at x=7 and y=12.
+  Usually this offset is zero, but sometimes it can deviate from this (see picture below for some examples).
+  * **Arguments:**
+    * `u8g2`: A pointer to the u8g2 structure.
+    * `encoding`: Unicode value.
+    * `utf8`:  UTF-8 encoded text.
+  * **Returns:** The horizontal offset for a glyph or the first char of an UTF8 string. 
+  * **See also:** [setFont](u8g2reference#setfont) [drawStr](u8g2reference#drawutf8) [getStrWidth](u8g2reference#getstrwidth)
+  * **Note:** Available with v2.35
+  * **Example:** The offset of the glyph "A" of the `helv08R` font is zero, however the offset of the "C" in the same font is `1`. In font `ncen08B`, "A" has an offset of "-1"
+![ref/u8g2_x_offset.png](ref/u8g2_x_offset.png)
 
 
 ## home
