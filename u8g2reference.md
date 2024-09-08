@@ -870,7 +870,7 @@ u8g2.drawXBM( 0, 0, u8g_logo_width, u8g_logo_height, u8g_logo_bits);
     * `bitmap`:  Pointer to the start of the bitmap.
   * **Returns:**
   * **See also:** [setBitmapMode](u8g2reference#setbitmapmode)
-  * **Note:** The XBMP version requires, that the bitmap array is defined in this way:
+  * **Note:** Use `drawXBMP()` if the bitmap is located in PROGMEM area (AVR Architecture, for example Arduino Uno). To reduce the memory consumption, place the XBM image in PROGMEM area by adding the **const** and **U8X8_PROGMEM** keywords:
 ```
 static const unsigned char u8g_logo_bits[] U8X8_PROGMEM = { ...
 ```
