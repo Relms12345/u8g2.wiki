@@ -343,6 +343,72 @@ u8g2_font_spleen5x8_me  [Spleen](fntgrpspleen)
 
 u8g2_font_pixelpoiiz_tr  [dafont](fntgrpdafont)
 
+u8g2_font_boutique_bitmap_7x7_tf  [BoutiqueBitmap](fntgrpbb)
+
+u8g2_font_boutique_bitmap_7x7_tr  [BoutiqueBitmap](fntgrpbb)
+
+u8g2_font_boutique_bitmap_7x7_tn  [BoutiqueBitmap](fntgrpbb)
+
+u8g2_font_boutique_bitmap_7x7_te  [BoutiqueBitmap](fntgrpbb)
+
+u8g2_font_boutique_bitmap_7x7_t_all  [BoutiqueBitmap](fntgrpbb)
+
+u8g2_font_boutique_bitmap_7x7_t_chinese1  [BoutiqueBitmap](fntgrpbb)
+
+u8g2_font_boutique_bitmap_7x7_t_chinese2  [BoutiqueBitmap](fntgrpbb)
+
+u8g2_font_boutique_bitmap_7x7_t_chinese3  [BoutiqueBitmap](fntgrpbb)
+
+u8g2_font_boutique_bitmap_7x7_t_gb2312  [BoutiqueBitmap](fntgrpbb)
+
+u8g2_font_boutique_bitmap_7x7_t_gb2312a  [BoutiqueBitmap](fntgrpbb)
+
+u8g2_font_boutique_bitmap_7x7_t_gb2312b  [BoutiqueBitmap](fntgrpbb)
+
+u8g2_font_boutique_bitmap_9x9_tf  [BoutiqueBitmap](fntgrpbb)
+
+u8g2_font_boutique_bitmap_9x9_tr  [BoutiqueBitmap](fntgrpbb)
+
+u8g2_font_boutique_bitmap_9x9_tn  [BoutiqueBitmap](fntgrpbb)
+
+u8g2_font_boutique_bitmap_9x9_te  [BoutiqueBitmap](fntgrpbb)
+
+u8g2_font_boutique_bitmap_9x9_t_all  [BoutiqueBitmap](fntgrpbb)
+
+u8g2_font_boutique_bitmap_9x9_t_chinese1  [BoutiqueBitmap](fntgrpbb)
+
+u8g2_font_boutique_bitmap_9x9_t_chinese2  [BoutiqueBitmap](fntgrpbb)
+
+u8g2_font_boutique_bitmap_9x9_t_chinese3  [BoutiqueBitmap](fntgrpbb)
+
+u8g2_font_boutique_bitmap_9x9_t_gb2312  [BoutiqueBitmap](fntgrpbb)
+
+u8g2_font_boutique_bitmap_9x9_t_gb2312a  [BoutiqueBitmap](fntgrpbb)
+
+u8g2_font_boutique_bitmap_9x9_t_gb2312b  [BoutiqueBitmap](fntgrpbb)
+
+u8g2_font_boutique_bitmap_9x9_bold_tf  [BoutiqueBitmap](fntgrpbb)
+
+u8g2_font_boutique_bitmap_9x9_bold_tr  [BoutiqueBitmap](fntgrpbb)
+
+u8g2_font_boutique_bitmap_9x9_bold_tn  [BoutiqueBitmap](fntgrpbb)
+
+u8g2_font_boutique_bitmap_9x9_bold_te  [BoutiqueBitmap](fntgrpbb)
+
+u8g2_font_boutique_bitmap_9x9_bold_t_all  [BoutiqueBitmap](fntgrpbb)
+
+u8g2_font_boutique_bitmap_9x9_bold_t_chinese1  [BoutiqueBitmap](fntgrpbb)
+
+u8g2_font_boutique_bitmap_9x9_bold_t_chinese2  [BoutiqueBitmap](fntgrpbb)
+
+u8g2_font_boutique_bitmap_9x9_bold_t_chinese3  [BoutiqueBitmap](fntgrpbb)
+
+u8g2_font_boutique_bitmap_9x9_bold_t_gb2312  [BoutiqueBitmap](fntgrpbb)
+
+u8g2_font_boutique_bitmap_9x9_bold_t_gb2312a  [BoutiqueBitmap](fntgrpbb)
+
+u8g2_font_boutique_bitmap_9x9_bold_t_gb2312b  [BoutiqueBitmap](fntgrpbb)
+
 u8g2_font_b10_t_japanese1  [efont](fntgrpefont)
 
 u8g2_font_b10_t_japanese2  [efont](fntgrpefont)
@@ -1724,6 +1790,12 @@ u8g2_font_unifont_t_chinese1  [Unifont](fntgrpunifont)
 u8g2_font_unifont_t_chinese2  [Unifont](fntgrpunifont)
 
 u8g2_font_unifont_t_chinese3  [Unifont](fntgrpunifont)
+
+u8g2_font_unifont_t_gb2312  [Unifont](fntgrpunifont)
+
+u8g2_font_unifont_t_gb2312a  [Unifont](fntgrpunifont)
+
+u8g2_font_unifont_t_gb2312b  [Unifont](fntgrpunifont)
 
 u8g2_font_unifont_t_japanese1  [Unifont](fntgrpunifont)
 

@@ -42,6 +42,8 @@
     * [getU8g2](#getu8g2)
     * [getU8x8](#getu8x8)
     * [getUTF8Width](#getutf8width)
+    * [getXOffsetGlyph](#getxoffsetglyph)
+    * [getXOffsetUTF8](#getxoffsetutf8)
     * [home](#home)
     * [initDisplay](#initdisplay)
     * [initInterface](#initinterface)

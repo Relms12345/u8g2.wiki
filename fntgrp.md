@@ -167,7 +167,10 @@ Click on the group name to see all details to the fonts.
 
 ![fntgrpttyp0_word_cloud.png](word_cloud/fntgrpttyp0_word_cloud.png)
 
-[WenQuanYi bitmap fonts](fntgrpwqy): Chinese font.
+[WenQuanYi bitmap fonts](fntgrpwqy): Chinese fonts.
+
+[BoutiqueBitmap fonts](fntgrpbb): Chinese fonts.
+
 
 ![fntgrpwqy_word_cloud.png](word_cloud/fntgrpwqy_word_cloud.png)
 

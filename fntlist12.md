@@ -854,6 +854,12 @@
 
 ![fntpic/u8g2_font_unifont_t_chinese3_short.png](fntpic/u8g2_font_unifont_t_chinese3_short.png) u8g2_font_unifont_t_chinese3  [Unifont](fntgrpunifont)
 
+![fntpic/u8g2_font_unifont_t_gb2312_short.png](fntpic/u8g2_font_unifont_t_gb2312_short.png) u8g2_font_unifont_t_gb2312  [Unifont](fntgrpunifont)
+
+![fntpic/u8g2_font_unifont_t_gb2312a_short.png](fntpic/u8g2_font_unifont_t_gb2312a_short.png) u8g2_font_unifont_t_gb2312a  [Unifont](fntgrpunifont)
+
+![fntpic/u8g2_font_unifont_t_gb2312b_short.png](fntpic/u8g2_font_unifont_t_gb2312b_short.png) u8g2_font_unifont_t_gb2312b  [Unifont](fntgrpunifont)
+
 ![fntpic/u8g2_font_unifont_t_japanese1_short.png](fntpic/u8g2_font_unifont_t_japanese1_short.png) u8g2_font_unifont_t_japanese1  [Unifont](fntgrpunifont)
 
 ![fntpic/u8g2_font_unifont_t_japanese2_short.png](fntpic/u8g2_font_unifont_t_japanese2_short.png) u8g2_font_unifont_t_japanese2  [Unifont](fntgrpunifont)
