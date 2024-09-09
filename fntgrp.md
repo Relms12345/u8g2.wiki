@@ -173,7 +173,7 @@ Click on the group name to see all details to the fonts.
 
 [BoutiqueBitmap fonts](fntgrpbb): Chinese fonts.
 
-![fntgrpbb_word_cloud.png](word_cloud/fntgrppp_word_cloud.png)
+![fntgrpbb_word_cloud.png](word_cloud/fntgrpbb_word_cloud.png)
 
 [X11](fntgrpx11): Monospace fonts from the X11 project.
 
