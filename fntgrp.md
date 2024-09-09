@@ -169,10 +169,11 @@ Click on the group name to see all details to the fonts.
 
 [WenQuanYi bitmap fonts](fntgrpwqy): Chinese fonts.
 
+![fntgrpwqy_word_cloud.png](word_cloud/fntgrpwqy_word_cloud.png)
+
 [BoutiqueBitmap fonts](fntgrpbb): Chinese fonts.
 
-
-![fntgrpwqy_word_cloud.png](word_cloud/fntgrpwqy_word_cloud.png)
+![fntgrpbb_word_cloud.png](word_cloud/fntgrppp_word_cloud.png)
 
 [X11](fntgrpx11): Monospace fonts from the X11 project.
 
