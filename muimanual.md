@@ -26,11 +26,6 @@
     * [Content (Stopwatch)](#content-stopwatch)
     * [MUIStopwatch.ino](#muistopwatchino)
     * [FDS](#fds)
-  * [Waveform Generator Example](#waveform-generator-example)
-    * [Content](#content)
-    * [Code ](#code-)
-    * [Array Editor for the Waveform](#array-editor-for-the-waveform)
-    * [Conclusion](#conclusion)
 
 [tocend]: # (toc end)
 
@@ -798,17 +793,17 @@ The return value for this custom MUIF is just taken from the calls to `mui_u8g2_
 The code of the MUIF should be almost clear:
 When entering the new form, the element is taken from the array:
 ``` C++
-      array_edit_element = waveform_array[array_edit_pos];                                          // copy local array element to the local editable copy
+      array_edit_element = waveform_array[array_edit_pos];   // copy local array element to the local editable copy
 ```
 When leaving the form, the data is stored back into the array:
 ``` C++
-      array_edit_element = waveform_array[array_edit_pos];                                          // copy local array element to the local editable copy
+      array_edit_element = waveform_array[array_edit_pos];   // copy local array element to the local editable copy
 ```
 Whenever the user changes the current array position: Store and load the data:
 ``` C++
-      waveform_array[array_edit_pos] = array_edit_element;                                          // store the modified local copy back to the array
-      return_value = mui_u8g2_u8_min_max_wm_mud_pi(ui, msg);                            // let MUI modify the current array position
-      array_edit_element = waveform_array[array_edit_pos] ;                                         // load the new element from the array to the local editable copy
+      waveform_array[array_edit_pos] = array_edit_element;   // store the modified local copy back to the array
+      return_value = mui_u8g2_u8_min_max_wm_mud_pi(ui, msg);    // let MUI modify the current array position
+      array_edit_element = waveform_array[array_edit_pos] ;   // load the new element from the array to the local editable copy
 ```
 
 This custom function can be now placed in the MUIF list ("AP" keyword):
