@@ -768,19 +768,19 @@ uint8_t muif_array_edit_pos(mui_t *ui, uint8_t msg)
   switch(msg)
   {
     case MUIF_MSG_FORM_START:
-      array_edit_element = waveform_array[array_edit_pos];                  // copy  array element to the local editable copy
+      array_edit_element = waveform_array[array_edit_pos];              // copy  array element to the local editable copy
       return_value = mui_u8g2_u8_min_max_wm_mud_pi(ui, msg);            // call the original MUIF
       break;
     case MUIF_MSG_FORM_END:
       return_value = mui_u8g2_u8_min_max_wm_mud_pi(ui, msg);            // finalise the form
-      waveform_array[array_edit_pos] = array_edit_element ;               // store the current elements in the array before leaving the form
+      waveform_array[array_edit_pos] = array_edit_element ;             // store the current elements in the array before leaving the form
       break;
-    case MUIF_MSG_CURSOR_SELECT:                      // for mse mode
+    case MUIF_MSG_CURSOR_SELECT:                       // for mse mode
     case MUIF_MSG_EVENT_NEXT:                           // for mud mode
     case MUIF_MSG_EVENT_PREV:                           // for mud mode
-      waveform_array[array_edit_pos] = array_edit_element;                      // store the modified local copy back to the array
+      waveform_array[array_edit_pos] = array_edit_element;              // store the modified local copy back to the array
       return_value = mui_u8g2_u8_min_max_wm_mud_pi(ui, msg);            // let MUI modify the current array position
-      array_edit_element = waveform_array[array_edit_pos] ;                     // load the new element from the array to the local editable copy
+      array_edit_element = waveform_array[array_edit_pos] ;             // load the new element from the array to the local editable copy
       break;
     default:
       return_value = mui_u8g2_u8_min_max_wm_mud_pi(ui, msg);        // for any other messages, just call the original MUIF
