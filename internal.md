@@ -26,6 +26,7 @@
   * [https://stackoverflow.com/questions/43016993/how-can-i-force-a-leonardo-to-reset-with-avrdude](#httpsstackoverflowcomquestions43016993howcaniforcealeonardotoresetwithavrdude)
   * [TTF to BDF](#ttf-to-bdf)
   * [External Lib Refs](#external-lib-refs)
+    * [MUI Gif Animations](#mui-gif-animations)
 
 [tocend]: # (toc end)
 

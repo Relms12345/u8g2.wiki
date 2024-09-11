@@ -26,6 +26,11 @@
     * [Content (Stopwatch)](#content-stopwatch)
     * [MUIStopwatch.ino](#muistopwatchino)
     * [FDS](#fds)
+  * [Waveform Generator Example](#waveform-generator-example)
+    * [Content](#content)
+    * [MUIWaveformSimpleRotary.ino and MUIWaveformBounce2.ino ](#muiwaveformsimplerotaryino-and-muiwaveformbounce2ino-)
+    * [Array Editor for the Waveform](#array-editor-for-the-waveform)
+    * [Conclusion](#conclusion)
 
 [tocend]: # (toc end)
 
