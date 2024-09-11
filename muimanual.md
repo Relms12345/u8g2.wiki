@@ -637,7 +637,7 @@ void loop(void) {
   * Custom MUIF for drawing custom data
   * Custom MUIF to control the current array element
  
-## MUIWaveformSimpleRotary,ino and MUIWaveformBounce2.ino 
+## MUIWaveformSimpleRotary.ino and MUIWaveformBounce2.ino 
 
 ![ref/mui_wg.gif](ref/mui_wg.gif)
 
@@ -722,7 +722,7 @@ MUI_XY("WS", 54, 62)
 ### Update a single Array Element
 
 As mentioned above, there is an extra object to hold the data for the user update.
-This data is copied from the array and later stored back. The update of that extra object is simple:
+This data is copied from the array and later stored back. The connection of that extra object to MUI is simple:
 
 ``` C++
 /* array editable local copy */
@@ -746,8 +746,8 @@ The editbale fields can be new placed at any position inside the FDS by using th
 The current array position is just a U8 (from 0 to 3). It can be put into the MUIF list with the `MUIF_U8G2_U8_MIN_MAX` macro.
 However the field function itself has to be extended to support the copying of the data between array and local editable extra object: 
   * When the form is entered: Copy the data from the current array element to the extra object.
-  * When the array position is about to change: Copy the data from the extra object back to the array
-  * When the array position has been changed: Copy the data from the new array position to the extra object
+  * When the array position is about to change: Copy the data from the extra object back to the array.
+  * When the array position has been changed: Copy the data from the new array position to the extra object.
   * When the form is closed: Copy the data from the extra object back to the array.
   
 The following messages will be checked:
@@ -768,22 +768,22 @@ uint8_t muif_array_edit_pos(mui_t *ui, uint8_t msg)
   switch(msg)
   {
     case MUIF_MSG_FORM_START:
-      array_edit_element = waveform_array[array_edit_pos];                                          // copy  array element to the local editable copy
-      return_value = mui_u8g2_u8_min_max_wm_mud_pi(ui, msg);                    // call the original MUIF
+      array_edit_element = waveform_array[array_edit_pos];                  // copy  array element to the local editable copy
+      return_value = mui_u8g2_u8_min_max_wm_mud_pi(ui, msg);            // call the original MUIF
       break;
     case MUIF_MSG_FORM_END:
-      return_value = mui_u8g2_u8_min_max_wm_mud_pi(ui, msg);                    // finalise the form
-      waveform_array[array_edit_pos] = array_edit_element ;                                         // store the current elements in the array before leaving the form
+      return_value = mui_u8g2_u8_min_max_wm_mud_pi(ui, msg);            // finalise the form
+      waveform_array[array_edit_pos] = array_edit_element ;               // store the current elements in the array before leaving the form
       break;
     case MUIF_MSG_CURSOR_SELECT:                      // for mse mode
     case MUIF_MSG_EVENT_NEXT:                           // for mud mode
     case MUIF_MSG_EVENT_PREV:                           // for mud mode
-      waveform_array[array_edit_pos] = array_edit_element;                                          // store the modified local copy back to the array
-      return_value = mui_u8g2_u8_min_max_wm_mud_pi(ui, msg);                            // let MUI modify the current array position
-      array_edit_element = waveform_array[array_edit_pos] ;                                         // load the new element from the array to the local editable copy
+      waveform_array[array_edit_pos] = array_edit_element;                      // store the modified local copy back to the array
+      return_value = mui_u8g2_u8_min_max_wm_mud_pi(ui, msg);            // let MUI modify the current array position
+      array_edit_element = waveform_array[array_edit_pos] ;                     // load the new element from the array to the local editable copy
       break;
     default:
-      return_value = mui_u8g2_u8_min_max_wm_mud_pi(ui, msg);                    // for any other messages, just call the original MUIF
+      return_value = mui_u8g2_u8_min_max_wm_mud_pi(ui, msg);        // for any other messages, just call the original MUIF
   }
   return return_value;
 }
