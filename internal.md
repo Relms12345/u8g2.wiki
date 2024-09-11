@@ -347,3 +347,8 @@ otf2bdf -r 72 -p 16 <ttf-file> -o <bdf-file>
  * http://platformio.org/lib/show/942/U8g2/
  * http://www.arduinolibraries.info/libraries/u8g2
 
+## MUI Gif Animations
+
+```
+convert -delay 20 -loop 0 *.png mui_animation.gif
+```

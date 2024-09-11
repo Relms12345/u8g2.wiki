@@ -76,15 +76,15 @@ need to coexist. Both parts may share the same display:
 Definitions for some terms, used in this documentation (see also the more detailed definitions [here](muiref#definitions)).
 
   * **Form**: A form contains multiple fields and is described in FDS.  
-  * **Field**: A field is placed at a certain position on the form in FDS. Each field must have a corresponding MUIF entry in the MUIF table.        
-  * **MUIF** The MUI Function declares properties of a field. A field on the form referes to a MUIF. All MUIF must be part of a MUIF table.
+  * **Field**: A field is placed at a certain position on the form in FDS. Each field must have a corresponding MUIF entry in the MUIF list.        
+  * **MUIF** The MUI Function declares properties of a field. A field on the form referes to a MUIF. All MUIF must be part of a MUIF list.
   * **FDS** The "Form Definition String" defines all the forms with their fields.
 
 # Minimal Example
 
 ## Content (Minimal Example)
   * MUI setup for U8g2
-  * Preconditions for the user interface: MUIF array and FDS
+  * Preconditions for the user interface: MUIF list and FDS
   * How to draw the menu
   * How to process events
   * How to deactivate the user interface
@@ -188,7 +188,7 @@ From left to right,
 the arguments for the MUIF are:
 
  * `"BN"`: A unique identifier. This MUST be a string with exactly two chars. This identifier 
-   is later used in the field definitions.
+   is later used in the field definitions (FDS).
  * `NULL`: This is a pointer to a data value. `NULL` means, that there is no variable assigned 
   to this field.
  * `mui_u8g2_btn_exit_wm_fi`: This is the callback function 
@@ -198,6 +198,8 @@ the arguments for the MUIF are:
   The [MUIF reference](muiref) will include all predefined callback functions.
 
 Details for this MUIF can be found [here](https://github.com/olikraus/u8g2/wiki/muiref#exit-button).
+
+It is possible custom MUIFs. Usually a new custom MUIF extends the functionality of an existing MUIFs. 
   
 ##  Form Definition String (FDS)
 
@@ -208,13 +210,14 @@ MUI_XYT("BN", 64, 30, " Select Me ")
 ;
 ```
 
-The form definition string (fds) defines all forms along with their fields. In this
+The form definition string (FDS) defines all forms along with their fields. Each form must have a number between 1 and 255.
+In this
 case there is only one form with the number `1`. A form always starts with the 
 macro `MUI_FORM`.
 
 The field is defined with the macro `MUI_XYT`, which requires the following 
 arguments:
- * `"BN"`: The MUIF identifier for the MUIF callback which should render and handle this field.
+ * `"BN"`: The MUIF identifier for the MUIF callback which should render and handle this field. A MUIF with the "BN" keyword must exist in the MUIF list.
  * `64`: The X reference position
  * `30`: The Y reference position
  * `" Select Me "`: A UTF8 string, which is rendered as button text on the display.
@@ -223,6 +226,7 @@ FDS and MUIF are connected with each other:
 Each identifier in FDS (like `"BN"`) must also appear in the MUIF list. If the identifier is
 used in FDS, but not found  in the MUIF list, then the field will not appear on the form.
 
+Note: The FDS internally is a string, so there must be exactly only one ';' at the end.  
 
 ## Arduino Setup
 
@@ -239,7 +243,7 @@ However any other button library can also be used.
 
 In the second line, the mui object is connected to u8g2 object, FDS list and MUIF list. The last 
 argument of the mui begin statement is the number of entries in the MUIF list.
-This is calculated by the compiler with help of the `sizeof` operator.
+This is calculated by the compiler with help of the `sizeof` operator: `sizeof(muif_list)/sizeof(muif_t))`.
 
 The last statement (`mui.gotoForm`) will setup the menu system and
 jump to form `1` as initial menu form.  Obviously the form with the number `1` should exist in FDS (`MUI_FORM(1)`)
@@ -625,3 +629,227 @@ void loop(void) {
   }
 }
 ```
+
+# Waveform Generator Example
+
+## Content
+  * How to update a data array
+  * Custom MUIF for drawing custom data
+  * Custom MUIF to control the current array element
+ 
+## MUIWaveformSimpleRotary,ino and MUIWaveformBounce2.ino 
+
+![ref/mui_wg.gif](ref/mui_wg.gif)
+
+ * [Full Arduino code MUIWaveformSimpleRotary.ino](https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8g2_page_buffer/MUIWaveformSimpleRotary/MUIWaveformSimpleRotary.ino)
+ * [Full Arduino code MUIWaveformBounce2.ino](https://github.com/olikraus/u8g2/blob/master/sys/arduino/u8g2_page_buffer/MUIWaveformBounce2/MUIWaveformBounce2.ino)
+
+### Waveform Array
+
+The signal waveform has four parts. Each part has a duration and a singal height:
+``` C++
+struct array_element_struct
+{
+  uint8_t value;
+  uint8_t time;  
+};
+
+/* array list  */
+
+#define WAVEFORM_ELEMENT_CNT 4
+struct array_element_struct waveform_array[WAVEFORM_ELEMENT_CNT];
+```
+
+MUI does not offer a scrollable table which would allow a 2x4 matrix like editing. 
+Instead the idea is to introduce a "current-element-position" (`array_edit_pos`) and allow the user to modify the current element (see the animation above).
+For the user update, the current element is copied from the array into a local editable element (`array_edit_element`). After the edit operation, the content of the 
+edit element (`array_edit_element`) is copied back into the array.
+``` C++
+/* array editable local copy */
+
+volatile uint8_t array_edit_pos = 0;                            // "volatile" might not be required, but still; array_edit_pos is modified by MUI callbacks and used in the extended MUIF
+struct array_element_struct array_edit_element;
+```
+
+### Waveform Output
+
+This example can output the waveform to a LED. If the LED is connected to a PWM output, then the brightness of the LED will change according to the defined waveform:
+``` C++
+    if ( is_redraw == 0 && mui.getCurrentFormId() == 2 )
+    {
+      ...
+      analogWrite(LED_PIN, current_value*15);       // This will only work, if the output pin for the LED supports PWM 
+      delay(10);
+      is_redraw = 1;                    /* keep doing a redraw, because we want some animation */
+    }
+```
+
+There is also a custom MUIF, which will show the waveform during the waveform output to the LED:
+``` C++
+uint8_t muif_waveform_show(mui_t *ui, uint8_t msg)
+{
+  switch(msg)
+  {
+    case MUIF_MSG_DRAW:
+      current_value = waveform_array_draw(mui_get_x(ui), mui_get_y(ui), WAVEFORM_ELEMENT_CNT, 255, current_time);
+      break;
+  }
+  return 0;
+}
+```
+The above code will place the waveform at the position defined with the FDS (`mui_get_x(ui)` and `mui_get_y(ui)`).
+
+This MUIF is very simple and will only process the `MUIF_MSG_DRAW` event. It is connected to the keyword "WS" with a simple "read-only" macro in the MUIF list:
+``` C++
+MUIF_RO("WS", muif_waveform_show)
+```
+
+The waveform is now available with key "WS" and is placed at position 54/62 in form 2:
+
+``` C++
+MUI_FORM(2)
+MUI_STYLE(0)
+
+MUI_XYAT("GO", 63, 28, 1, "Stop")
+
+MUI_XY("HL", 0, 45)
+MUI_LABEL(3,60, "Waveform")
+MUI_XY("WS", 54, 62)
+```
+
+## Array Editor for the Waveform
+
+### Update a single Array Element
+
+As mentioned above, there is an extra object to hold the data for the user update.
+This data is copied from the array and later stored back. The update of that extra object is simple:
+
+``` C++
+/* array editable local copy */
+
+struct array_element_struct array_edit_element;
+...
+
+muif_t muif_list[]  MUI_PROGMEM = {  
+  ...
+  MUIF_U8G2_U8_MIN_MAX("AV", &array_edit_element.value, 0, ARRAY_VALUE_MAX, mui_u8g2_u8_min_max_wm_mud_pi),
+  MUIF_U8G2_U8_MIN_MAX("AT", &array_edit_element.time, 0, ARRAY_TIME_MAX, mui_u8g2_u8_min_max_wm_mud_pi),
+  ...
+}
+```
+
+In this case the standard MUI macros for U8 are good enough for the update of the element member values.
+The editbale fields can be new placed at any position inside the FDS by using the keywords "AV" and "AT".
+
+### Update the current Array Position
+
+The current array position is just a U8 (from 0 to 3). It can be put into the MUIF list with the `MUIF_U8G2_U8_MIN_MAX` macro.
+However the field function itself has to be extended to support the copying of the data between array and local editable extra object: 
+  * When the form is entered: Copy the data from the current array element to the extra object.
+  * When the array position is about to change: Copy the data from the extra object back to the array
+  * When the array position has been changed: Copy the data from the new array position to the extra object
+  * When the form is closed: Copy the data from the extra object back to the array.
+  
+The following messages will be checked:
+| Message | Description | Return Value |
+|---|---|---|
+| `MUIF_MSG_FORM_START` | A new form is entered. | 0 |
+| `MUIF_MSG_FORM_END` | A current form is closed. | 0 |
+| `MUIF_MSG_CURSOR_SELECT` | Active fields only: "Select" button was pressed by the user. | 0 |
+| `MUIF_MSG_EVENT_NEXT`   | Rotary Encoder right rotation | depends on mud state |
+| `MUIF_MSG_EVENT_PREV`   | Rotary Encoder left rotation | depends on mud state|
+
+Checking for `MUIF_MSG_EVENT_NEXT` and `MUIF_MSG_EVENT_PREV` is required only for MUD mode (which is usually used together   with a rotary encoder).
+The below example code for the rotary encoder will indeed use the MUD version of the U8 field, so we need to check for the EVENT messages:
+``` C++
+uint8_t muif_array_edit_pos(mui_t *ui, uint8_t msg)
+{
+  uint8_t return_value = 0; 
+  switch(msg)
+  {
+    case MUIF_MSG_FORM_START:
+      array_edit_element = waveform_array[array_edit_pos];                                          // copy  array element to the local editable copy
+      return_value = mui_u8g2_u8_min_max_wm_mud_pi(ui, msg);                    // call the original MUIF
+      break;
+    case MUIF_MSG_FORM_END:
+      return_value = mui_u8g2_u8_min_max_wm_mud_pi(ui, msg);                    // finalise the form
+      waveform_array[array_edit_pos] = array_edit_element ;                                         // store the current elements in the array before leaving the form
+      break;
+    case MUIF_MSG_CURSOR_SELECT:                      // for mse mode
+    case MUIF_MSG_EVENT_NEXT:                           // for mud mode
+    case MUIF_MSG_EVENT_PREV:                           // for mud mode
+      waveform_array[array_edit_pos] = array_edit_element;                                          // store the modified local copy back to the array
+      return_value = mui_u8g2_u8_min_max_wm_mud_pi(ui, msg);                            // let MUI modify the current array position
+      array_edit_element = waveform_array[array_edit_pos] ;                                         // load the new element from the array to the local editable copy
+      break;
+    default:
+      return_value = mui_u8g2_u8_min_max_wm_mud_pi(ui, msg);                    // for any other messages, just call the original MUIF
+  }
+  return return_value;
+}
+```
+
+The return value for this custom MUIF is just taken from the calls to `mui_u8g2_u8_min_max_wm_mud_pi()`.
+The code of the MUIF should be almost clear:
+When entering the new form, the element is taken from the array:
+``` C++
+      array_edit_element = waveform_array[array_edit_pos];                                          // copy local array element to the local editable copy
+```
+When leaving the form, the data is stored back into the array:
+``` C++
+      array_edit_element = waveform_array[array_edit_pos];                                          // copy local array element to the local editable copy
+```
+Whenever the user changes the current array position: Store and load the data:
+``` C++
+      waveform_array[array_edit_pos] = array_edit_element;                                          // store the modified local copy back to the array
+      return_value = mui_u8g2_u8_min_max_wm_mud_pi(ui, msg);                            // let MUI modify the current array position
+      array_edit_element = waveform_array[array_edit_pos] ;                                         // load the new element from the array to the local editable copy
+```
+
+This custom function can be now placed in the MUIF list ("AP" keyword):
+``` C++
+muif_t muif_list[]  MUI_PROGMEM = {  
+  MUIF_U8G2_LABEL(),
+  MUIF_U8G2_FONT_STYLE(0, u8g2_font_helvR08_tr),
+
+  MUIF_BUTTON("GO", mui_u8g2_btn_goto_wm_fi),
+  MUIF_RO("WS", muif_waveform_show),
+  MUIF_RO("HL", mui_hline),
+
+  /* waveform editor */
+  
+  MUIF_RO("DE", muif_waveform_editor_decoration),
+  MUIF_RO("AD", muif_waveform_draw),
+  MUIF_U8G2_U8_MIN_MAX("AP", (uint8_t *)&array_edit_pos, 0, WAVEFORM_ELEMENT_CNT-1, muif_array_edit_pos),               // the pointer cast avoids warning because of the volatile keyword
+  MUIF_U8G2_U8_MIN_MAX("AV", &array_edit_element.value, 0, ARRAY_VALUE_MAX, mui_u8g2_u8_min_max_wm_mud_pi),
+  MUIF_U8G2_U8_MIN_MAX("AT", &array_edit_element.time, 0, ARRAY_TIME_MAX, mui_u8g2_u8_min_max_wm_mud_pi),
+  MUIF_BUTTON("AG", mui_u8g2_btn_back_wm_fi)
+};
+```
+
+The final form will include some additional decoration and also has a "Done" button:
+
+``` C++
+MUI_FORM(20)
+MUI_STYLE(0)
+MUI_AUX("DE")
+MUI_LABEL(3,15, "Pos:")
+MUI_XY("AP", 30, 15)
+
+MUI_LABEL(54,10, "Value:")
+MUI_XY("AV", 100, 10)
+
+MUI_LABEL(54,20, "Time:")
+MUI_XY("AT", 100, 20)
+
+MUI_LABEL(3,39, "Waveform")
+MUI_XY("AD", 54, 41)
+
+MUI_XYAT("AG", 63, 59, 1, "Done")
+```
+
+## Conclusion
+
+ * There is no scrollable list in MUI, instead use a "current position" and let the user modify each element of the list.
+ * MUIFs can be extended with extra functionality to copy data from and to a list.
+
