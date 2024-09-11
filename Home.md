@@ -42,6 +42,8 @@ Code Reference
  * [U8g2 Reference Manual](u8g2reference)
  * [U8x8 Reference Manual](u8x8reference)
  * [U8log Reference Manual](u8logreference)
+ * [MUI (Minimal User Interface) User Manual](muimanual)
+ * [MUI (Minimal User Interface) Reference](muiref)
 
 Font Reference
 
