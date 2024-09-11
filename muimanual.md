@@ -26,6 +26,11 @@
     * [Content (Stopwatch)](#content-stopwatch)
     * [MUIStopwatch.ino](#muistopwatchino)
     * [FDS](#fds)
+  * [Waveform Generator Example](#waveform-generator-example)
+    * [Content](#content)
+    * [Code ](#code-)
+    * [Array Editor for the Waveform](#array-editor-for-the-waveform)
+    * [Conclusion](#conclusion)
 
 [tocend]: # (toc end)
 
@@ -637,7 +642,7 @@ void loop(void) {
   * Custom MUIF for drawing custom data
   * Custom MUIF to control the current array element
  
-## MUIWaveformSimpleRotary and MUIWaveformBounce2 
+## Code 
 
 ![ref/mui_wg.gif](ref/mui_wg.gif)
 
