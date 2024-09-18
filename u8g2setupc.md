@@ -249,7 +249,7 @@
     * [ST7571 128X128](#st7571-128x128)
     * [ST7571 128X96](#st7571-128x96)
     * [ST7571 128X96](#st7571-128x96)
-    * [ST7301 122X250](#st7301-122x250)
+    * [ST7302 122X250](#st7302-122x250)
     * [ST7586S S028HN118A](#st7586s-s028hn118a)
     * [ST7586S JLX384160](#st7586s-jlx384160)
     * [ST7586S ERC240160](#st7586s-erc240160)
@@ -3826,23 +3826,23 @@ Controller "st7571", Display "128x96"  [Description]
  * u8g2_Setup_st7571_i2c_128x96_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 256 bytes]
  * u8g2_Setup_st7571_i2c_128x96_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 1536 bytes]
 
-## ST7301 122X250
-Controller "st7301", Display "122X250"  [Description]
- * u8g2_Setup_st7301_122x250_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 128 bytes]
- * u8g2_Setup_st7301_122x250_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 256 bytes]
- * u8g2_Setup_st7301_122x250_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [full framebuffer, size = 4096 bytes]
- * u8g2_Setup_st7301_122x250_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) [page buffer, size = 128 bytes]
- * u8g2_Setup_st7301_122x250_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) [page buffer, size = 256 bytes]
- * u8g2_Setup_st7301_122x250_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) [full framebuffer, size = 4096 bytes]
- * u8g2_Setup_st7301_122x250_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 128 bytes]
- * u8g2_Setup_st7301_122x250_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 256 bytes]
- * u8g2_Setup_st7301_122x250_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 4096 bytes]
- * u8g2_Setup_st7301_122x250_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 128 bytes]
- * u8g2_Setup_st7301_122x250_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 256 bytes]
- * u8g2_Setup_st7301_122x250_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [full framebuffer, size = 4096 bytes]
- * u8g2_Setup_st7301_122x250_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 128 bytes]
- * u8g2_Setup_st7301_122x250_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 256 bytes]
- * u8g2_Setup_st7301_122x250_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [full framebuffer, size = 4096 bytes]
+## ST7302 122X250
+Controller "st7302", Display "122X250"  [Description]
+ * u8g2_Setup_st7302_122x250_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_st7302_122x250_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_st7302_122x250_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [full framebuffer, size = 4096 bytes]
+ * u8g2_Setup_st7302_122x250_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_st7302_122x250_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_st7302_122x250_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific) [full framebuffer, size = 4096 bytes]
+ * u8g2_Setup_st7302_122x250_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_st7302_122x250_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_st7302_122x250_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 4096 bytes]
+ * u8g2_Setup_st7302_122x250_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_st7302_122x250_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_st7302_122x250_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [full framebuffer, size = 4096 bytes]
+ * u8g2_Setup_st7302_122x250_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_st7302_122x250_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_st7302_122x250_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [full framebuffer, size = 4096 bytes]
 
 ## ST7586S S028HN118A
 Controller "st7586s", Display "s028hn118a"  [Description]

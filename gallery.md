@@ -85,7 +85,7 @@ is required to see the content.
 Available in u8g2 v2.35.
 
 ```
-U8G2_ST7301_122X250_1_4W_HW_SPI u8g2(U8G2_R1, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
+U8G2_ST7302_122X250_1_4W_HW_SPI u8g2(U8G2_R1, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
 ```
 
 

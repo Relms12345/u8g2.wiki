@@ -252,7 +252,7 @@
     * [ST7571 128X128](#st7571-128x128)
     * [ST7571 128X96](#st7571-128x96)
     * [ST7571 128X96](#st7571-128x96)
-    * [ST7301 122X250](#st7301-122x250)
+    * [ST7302 122X250](#st7302-122x250)
     * [ST7586S S028HN118A](#st7586s-s028hn118a)
     * [ST7586S JLX384160](#st7586s-jlx384160)
     * [ST7586S ERC240160](#st7586s-erc240160)
@@ -4644,29 +4644,29 @@ Controller "st7571", Display "128x96"  [Description]
  * U8G2_ST7571_128X96_2_2ND_HW_I2C(rotation, [reset]) [page buffer, size = 256 bytes]
  * U8G2_ST7571_128X96_F_2ND_HW_I2C(rotation, [reset]) [full framebuffer, size = 1536 bytes]
 
-## ST7301 122X250
-Controller "st7301", Display "122X250"  [Description]
- * U8G2_ST7301_122X250_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) [page buffer, size = 128 bytes]
- * U8G2_ST7301_122X250_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) [page buffer, size = 256 bytes]
- * U8G2_ST7301_122X250_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) [full framebuffer, size = 4096 bytes]
- * U8G2_ST7301_122X250_1_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 128 bytes]
- * U8G2_ST7301_122X250_2_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 256 bytes]
- * U8G2_ST7301_122X250_F_4W_HW_SPI(rotation, cs, dc [, reset]) [full framebuffer, size = 4096 bytes]
- * U8G2_ST7301_122X250_1_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 128 bytes]
- * U8G2_ST7301_122X250_2_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 256 bytes]
- * U8G2_ST7301_122X250_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [full framebuffer, size = 4096 bytes]
- * U8G2_ST7301_122X250_1_3W_SW_SPI(rotation, clock, data, cs [, reset]) [page buffer, size = 128 bytes]
- * U8G2_ST7301_122X250_2_3W_SW_SPI(rotation, clock, data, cs [, reset]) [page buffer, size = 256 bytes]
- * U8G2_ST7301_122X250_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) [full framebuffer, size = 4096 bytes]
- * U8G2_ST7301_122X250_1_3W_HW_SPI(rotation, cs [, reset]) [page buffer, size = 128 bytes]
- * U8G2_ST7301_122X250_2_3W_HW_SPI(rotation, cs [, reset]) [page buffer, size = 256 bytes]
- * U8G2_ST7301_122X250_F_3W_HW_SPI(rotation, cs [, reset]) [full framebuffer, size = 4096 bytes]
- * U8G2_ST7301_122X250_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 128 bytes]
- * U8G2_ST7301_122X250_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 256 bytes]
- * U8G2_ST7301_122X250_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 4096 bytes]
- * U8G2_ST7301_122X250_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 128 bytes]
- * U8G2_ST7301_122X250_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 256 bytes]
- * U8G2_ST7301_122X250_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 4096 bytes]
+## ST7302 122X250
+Controller "st7302", Display "122X250"  [Description]
+ * U8G2_ST7302_122X250_1_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) [page buffer, size = 128 bytes]
+ * U8G2_ST7302_122X250_2_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) [page buffer, size = 256 bytes]
+ * U8G2_ST7302_122X250_F_4W_SW_SPI(rotation, clock, data, cs, dc [, reset]) [full framebuffer, size = 4096 bytes]
+ * U8G2_ST7302_122X250_1_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 128 bytes]
+ * U8G2_ST7302_122X250_2_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 256 bytes]
+ * U8G2_ST7302_122X250_F_4W_HW_SPI(rotation, cs, dc [, reset]) [full framebuffer, size = 4096 bytes]
+ * U8G2_ST7302_122X250_1_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 128 bytes]
+ * U8G2_ST7302_122X250_2_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 256 bytes]
+ * U8G2_ST7302_122X250_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [full framebuffer, size = 4096 bytes]
+ * U8G2_ST7302_122X250_1_3W_SW_SPI(rotation, clock, data, cs [, reset]) [page buffer, size = 128 bytes]
+ * U8G2_ST7302_122X250_2_3W_SW_SPI(rotation, clock, data, cs [, reset]) [page buffer, size = 256 bytes]
+ * U8G2_ST7302_122X250_F_3W_SW_SPI(rotation, clock, data, cs [, reset]) [full framebuffer, size = 4096 bytes]
+ * U8G2_ST7302_122X250_1_3W_HW_SPI(rotation, cs [, reset]) [page buffer, size = 128 bytes]
+ * U8G2_ST7302_122X250_2_3W_HW_SPI(rotation, cs [, reset]) [page buffer, size = 256 bytes]
+ * U8G2_ST7302_122X250_F_3W_HW_SPI(rotation, cs [, reset]) [full framebuffer, size = 4096 bytes]
+ * U8G2_ST7302_122X250_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 128 bytes]
+ * U8G2_ST7302_122X250_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 256 bytes]
+ * U8G2_ST7302_122X250_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 4096 bytes]
+ * U8G2_ST7302_122X250_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 128 bytes]
+ * U8G2_ST7302_122X250_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [page buffer, size = 256 bytes]
+ * U8G2_ST7302_122X250_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) [full framebuffer, size = 4096 bytes]
 
 ## ST7586S S028HN118A
 Controller "st7586s", Display "s028hn118a"  [Description]
