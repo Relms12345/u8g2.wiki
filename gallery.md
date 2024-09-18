@@ -79,8 +79,8 @@
 
 The ST7302 includes some nice low power features. U8x8 and hardware flip are not available for this display, due to the strange display RAM architecture.
 Additionally landscape view requires `U8G2_R1`.
-The above display does not have a backlight (reflective LCD): Ambient light
-is required to see the content. 
+The above display does not have a backlight: Ambient light
+is required to see the content (reflective LCD). 
 
 Available in u8g2 v2.35.
 
