@@ -1,7 +1,7 @@
 
 [tocstart]: # (toc start)
 
-  * [29 Aug 2024: ST7302 122x250 LCD](#29-aug-2024-st7302-122x250-lcd)
+  * [18 Sep 2024: ST7302 122x250 LCD](#18-sep-2024-st7302-122x250-lcd)
   * [29 Aug 2024: SSD1363 256x128 OLED](#29-aug-2024-ssd1363-256x128-oled)
   * [27 Aug 2024: ST75161 JLX160160](#27-aug-2024-st75161-jlx160160)
   * [4 Sep 2023: UC1628 256x128 ](#4-sep-2023-uc1628-256x128-)
@@ -73,7 +73,7 @@
 
 [tocend]: # (toc end)
 
-# 29 Aug 2024: ST7302 122x250 LCD
+# 18 Sep 2024: ST7302 122x250 LCD
 
 ![https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/st7302.jpg](https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/st7302.jpg)
 
