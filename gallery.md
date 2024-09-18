@@ -1,6 +1,7 @@
 
 [tocstart]: # (toc start)
 
+  * [29 Aug 2024: ST7302 122x250 LCD](#29-aug-2024-st7302-122x250-lcd)
   * [29 Aug 2024: SSD1363 256x128 OLED](#29-aug-2024-ssd1363-256x128-oled)
   * [27 Aug 2024: ST75161 JLX160160](#27-aug-2024-st75161-jlx160160)
   * [4 Sep 2023: UC1628 256x128 ](#4-sep-2023-uc1628-256x128-)
@@ -71,6 +72,22 @@
   * [3 Dec 2015: SSD1306 Test board](#3-dec-2015-ssd1306-test-board)
 
 [tocend]: # (toc end)
+
+# 29 Aug 2024: ST7302 122x250 LCD
+
+![https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/st7302.jpg](https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/st7302.jpg)
+
+The ST7302 includes some nice low power features. U8x8 and hardware flip are not available for this display, due to the strange display RAM architecture.
+Additionally landscsape view requires `U8G2_R1`.
+The above display does not have a backlight (reflective LCD): Ambient light
+is required to see the content. 
+
+Available in u8g2 v2.35.
+
+```
+U8G2_ST7301_122X250_1_4W_HW_SPI u8g2(U8G2_R1, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
+```
+
 
 # 29 Aug 2024: SSD1363 256x128 OLED
 
