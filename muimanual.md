@@ -51,7 +51,8 @@ Key features:
  * Many predefined user element
  * User interface definition in PROGMEM for AVR systems
  * Static menu definitions
- * Small code size
+ * Small code size (4 to 8 KB)
+ * Low RAM (<0.5 KB)
  * Optimized for monochrome displays
  * MUI Reference: https://github.com/olikraus/u8g2/wiki/muiref
  

@@ -29,3 +29,10 @@
 **[U8x8 C++/Arduino Setup](u8x8setupcpp)**
 
 **[U8x8 C Setup](u8x8setupc)**
+
+# MUI
+
+**[MUI User Manual](muimanual)**
+
+**[MUI Reference](muiref)**
+
