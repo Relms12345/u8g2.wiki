@@ -78,7 +78,7 @@
 ![https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/st7302.jpg](https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/st7302.jpg)
 
 The ST7302 includes some nice low power features. U8x8 and hardware flip are not available for this display, due to the strange display RAM architecture.
-Additionally landscsape view requires `U8G2_R1`.
+Additionally landscape view requires `U8G2_R1`.
 The above display does not have a backlight (reflective LCD): Ambient light
 is required to see the content. 
 
