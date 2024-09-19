@@ -546,7 +546,8 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
     uint8_t number = 0;
     ...
     MUIF_U8G2_U8_MIN_MAX("NR", &number, 0, 9, mui_u8g2_u8_min_max_wm_mse_pi),
-  ```
+    ```
+
     ```
     MUI_FORM(21)
     MUI_STYLE(0)
