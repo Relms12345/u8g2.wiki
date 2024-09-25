@@ -803,7 +803,7 @@ When entering the new form, the element is taken from the array:
 ```
 When leaving the form, the data is stored back into the array:
 ``` C++
-      array_edit_element = waveform_array[array_edit_pos];   // copy local array element to the local editable copy
+      waveform_array[array_edit_pos] = array_edit_element;   // store the local editable copy into the array
 ```
 Whenever the user changes the current array position: Store and load the data:
 ``` C++
