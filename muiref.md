@@ -26,6 +26,7 @@
     * [Scrollable Jump Table (dynamic)](#scrollable-jump-table-dynamic)
   * [MUI API](#mui-api)
     * [begin](#begin)
+    * [getCurrentCursorFocusPosition](#getcurrentcursorfocusposition)
     * [getCurrentFormId](#getcurrentformid)
     * [gotoForm](#gotoform)
     * [nextField](#nextfield)
@@ -1097,6 +1098,19 @@ void setup(void) {
 }
 ```
 
+## getCurrentCursorFocusPosition
+
+  * **C++/Arduino Prototype:**
+```
+int MUI::getCurrentCursorFocusPosition(void)
+int mui_GetCurrentCursorFocusPosition(mui_t *ui)
+```
+  * **Description:** 
+    Return the current cursor position. The return value can be used as second argument for the [gotoForm()](#gotoform) call. This function will return 0 if MUI is not active. 
+  * **Arguments:** -
+    * `ui` : Pointer to the `mui` structure (C interface only).
+  * **Returns:** The current cursor position or 0
+
 ## getCurrentFormId
 
   * **C++/Arduino Prototype:**
@@ -1108,7 +1122,7 @@ int mui_GetCurrentFormId(mui_t *ui)
     Return the current form id (argument for MUI_FORM()). This function will return -1 if MUI is not active. 
   * **Arguments:** -
     * `ui` : Pointer to the `mui` structure (C interface only).
-  * **Returns:** The current dorm id or -1
+  * **Returns:** The current form id or -1
 
 ## gotoForm
 
