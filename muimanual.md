@@ -208,7 +208,9 @@ the arguments for the MUIF are:
 
 Details for this MUIF can be found [here](https://github.com/olikraus/u8g2/wiki/muiref#exit-button).
 
-It is possible custom MUIFs. Usually a new custom MUIF extends the functionality of an existing MUIFs. 
+It is possible to define custom MUIFs. Usually a new custom MUIF extends the functionality of an existing MUIFs. 
+The [Stopwatch Example](#stopwatch-example) and the [Waveform Generator Example](#waveform-generator-example) will discuss this in more detail.
+
   
 ##  Form Definition String (FDS)
 
