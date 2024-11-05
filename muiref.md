@@ -239,7 +239,7 @@ Note: "mud" doesn't exist for buttons, so the styles "fi" and "if" don't have a 
 A field can be used in a form only, if a **MUIF** exists for that field.
 All **MUIF** are collected in a list (**MUIF list**).
 Most **MUIF** require a **MUIF callback** (`cb` in the below table) as part of the
-MUIF arguments. MUIF macros are:
+MUIF arguments. The description of the callback function is provided below. MUIF macros are:
 
 | MUIF Macro |  FDS Macros | Identifier | Description | 
 |---|---|---|---|
