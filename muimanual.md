@@ -48,8 +48,8 @@ Key features:
 
  * Event Processing
  * User interface drawing
- * Many predefined user element
- * User interface definition in PROGMEM for AVR systems
+ * Many predefined user elements
+ * User interface definition in PROGMEM area for AVR systems
  * Static menu definitions
  * Small code size (4 to 8 KB)
  * Low RAM (<0.5 KB)
@@ -76,6 +76,9 @@ need to coexist. Both parts may share the same display:
   1. Check if the user interface is active or inactive
   2. If user interface is active: Draw UI, handle events, execute actions (see above)
   3. If user interface is inactive: Draw custom code, check whether user wants to return to the menu system
+
+It is also possible to place custom graphics into the user interface. 
+The [Waveform Generator](#waveform-generator-example) will show more details how user interface and custom graphics can be used together.
 
 ### Definitions
 
