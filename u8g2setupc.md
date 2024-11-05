@@ -4831,6 +4831,15 @@ Controller "sed1330", Display "240x128"  [Description]
  * u8g2_Setup_sed1330_240x128_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 480 bytes]
  * u8g2_Setup_sed1330_240x128_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [full framebuffer, size = 3840 bytes]
 
+## SED1330 240X64
+Controller "sed1330", Display "240x64"  [Description]
+ * u8g2_Setup_sed1330_240x64_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 240 bytes]
+ * u8g2_Setup_sed1330_240x64_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 480 bytes]
+ * u8g2_Setup_sed1330_240x64_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [full framebuffer, size = 1920 bytes]
+ * u8g2_Setup_sed1330_240x64_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 240 bytes]
+ * u8g2_Setup_sed1330_240x64_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 480 bytes]
+ * u8g2_Setup_sed1330_240x64_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [full framebuffer, size = 1920 bytes]
+
 ## SED1330 256X128
 Controller "sed1330", Display "256x128"  [Description]
  * u8g2_Setup_sed1330_256x128_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 256 bytes]

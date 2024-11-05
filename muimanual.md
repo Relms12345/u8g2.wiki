@@ -652,7 +652,7 @@ void loop(void) {
 
 ### Waveform Array
 
-The signal waveform has four parts. Each part has a duration and a singal height:
+The signal waveform has four parts. Each part has a duration and a signal height:
 ``` C++
 struct array_element_struct
 {
@@ -745,12 +745,12 @@ muif_t muif_list[]  MUI_PROGMEM = {
 ```
 
 In this case the standard MUI macros for U8 are good enough for the update of the element member values.
-The editbale fields can be new placed at any position inside the FDS by using the keywords "AV" and "AT".
+The editbale fields can now be placed at any position inside the FDS by using the keywords "AV" and "AT".
 
 ### Update the current Array Position
 
 The current array position is just a U8 (from 0 to 3). It can be put into the MUIF list with the `MUIF_U8G2_U8_MIN_MAX` macro.
-However the field function itself has to be extended to support the copying of the data between array and local editable extra object: 
+However the desired field function (`mui_u8g2_u8_min_max_wm_mud_pi` in this example) has to be extended to support the copying of the data between array and local editable extra object: 
   * When the form is entered: Copy the data from the current array element to the extra object.
   * When the array position is about to change: Copy the data from the extra object back to the array.
   * When the array position has been changed: Copy the data from the new array position to the extra object.
