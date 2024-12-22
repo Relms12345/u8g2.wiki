@@ -1776,10 +1776,11 @@ void u8g2_SetFontPosTop(u8g2_t *u8g2);
 void u8g2_SetFontPosCenter(u8g2_t *u8g2);
 ```
   * **Description:** Change the reference position for the glyph and string draw 
-functions. By default the reference position is "Baseline".
+functions. By default the reference position is "SetFontPosBaseline".
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
   * **Returns:** -
+  * **Note:** [MUI](muiref) is optimized for "SetFontPosBaseline" and some fields will only work with "SetFontPosBaseline".
   * **See also:** [drawUTF8](u8g2reference#drawutf8) [drawStr](u8g2reference#drawstr) [drawGlyph](u8g2reference#drawglyph)
   * **Example:**
 ```

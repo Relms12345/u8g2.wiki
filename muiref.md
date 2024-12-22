@@ -345,7 +345,7 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
 
  * **Description:**
     
-    Write a text string on any position of the form. 
+    Write a text string at any position on the form. 
  * **MUIF Macro:**
  
     * `MUIF_U8G2_LABEL()`: The standard label draw MUIF
@@ -1075,7 +1075,8 @@ void mui_Init(mui_t *ui, void *graphics_data, fds_t *fds, muif_t *muif_list, siz
     * `muif_list`: Number of entries in the MUIF list
     * `ui`: Address of an empty and unused `mui_t` object.
     * `graphics_data`: Address of the u8g2 C structure (C++/Arduino: `(void *)u8g2.getU8g2()`).
-  * **Returns:** -
+  * **Returns:** -  
+  * **Note:** MUI requires [setFontPosBaseline](u8g2reference#setfontposbaseline) (which is the default for u8g2). Any other font position alignment may not work.
   * **See also:** [Minimal Example](muimanual#minimal-example) 
   * **Example:**
 ```

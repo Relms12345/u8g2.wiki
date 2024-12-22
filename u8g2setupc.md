@@ -1618,6 +1618,30 @@ Controller "ssd1309", Display "128x64_noname0"  [Description]
  * u8g2_Setup_ssd1309_i2c_128x64_noname0_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 256 bytes]
  * u8g2_Setup_ssd1309_i2c_128x64_noname0_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 1024 bytes]
 
+## SSD1309 128X128_NONAME0
+Controller "ssd1309", Display "128x128_noname0"  [Description]
+ * u8g2_Setup_ssd1309_128x128_noname0_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_ssd1309_128x128_noname0_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_ssd1309_128x128_noname0_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [full framebuffer, size = 2048 bytes]
+ * u8g2_Setup_ssd1309_128x128_noname0_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_ssd1309_128x128_noname0_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_ssd1309_128x128_noname0_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific) [full framebuffer, size = 2048 bytes]
+ * u8g2_Setup_ssd1309_128x128_noname0_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_ssd1309_128x128_noname0_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_ssd1309_128x128_noname0_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific) [full framebuffer, size = 2048 bytes]
+
+## SSD1309 128X128_NONAME0
+Controller "ssd1309", Display "128x128_noname0"  [Description]
+ * u8g2_Setup_ssd1309_i2c_128x128_noname0_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_ssd1309_i2c_128x128_noname0_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_ssd1309_i2c_128x128_noname0_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific) [full framebuffer, size = 2048 bytes]
+ * u8g2_Setup_ssd1309_i2c_128x128_noname0_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_ssd1309_i2c_128x128_noname0_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_ssd1309_i2c_128x128_noname0_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 2048 bytes]
+ * u8g2_Setup_ssd1309_i2c_128x128_noname0_1(u8g2, rotation, uC specific, uC specific) [page buffer, size = 128 bytes]
+ * u8g2_Setup_ssd1309_i2c_128x128_noname0_2(u8g2, rotation, uC specific, uC specific) [page buffer, size = 256 bytes]
+ * u8g2_Setup_ssd1309_i2c_128x128_noname0_f(u8g2, rotation, uC specific, uC specific) [full framebuffer, size = 2048 bytes]
+
 ## SSD1312 128X32
 Controller "ssd1312", Display "128x32"  [Description]
  * u8g2_Setup_ssd1312_128x32_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific) [page buffer, size = 128 bytes]

@@ -1074,6 +1074,22 @@ depending on your display).
 | U8X8_SSD1309_128X64_NONAME0_HW_I2C([reset [, clock, data]]) |
 | U8X8_SSD1309_128X64_NONAME0_2ND_HW_I2C([reset]) |
 
+## SSD1309 128X128_NONAME0
+| Controller "ssd1309", Display "128x128_noname0" |
+|---|
+| U8X8_SSD1309_128X128_NONAME0_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1309_128X128_NONAME0_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1309_128X128_NONAME0_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1309_128X128_NONAME0_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1309_128X128_NONAME0_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SSD1309 128X128_NONAME0
+| Controller "ssd1309", Display "128x128_noname0" |
+|---|
+| U8X8_SSD1309_128X128_NONAME0_SW_I2C(clock,  data [,  reset]) |
+| U8X8_SSD1309_128X128_NONAME0_HW_I2C([reset [, clock, data]]) |
+| U8X8_SSD1309_128X128_NONAME0_2ND_HW_I2C([reset]) |
+
 ## SSD1312 128X32
 | Controller "ssd1312", Display "128x32" |
 |---|
