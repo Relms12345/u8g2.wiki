@@ -898,7 +898,7 @@ void setup(void) {
   * **Returns:** -
   * **See also:** [print](u8g2reference#print), [disableUTF8Print](u8g2reference#disableutf8print)
   * **Example:**
-```  
+```
 void setup(void) {
   u8g2.begin();
   u8g2.enableUTF8Print();		// enable UTF8 support for the Arduino print() function
@@ -935,14 +935,13 @@ The advantage is lesser RAM consumption compared to a full frame buffer in RAM, 
   * **Note:** This procedure sets the [current page position](u8g2reference#getBufferCurrTileRow) to zero.
   * **See also:** [nextPage](u8g2reference#nextpage)
   * **Example:**
-```  
+```
   u8g2.firstPage();
   do {
     /* all graphics commands have to appear within the loop body. */    
     u8g2.setFont(u8g2_font_ncenB14_tr);
     u8g2.drawStr(0,20,"Hello World!");
   } while ( u8g2.nextPage() );
-
 ```
 
 ## getAscent
@@ -1083,7 +1082,7 @@ u8g2_uint_t u8g2_GetStrWidth(u8g2_t *u8g2, const char *s);
   * **Note:** In v2.29 the returned value might be (a little bit) larger than in the previous versions of u8g2. Undef `U8G2_BALANCED_STR_WIDTH_CALCULATION` in u8g2.h to restore the old behaviour.
   * **See also:** [setFont](u8g2reference#setfont) [drawStr](u8g2reference#drawstr)
   * **Example:** Draw a frame around a string. getStrWidth() returns 24 (v2.29  behavior, previous behaviour would return 23) although the exact pixel width of "Cage" would be 22. 
-```  
+```
   u8g2.setFont(u8g2_font_helvR08_tr);
   s = "Cage";
   w = u8g2.getStrWidth(s);      // returns w = 24
@@ -1265,7 +1264,7 @@ to an e-Paper/e-Ink device after completion of the loop (just before returning 0
   current buffer to the [current page position](u8g2reference#getBufferCurrTileRow).
   * **See also:** [firstpage](u8g2reference#firstpage)
   * **Example:**
-```  
+``` 
   u8g2.firstPage();
   do {
     /* all graphics commands have to appear within the loop body. */    
@@ -1780,7 +1779,7 @@ functions. By default the reference position is "SetFontPosBaseline".
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
   * **Returns:** -
-  * **Note:** [MUI](muiref) is optimized for "SetFontPosBaseline" and some fields will only work with "SetFontPosBaseline".
+  * **Note:** [MUI](muiref) is optimized for "SetFontPosBaseline", some fields will only work with "SetFontPosBaseline".
   * **See also:** [drawUTF8](u8g2reference#drawutf8) [drawStr](u8g2reference#drawstr) [drawGlyph](u8g2reference#drawglyph)
   * **Example:**
 ```
@@ -1965,7 +1964,7 @@ All display output and key processing is done inside this function.
 The selected value will be stored in `value` only if the user has pressed the select key.
   * **See also:** [begin](u8g2reference#begin) 
   * **Example:**
-``` 
+```
 u8g2.userInterfaceInputValue("Select Voltage", "DAC= ", &v, 0, 5, 1, " V");
 ```
  ![ref/u8g2_pos_center.png](ref/u8g2_input_value.png)
@@ -1991,7 +1990,7 @@ between two or more buttons.
   * **Returns:** 1 to n for if one of the buttons had been selected. 0 if the user has pressed the home/cancel button.
   * **See also:** [begin](u8g2reference#begin) 
   * **Example:**
-``` 
+```
 u8g2.setFont(u8g2_font_6x10_tf);
 u8g2.setFontRefHeightAll();  	/* this will add some extra space for the text inside the buttons */
 u8g2.userInterfaceMessage("Title1", "Title2", "Title3", " Ok \n Cancel ");
@@ -2015,7 +2014,7 @@ uint8_t u8g2_UserInterfaceSelectionList(u8g2_t *u8g2, const char *title, uint8_t
   * **Returns:** 1 to n for if one of the buttons had been selected. 0 if the user has pressed the home/cancel button.
   * **See also:** [begin](u8g2reference#begin) 
   * **Example:**
-``` 
+```
 u8g2.userInterfaceSelectionList("Title", 2, "abcdef\nghijkl\nmnopqr");
 ```
  ![ref/u8g2_pos_center.png](ref/u8g2_selection_list.png)
@@ -2255,7 +2254,7 @@ void u8g2_setBufferCurrTileRow(u8g2_t *u8g2, uint8_t  row)
   and tile row 4 (pixel lines 32..39). Especially the buffer is not sent to row 0, so
   the text does not appear in the lines 0..7 (although drawStr has placed it there).
   
-``` 
+```
 u8g2.setBufferCurrTileRow(0);       // let y=0 be the topmost row of the buffer
 u8g2.clearBuffer();
 u8g2.setFont(u8g2_font_helvB08_tr);
