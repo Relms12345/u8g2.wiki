@@ -459,7 +459,7 @@ pin numbers are listed after the reset pin:
 `..._HW_I2C([reset [, clock, data]])`.
 Use `U8X8_PIN_NONE` if the reset input of the display is not connected.
 
-This might be confusing, because the software emulated I2C constructor lists 
+Don't get confused between hardware I2C pin remapping and software emulated I2C: The constructor for software emulated I2C lists 
 the required clock and data line before the reset pin:
 `..._SW_I2C(clock,  data [,  reset])`
 
