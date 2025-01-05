@@ -388,7 +388,7 @@ void loop(void) {
 
 ## Using dynamically allocated page buffers
 
-When using dynamic memory allocation, the function *U8G2::begin() will be disabled.
+When using dynamic memory allocation, the function `U8G2::begin()` will be disabled.
 
 For this reason, the `setup()` function must have the following in place of the `U8G2::begin()` function:
 
