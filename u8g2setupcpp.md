@@ -390,7 +390,7 @@ void loop(void) {
 
 When using dynamic memory allocation, the function *U8G2::begin() will be disabled.
 
-For this reason, the `setup()` function must have the following in place of the *U8G2::begin() function:
+For this reason, the `setup()` function must have the following in place of the `U8G2::begin()` function:
 
 ```
 uint8_t *buf;
@@ -416,8 +416,8 @@ The name of the Arduino C++ constructor has the following parts:
 | 2 | Display Controller | `UC1701` |
 | 3 | Display Name | `DOGS102` |
 | 4 | Variant (optional) | `ALT` |
-| 5 | Buffer Size | `1`, `2` or `F` (full frame buffer) |
-| 6 | Communication | `4W_SW_SPI` |
+| 5 | Buffer Size | `1`, `2` or `F` (full frame buffer), see details below |
+| 6 | Communication | `4W_SW_SPI`, ... (see complete list below) |
 
 These parts are connect with `_`. The full constructor name for the example will be `U8G2_UC1701_DOGS102_1_4W_SW_SPI`.
 All available constructor names are listed in the [reference](#reference) section below.
