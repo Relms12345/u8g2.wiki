@@ -367,6 +367,8 @@ External Blog: https://elastic-notes.blogspot.com/2018/10/u8g2-library-usage-wit
 
 U8g2 Template for the STM32F103: https://github.com/nikola-v/u8g2_template_stm32f103c8t6
 
+U8g2 Template for STM32L031@2MHz with SW I2C and HW SPI: https://github.com/olikraus/u8g2/blob/a0eb1bada3cd49b3808915069e661c5b336c0b2a/sys/arm/stm32l031x4/u8g2_test/u8x8cb.c
+
 
 ## ESP32 ESP-IDF
 
