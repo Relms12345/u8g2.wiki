@@ -184,7 +184,7 @@ The HW interface function needs to handle message from the rest of the system. T
 The following code lists a typical SPI implementation. The messages are translated
 to calls to the Arduino SPI library.
 
-```
+``` C++
 extern "C" uint8_t u8x8_byte_arduino_hw_spi(u8x8_t *u8x8, uint8_t msg, uint8_t arg_int, void *arg_ptr) {
   uint8_t *data;
   uint8_t internal_spi_mode; 
@@ -229,8 +229,56 @@ extern "C" uint8_t u8x8_byte_arduino_hw_spi(u8x8_t *u8x8, uint8_t msg, uint8_t a
   }  
   return 1;
 }
+```
+
+## DMA SPI Communication
+
+"Direct Memory Access" (DMA) is available on many modern uC. DMA can transfer data independently in the background to a target device.
+
+
+``` C++
+uint8_t dma_buffer[256]; // required for DMA transfer
+
+extern "C" uint8_t u8x8_byte_arduino_hw_spi(u8x8_t *u8x8, uint8_t msg, uint8_t arg_int, void *arg_ptr) {
+  uint16_t i;
+  switch(msg) {
+    case U8X8_MSG_BYTE_SEND:
+      /* create a copy of the input data */
+      for( i = 0; i < arg_int; i++ )
+        dma_buffer[i] = ((uint8_t *)arg_ptr)[i];
+      /* wait for DMA completion */
+      /* ... */      
+      /* create DMA SPI Transfer for arg_int bytes, located at dma_buffer */
+      /* ... */
+      break;
+    case U8X8_MSG_BYTE_INIT:
+      /* setup SPI & DMA */
+      /* ... */
+      u8x8_gpio_SetCS(u8x8, u8x8->display_info->chip_disable_level);
+      break;
+    case U8X8_MSG_BYTE_SET_DC:
+      /* Wait for DMA SPI transfer completion */
+      /* ... */
+      u8x8_gpio_SetDC(u8x8, arg_int);
+      break;
+    case U8X8_MSG_BYTE_START_TRANSFER:
+      u8x8_gpio_SetCS(u8x8, u8x8->display_info->chip_enable_level);  
+      u8x8->gpio_and_delay_cb(u8x8, U8X8_MSG_DELAY_NANO, u8x8->display_info->post_chip_enable_wait_ns, NULL);
+      break;
+    case U8X8_MSG_BYTE_END_TRANSFER:      
+      /* Wait for DMA SPI transfer completion */
+      /* ... */
+      u8x8->gpio_and_delay_cb(u8x8, U8X8_MSG_DELAY_NANO, u8x8->display_info->pre_chip_disable_wait_ns, NULL);
+      u8x8_gpio_SetCS(u8x8, u8x8->display_info->chip_disable_level);
+      break;
+    default:
+      return 0;
+  }  
+  return 1;
+}
 
 ```
+
 
 ## Hardware I2C Communication
 
@@ -249,7 +297,7 @@ The following functions will be called:
   * `Wire.write()`: Send some data.
   * `Wire.endTransmission()`: Finish I2C communication.
   
-```
+``` C++
 uint8_t u8x8_byte_arduino_hw_i2c(u8x8_t *u8x8, uint8_t msg, uint8_t arg_int, void *arg_ptr)
 {
   switch(msg)
