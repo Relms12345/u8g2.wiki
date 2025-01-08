@@ -234,12 +234,21 @@ extern "C" uint8_t u8x8_byte_arduino_hw_spi(u8x8_t *u8x8, uint8_t msg, uint8_t a
 ## DMA SPI Communication
 
 "Direct Memory Access" (DMA) is available on many modern uC. DMA can transfer data independently in the background to a target device.
+This sounds good, but the problem with display devices is, that the data is not directly available for the display device:
+ * Data has to be calculated on the fly
+ * Extra commands are required to position the data within the RAM of the display controller
+ * Sometimes the data itself has to be converted for the target device
+ * Data transfer has to be in sync with the CD (command/data) signal
+ 
+As a result, this means, that the data argument ("arg_ptr") provided to the "byte" function becomes invalid after leaving the byte function.
+This means that "arg_ptr" can't be used as soruce for any background data transfer.
 
+The following template code shows a solution for this: The data is copied to a backup array, from where DMA takes the soruce data.
 
 ``` C++
-uint8_t dma_buffer[256]; // required for DMA transfer
+uint8_t dma_buffer[256]; /* required for DMA transfer */
 
-extern "C" uint8_t u8x8_byte_arduino_hw_spi(u8x8_t *u8x8, uint8_t msg, uint8_t arg_int, void *arg_ptr) {
+extern "C" uint8_t u8x8_byte_dma_spi(u8x8_t *u8x8, uint8_t msg, uint8_t arg_int, void *arg_ptr) {
   uint16_t i;
   switch(msg) {
     case U8X8_MSG_BYTE_SEND:
@@ -276,8 +285,32 @@ extern "C" uint8_t u8x8_byte_arduino_hw_spi(u8x8_t *u8x8, uint8_t msg, uint8_t a
   }  
   return 1;
 }
-
 ```
+
+In the above template the uC can now continue with the calculation of the next data block, while the transfer of the previous data block is still ongoing.
+However some preformance benefit is lost by the required `memcpy` operation.
+Overall around 5% speed improvement is possible:
+
+| Constructor | SysClk | Transfer | FPS | BSS (RAM) |
+|---|---|---|---|---|
+|    uc1609_slg19264_f | 2MHz |   SW SPI     |     0.3      |    1692 |
+|   uc1609_slg19264_f  | 2MHz | HW SPI       |   4.7       |    1692 |
+|    uc1609_slg19264_f  | 2MHz | DMA SPI    |      5.0    |     1948 |
+|    uc1609_slg19264_1 | 2MHz |  SW SPI      |    0.3      |     348 |
+|    uc1609_slg19264_1 | 2MHz |  HW SPI      |    2.6      |    348 |
+|    uc1609_slg19264_1 | 2MHz |  DMA SPI     |     2.6      |  604 |
+
+| Constructor | SysClk | Transfer | FPS | BSS (RAM) |
+|---|---|---|---|---|
+|    uc1609_slg19264_f | 32MHz |   SW SPI     |     6.0      |    1692 |
+|   uc1609_slg19264_f | 32MHz  | HW SPI       |   73.8       |    1692 |
+|    uc1609_slg19264_f | 32MHz  | DMA SPI    |      76.7    |     1948 |
+|    uc1609_slg19264_1 | 32MHz |  SW SPI      |    5.6      |     348 |
+|    uc1609_slg19264_1 | 32MHz |  HW SPI      |    39.6     |    348 |
+|    uc1609_slg19264_1 | 32MHz |  DMA SPI     |     40.7      |  604 |
+
+
+The performance has been measured on a STM32L031 system, full code is available here: https://github.com/olikraus/u8g2/tree/master/sys/arm/stm32l031x4 
 
 
 ## Hardware I2C Communication
@@ -338,7 +371,7 @@ void i2c_transfer(uint8_t adr, uint8_t cnt, uint8_t *ptr);
  * `ptr`: Pointer to a memory area, which contains the values to be sent
 
 The byte callback procedure could look like this:
-```
+``` C++
 uint8_t u8x8_byte_i2c(u8x8_t *u8x8, uint8_t msg, uint8_t arg_int, void *arg_ptr)
 {
   static uint8_t buffer[32];		/* u8g2/u8x8 will never send more than 32 bytes between START_TRANSFER and END_TRANSFER */
