@@ -233,9 +233,9 @@ extern "C" uint8_t u8x8_byte_arduino_hw_spi(u8x8_t *u8x8, uint8_t msg, uint8_t a
 
 ## DMA SPI Communication
 
-"Direct Memory Access" (DMA) is available on many modern uC. DMA can transfer data independently in the background to a target device.
-This sounds good, but the problem with display devices is, that the data is not directly available for the display device:
- * Data has to be calculated on the fly
+"Direct Memory Access" (DMA) is available on many modern uC. DMA can transfer data independently from the uC to a target device.
+This sounds good, but the problem with display devices is, that the data is not directly available for transfer:
+ * Data for the display has to be calculated on the fly
  * Extra commands are required to position the data within the RAM of the display controller
  * Sometimes the data itself has to be converted for the target device
  * Data transfer has to be in sync with the CD (command/data) signal
