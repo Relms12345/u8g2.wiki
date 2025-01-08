@@ -252,11 +252,11 @@ extern "C" uint8_t u8x8_byte_dma_spi(u8x8_t *u8x8, uint8_t msg, uint8_t arg_int,
   uint16_t i;
   switch(msg) {
     case U8X8_MSG_BYTE_SEND:
+      /* wait for DMA completion */
+      /* ... */      
       /* create a copy of the input data */
       for( i = 0; i < arg_int; i++ )
         dma_buffer[i] = ((uint8_t *)arg_ptr)[i];
-      /* wait for DMA completion */
-      /* ... */      
       /* create DMA SPI Transfer for arg_int bytes, located at dma_buffer */
       /* ... */
       break;
