@@ -241,7 +241,7 @@ This sounds good, but the problem with display devices is, that the data is not 
  * Data transfer has to be in sync with the CD (command/data) signal
  
 As a result, this means, that the data argument ("arg_ptr") provided to the "byte" function becomes invalid after leaving the byte function.
-This means that "arg_ptr" can't be used as soruce for any background data transfer.
+The "arg_ptr" can't be used as soruce for any background data transfer.
 
 The following template code shows a solution for this: The data is copied to a backup array, from where DMA takes the soruce data.
 
