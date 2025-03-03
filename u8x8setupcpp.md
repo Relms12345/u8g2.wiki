@@ -2303,12 +2303,28 @@ depending on your display).
 | U8X8_ST7571_128X96_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7571_128X96_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
+## ST7571 G12896
+| Controller "st7571", Display "g12896" |
+|---|
+| U8X8_ST7571_G12896_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_ST7571_G12896_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7571_G12896_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7571_G12896_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_ST7571_G12896_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
 ## ST7571 128X96
 | Controller "st7571", Display "128x96" |
 |---|
 | U8X8_ST7571_128X96_SW_I2C(clock,  data [,  reset]) |
 | U8X8_ST7571_128X96_HW_I2C([reset [, clock, data]]) |
 | U8X8_ST7571_128X96_2ND_HW_I2C([reset]) |
+
+## ST7571 G12896
+| Controller "st7571", Display "g12896" |
+|---|
+| U8X8_ST7571_G12896_SW_I2C(clock,  data [,  reset]) |
+| U8X8_ST7571_G12896_HW_I2C([reset [, clock, data]]) |
+| U8X8_ST7571_G12896_2ND_HW_I2C([reset]) |
 
 ## ST7588 JLX12864
 | Controller "st7588", Display "jlx12864" |
@@ -2629,6 +2645,17 @@ depending on your display).
 | U8X8_SSD1320_160X32_3W_HW_SPI(cs [, reset]) |
 | U8X8_SSD1320_160X32_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1320_160X32_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SSD1320 128X72
+| Controller "ssd1320", Display "128x72" |
+|---|
+| U8X8_SSD1320_128X72_4W_SW_SPI(clock, data, cs, dc [, reset]) |
+| U8X8_SSD1320_128X72_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1320_128X72_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1320_128X72_3W_SW_SPI(clock, data, cs [, reset]) |
+| U8X8_SSD1320_128X72_3W_HW_SPI(cs [, reset]) |
+| U8X8_SSD1320_128X72_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_SSD1320_128X72_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
 ## SSD1320 160X132
 | Controller "ssd1320", Display "160x132" |
