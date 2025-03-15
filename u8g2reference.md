@@ -722,11 +722,12 @@ greater or equal to 256.
 The `X2` variant will double the size of the sting but will ignore the font direction setting.
   * **Arguments:**
     * `u8g2`: A pointer to the u8g2 structure.
-    * `x`, `y`: Position of the first character on the display.
+    * `x`, `y`: Position of the first character on the display. By default this is the lower left corner of the character.
     * `s`:  Text.
   * **Returns:** Width of the string. 
   * **Note 1:** This drawing function depends on the current [font mode](u8g2reference#setfontmode) and [drawing color](u8g2reference#setdrawcolor).
   * **Note 2:** Use the [print](u8g2reference#print) function to print the value of a numeric variable.
+  * **Note 3:** The reference `x`/`y` position of the string can be modified and defaults to the lower left corner, see [setFontPosBaseline](u8g2reference#setfontposbaseline).
   * **See also:** [setFont](u8g2reference#setfont) [drawUTF8](u8g2reference#drawutf8) [drawGlyph](u8g2reference#drawglyph) [print](u8g2reference#print)
   * **Example:**
 ```
