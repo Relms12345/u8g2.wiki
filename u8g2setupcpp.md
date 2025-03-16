@@ -1,5 +1,4 @@
 [tocstart]: # (toc start)
-
   * [Introduction](#introduction)
     * [Using dynamically allocated page buffers](#using-dynamically-allocated-page-buffers)
     * [Constructor Name](#constructor-name)
@@ -6244,10 +6243,8 @@ Controller "gp1294ai", Display "256x48"  [Description]
  * U8G2_GP1294AI_256X48_1_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 256 bytes]
  * U8G2_GP1294AI_256X48_2_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 512 bytes]
  * U8G2_GP1294AI_256X48_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [full framebuffer, size = 1536 bytes]
-
 ## A2PRINTER 384X240
 Controller "a2printer", Display "384x240"  [Description]
-
 # Links
  * [U8g2 C Setup](u8g2setupc)
  * [U8g2 C++ Setup](u8g2setupcpp)
