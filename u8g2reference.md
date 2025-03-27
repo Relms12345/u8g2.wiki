@@ -1441,7 +1441,7 @@ void U8G2::setBusClock(uint32_t clock_speed);
 ```
   * **Description:** Arduino environment only: Assign the bus clock speed (frequency)
 for I2C and SPI. Default values will be used if this function is not called. This command
-must be placed before the first call to [u8g2.begin()](u8g2reference#begin) or [u8g2.initDisplay()](u8g2reference#initdisplay).
+must be placed before (or after) the first call to [u8g2.begin()](u8g2reference#begin) or [u8g2.initDisplay()](u8g2reference#initdisplay).
   * **Arguments:**
     * `clock_speed`: I2C or SPI bus clock frequency (in Hz)
   * **Returns:** -
@@ -1458,6 +1458,8 @@ However, if there are multiple clients on an I2C bus, then it might happen, that
 selected I2C speed is too high for other devices. In this case, force U8g2 to use the 
 speed which is acceptable for all clients: For example try "u8g2.setBusClock(100000);"
 which should work for all devices.
+
+  * **Note 3:** It depends on the uC whether to place this command before or after `u8g2.begin()`.
 
 
 ## setClipWindow
