@@ -2963,6 +2963,18 @@ u8g2_font_open_iconic_www_2x_t  [Open Iconic](fntgrpiconic)
 
 u8g2_font_streamline_interface_essential_text_t  [streamline](fntgrpstreamline)
 
+u8g2_font_profont20_tf  [Profont](fntgrpprofont)
+
+u8g2_font_profont20_tr  [Profont](fntgrpprofont)
+
+u8g2_font_profont20_tn  [Profont](fntgrpprofont)
+
+u8g2_font_profont20_mf  [Profont](fntgrpprofont)
+
+u8g2_font_profont20_mr  [Profont](fntgrpprofont)
+
+u8g2_font_profont20_mn  [Profont](fntgrpprofont)
+
 u8g2_font_callite24_tr  [Integrated Mapping Ltd](fntgrpim)
 
 u8g2_font_crox3cb_tn  [crox](fntgrpcrox)

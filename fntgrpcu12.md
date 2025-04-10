@@ -12,7 +12,11 @@
 
 Name: **cu12**
 
+ClearlyU by M. Leisher 
+
 Font download location is [here](http://sofia.nmsu.edu/~mleisher/Software/cu/).
+
+see also: https://gitlab.freedesktop.org/xorg/font/mutt-misc
 
 # Copyright
 

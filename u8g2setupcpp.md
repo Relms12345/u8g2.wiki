@@ -1,4 +1,6 @@
+
 [tocstart]: # (toc start)
+
   * [Introduction](#introduction)
     * [Using dynamically allocated page buffers](#using-dynamically-allocated-page-buffers)
     * [Constructor Name](#constructor-name)
@@ -87,6 +89,8 @@
     * [SSD1309 128X64_NONAME2](#ssd1309-128x64_noname2)
     * [SSD1309 128X64_NONAME0](#ssd1309-128x64_noname0)
     * [SSD1309 128X64_NONAME0](#ssd1309-128x64_noname0)
+    * [SSD1309 128X128_NONAME0](#ssd1309-128x128_noname0)
+    * [SSD1309 128X128_NONAME0](#ssd1309-128x128_noname0)
     * [SSD1312 128X32](#ssd1312-128x32)
     * [SSD1312 128X32](#ssd1312-128x32)
     * [SSD1312 120X32](#ssd1312-120x32)
@@ -249,7 +253,9 @@
     * [ST7571 128X128](#st7571-128x128)
     * [ST7571 128X128](#st7571-128x128)
     * [ST7571 128X96](#st7571-128x96)
+    * [ST7571 G12896](#st7571-g12896)
     * [ST7571 128X96](#st7571-128x96)
+    * [ST7571 G12896](#st7571-g12896)
     * [ST7302 122X250](#st7302-122x250)
     * [ST7586S S028HN118A](#st7586s-s028hn118a)
     * [ST7586S JLX384160](#st7586s-jlx384160)
@@ -308,6 +314,7 @@
     * [T6963 160X80](#t6963-160x80)
     * [T6963 128X128](#t6963-128x128)
     * [SSD1320 160X32](#ssd1320-160x32)
+    * [SSD1320 128X72](#ssd1320-128x72)
     * [SSD1320 160X132](#ssd1320-160x132)
     * [SSD1320 160X80](#ssd1320-160x80)
     * [SSD1320 160X80](#ssd1320-160x80)
@@ -329,6 +336,7 @@
     * [IL3820 296X128](#il3820-296x128)
     * [IL3820 V2_296X128](#il3820-v2_296x128)
     * [SED1330 240X128](#sed1330-240x128)
+    * [SED1330 240X64](#sed1330-240x64)
     * [SED1330 256X128](#sed1330-256x128)
     * [RA8835 NHD_240X128](#ra8835-nhd_240x128)
     * [RA8835 320X240](#ra8835-320x240)
@@ -6243,8 +6251,10 @@ Controller "gp1294ai", Display "256x48"  [Description]
  * U8G2_GP1294AI_256X48_1_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 256 bytes]
  * U8G2_GP1294AI_256X48_2_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [page buffer, size = 512 bytes]
  * U8G2_GP1294AI_256X48_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset]) [full framebuffer, size = 1536 bytes]
+
 ## A2PRINTER 384X240
 Controller "a2printer", Display "384x240"  [Description]
+
 # Links
  * [U8g2 C Setup](u8g2setupc)
  * [U8g2 C++ Setup](u8g2setupcpp)

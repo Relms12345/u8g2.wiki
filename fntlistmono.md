@@ -651,6 +651,12 @@
 
 ![fntpic/u8g2_font_10x20_mn_short.png](fntpic/u8g2_font_10x20_mn_short.png) u8g2_font_10x20_mn  [X11](fntgrpx11)
 
+![fntpic/u8g2_font_profont20_mf_short.png](fntpic/u8g2_font_profont20_mf_short.png) u8g2_font_profont20_mf  [Profont](fntgrpprofont)
+
+![fntpic/u8g2_font_profont20_mr_short.png](fntpic/u8g2_font_profont20_mr_short.png) u8g2_font_profont20_mr  [Profont](fntgrpprofont)
+
+![fntpic/u8g2_font_profont20_mn_short.png](fntpic/u8g2_font_profont20_mn_short.png) u8g2_font_profont20_mn  [Profont](fntgrpprofont)
+
 ![fntpic/u8g2_font_crox3cb_mn_short.png](fntpic/u8g2_font_crox3cb_mn_short.png) u8g2_font_crox3cb_mn  [crox](fntgrpcrox)
 
 ![fntpic/u8g2_font_crox3c_mn_short.png](fntpic/u8g2_font_crox3c_mn_short.png) u8g2_font_crox3c_mn  [crox](fntgrpcrox)

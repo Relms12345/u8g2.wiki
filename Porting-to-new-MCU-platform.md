@@ -7,6 +7,7 @@
     * [Notes ](#notes-)
   * [Communication Callback (e.g. u8x8_byte_hw_i2c)](#communication-callback-eg-u8x8_byte_hw_i2c)
     * [Hardware SPI Communication](#hardware-spi-communication)
+    * [DMA SPI Communication](#dma-spi-communication)
     * [Hardware I2C Communication](#hardware-i2c-communication)
   * [U8g2 Startup](#u8g2-startup)
   * [System specific U8g2 ports](#system-specific-u8g2-ports)
