@@ -2709,6 +2709,18 @@ u8g2_font_open_iconic_arrow_2x_t  [Open Iconic](fntgrpiconic)
 
 u8g2_font_open_iconic_other_2x_t  [Open Iconic](fntgrpiconic)
 
+u8g2_font_profont18_tf  [Profont](fntgrpprofont)
+
+u8g2_font_profont18_tr  [Profont](fntgrpprofont)
+
+u8g2_font_profont18_tn  [Profont](fntgrpprofont)
+
+u8g2_font_profont18_mf  [Profont](fntgrpprofont)
+
+u8g2_font_profont18_mr  [Profont](fntgrpprofont)
+
+u8g2_font_profont18_mn  [Profont](fntgrpprofont)
+
 u8g2_font_profont22_tf  [Profont](fntgrpprofont)
 
 u8g2_font_profont22_tr  [Profont](fntgrpprofont)
@@ -2862,6 +2874,18 @@ u8g2_font_fur14_t_symbol  [Free Universal](fntgrpfreeuniversal)
 
 ## 15 Pixel Height
 
+u8g2_font_profont19_tf  [Profont](fntgrpprofont)
+
+u8g2_font_profont19_tr  [Profont](fntgrpprofont)
+
+u8g2_font_profont19_tn  [Profont](fntgrpprofont)
+
+u8g2_font_profont19_mf  [Profont](fntgrpprofont)
+
+u8g2_font_profont19_mr  [Profont](fntgrpprofont)
+
+u8g2_font_profont19_mn  [Profont](fntgrpprofont)
+
 u8g2_font_spleen12x24_mf  [Spleen](fntgrpspleen)
 
 u8g2_font_spleen12x24_mr  [Spleen](fntgrpspleen)
@@ -2974,6 +2998,18 @@ u8g2_font_profont20_mf  [Profont](fntgrpprofont)
 u8g2_font_profont20_mr  [Profont](fntgrpprofont)
 
 u8g2_font_profont20_mn  [Profont](fntgrpprofont)
+
+u8g2_font_profont21_tf  [Profont](fntgrpprofont)
+
+u8g2_font_profont21_tr  [Profont](fntgrpprofont)
+
+u8g2_font_profont21_tn  [Profont](fntgrpprofont)
+
+u8g2_font_profont21_mf  [Profont](fntgrpprofont)
+
+u8g2_font_profont21_mr  [Profont](fntgrpprofont)
+
+u8g2_font_profont21_mn  [Profont](fntgrpprofont)
 
 u8g2_font_callite24_tr  [Integrated Mapping Ltd](fntgrpim)
 

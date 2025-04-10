@@ -613,6 +613,12 @@
 
 ![fntpic/u8g2_font_t0_18b_mn_short.png](fntpic/u8g2_font_t0_18b_mn_short.png) u8g2_font_t0_18b_mn  [UW ttyp0](fntgrpttyp0)
 
+![fntpic/u8g2_font_profont18_mf_short.png](fntpic/u8g2_font_profont18_mf_short.png) u8g2_font_profont18_mf  [Profont](fntgrpprofont)
+
+![fntpic/u8g2_font_profont18_mr_short.png](fntpic/u8g2_font_profont18_mr_short.png) u8g2_font_profont18_mr  [Profont](fntgrpprofont)
+
+![fntpic/u8g2_font_profont18_mn_short.png](fntpic/u8g2_font_profont18_mn_short.png) u8g2_font_profont18_mn  [Profont](fntgrpprofont)
+
 ![fntpic/u8g2_font_profont22_mf_short.png](fntpic/u8g2_font_profont22_mf_short.png) u8g2_font_profont22_mf  [Profont](fntgrpprofont)
 
 ![fntpic/u8g2_font_profont22_mr_short.png](fntpic/u8g2_font_profont22_mr_short.png) u8g2_font_profont22_mr  [Profont](fntgrpprofont)
@@ -629,6 +635,12 @@
 
 
 ## 15 Pixel Height
+
+![fntpic/u8g2_font_profont19_mf_short.png](fntpic/u8g2_font_profont19_mf_short.png) u8g2_font_profont19_mf  [Profont](fntgrpprofont)
+
+![fntpic/u8g2_font_profont19_mr_short.png](fntpic/u8g2_font_profont19_mr_short.png) u8g2_font_profont19_mr  [Profont](fntgrpprofont)
+
+![fntpic/u8g2_font_profont19_mn_short.png](fntpic/u8g2_font_profont19_mn_short.png) u8g2_font_profont19_mn  [Profont](fntgrpprofont)
 
 ![fntpic/u8g2_font_spleen12x24_mf_short.png](fntpic/u8g2_font_spleen12x24_mf_short.png) u8g2_font_spleen12x24_mf  [Spleen](fntgrpspleen)
 
@@ -656,6 +668,12 @@
 ![fntpic/u8g2_font_profont20_mr_short.png](fntpic/u8g2_font_profont20_mr_short.png) u8g2_font_profont20_mr  [Profont](fntgrpprofont)
 
 ![fntpic/u8g2_font_profont20_mn_short.png](fntpic/u8g2_font_profont20_mn_short.png) u8g2_font_profont20_mn  [Profont](fntgrpprofont)
+
+![fntpic/u8g2_font_profont21_mf_short.png](fntpic/u8g2_font_profont21_mf_short.png) u8g2_font_profont21_mf  [Profont](fntgrpprofont)
+
+![fntpic/u8g2_font_profont21_mr_short.png](fntpic/u8g2_font_profont21_mr_short.png) u8g2_font_profont21_mr  [Profont](fntgrpprofont)
+
+![fntpic/u8g2_font_profont21_mn_short.png](fntpic/u8g2_font_profont21_mn_short.png) u8g2_font_profont21_mn  [Profont](fntgrpprofont)
 
 ![fntpic/u8g2_font_crox3cb_mn_short.png](fntpic/u8g2_font_crox3cb_mn_short.png) u8g2_font_crox3cb_mn  [crox](fntgrpcrox)
 
