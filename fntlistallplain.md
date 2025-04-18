@@ -835,6 +835,18 @@ u8g2_font_profont12_mr  [Profont](fntgrpprofont)
 
 u8g2_font_profont12_mn  [Profont](fntgrpprofont)
 
+u8g2_font_aldrich11_tf  [Cinefi](fntgrpcinefi)
+
+u8g2_font_aldrich11_tr  [Cinefi](fntgrpcinefi)
+
+u8g2_font_aldrich11_tn  [Cinefi](fntgrpcinefi)
+
+u8g2_font_aldrich11_hf  [Cinefi](fntgrpcinefi)
+
+u8g2_font_aldrich11_hr  [Cinefi](fntgrpcinefi)
+
+u8g2_font_aldrich11_hn  [Cinefi](fntgrpcinefi)
+
 u8g2_font_samim_10_t_all  [Persian](fntgrppersian)
 
 u8g2_font_samim_fd_10_t_all  [Persian](fntgrppersian)
@@ -1151,6 +1163,18 @@ u8g2_font_profont15_mf  [Profont](fntgrpprofont)
 u8g2_font_profont15_mr  [Profont](fntgrpprofont)
 
 u8g2_font_profont15_mn  [Profont](fntgrpprofont)
+
+u8g2_font_aldrich13_tf  [Cinefi](fntgrpcinefi)
+
+u8g2_font_aldrich13_tr  [Cinefi](fntgrpcinefi)
+
+u8g2_font_aldrich13_tn  [Cinefi](fntgrpcinefi)
+
+u8g2_font_aldrich13_hf  [Cinefi](fntgrpcinefi)
+
+u8g2_font_aldrich13_hr  [Cinefi](fntgrpcinefi)
+
+u8g2_font_aldrich13_hn  [Cinefi](fntgrpcinefi)
 
 u8g2_font_samim_12_t_all  [Persian](fntgrppersian)
 
@@ -2064,6 +2088,18 @@ u8g2_font_profont17_mr  [Profont](fntgrpprofont)
 
 u8g2_font_profont17_mn  [Profont](fntgrpprofont)
 
+u8g2_font_aldrich15_tf  [Cinefi](fntgrpcinefi)
+
+u8g2_font_aldrich15_tr  [Cinefi](fntgrpcinefi)
+
+u8g2_font_aldrich15_tn  [Cinefi](fntgrpcinefi)
+
+u8g2_font_aldrich15_hf  [Cinefi](fntgrpcinefi)
+
+u8g2_font_aldrich15_hr  [Cinefi](fntgrpcinefi)
+
+u8g2_font_aldrich15_hn  [Cinefi](fntgrpcinefi)
+
 u8g2_font_shylock_nbp_tf  [NBP](fntgrpnbp)
 
 u8g2_font_shylock_nbp_tr  [NBP](fntgrpnbp)
@@ -2369,6 +2405,18 @@ u8g2_font_t0_16b_tn  [UW ttyp0](fntgrpttyp0)
 
 u8g2_font_t0_16b_mn  [UW ttyp0](fntgrpttyp0)
 
+u8g2_font_aldrich17_tf  [Cinefi](fntgrpcinefi)
+
+u8g2_font_aldrich17_tr  [Cinefi](fntgrpcinefi)
+
+u8g2_font_aldrich17_tn  [Cinefi](fntgrpcinefi)
+
+u8g2_font_aldrich17_hf  [Cinefi](fntgrpcinefi)
+
+u8g2_font_aldrich17_hr  [Cinefi](fntgrpcinefi)
+
+u8g2_font_aldrich17_hn  [Cinefi](fntgrpcinefi)
+
 u8g2_font_samim_16_t_all  [Persian](fntgrppersian)
 
 u8g2_font_samim_fd_16_t_all  [Persian](fntgrppersian)
@@ -2603,6 +2651,18 @@ u8g2_font_t0_22b_mf  [UW ttyp0](fntgrpttyp0)
 u8g2_font_t0_22b_mr  [UW ttyp0](fntgrpttyp0)
 
 u8g2_font_t0_22b_me  [UW ttyp0](fntgrpttyp0)
+
+u8g2_font_aldrich19_tf  [Cinefi](fntgrpcinefi)
+
+u8g2_font_aldrich19_tr  [Cinefi](fntgrpcinefi)
+
+u8g2_font_aldrich19_tn  [Cinefi](fntgrpcinefi)
+
+u8g2_font_aldrich19_hf  [Cinefi](fntgrpcinefi)
+
+u8g2_font_aldrich19_hr  [Cinefi](fntgrpcinefi)
+
+u8g2_font_aldrich19_hn  [Cinefi](fntgrpcinefi)
 
 u8g2_font_crox2cb_tn  [crox](fntgrpcrox)
 
@@ -2885,6 +2945,18 @@ u8g2_font_profont19_mf  [Profont](fntgrpprofont)
 u8g2_font_profont19_mr  [Profont](fntgrpprofont)
 
 u8g2_font_profont19_mn  [Profont](fntgrpprofont)
+
+u8g2_font_aldrich21_tf  [Cinefi](fntgrpcinefi)
+
+u8g2_font_aldrich21_tr  [Cinefi](fntgrpcinefi)
+
+u8g2_font_aldrich21_tn  [Cinefi](fntgrpcinefi)
+
+u8g2_font_aldrich21_hf  [Cinefi](fntgrpcinefi)
+
+u8g2_font_aldrich21_hr  [Cinefi](fntgrpcinefi)
+
+u8g2_font_aldrich21_hn  [Cinefi](fntgrpcinefi)
 
 u8g2_font_spleen12x24_mf  [Spleen](fntgrpspleen)
 

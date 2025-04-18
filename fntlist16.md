@@ -85,6 +85,18 @@
 
 ![fntpic/u8g2_font_t0_22b_me_short.png](fntpic/u8g2_font_t0_22b_me_short.png) u8g2_font_t0_22b_me  [UW ttyp0](fntgrpttyp0)
 
+![fntpic/u8g2_font_aldrich19_tf_short.png](fntpic/u8g2_font_aldrich19_tf_short.png) u8g2_font_aldrich19_tf  [Cinefi](fntgrpcinefi)
+
+![fntpic/u8g2_font_aldrich19_tr_short.png](fntpic/u8g2_font_aldrich19_tr_short.png) u8g2_font_aldrich19_tr  [Cinefi](fntgrpcinefi)
+
+![fntpic/u8g2_font_aldrich19_tn_short.png](fntpic/u8g2_font_aldrich19_tn_short.png) u8g2_font_aldrich19_tn  [Cinefi](fntgrpcinefi)
+
+![fntpic/u8g2_font_aldrich19_hf_short.png](fntpic/u8g2_font_aldrich19_hf_short.png) u8g2_font_aldrich19_hf  [Cinefi](fntgrpcinefi)
+
+![fntpic/u8g2_font_aldrich19_hr_short.png](fntpic/u8g2_font_aldrich19_hr_short.png) u8g2_font_aldrich19_hr  [Cinefi](fntgrpcinefi)
+
+![fntpic/u8g2_font_aldrich19_hn_short.png](fntpic/u8g2_font_aldrich19_hn_short.png) u8g2_font_aldrich19_hn  [Cinefi](fntgrpcinefi)
+
 ![fntpic/u8g2_font_crox2cb_tn_short.png](fntpic/u8g2_font_crox2cb_tn_short.png) u8g2_font_crox2cb_tn  [crox](fntgrpcrox)
 
 ![fntpic/u8g2_font_crox2cb_mn_short.png](fntpic/u8g2_font_crox2cb_mn_short.png) u8g2_font_crox2cb_mn  [crox](fntgrpcrox)
@@ -366,6 +378,18 @@
 ![fntpic/u8g2_font_profont19_mr_short.png](fntpic/u8g2_font_profont19_mr_short.png) u8g2_font_profont19_mr  [Profont](fntgrpprofont)
 
 ![fntpic/u8g2_font_profont19_mn_short.png](fntpic/u8g2_font_profont19_mn_short.png) u8g2_font_profont19_mn  [Profont](fntgrpprofont)
+
+![fntpic/u8g2_font_aldrich21_tf_short.png](fntpic/u8g2_font_aldrich21_tf_short.png) u8g2_font_aldrich21_tf  [Cinefi](fntgrpcinefi)
+
+![fntpic/u8g2_font_aldrich21_tr_short.png](fntpic/u8g2_font_aldrich21_tr_short.png) u8g2_font_aldrich21_tr  [Cinefi](fntgrpcinefi)
+
+![fntpic/u8g2_font_aldrich21_tn_short.png](fntpic/u8g2_font_aldrich21_tn_short.png) u8g2_font_aldrich21_tn  [Cinefi](fntgrpcinefi)
+
+![fntpic/u8g2_font_aldrich21_hf_short.png](fntpic/u8g2_font_aldrich21_hf_short.png) u8g2_font_aldrich21_hf  [Cinefi](fntgrpcinefi)
+
+![fntpic/u8g2_font_aldrich21_hr_short.png](fntpic/u8g2_font_aldrich21_hr_short.png) u8g2_font_aldrich21_hr  [Cinefi](fntgrpcinefi)
+
+![fntpic/u8g2_font_aldrich21_hn_short.png](fntpic/u8g2_font_aldrich21_hn_short.png) u8g2_font_aldrich21_hn  [Cinefi](fntgrpcinefi)
 
 ![fntpic/u8g2_font_spleen12x24_mf_short.png](fntpic/u8g2_font_spleen12x24_mf_short.png) u8g2_font_spleen12x24_mf  [Spleen](fntgrpspleen)
 
