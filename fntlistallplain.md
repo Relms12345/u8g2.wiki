@@ -1,67 +1,3 @@
-
-[tocstart]: # (toc start)
-
-  * [U8g2 Font List](#u8g2-font-list)
-  * [U8g2 Font names](#u8g2-font-names)
-  * [All U8g2 Fonts, Capital A Height](#all-u8g2-fonts-capital-a-height)
-    * [3 Pixel Height](#3-pixel-height)
-    * [4 Pixel Height](#4-pixel-height)
-    * [5 Pixel Height](#5-pixel-height)
-    * [6 Pixel Height](#6-pixel-height)
-    * [7 Pixel Height](#7-pixel-height)
-    * [8 Pixel Height](#8-pixel-height)
-    * [9 Pixel Height](#9-pixel-height)
-    * [10 Pixel Height](#10-pixel-height)
-    * [11 Pixel Height](#11-pixel-height)
-    * [12 Pixel Height](#12-pixel-height)
-    * [13 Pixel Height](#13-pixel-height)
-    * [14 Pixel Height](#14-pixel-height)
-    * [15 Pixel Height](#15-pixel-height)
-    * [16 Pixel Height](#16-pixel-height)
-    * [17 Pixel Height](#17-pixel-height)
-    * [18 Pixel Height](#18-pixel-height)
-    * [19 Pixel Height](#19-pixel-height)
-    * [20 Pixel Height](#20-pixel-height)
-    * [21 Pixel Height](#21-pixel-height)
-    * [22 Pixel Height](#22-pixel-height)
-    * [23 Pixel Height](#23-pixel-height)
-    * [24 Pixel Height](#24-pixel-height)
-    * [25 Pixel Height](#25-pixel-height)
-    * [26 Pixel Height](#26-pixel-height)
-    * [27 Pixel Height](#27-pixel-height)
-    * [28 Pixel Height](#28-pixel-height)
-    * [29 Pixel Height](#29-pixel-height)
-    * [30 Pixel Height](#30-pixel-height)
-    * [32 Pixel Height](#32-pixel-height)
-    * [33 Pixel Height](#33-pixel-height)
-    * [34 Pixel Height](#34-pixel-height)
-    * [35 Pixel Height](#35-pixel-height)
-    * [36 Pixel Height](#36-pixel-height)
-    * [38 Pixel Height](#38-pixel-height)
-    * [39 Pixel Height](#39-pixel-height)
-    * [40 Pixel Height](#40-pixel-height)
-    * [41 Pixel Height](#41-pixel-height)
-    * [42 Pixel Height](#42-pixel-height)
-    * [43 Pixel Height](#43-pixel-height)
-    * [46 Pixel Height](#46-pixel-height)
-    * [48 Pixel Height](#48-pixel-height)
-    * [49 Pixel Height](#49-pixel-height)
-    * [50 Pixel Height](#50-pixel-height)
-    * [52 Pixel Height](#52-pixel-height)
-    * [53 Pixel Height](#53-pixel-height)
-    * [54 Pixel Height](#54-pixel-height)
-    * [56 Pixel Height](#56-pixel-height)
-    * [57 Pixel Height](#57-pixel-height)
-    * [58 Pixel Height](#58-pixel-height)
-    * [61 Pixel Height](#61-pixel-height)
-    * [62 Pixel Height](#62-pixel-height)
-    * [63 Pixel Height](#63-pixel-height)
-    * [64 Pixel Height](#64-pixel-height)
-    * [78 Pixel Height](#78-pixel-height)
-    * [92 Pixel Height](#92-pixel-height)
-
-[tocend]: # (toc end)
-
 # U8g2 Font List
 
 This page contains the name of all existing fonts.
@@ -841,11 +777,17 @@ u8g2_font_aldrich11_tr  [Cinefi](fntgrpcinefi)
 
 u8g2_font_aldrich11_tn  [Cinefi](fntgrpcinefi)
 
-u8g2_font_aldrich11_hf  [Cinefi](fntgrpcinefi)
+u8g2_font_encodesans11_tf  [Cinefi](fntgrpcinefi)
 
-u8g2_font_aldrich11_hr  [Cinefi](fntgrpcinefi)
+u8g2_font_encodesans11_tr  [Cinefi](fntgrpcinefi)
 
-u8g2_font_aldrich11_hn  [Cinefi](fntgrpcinefi)
+u8g2_font_encodesans11_tn  [Cinefi](fntgrpcinefi)
+
+u8g2_font_oxanium11_tf  [Cinefi](fntgrpcinefi)
+
+u8g2_font_oxanium11_tr  [Cinefi](fntgrpcinefi)
+
+u8g2_font_oxanium11_tn  [Cinefi](fntgrpcinefi)
 
 u8g2_font_samim_10_t_all  [Persian](fntgrppersian)
 
@@ -1169,12 +1111,6 @@ u8g2_font_aldrich13_tf  [Cinefi](fntgrpcinefi)
 u8g2_font_aldrich13_tr  [Cinefi](fntgrpcinefi)
 
 u8g2_font_aldrich13_tn  [Cinefi](fntgrpcinefi)
-
-u8g2_font_aldrich13_hf  [Cinefi](fntgrpcinefi)
-
-u8g2_font_aldrich13_hr  [Cinefi](fntgrpcinefi)
-
-u8g2_font_aldrich13_hn  [Cinefi](fntgrpcinefi)
 
 u8g2_font_samim_12_t_all  [Persian](fntgrppersian)
 
@@ -1578,6 +1514,18 @@ u8g2_font_t0_16b_mf  [UW ttyp0](fntgrpttyp0)
 u8g2_font_t0_16b_mr  [UW ttyp0](fntgrpttyp0)
 
 u8g2_font_t0_16b_me  [UW ttyp0](fntgrpttyp0)
+
+u8g2_font_encodesans13_tf  [Cinefi](fntgrpcinefi)
+
+u8g2_font_encodesans13_tr  [Cinefi](fntgrpcinefi)
+
+u8g2_font_encodesans13_tn  [Cinefi](fntgrpcinefi)
+
+u8g2_font_oxanium13_tf  [Cinefi](fntgrpcinefi)
+
+u8g2_font_oxanium13_tr  [Cinefi](fntgrpcinefi)
+
+u8g2_font_oxanium13_tn  [Cinefi](fntgrpcinefi)
 
 u8g2_font_samim_14_t_all  [Persian](fntgrppersian)
 
@@ -2094,11 +2042,17 @@ u8g2_font_aldrich15_tr  [Cinefi](fntgrpcinefi)
 
 u8g2_font_aldrich15_tn  [Cinefi](fntgrpcinefi)
 
-u8g2_font_aldrich15_hf  [Cinefi](fntgrpcinefi)
+u8g2_font_encodesans15_tf  [Cinefi](fntgrpcinefi)
 
-u8g2_font_aldrich15_hr  [Cinefi](fntgrpcinefi)
+u8g2_font_encodesans15_tr  [Cinefi](fntgrpcinefi)
 
-u8g2_font_aldrich15_hn  [Cinefi](fntgrpcinefi)
+u8g2_font_encodesans15_tn  [Cinefi](fntgrpcinefi)
+
+u8g2_font_oxanium15_tf  [Cinefi](fntgrpcinefi)
+
+u8g2_font_oxanium15_tr  [Cinefi](fntgrpcinefi)
+
+u8g2_font_oxanium15_tn  [Cinefi](fntgrpcinefi)
 
 u8g2_font_shylock_nbp_tf  [NBP](fntgrpnbp)
 
@@ -2411,11 +2365,11 @@ u8g2_font_aldrich17_tr  [Cinefi](fntgrpcinefi)
 
 u8g2_font_aldrich17_tn  [Cinefi](fntgrpcinefi)
 
-u8g2_font_aldrich17_hf  [Cinefi](fntgrpcinefi)
+u8g2_font_oxanium17_tf  [Cinefi](fntgrpcinefi)
 
-u8g2_font_aldrich17_hr  [Cinefi](fntgrpcinefi)
+u8g2_font_oxanium17_tr  [Cinefi](fntgrpcinefi)
 
-u8g2_font_aldrich17_hn  [Cinefi](fntgrpcinefi)
+u8g2_font_oxanium17_tn  [Cinefi](fntgrpcinefi)
 
 u8g2_font_samim_16_t_all  [Persian](fntgrppersian)
 
@@ -2658,11 +2612,17 @@ u8g2_font_aldrich19_tr  [Cinefi](fntgrpcinefi)
 
 u8g2_font_aldrich19_tn  [Cinefi](fntgrpcinefi)
 
-u8g2_font_aldrich19_hf  [Cinefi](fntgrpcinefi)
+u8g2_font_encodesans17_tf  [Cinefi](fntgrpcinefi)
 
-u8g2_font_aldrich19_hr  [Cinefi](fntgrpcinefi)
+u8g2_font_encodesans17_tr  [Cinefi](fntgrpcinefi)
 
-u8g2_font_aldrich19_hn  [Cinefi](fntgrpcinefi)
+u8g2_font_encodesans17_tn  [Cinefi](fntgrpcinefi)
+
+u8g2_font_oxanium19_tf  [Cinefi](fntgrpcinefi)
+
+u8g2_font_oxanium19_tr  [Cinefi](fntgrpcinefi)
+
+u8g2_font_oxanium19_tn  [Cinefi](fntgrpcinefi)
 
 u8g2_font_crox2cb_tn  [crox](fntgrpcrox)
 
@@ -2792,6 +2752,12 @@ u8g2_font_profont22_mf  [Profont](fntgrpprofont)
 u8g2_font_profont22_mr  [Profont](fntgrpprofont)
 
 u8g2_font_profont22_mn  [Profont](fntgrpprofont)
+
+u8g2_font_encodesans19_tf  [Cinefi](fntgrpcinefi)
+
+u8g2_font_encodesans19_tr  [Cinefi](fntgrpcinefi)
+
+u8g2_font_encodesans19_tn  [Cinefi](fntgrpcinefi)
 
 u8g2_font_calibration_gothic_nbp_tf  [NBP](fntgrpnbp)
 
@@ -2952,11 +2918,11 @@ u8g2_font_aldrich21_tr  [Cinefi](fntgrpcinefi)
 
 u8g2_font_aldrich21_tn  [Cinefi](fntgrpcinefi)
 
-u8g2_font_aldrich21_hf  [Cinefi](fntgrpcinefi)
+u8g2_font_oxanium21_tf  [Cinefi](fntgrpcinefi)
 
-u8g2_font_aldrich21_hr  [Cinefi](fntgrpcinefi)
+u8g2_font_oxanium21_tr  [Cinefi](fntgrpcinefi)
 
-u8g2_font_aldrich21_hn  [Cinefi](fntgrpcinefi)
+u8g2_font_oxanium21_tn  [Cinefi](fntgrpcinefi)
 
 u8g2_font_spleen12x24_mf  [Spleen](fntgrpspleen)
 
@@ -3082,6 +3048,12 @@ u8g2_font_profont21_mf  [Profont](fntgrpprofont)
 u8g2_font_profont21_mr  [Profont](fntgrpprofont)
 
 u8g2_font_profont21_mn  [Profont](fntgrpprofont)
+
+u8g2_font_encodesans21_tf  [Cinefi](fntgrpcinefi)
+
+u8g2_font_encodesans21_tr  [Cinefi](fntgrpcinefi)
+
+u8g2_font_encodesans21_tn  [Cinefi](fntgrpcinefi)
 
 u8g2_font_callite24_tr  [Integrated Mapping Ltd](fntgrpim)
 

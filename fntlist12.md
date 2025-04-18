@@ -1,16 +1,4 @@
 
-[tocstart]: # (toc start)
-
-  * [U8g2 Font List](#u8g2-font-list)
-  * [U8g2 Font Names](#u8g2-font-names)
-  * [U8g2 Fonts, Capital A Height 9..12](#u8g2-fonts-capital-a-height-912)
-    * [9 Pixel Height](#9-pixel-height)
-    * [10 Pixel Height](#10-pixel-height)
-    * [11 Pixel Height](#11-pixel-height)
-    * [12 Pixel Height](#12-pixel-height)
-
-[tocend]: # (toc end)
-
 # U8g2 Font List
 
  * [Font List 3-8 Pixel Height](fntlist8)
@@ -220,12 +208,6 @@
 ![fntpic/u8g2_font_aldrich13_tr_short.png](fntpic/u8g2_font_aldrich13_tr_short.png) u8g2_font_aldrich13_tr  [Cinefi](fntgrpcinefi)
 
 ![fntpic/u8g2_font_aldrich13_tn_short.png](fntpic/u8g2_font_aldrich13_tn_short.png) u8g2_font_aldrich13_tn  [Cinefi](fntgrpcinefi)
-
-![fntpic/u8g2_font_aldrich13_hf_short.png](fntpic/u8g2_font_aldrich13_hf_short.png) u8g2_font_aldrich13_hf  [Cinefi](fntgrpcinefi)
-
-![fntpic/u8g2_font_aldrich13_hr_short.png](fntpic/u8g2_font_aldrich13_hr_short.png) u8g2_font_aldrich13_hr  [Cinefi](fntgrpcinefi)
-
-![fntpic/u8g2_font_aldrich13_hn_short.png](fntpic/u8g2_font_aldrich13_hn_short.png) u8g2_font_aldrich13_hn  [Cinefi](fntgrpcinefi)
 
 ![fntpic/u8g2_font_samim_12_t_all_short.png](fntpic/u8g2_font_samim_12_t_all_short.png) u8g2_font_samim_12_t_all  [Persian](fntgrppersian)
 
@@ -629,6 +611,18 @@
 ![fntpic/u8g2_font_t0_16b_mr_short.png](fntpic/u8g2_font_t0_16b_mr_short.png) u8g2_font_t0_16b_mr  [UW ttyp0](fntgrpttyp0)
 
 ![fntpic/u8g2_font_t0_16b_me_short.png](fntpic/u8g2_font_t0_16b_me_short.png) u8g2_font_t0_16b_me  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_encodesans13_tf_short.png](fntpic/u8g2_font_encodesans13_tf_short.png) u8g2_font_encodesans13_tf  [Cinefi](fntgrpcinefi)
+
+![fntpic/u8g2_font_encodesans13_tr_short.png](fntpic/u8g2_font_encodesans13_tr_short.png) u8g2_font_encodesans13_tr  [Cinefi](fntgrpcinefi)
+
+![fntpic/u8g2_font_encodesans13_tn_short.png](fntpic/u8g2_font_encodesans13_tn_short.png) u8g2_font_encodesans13_tn  [Cinefi](fntgrpcinefi)
+
+![fntpic/u8g2_font_oxanium13_tf_short.png](fntpic/u8g2_font_oxanium13_tf_short.png) u8g2_font_oxanium13_tf  [Cinefi](fntgrpcinefi)
+
+![fntpic/u8g2_font_oxanium13_tr_short.png](fntpic/u8g2_font_oxanium13_tr_short.png) u8g2_font_oxanium13_tr  [Cinefi](fntgrpcinefi)
+
+![fntpic/u8g2_font_oxanium13_tn_short.png](fntpic/u8g2_font_oxanium13_tn_short.png) u8g2_font_oxanium13_tn  [Cinefi](fntgrpcinefi)
 
 ![fntpic/u8g2_font_samim_14_t_all_short.png](fntpic/u8g2_font_samim_14_t_all_short.png) u8g2_font_samim_14_t_all  [Persian](fntgrppersian)
 
@@ -1145,11 +1139,17 @@
 
 ![fntpic/u8g2_font_aldrich15_tn_short.png](fntpic/u8g2_font_aldrich15_tn_short.png) u8g2_font_aldrich15_tn  [Cinefi](fntgrpcinefi)
 
-![fntpic/u8g2_font_aldrich15_hf_short.png](fntpic/u8g2_font_aldrich15_hf_short.png) u8g2_font_aldrich15_hf  [Cinefi](fntgrpcinefi)
+![fntpic/u8g2_font_encodesans15_tf_short.png](fntpic/u8g2_font_encodesans15_tf_short.png) u8g2_font_encodesans15_tf  [Cinefi](fntgrpcinefi)
 
-![fntpic/u8g2_font_aldrich15_hr_short.png](fntpic/u8g2_font_aldrich15_hr_short.png) u8g2_font_aldrich15_hr  [Cinefi](fntgrpcinefi)
+![fntpic/u8g2_font_encodesans15_tr_short.png](fntpic/u8g2_font_encodesans15_tr_short.png) u8g2_font_encodesans15_tr  [Cinefi](fntgrpcinefi)
 
-![fntpic/u8g2_font_aldrich15_hn_short.png](fntpic/u8g2_font_aldrich15_hn_short.png) u8g2_font_aldrich15_hn  [Cinefi](fntgrpcinefi)
+![fntpic/u8g2_font_encodesans15_tn_short.png](fntpic/u8g2_font_encodesans15_tn_short.png) u8g2_font_encodesans15_tn  [Cinefi](fntgrpcinefi)
+
+![fntpic/u8g2_font_oxanium15_tf_short.png](fntpic/u8g2_font_oxanium15_tf_short.png) u8g2_font_oxanium15_tf  [Cinefi](fntgrpcinefi)
+
+![fntpic/u8g2_font_oxanium15_tr_short.png](fntpic/u8g2_font_oxanium15_tr_short.png) u8g2_font_oxanium15_tr  [Cinefi](fntgrpcinefi)
+
+![fntpic/u8g2_font_oxanium15_tn_short.png](fntpic/u8g2_font_oxanium15_tn_short.png) u8g2_font_oxanium15_tn  [Cinefi](fntgrpcinefi)
 
 ![fntpic/u8g2_font_shylock_nbp_tf_short.png](fntpic/u8g2_font_shylock_nbp_tf_short.png) u8g2_font_shylock_nbp_tf  [NBP](fntgrpnbp)
 
@@ -1462,11 +1462,11 @@
 
 ![fntpic/u8g2_font_aldrich17_tn_short.png](fntpic/u8g2_font_aldrich17_tn_short.png) u8g2_font_aldrich17_tn  [Cinefi](fntgrpcinefi)
 
-![fntpic/u8g2_font_aldrich17_hf_short.png](fntpic/u8g2_font_aldrich17_hf_short.png) u8g2_font_aldrich17_hf  [Cinefi](fntgrpcinefi)
+![fntpic/u8g2_font_oxanium17_tf_short.png](fntpic/u8g2_font_oxanium17_tf_short.png) u8g2_font_oxanium17_tf  [Cinefi](fntgrpcinefi)
 
-![fntpic/u8g2_font_aldrich17_hr_short.png](fntpic/u8g2_font_aldrich17_hr_short.png) u8g2_font_aldrich17_hr  [Cinefi](fntgrpcinefi)
+![fntpic/u8g2_font_oxanium17_tr_short.png](fntpic/u8g2_font_oxanium17_tr_short.png) u8g2_font_oxanium17_tr  [Cinefi](fntgrpcinefi)
 
-![fntpic/u8g2_font_aldrich17_hn_short.png](fntpic/u8g2_font_aldrich17_hn_short.png) u8g2_font_aldrich17_hn  [Cinefi](fntgrpcinefi)
+![fntpic/u8g2_font_oxanium17_tn_short.png](fntpic/u8g2_font_oxanium17_tn_short.png) u8g2_font_oxanium17_tn  [Cinefi](fntgrpcinefi)
 
 ![fntpic/u8g2_font_samim_16_t_all_short.png](fntpic/u8g2_font_samim_16_t_all_short.png) u8g2_font_samim_16_t_all  [Persian](fntgrppersian)
 

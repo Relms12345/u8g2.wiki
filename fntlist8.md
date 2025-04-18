@@ -1,18 +1,4 @@
 
-[tocstart]: # (toc start)
-
-  * [U8g2 Font List](#u8g2-font-list)
-  * [U8g2 Font Names](#u8g2-font-names)
-  * [U8g2 Fonts, Capital A Height 3..8](#u8g2-fonts-capital-a-height-38)
-    * [3 Pixel Height](#3-pixel-height)
-    * [4 Pixel Height](#4-pixel-height)
-    * [5 Pixel Height](#5-pixel-height)
-    * [6 Pixel Height](#6-pixel-height)
-    * [7 Pixel Height](#7-pixel-height)
-    * [8 Pixel Height](#8-pixel-height)
-
-[tocend]: # (toc end)
-
 # U8g2 Font List
 
  * Font List 3-8 Pixel Height (this page)
@@ -784,11 +770,17 @@
 
 ![fntpic/u8g2_font_aldrich11_tn_short.png](fntpic/u8g2_font_aldrich11_tn_short.png) u8g2_font_aldrich11_tn  [Cinefi](fntgrpcinefi)
 
-![fntpic/u8g2_font_aldrich11_hf_short.png](fntpic/u8g2_font_aldrich11_hf_short.png) u8g2_font_aldrich11_hf  [Cinefi](fntgrpcinefi)
+![fntpic/u8g2_font_encodesans11_tf_short.png](fntpic/u8g2_font_encodesans11_tf_short.png) u8g2_font_encodesans11_tf  [Cinefi](fntgrpcinefi)
 
-![fntpic/u8g2_font_aldrich11_hr_short.png](fntpic/u8g2_font_aldrich11_hr_short.png) u8g2_font_aldrich11_hr  [Cinefi](fntgrpcinefi)
+![fntpic/u8g2_font_encodesans11_tr_short.png](fntpic/u8g2_font_encodesans11_tr_short.png) u8g2_font_encodesans11_tr  [Cinefi](fntgrpcinefi)
 
-![fntpic/u8g2_font_aldrich11_hn_short.png](fntpic/u8g2_font_aldrich11_hn_short.png) u8g2_font_aldrich11_hn  [Cinefi](fntgrpcinefi)
+![fntpic/u8g2_font_encodesans11_tn_short.png](fntpic/u8g2_font_encodesans11_tn_short.png) u8g2_font_encodesans11_tn  [Cinefi](fntgrpcinefi)
+
+![fntpic/u8g2_font_oxanium11_tf_short.png](fntpic/u8g2_font_oxanium11_tf_short.png) u8g2_font_oxanium11_tf  [Cinefi](fntgrpcinefi)
+
+![fntpic/u8g2_font_oxanium11_tr_short.png](fntpic/u8g2_font_oxanium11_tr_short.png) u8g2_font_oxanium11_tr  [Cinefi](fntgrpcinefi)
+
+![fntpic/u8g2_font_oxanium11_tn_short.png](fntpic/u8g2_font_oxanium11_tn_short.png) u8g2_font_oxanium11_tn  [Cinefi](fntgrpcinefi)
 
 ![fntpic/u8g2_font_samim_10_t_all_short.png](fntpic/u8g2_font_samim_10_t_all_short.png) u8g2_font_samim_10_t_all  [Persian](fntgrppersian)
 
