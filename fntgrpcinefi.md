@@ -21,6 +21,12 @@
     * [oxanium17](#oxanium17)
     * [oxanium19](#oxanium19)
     * [oxanium21](#oxanium21)
+    * [oxaniumbold11](#oxaniumbold11)
+    * [oxaniumbold13](#oxaniumbold13)
+    * [oxaniumbold15](#oxaniumbold15)
+    * [oxaniumbold17](#oxaniumbold17)
+    * [oxaniumbold19](#oxaniumbold19)
+    * [oxaniumbold21](#oxaniumbold21)
 
 [tocend]: # (toc end)
 
@@ -121,3 +127,33 @@ Fonts used in CineFi
 ![fntpic/u8g2_font_oxanium21_tf.png](fntpic/u8g2_font_oxanium21_tf.png)
 ![fntpic/u8g2_font_oxanium21_tr.png](fntpic/u8g2_font_oxanium21_tr.png)
 ![fntpic/u8g2_font_oxanium21_tn.png](fntpic/u8g2_font_oxanium21_tn.png)
+
+## oxaniumbold11
+![fntpic/u8g2_font_oxaniumbold11_tf.png](fntpic/u8g2_font_oxaniumbold11_tf.png)
+![fntpic/u8g2_font_oxaniumbold11_tr.png](fntpic/u8g2_font_oxaniumbold11_tr.png)
+![fntpic/u8g2_font_oxaniumbold11_tn.png](fntpic/u8g2_font_oxaniumbold11_tn.png)
+
+## oxaniumbold13
+![fntpic/u8g2_font_oxaniumbold13_tf.png](fntpic/u8g2_font_oxaniumbold13_tf.png)
+![fntpic/u8g2_font_oxaniumbold13_tr.png](fntpic/u8g2_font_oxaniumbold13_tr.png)
+![fntpic/u8g2_font_oxaniumbold13_tn.png](fntpic/u8g2_font_oxaniumbold13_tn.png)
+
+## oxaniumbold15
+![fntpic/u8g2_font_oxaniumbold15_tf.png](fntpic/u8g2_font_oxaniumbold15_tf.png)
+![fntpic/u8g2_font_oxaniumbold15_tr.png](fntpic/u8g2_font_oxaniumbold15_tr.png)
+![fntpic/u8g2_font_oxaniumbold15_tn.png](fntpic/u8g2_font_oxaniumbold15_tn.png)
+
+## oxaniumbold17
+![fntpic/u8g2_font_oxaniumbold17_tf.png](fntpic/u8g2_font_oxaniumbold17_tf.png)
+![fntpic/u8g2_font_oxaniumbold17_tr.png](fntpic/u8g2_font_oxaniumbold17_tr.png)
+![fntpic/u8g2_font_oxaniumbold17_tn.png](fntpic/u8g2_font_oxaniumbold17_tn.png)
+
+## oxaniumbold19
+![fntpic/u8g2_font_oxaniumbold19_tf.png](fntpic/u8g2_font_oxaniumbold19_tf.png)
+![fntpic/u8g2_font_oxaniumbold19_tr.png](fntpic/u8g2_font_oxaniumbold19_tr.png)
+![fntpic/u8g2_font_oxaniumbold19_tn.png](fntpic/u8g2_font_oxaniumbold19_tn.png)
+
+## oxaniumbold21
+![fntpic/u8g2_font_oxaniumbold21_tf.png](fntpic/u8g2_font_oxaniumbold21_tf.png)
+![fntpic/u8g2_font_oxaniumbold21_tr.png](fntpic/u8g2_font_oxaniumbold21_tr.png)
+![fntpic/u8g2_font_oxaniumbold21_tn.png](fntpic/u8g2_font_oxaniumbold21_tn.png)

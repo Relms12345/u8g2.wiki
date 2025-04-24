@@ -1,4 +1,16 @@
 
+[tocstart]: # (toc start)
+
+  * [U8g2 Font List](#u8g2-font-list)
+  * [U8g2 Font Names](#u8g2-font-names)
+  * [U8g2 Fonts, Capital A Height 13..16](#u8g2-fonts-capital-a-height-1316)
+    * [13 Pixel Height](#13-pixel-height)
+    * [14 Pixel Height](#14-pixel-height)
+    * [15 Pixel Height](#15-pixel-height)
+    * [16 Pixel Height](#16-pixel-height)
+
+[tocend]: # (toc end)
+
 # U8g2 Font List
 
  * [Font List 3-8 Pixel Height](fntlist8)
@@ -90,6 +102,12 @@
 ![fntpic/u8g2_font_oxanium19_tr_short.png](fntpic/u8g2_font_oxanium19_tr_short.png) u8g2_font_oxanium19_tr  [Cinefi](fntgrpcinefi)
 
 ![fntpic/u8g2_font_oxanium19_tn_short.png](fntpic/u8g2_font_oxanium19_tn_short.png) u8g2_font_oxanium19_tn  [Cinefi](fntgrpcinefi)
+
+![fntpic/u8g2_font_oxaniumbold19_tf_short.png](fntpic/u8g2_font_oxaniumbold19_tf_short.png) u8g2_font_oxaniumbold19_tf  [Cinefi](fntgrpcinefi)
+
+![fntpic/u8g2_font_oxaniumbold19_tr_short.png](fntpic/u8g2_font_oxaniumbold19_tr_short.png) u8g2_font_oxaniumbold19_tr  [Cinefi](fntgrpcinefi)
+
+![fntpic/u8g2_font_oxaniumbold19_tn_short.png](fntpic/u8g2_font_oxaniumbold19_tn_short.png) u8g2_font_oxaniumbold19_tn  [Cinefi](fntgrpcinefi)
 
 ![fntpic/u8g2_font_crox2cb_tn_short.png](fntpic/u8g2_font_crox2cb_tn_short.png) u8g2_font_crox2cb_tn  [crox](fntgrpcrox)
 
@@ -390,6 +408,12 @@
 ![fntpic/u8g2_font_oxanium21_tr_short.png](fntpic/u8g2_font_oxanium21_tr_short.png) u8g2_font_oxanium21_tr  [Cinefi](fntgrpcinefi)
 
 ![fntpic/u8g2_font_oxanium21_tn_short.png](fntpic/u8g2_font_oxanium21_tn_short.png) u8g2_font_oxanium21_tn  [Cinefi](fntgrpcinefi)
+
+![fntpic/u8g2_font_oxaniumbold21_tf_short.png](fntpic/u8g2_font_oxaniumbold21_tf_short.png) u8g2_font_oxaniumbold21_tf  [Cinefi](fntgrpcinefi)
+
+![fntpic/u8g2_font_oxaniumbold21_tr_short.png](fntpic/u8g2_font_oxaniumbold21_tr_short.png) u8g2_font_oxaniumbold21_tr  [Cinefi](fntgrpcinefi)
+
+![fntpic/u8g2_font_oxaniumbold21_tn_short.png](fntpic/u8g2_font_oxaniumbold21_tn_short.png) u8g2_font_oxaniumbold21_tn  [Cinefi](fntgrpcinefi)
 
 ![fntpic/u8g2_font_spleen12x24_mf_short.png](fntpic/u8g2_font_spleen12x24_mf_short.png) u8g2_font_spleen12x24_mf  [Spleen](fntgrpspleen)
 
