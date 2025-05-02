@@ -27,6 +27,12 @@
     * [oxaniumbold17](#oxaniumbold17)
     * [oxaniumbold19](#oxaniumbold19)
     * [oxaniumbold21](#oxaniumbold21)
+    * [oxaniumlight11](#oxaniumlight11)
+    * [oxaniumlight13](#oxaniumlight13)
+    * [oxaniumlight15](#oxaniumlight15)
+    * [oxaniumlight17](#oxaniumlight17)
+    * [oxaniumlight19](#oxaniumlight19)
+    * [oxaniumlight21](#oxaniumlight21)
 
 [tocend]: # (toc end)
 
@@ -157,3 +163,33 @@ Fonts used in CineFi
 ![fntpic/u8g2_font_oxaniumbold21_tf.png](fntpic/u8g2_font_oxaniumbold21_tf.png)
 ![fntpic/u8g2_font_oxaniumbold21_tr.png](fntpic/u8g2_font_oxaniumbold21_tr.png)
 ![fntpic/u8g2_font_oxaniumbold21_tn.png](fntpic/u8g2_font_oxaniumbold21_tn.png)
+
+## oxaniumlight11
+![fntpic/u8g2_font_oxaniumlight11_tf.png](fntpic/u8g2_font_oxaniumlight11_tf.png)
+![fntpic/u8g2_font_oxaniumlight11_tr.png](fntpic/u8g2_font_oxaniumlight11_tr.png)
+![fntpic/u8g2_font_oxaniumlight11_tn.png](fntpic/u8g2_font_oxaniumlight11_tn.png)
+
+## oxaniumlight13
+![fntpic/u8g2_font_oxaniumlight13_tf.png](fntpic/u8g2_font_oxaniumlight13_tf.png)
+![fntpic/u8g2_font_oxaniumlight13_tr.png](fntpic/u8g2_font_oxaniumlight13_tr.png)
+![fntpic/u8g2_font_oxaniumlight13_tn.png](fntpic/u8g2_font_oxaniumlight13_tn.png)
+
+## oxaniumlight15
+![fntpic/u8g2_font_oxaniumlight15_tf.png](fntpic/u8g2_font_oxaniumlight15_tf.png)
+![fntpic/u8g2_font_oxaniumlight15_tr.png](fntpic/u8g2_font_oxaniumlight15_tr.png)
+![fntpic/u8g2_font_oxaniumlight15_tn.png](fntpic/u8g2_font_oxaniumlight15_tn.png)
+
+## oxaniumlight17
+![fntpic/u8g2_font_oxaniumlight17_tf.png](fntpic/u8g2_font_oxaniumlight17_tf.png)
+![fntpic/u8g2_font_oxaniumlight17_tr.png](fntpic/u8g2_font_oxaniumlight17_tr.png)
+![fntpic/u8g2_font_oxaniumlight17_tn.png](fntpic/u8g2_font_oxaniumlight17_tn.png)
+
+## oxaniumlight19
+![fntpic/u8g2_font_oxaniumlight19_tf.png](fntpic/u8g2_font_oxaniumlight19_tf.png)
+![fntpic/u8g2_font_oxaniumlight19_tr.png](fntpic/u8g2_font_oxaniumlight19_tr.png)
+![fntpic/u8g2_font_oxaniumlight19_tn.png](fntpic/u8g2_font_oxaniumlight19_tn.png)
+
+## oxaniumlight21
+![fntpic/u8g2_font_oxaniumlight21_tf.png](fntpic/u8g2_font_oxaniumlight21_tf.png)
+![fntpic/u8g2_font_oxaniumlight21_tr.png](fntpic/u8g2_font_oxaniumlight21_tr.png)
+![fntpic/u8g2_font_oxaniumlight21_tn.png](fntpic/u8g2_font_oxaniumlight21_tn.png)

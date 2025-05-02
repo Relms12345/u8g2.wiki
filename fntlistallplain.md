@@ -859,6 +859,12 @@ u8g2_font_oxaniumbold11_tr  [Cinefi](fntgrpcinefi)
 
 u8g2_font_oxaniumbold11_tn  [Cinefi](fntgrpcinefi)
 
+u8g2_font_oxaniumlight11_tf  [Cinefi](fntgrpcinefi)
+
+u8g2_font_oxaniumlight11_tr  [Cinefi](fntgrpcinefi)
+
+u8g2_font_oxaniumlight11_tn  [Cinefi](fntgrpcinefi)
+
 u8g2_font_samim_10_t_all  [Persian](fntgrppersian)
 
 u8g2_font_samim_fd_10_t_all  [Persian](fntgrppersian)
@@ -1603,6 +1609,12 @@ u8g2_font_oxaniumbold13_tr  [Cinefi](fntgrpcinefi)
 
 u8g2_font_oxaniumbold13_tn  [Cinefi](fntgrpcinefi)
 
+u8g2_font_oxaniumlight13_tf  [Cinefi](fntgrpcinefi)
+
+u8g2_font_oxaniumlight13_tr  [Cinefi](fntgrpcinefi)
+
+u8g2_font_oxaniumlight13_tn  [Cinefi](fntgrpcinefi)
+
 u8g2_font_samim_14_t_all  [Persian](fntgrppersian)
 
 u8g2_font_samim_fd_14_t_all  [Persian](fntgrppersian)
@@ -2136,6 +2148,12 @@ u8g2_font_oxaniumbold15_tr  [Cinefi](fntgrpcinefi)
 
 u8g2_font_oxaniumbold15_tn  [Cinefi](fntgrpcinefi)
 
+u8g2_font_oxaniumlight15_tf  [Cinefi](fntgrpcinefi)
+
+u8g2_font_oxaniumlight15_tr  [Cinefi](fntgrpcinefi)
+
+u8g2_font_oxaniumlight15_tn  [Cinefi](fntgrpcinefi)
+
 u8g2_font_shylock_nbp_tf  [NBP](fntgrpnbp)
 
 u8g2_font_shylock_nbp_tr  [NBP](fntgrpnbp)
@@ -2459,6 +2477,12 @@ u8g2_font_oxaniumbold17_tr  [Cinefi](fntgrpcinefi)
 
 u8g2_font_oxaniumbold17_tn  [Cinefi](fntgrpcinefi)
 
+u8g2_font_oxaniumlight17_tf  [Cinefi](fntgrpcinefi)
+
+u8g2_font_oxaniumlight17_tr  [Cinefi](fntgrpcinefi)
+
+u8g2_font_oxaniumlight17_tn  [Cinefi](fntgrpcinefi)
+
 u8g2_font_samim_16_t_all  [Persian](fntgrppersian)
 
 u8g2_font_samim_fd_16_t_all  [Persian](fntgrppersian)
@@ -2717,6 +2741,12 @@ u8g2_font_oxaniumbold19_tf  [Cinefi](fntgrpcinefi)
 u8g2_font_oxaniumbold19_tr  [Cinefi](fntgrpcinefi)
 
 u8g2_font_oxaniumbold19_tn  [Cinefi](fntgrpcinefi)
+
+u8g2_font_oxaniumlight19_tf  [Cinefi](fntgrpcinefi)
+
+u8g2_font_oxaniumlight19_tr  [Cinefi](fntgrpcinefi)
+
+u8g2_font_oxaniumlight19_tn  [Cinefi](fntgrpcinefi)
 
 u8g2_font_crox2cb_tn  [crox](fntgrpcrox)
 
@@ -3023,6 +3053,12 @@ u8g2_font_oxaniumbold21_tf  [Cinefi](fntgrpcinefi)
 u8g2_font_oxaniumbold21_tr  [Cinefi](fntgrpcinefi)
 
 u8g2_font_oxaniumbold21_tn  [Cinefi](fntgrpcinefi)
+
+u8g2_font_oxaniumlight21_tf  [Cinefi](fntgrpcinefi)
+
+u8g2_font_oxaniumlight21_tr  [Cinefi](fntgrpcinefi)
+
+u8g2_font_oxaniumlight21_tn  [Cinefi](fntgrpcinefi)
 
 u8g2_font_spleen12x24_mf  [Spleen](fntgrpspleen)
 
